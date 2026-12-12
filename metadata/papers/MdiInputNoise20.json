@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Kornikar Sen",
+    "Chirag Srivastava",
+    "Shiladitya Mal",
+    "Aditi Sen De",
+    "Ujjwal Sen"
+  ],
+  "year": "2020",
+  "cite_key": "SenEtAl2020MdiInputNoise",
+  "doi": "10.1103/physreva.104.012429",
+  "summary": "Uniform input noise and false entanglement detection in MDI witness protocols.",
+  "id": "MdiInputNoise20",
+  "title": "Noisy quantum input loophole in measurement-device-independent entanglement witnesses",
+  "arxiv_id": "2012.09089",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.09089v1",
+    "version": "v1",
+    "sha256": "2c74e1c073c4043292b775b730977c61502337c1a44d945e6accf437f9e24881"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Theorem 1 and its trace-adjoint proof",
+      "statement": "Uniform input noise preserves the separable bound if its trace adjoint preserves the separable cone.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV, Examples 1–2 and other noisy-input cases",
+      "statement": "The described nonuniform and entangling noise scenarios can cause false detection.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiInputNoise20.adjoint_separable_of_product_positive",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positive product effects generate the finite separable cone, so checking them suffices for a linear adjoint."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiInputNoise20.noisy_score_nonnegative",
+      "claims": [
+        "c001"
+      ],
+      "note": "The observed finite score is the pairing with the adjoint effect, which remains separable."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the uniform-noise criterion and distinguish the nonuniform counterexamples.",
+      "boundary": "The adjoint criterion implies the finite noisy score is nonnegative for every separable effective effect. The physical assembly of that effect and the nonuniform examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiInputNoise20.adjoint_separable_of_product_positive",
+          "coverage": "partial_support",
+          "note": "Positive product effects generate the finite separable cone, so checking them suffices for a linear adjoint."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiInputNoise20.noisy_score_nonnegative",
+          "coverage": "partial_support",
+          "note": "The observed finite score is the pairing with the adjoint effect, which remains separable."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}

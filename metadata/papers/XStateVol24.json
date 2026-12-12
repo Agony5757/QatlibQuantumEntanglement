@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "Yaqing Xy Wang",
+    "József Zsolt Bernád"
+  ],
+  "year": "2024",
+  "cite_key": "WangBernad2024XStatePPTVolume",
+  "doi": "10.1088/1751-8121/adc884",
+  "summary": "Hilbert–Schmidt volumes and PPT geometry in bipartite X-states.",
+  "id": "XStateVol24",
+  "title": "Entanglement in bipartite X-states: Analytical results for the volume of states with positive partial transpose",
+  "arxiv_id": "2412.20979",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.20979v2",
+    "version": "v2",
+    "sha256": "a02c65ce2289655c32b19922c641689db6ec04508621350e75587980762dce78"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§2.2–2.3, Eqs. (8)–(11), and the qubit–qudit geometry",
+      "statement": "The X-shaped coordinates admit independent pair positivity constraints, and PPT adds the permuted constraints.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2.4–4, Hilbert–Schmidt normalization and volume integrals",
+      "statement": "Integrating the constraints yields the stated volumes and ratios for the treated dimensions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState_posSemidef_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact PSD test for arbitrary finite lower label space paired with a qubit."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XStateVol24.xState_ppt_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact simultaneous positivity and PPT region in the qubit–qudit pairing model."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the PSD and PPT regions and the Hilbert–Schmidt volume formulas.",
+      "boundary": "The qubit–qudit region has an exact finite matrix proof, with every squared coherence bounded by the appropriate minimum of diagonal products. General larger cuts and all volume integrals remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState_posSemidef_iff",
+          "coverage": "equivalent",
+          "note": "Exact PSD test for arbitrary finite lower label space paired with a qubit."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XStateVol24.xState_ppt_iff",
+          "coverage": "equivalent",
+          "note": "Exact simultaneous positivity and PPT region in the qubit–qudit pairing model."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}

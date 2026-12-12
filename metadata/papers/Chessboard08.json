@@ -1,0 +1,82 @@
+{
+  "authors": [
+    "M. A. Jafarizadeh",
+    "Y. Akbari",
+    "K. Aghayar",
+    "A. Heshmati",
+    "M. Mahdian"
+  ],
+  "year": "2008",
+  "cite_key": "JafarizadehEtAl2008Chessboard",
+  "doi": "10.1103/physreva.78.032313",
+  "summary": "Linear and nonlinear witness support regions for three-party chessboard states.",
+  "id": "Chessboard08",
+  "title": "Investigating a Class of $2\\otimes2\\otimes d$ Chessboard Density Matrices via Linear and Non-linear Entanglement Witnesses Constructed by Exact Convex Optimization",
+  "arxiv_id": "0801.4953",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0801.4953v1",
+    "version": "v1",
+    "sha256": "bafafb76220df4bd04b64c141bec2207af85584398305031134eda6468612cb1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1, Eq. (3.7) and Appendix A",
+      "statement": "The polygonal feasible region obeys the eight sign support inequalities for the stated product observables.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3.2–5 and Appendix B",
+      "statement": "The exact regions and resulting linear and nonlinear witnesses have the reported optimality and detection properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Chessboard08.polygonal_product_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the first polygonal sign choice, a bound on the sum of absolute coordinates implies all sign inequalities in the Bloch model."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the product-coordinate feasible regions and the resulting chessboard witness claims.",
+      "boundary": "The first polygonal product-coordinate bound is proved on all three Bloch balls. The other sign families, quantum operator realization, exact attainment, nonlinear envelopes and detection examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Chessboard08.polygonal_product_bound",
+          "coverage": "restricted",
+          "note": "For the first polygonal sign choice, a bound on the sum of absolute coordinates implies all sign inequalities in the Bloch model."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}

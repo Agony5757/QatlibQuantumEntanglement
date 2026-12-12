@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Shu-Qian Shen",
+    "Ti-Run Xu",
+    "Shao-Ming Fei",
+    "Xianqing Li-Jost",
+    "Ming Li"
+  ],
+  "year": "2018",
+  "cite_key": "ShenEtAl2018Ultrafine",
+  "doi": "10.1103/physreva.97.032343",
+  "summary": "Affine rotation, constrained optimization and the limiting ultrafine witness.",
+  "id": "Ultrafine18",
+  "title": "Optimization of ultrafine entanglement witnesses",
+  "arxiv_id": "1803.11065",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1803.11065v1",
+    "version": "v1",
+    "sha256": "b747965a5f05137c3ffe7e9bbb355b2d906137988392afcb1ecf9d340328ae76"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Lemmas 3.1–3.2 and Eqs. (7)–(9), (13)–(14)",
+      "statement": "With boundary optimizers the rotated score inherits the optimum, and decreasing the rotation preserves negative detection.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Eqs. (10)–(11)",
+      "statement": "The scaled rotation converges to the witness built from the difference of the test and constraint.",
+      "aspects": [
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§4, comparison of detection performance",
+      "statement": "The worked examples give the reported optimized detection regions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Ultrafine18.rotated_maximum_at_boundary",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact optimizer transfer for arbitrary sets with the two stated boundary attainers."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Ultrafine18.detection_mono",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact negative-score monotonicity for trace-one inputs on the constrained side."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Ultrafine18.scaled_score_limit",
+      "claims": [
+        "c002"
+      ],
+      "note": "The scalar expectation limit holds at every fixed trace-one input."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Prove transfer of optima and monotonic detection under the rotated constraint.",
+      "boundary": "The finite trace-score optimizer transfer and detection monotonicity are proved with the stated boundary attainers. General existence of those attainers and the numerical comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Ultrafine18.detection_mono",
+          "coverage": "full",
+          "note": "Exact negative-score monotonicity for trace-one inputs on the constrained side."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Ultrafine18.rotated_maximum_at_boundary",
+          "coverage": "full",
+          "note": "Exact optimizer transfer for arbitrary sets with the two stated boundary attainers."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Compute the negative-infinity limit of the scaled rotated witness.",
+      "boundary": "The scaled score converges at every fixed trace-one matrix to the stated limiting score. The operator-norm formulation has not been bound.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Ultrafine18.scaled_score_limit",
+          "coverage": "restricted",
+          "note": "The scalar expectation limit holds at every fixed trace-one input."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}
