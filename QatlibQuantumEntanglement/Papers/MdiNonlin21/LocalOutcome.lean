@@ -3,6 +3,7 @@ module
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 public import Qatlib.Foundations.PureStateMath.BornBridge.PartialTraceCovariance
 public import Mathlib.Analysis.Matrix.Order
+import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 
 /-!
 # Effective operators from actual measurement outcomes
@@ -30,52 +31,19 @@ noncomputable def localOutcomeEffect
     (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (σ : Operator E) : Operator D :=
   (PartialTrace (M * TensorGate (1 : Operator D) σ)).transpose
 
-private theorem partialTrace_tensorRight_comm (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ)
-    (σ : Operator E) :
-    PartialTrace (TensorGate (1 : Operator D) σ * M) =
-      PartialTrace (M * TensorGate (1 : Operator D) σ) := by
-  ext i j
-  have hl (a : Fin E) :
-      (TensorGate (1 : Operator D) σ * M) (i, a) (j, a) =
-        ∑ b, σ a b * M (i, b) (j, a) := by
-    rw [Matrix.mul_apply, Fintype.sum_prod_type, Finset.sum_comm]
-    refine Finset.sum_congr rfl fun _ _ => ?_
-    simp [tensorGate_apply, Matrix.one_apply, ite_mul]
-  have hr (a : Fin E) :
-      (M * TensorGate (1 : Operator D) σ) (i, a) (j, a) =
-        ∑ b, M (i, a) (j, b) * σ b a := by
-    rw [Matrix.mul_apply, Fintype.sum_prod_type, Finset.sum_comm]
-    refine Finset.sum_congr rfl fun _ _ => ?_
-    simp [tensorGate_apply, Matrix.one_apply, ite_mul, mul_ite]
-  simp only [PartialTrace, hl, hr]
-  rw [Finset.sum_comm]
-  simp_rw [mul_comm]
-
 /-- The effective operator for any positive local measurement outcome and
 positive share is positive. -/
 theorem localOutcomeEffect_posSemidef (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ)
     (σ : Operator E) (hM : M.PosSemidef) (hσ : σ.PosSemidef) :
     (localOutcomeEffect M σ).PosSemidef := by
-  let T := TensorGate (1 : Operator D) (CFC.sqrt σ)
-  have hroot : (CFC.sqrt σ).PosSemidef := (CFC.sqrt_nonneg σ).posSemidef
-  have hT : Tᴴ = T := by
-    simp [T, tensorGate_conjTranspose, hroot.isHermitian.eq]
-  have hs : T * T = TensorGate (1 : Operator D) σ := by
-    simp only [T, tensorGate_mul, mul_one]
-    rw [← pow_two, CFC.sq_sqrt σ hσ.nonneg]
-  have h : (T * M * T).PosSemidef := by
-    simpa only [hT] using hM.mul_mul_conjTranspose_same T
-  apply Matrix.PosSemidef.transpose
-  rw [← hs, ← Matrix.mul_assoc, ← partialTrace_tensorRight_comm]
-  exact partialTrace_posSemidef (by simpa only [Matrix.mul_assoc] using h)
+  exact QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect_posSemidef M σ hM hσ
 
 /-- Taking a Born trace against a trusted input and the shared factor
 equals pairing that input's transpose with the effective operator. -/
 theorem localOutcomeEffect_trace (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ)
     (σ : Operator E) (τ : Operator D) :
     (localOutcomeEffect M σ * τ.transpose).trace = (M * TensorGate τ σ).trace := by
-  rw [localOutcomeEffect, trace_transpose_mul, ← partialTrace_tensorLeft_mul D E τ,
-    trace_partialTrace, Matrix.mul_assoc, tensorGate_mul, one_mul, mul_one]
+  exact QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect_trace M σ τ
 
 /-- For a separable decomposition, the effective product formula is
 the classical average of the two local Born traces for arbitrary
@@ -105,18 +73,6 @@ noncomputable def jointOutcomeProbability
     (τ : Operator D) (ρ : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (ν : Operator E) : ℝ :=
   ((M ⊗ₖ N) * jointInput τ ρ ν).trace.re
 
-private theorem jointInput_separable {I : Type*} [Fintype I]
-    (p : I → ℝ) (σ : I → Operator D) (ω : I → Operator E)
-    (τ : Operator D) (ν : Operator E) :
-    jointInput τ (∑ i, (p i : ℂ) • TensorGate (σ i) (ω i)) ν =
-      ∑ i, (p i : ℂ) • (TensorGate τ (σ i) ⊗ₖ TensorGate ν (ω i)) := by
-  ext ⟨⟨t, a⟩, ⟨u, b⟩⟩ ⟨⟨t', a'⟩, ⟨u', b'⟩⟩
-  simp only [jointInput, Matrix.of_apply, Matrix.sum_apply, Matrix.smul_apply, smul_eq_mul,
-    tensorGate_apply, Matrix.kronecker_apply, Finset.mul_sum, Finset.sum_mul]
-  apply Finset.sum_congr rfl
-  intro i _
-  ring
-
 /-- For a separable input decomposition, the physical joint Born trace
 is Eq. (4)'s effective product pairing. -/
 theorem jointOutcomeProbability_eq_effective {I : Type*} [Fintype I]
@@ -127,10 +83,7 @@ theorem jointOutcomeProbability_eq_effective {I : Type*} [Fintype I]
     jointOutcomeProbability M N τ (∑ i, (p i : ℂ) • TensorGate (σ i) (ω i)) ν =
       expectation (effective p (fun i => localOutcomeEffect M (σ i))
         (fun i => localOutcomeEffect N (ω i))) (τ.transpose ⊗ₖ ν.transpose) := by
-  rw [arbitraryOutcome_product_probability, jointOutcomeProbability, jointInput_separable]
-  simp only [Matrix.mul_sum, Matrix.mul_smul, ← Matrix.mul_kronecker_mul, trace_sum,
-    trace_smul, Complex.re_sum, trace_kronecker, smul_eq_mul, Complex.mul_re,
-    Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero]
+  exact QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability_eq_effective M N p σ ω τ ν
 
 /-- The maximally mixed reference probability, multiplied by both local
 dimensions, gives the real trace of the effective operator in Eq. (4). -/

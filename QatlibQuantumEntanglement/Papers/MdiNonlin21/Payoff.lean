@@ -1,6 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
+import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 
 /-!
 # Nonlinear payoff after conditioning
@@ -85,10 +86,6 @@ theorem effective_product_expectation {ι κ : Type*} [Fintype ι] [Fintype κ]
     (τ : Matrix ι ι ℂ) (ω : Matrix κ κ ℂ) :
     expectation (effective p L R) (τ.transpose ⊗ₖ ω.transpose) =
       ∑ i, p i * ((L i * τ.transpose).trace * (R i * ω.transpose).trace).re := by
-  unfold expectation effective
-  simp only [Matrix.sum_mul, Matrix.smul_mul, Matrix.trace_sum, Matrix.trace_smul,
-    Complex.re_sum, smul_eq_mul, ← Matrix.mul_kronecker_mul, Matrix.trace_kronecker]
-  refine Finset.sum_congr rfl fun i _ => ?_
-  rw [Complex.mul_re (↑(p i)), Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero]
+  exact QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective_product_expectation p L R τ ω
 
 end QatlibQuantumEntanglement.Papers.MdiNonlin21

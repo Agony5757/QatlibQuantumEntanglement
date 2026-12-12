@@ -1,6 +1,7 @@
 module
 
 public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 
 /-!
 # Conditioning the effective product effects
@@ -30,9 +31,7 @@ theorem effective_separable
     (p : I → ℝ) (A : I → Matrix ι ι ℂ) (B : I → Matrix κ κ ℂ)
     (hp : ∀ i, 0 ≤ p i) (hA : ∀ i, (A i).PosSemidef) (hB : ∀ i, (B i).PosSemidef) :
     IsSeparable (effective p A B) := by
-  simpa only [effective, Matrix.smul_kronecker] using
-    isSeparable_sum_kronecker (fun i => (p i : ℂ) • A i) B
-      (fun i => (hA i).smul (by exact_mod_cast hp i)) hB
+  exact QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective_separable p A B hp hA hB
 
 /-- When the probability of the reference outcome vanishes, the unnormalized
 effective operator is zero. -/
