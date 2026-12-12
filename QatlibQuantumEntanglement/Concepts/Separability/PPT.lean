@@ -14,6 +14,7 @@ namespace QatlibQuantumEntanglement.Concepts.Separability
 
 open Qatlib.Concepts.FiniteLocc.LOCCProgram
 open Matrix
+open scoped ComplexOrder
 
 /-- A state whose partial transpose fails positivity is entangled. -/
 theorem not_separable_of_not_ppt {D E : ℕ}
