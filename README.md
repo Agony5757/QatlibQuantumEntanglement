@@ -16,7 +16,7 @@ Use the [repository issues](https://github.com/Agony5757/QatlibQuantumEntangleme
 active batch, and verification receipts.
 
 ```bash
-batch=8
+batch=9
 python3 -B scripts/fetch_papers.py --check
 python3 -B scripts/fetch_papers.py --list --batch "$batch"
 python3 -m venv .venv
