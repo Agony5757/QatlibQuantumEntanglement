@@ -1,0 +1,58 @@
+{
+  "paper_id": "WeakOptimal14",
+  "source_sha256": "9fa5e93d42607402525eca0e453f59a02f9d6ad012cb46e72f1d6b31f9612a38",
+  "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790",
+  "dimensions": {
+    "math": {
+      "target": "Verify the weakly optimal identity shift and characterize optimality via the partially transposed matrix.",
+      "boundary": "The minimum over unit product vectors is attained and gives the largest admissible shift, which preserves negative detections. The least partially transposed threshold is proved given positivity and a unit kernel vector at that shift. The derivation of the kernel from optimality remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WeakOptimal14.shift_productNonnegative_iff": {
+              "coverage": "full",
+              "note": "Equates block nonnegativity of the shift with the lower-bound property on all unit products."
+            },
+            "QatlibQuantumEntanglement.Papers.WeakOptimal14.exists_weaklyOptimal_identityShift": {
+              "coverage": "full",
+              "note": "Attains a product zero at the maximal admissible shift for arbitrary finite nonempty local systems."
+            },
+            "QatlibQuantumEntanglement.Papers.WeakOptimal14.tighten_identityShift_preserves_detection": {
+              "coverage": "full",
+              "note": "The tighter shift preserves a negative trace-one pairing at every previously admissible shift."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WeakOptimal14.partialTranspose_shift_posSemidef_iff": {
+              "coverage": "restricted",
+              "note": "A positive partially transposed shift with a unit kernel vector gives the exact positivity threshold."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

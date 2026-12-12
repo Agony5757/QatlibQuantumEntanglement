@@ -1,0 +1,198 @@
+{
+  "authors": [
+    "Yaakov S. Weinstein"
+  ],
+  "year": "2008",
+  "cite_key": "Weinstein2008GhzDeath",
+  "doi": "10.1103/physreva.79.012318",
+  "summary": "Witness detection and entanglement sudden death under three-qubit dephasing.",
+  "id": "GhzDeath08",
+  "title": "Tri-partite Entanglement Witnesses and Sudden Death",
+  "arxiv_id": "0812.4612",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0812.4612v1",
+    "version": "v1",
+    "sha256": "9e26114be9b288d30a1a89a1ecbe114a40fd975d6550ce480b301557384a2c72"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), §II Eq. (3) and Fig. 1, dephased GHZ state",
+      "statement": "The normalized depolarized GHZ family has the indicated witness scores and partial-transpose detection condition.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II and Fig. 1, initially pure GHZ under continuous dephasing",
+      "statement": "The W-class witness detects for all finite times while the GHZ-class witness ceases to detect at a finite time.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–V and Figs. 2–5",
+      "statement": "The other state families and phase-flip correction code have the reported entanglement and decay behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.witness_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the shifted GHZ projector score for every depolarizing weight and coherence scale."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.dephasedGhz_ppt_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Gives an exact first-cut PPT criterion from the receiving antidiagonal block."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_stays_negative",
+      "claims": [
+        "c002"
+      ],
+      "note": "The W-class witness score is strictly negative at every finite scaled time."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness_detected_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "The GHZ-class witness score is negative exactly before 2 log(2)/3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_tendsto_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "The W-class witness score has limit zero at infinite scaled time."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.literalPrintedGhz_trace",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The literal unnormalized GHZ projector in Eq. (3) yields trace 1+q for the mixed state. Dividing that projector by two gives the normalized projector used in the witness scores.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II, Eq. (3), p. 2",
+        "note": "Exact trace of the literal printed operator."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "The displayed GHZ projector is missing its factor of one half.",
+      "source": {
+        "locator": "§II, Eq. (3), p. 2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0812.4612v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The literal unnormalized GHZ projector in Eq. (3) yields trace 1+q for the mixed state. Dividing that projector by two gives the normalized projector used in the witness scores."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.literalPrintedGhz_trace",
+          "file": "QatlibQuantumEntanglement/Papers/GhzDeath08/DephasedGhz.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the dephased GHZ witness scores, positivity thresholds and remaining multipartite examples.",
+      "boundary": "The normalized dephased GHZ family has the exact witness score and first-cut PPT threshold. For the pure starting GHZ state both finite-time detection boundaries are proved. The W-state and mixed GHZ-type families, concurrence and the error-correction example remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.dephasedGhz_ppt_iff",
+          "coverage": "partial_support",
+          "note": "Gives an exact first-cut PPT criterion from the receiving antidiagonal block."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness_detected_iff",
+          "coverage": "full",
+          "note": "The GHZ-class witness score is negative exactly before 2 log(2)/3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_stays_negative",
+          "coverage": "full",
+          "note": "The W-class witness score is strictly negative at every finite scaled time."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_tendsto_zero",
+          "coverage": "full",
+          "note": "The W-class witness score has limit zero at infinite scaled time."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.witness_trace",
+          "coverage": "partial_support",
+          "note": "Computes the shifted GHZ projector score for every depolarizing weight and coherence scale."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify the time dependence and long-time behavior of witness detection.",
+      "boundary": "For the initially pure GHZ state the W-class witness remains negative for every finite time and tends to zero. The other state families and their comparative decay rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness_detected_iff",
+          "coverage": "full",
+          "note": "The GHZ-class witness score is negative exactly before 2 log(2)/3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_stays_negative",
+          "coverage": "full",
+          "note": "The W-class witness score is strictly negative at every finite scaled time."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_tendsto_zero",
+          "coverage": "full",
+          "note": "The W-class witness score has limit zero at infinite scaled time."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify the three-qubit phase-flip error-correction encoding and its dephasing behavior.",
+      "boundary": "The proof uses the explicit GHZ family. The encoding, syndrome and recovery circuit in §V remain open."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}

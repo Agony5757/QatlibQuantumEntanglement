@@ -1,0 +1,94 @@
+{
+  "paper_id": "GhzDeath08",
+  "source_sha256": "9e26114be9b288d30a1a89a1ecbe114a40fd975d6550ce480b301557384a2c72",
+  "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790",
+  "dimensions": {
+    "math": {
+      "target": "Verify the dephased GHZ witness scores, positivity thresholds and remaining multipartite examples.",
+      "boundary": "The normalized dephased GHZ family has the exact witness score and first-cut PPT threshold. For the pure starting GHZ state both finite-time detection boundaries are proved. The W-state and mixed GHZ-type families, concurrence and the error-correction example remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.witness_trace": {
+              "coverage": "partial_support",
+              "note": "Computes the shifted GHZ projector score for every depolarizing weight and coherence scale."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.dephasedGhz_ppt_iff": {
+              "coverage": "partial_support",
+              "note": "Gives an exact first-cut PPT criterion from the receiving antidiagonal block."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_stays_negative": {
+              "coverage": "full",
+              "note": "The W-class witness score is strictly negative at every finite scaled time."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness_detected_iff": {
+              "coverage": "full",
+              "note": "The GHZ-class witness score is negative exactly before 2 log(2)/3."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_tendsto_zero": {
+              "coverage": "full",
+              "note": "The W-class witness score has limit zero at infinite scaled time."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the time dependence and long-time behavior of witness detection.",
+      "boundary": "For the initially pure GHZ state the W-class witness remains negative for every finite time and tends to zero. The other state families and their comparative decay rates remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_stays_negative": {
+              "coverage": "full",
+              "note": "The W-class witness score is strictly negative at every finite scaled time."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness_detected_iff": {
+              "coverage": "full",
+              "note": "The GHZ-class witness score is negative exactly before 2 log(2)/3."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzDeath08.wWitness_tendsto_zero": {
+              "coverage": "full",
+              "note": "The W-class witness score has limit zero at infinite scaled time."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify the three-qubit phase-flip error-correction encoding and its dephasing behavior.",
+      "boundary": "The proof uses the explicit GHZ family. The encoding, syndrome and recovery circuit in §V remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "authors": [
+    "Dariusz Chruściński",
+    "Gniewomir Sarbicki",
+    "Filip Wudarski"
+  ],
+  "year": "2017",
+  "cite_key": "ChruscinskiEtAl2017MubMaps",
+  "doi": "10.1103/physreva.97.032318",
+  "summary": "Positive maps and entanglement witnesses constructed from mutually unbiased projectors.",
+  "id": "MubMaps17",
+  "title": "Entanglement witnesses from mutually unbiased bases",
+  "arxiv_id": "1708.05181",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1708.05181v3",
+    "version": "v3",
+    "sha256": "402143fece6f321bb443b6dfa7dfc487f9a71d4d5a5b029f1a6d0f4393b320e1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4)–(6), centered projector estimates",
+      "statement": "The mutually unbiased projectors and admissible orthogonal mixers obey the trace and squared-overlap relations used in the positivity argument.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, positivity for centered normalized input",
+      "statement": "The MUB image of a normalized state is positive semidefinite and trace one.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–IV, entanglement witnesses and examples",
+      "statement": "The Choi witnesses have the reported detection and optimality properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.combineProjectors_recovers_coefficients",
+      "claims": [
+        "c001"
+      ],
+      "note": "Zero-sum coefficients eliminate the cross-basis overlap terms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.combineProjectors_trace_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the combined operator's trace square with the coefficient squared norm."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.centered_overlap_sq_sum_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The real overlaps of a centered Hermitian input are bounded by its trace square."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.coefficientMix_sum_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Common column sums preserve centered coefficient vectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.coefficientMix_sum_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "An orthogonal mixer preserves squared norm."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.mubImage_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "Uses the projector Gram model and a centered purity bound to prove positivity and normalization; the pure-state purity expression is the boundary case."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the centered projector estimate, positivity of the MUB map, and the resulting witnesses.",
+      "boundary": "The projector Gram hypotheses give centered coefficient reconstruction and the overlap bound. Orthogonal mixing preserves the centered constraints, and the mapped output is positive and trace one under the stated purity bound. The Choi witnesses and detection examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.centered_overlap_sq_sum_le",
+          "coverage": "full",
+          "note": "The real overlaps of a centered Hermitian input are bounded by its trace square."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.coefficientMix_sum_sq",
+          "coverage": "full",
+          "note": "An orthogonal mixer preserves squared norm."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.coefficientMix_sum_zero",
+          "coverage": "full",
+          "note": "Common column sums preserve centered coefficient vectors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.combineProjectors_recovers_coefficients",
+          "coverage": "full",
+          "note": "Zero-sum coefficients eliminate the cross-basis overlap terms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.combineProjectors_trace_square",
+          "coverage": "full",
+          "note": "Identifies the combined operator's trace square with the coefficient squared norm."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubMaps17.mubImage_posSemidef",
+          "coverage": "partial_support",
+          "note": "Uses the projector Gram model and a centered purity bound to prove positivity and normalization; the pure-state purity expression is the boundary case."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}

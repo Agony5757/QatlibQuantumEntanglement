@@ -1,0 +1,144 @@
+{
+  "authors": [
+    "Pooja Jayachandran",
+    "Lin Htoo Zaw",
+    "Valerio Scarani"
+  ],
+  "year": "2022",
+  "cite_key": "JayachandranEtAl2022OscWitness",
+  "doi": "10.1103/physrevlett.130.160201",
+  "summary": "Three-time harmonic precession detection and positivity at balanced mode mixing.",
+  "id": "OscWitness22",
+  "title": "Dynamics-Based Entanglement Witnesses for Non-Gaussian States of Harmonic Oscillators",
+  "arxiv_id": "2210.10357",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.10357v4",
+    "version": "v4",
+    "sha256": "618417dd810e2d67fc07a8911189efc462f3a7b89d43e1cb2f557dfab0473e0e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3), three-time classical bound",
+      "statement": "An average of three equally spaced positive-quadrature events with half weight at zero is at most 2/3 for a positive normalized phase-space density.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV, Eq. (9), balanced trace overlap",
+      "statement": "At the balanced setting the reduced phase distribution of a separable input is nonnegative.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§IV–VI and supplements S1–S4",
+      "statement": "Finite oscillator truncations yield the reported detection regions and bounds on the log negativity, with extensions to additional sampling times.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.positiveCredit_sum_le_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Three zero-sum real readings carry total positive credit at most two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.quadratureScore_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The actual equally spaced harmonic readings give a pointwise bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.averageQuadrature_le_of_nonnegative_density",
+      "claims": [
+        "c001"
+      ],
+      "note": "Integrates the same three-sample score against any nonnegative normalized integrable density."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.balancedPhaseWeight_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "The finite analog of the trace overlap is nonnegative on each positive pair after displacement/parity congruence, and hence on each finite mixture."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the three-time classical bound, balanced-mode separability implication and the quantum detection regions.",
+      "boundary": "Exact pointwise and integrated classical inequalities hold with the half-weight convention. A finite positive-matrix implementation of the balanced overlap is nonnegative. The infinite oscillator identification and numerical detection regions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.averageQuadrature_le_of_nonnegative_density",
+          "coverage": "full",
+          "note": "Integrates the same three-sample score against any nonnegative normalized integrable density."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.balancedPhaseWeight_nonneg",
+          "coverage": "restricted",
+          "note": "The finite analog of the trace overlap is nonnegative on each positive pair after displacement/parity congruence, and hence on each finite mixture."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.positiveCredit_sum_le_two",
+          "coverage": "full",
+          "note": "Three zero-sum real readings carry total positive credit at most two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.quadratureScore_le",
+          "coverage": "full",
+          "note": "The actual equally spaced harmonic readings give a pointwise bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify fixed-setting quadrature detection and the entanglement bounds obtained from the dynamical score.",
+      "boundary": "The classical certification threshold is computed for exactly three equally spaced position samples. Finite measurement error and the quantitative bounds on log negativity from the semidefinite programs remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.averageQuadrature_le_of_nonnegative_density",
+          "coverage": "full",
+          "note": "Integrates the same three-sample score against any nonnegative normalized integrable density."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.positiveCredit_sum_le_two",
+          "coverage": "full",
+          "note": "Three zero-sum real readings carry total positive credit at most two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OscWitness22.quadratureScore_le",
+          "coverage": "full",
+          "note": "The actual equally spaced harmonic readings give a pointwise bound."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}

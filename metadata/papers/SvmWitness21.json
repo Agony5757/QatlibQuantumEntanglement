@@ -1,0 +1,126 @@
+{
+  "authors": [
+    "Alexander C. B. Greenwood",
+    "Larry T. H. Wu",
+    "Eric Y. Zhu",
+    "Brian T. Kirby",
+    "Li Qian"
+  ],
+  "year": "2021",
+  "cite_key": "GreenwoodEtAl2021SvmWitness",
+  "doi": "10.1103/physrevapplied.19.034058",
+  "summary": "Linear learned entanglement witnesses and tradeoffs between measurement count and noise tolerance.",
+  "id": "SvmWitness21",
+  "title": "Machine-Learning-Derived Entanglement Witnesses",
+  "arxiv_id": "2107.02301",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2107.02301v3",
+    "version": "v3",
+    "sha256": "361b818b4e0b15ff84d70c7859a809023e3903df5a2c404a757977dc7ef9cce7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3), hyperplane and witness operator",
+      "statement": "The feature-weighted hyperplane score equals a trace witness and a universal unit product check ensures validity on separable mixtures.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (6) and §§III–V, depolarized target family and noise tolerance",
+      "statement": "The maximum white-noise admixture detectable by a fixed witness is the zero of its affine score.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§V, Figs. 6–8, W-state circuits and shot budgets",
+      "statement": "Local circuits and the stated budgets reproduce the measurements and detection tradeoffs of the trained witnesses.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.witnessOperator_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite linearity makes the operator pairing equal to the weighted feature sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.witnessOperator_nonnegative_on_mixture",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure unit product checks extend to finite nonnegative mixtures of normalized pure product projectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.whiteNoiseBlend_detected_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact strict threshold supplied by the target's negative score and the maximally mixed nonnegative score."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the operator interpretation, separable-state validity and white-noise tolerance of learned witnesses.",
+      "boundary": "The trace score and universal product validity implication are exact. The general detection threshold holds for negative target and nonnegative mixed reference scores. Specific fitted weights, separable training coverage and hyperplane optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.whiteNoiseBlend_detected_iff",
+          "coverage": "partial_support",
+          "note": "Exact strict threshold supplied by the target's negative score and the maximally mixed nonnegative score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.witnessOperator_nonnegative_on_mixture",
+          "coverage": "full",
+          "note": "Pure unit product checks extend to finite nonnegative mixtures of normalized pure product projectors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.witnessOperator_trace",
+          "coverage": "full",
+          "note": "Finite linearity makes the operator pairing equal to the weighted feature sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify preparation and local measurements of the hardware W-state experiment.",
+      "boundary": "The gate-level W-state preparation and measurement implementation remain open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the reported noise-versus-measurement tradeoff for the experimental and learned witnesses.",
+      "boundary": "The exact threshold for an arbitrary fixed witness and target is proved. The fitted thresholds for each measurement budget, hardware shot counts and comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SvmWitness21.whiteNoiseBlend_detected_iff",
+          "coverage": "partial_support",
+          "note": "Exact strict threshold supplied by the target's negative score and the maximally mixed nonnegative score."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}

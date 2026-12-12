@@ -1,0 +1,181 @@
+{
+  "authors": [
+    "Mohammad Rezaei Shokou",
+    "Hossein Davoodi Yeganeh"
+  ],
+  "year": "2025",
+  "cite_key": "ShokouYeganeh2025CvqnnWitness",
+  "summary": "Photonic continuous-variable neural witness circuits, training, and finite Fock cutoff.",
+  "id": "CvqnnWitness25",
+  "title": "Hybrid Quantum-Classical Learning of Nonlinear Entanglement Witnesses via Continuous-Variable Quantum Neural Networks",
+  "arxiv_id": "2509.05924",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.05924v1",
+    "version": "v1",
+    "sha256": "2904142e0fbee43d258abd524559e16b598c2320b04fc5d730320c51b8a86f08"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), Kerr gate on the truncated number basis",
+      "statement": "The finite Kerr realization is a unitary diagonal phase with additive parameter and unchanged number populations.",
+      "aspects": [
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (8)–(9), Fock truncation penalty",
+      "statement": "The squared trace defect of a compressed evolved state is the squared probability mass outside the retained subspace.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III and Fig. 3, trainable layer parameters",
+      "statement": "The two real-squeezing architectures use 24 and 42 quantum parameters.",
+      "aspects": [
+        "resource",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§§IV–V, model training, Fock cutoff and photon loss",
+      "statement": "The architecture gives the reported nonlinear classification, training and photon-loss performance under the stated budgets.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate_unitary",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every number basis diagonal entry is a complex phase of modulus one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Composition adds the Kerr parameters exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate_population",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each diagonal population is unchanged under Kerr conjugation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.compression_trace",
+      "claims": [
+        "c002"
+      ],
+      "note": "Idempotent compression has trace equal to the one-sided projected trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.tracePenalty_eq_escapedMass_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "For positive trace-one input evolved unitarily and compressed orthogonally, the escaped mass is in [0,1] and gives the exact penalty."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.twoLayer_parameterCounts",
+      "claims": [
+        "c003"
+      ],
+      "note": "Recovers 24 and 42 with one real parameter per squeezer, and 28 and 48 with two independent real components."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the cutoff trace regularizer and entanglement conclusions in the photonic classifier.",
+      "boundary": "The trace loss is the squared escaped mass for trace-one finite states under unitary evolution and orthogonal projection. The nonlinear classification guarantee and the reported training performance remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.compression_trace",
+          "coverage": "full",
+          "note": "Idempotent compression has trace equal to the one-sided projected trace."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.tracePenalty_eq_escapedMass_sq",
+          "coverage": "full",
+          "note": "For positive trace-one input evolved unitarily and compressed orthogonally, the escaped mass is in [0,1] and gives the exact penalty."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify convergence as the Fock cutoff grows and the reported behavior as the number of modes or samples increases.",
+      "boundary": "The proof fixes the cutoff and uses two and three modes for the reported counts. Infinite-cutoff convergence and scaling of classifier performance remain open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify the gate-level photonic layer and the two- and three-mode architectures.",
+      "boundary": "The finite Kerr gate is unitary, composes by phase addition and preserves the number-basis populations. The other gates and assembled classifiers remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate_mul",
+          "coverage": "full",
+          "note": "Composition adds the Kerr parameters exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate_population",
+          "coverage": "full",
+          "note": "Each diagonal population is unchanged under Kerr conjugation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate_unitary",
+          "coverage": "full",
+          "note": "Every number basis diagonal entry is a complex phase of modulus one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.twoLayer_parameterCounts",
+          "coverage": "restricted",
+          "note": "Recovers 24 and 42 with one real parameter per squeezer, and 28 and 48 with two independent real components."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify trainable-parameter counts, the Fock projection overhead and experimental sample or loss budgets.",
+      "boundary": "The published 24 and 42 counts assume one real squeezing parameter per mode, with alternative counts for two independent real components. Escaped probability is bounded by one. Shot budgets and training or loss-channel comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.compression_trace",
+          "coverage": "full",
+          "note": "Idempotent compression has trace equal to the one-sided projected trace."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.tracePenalty_eq_escapedMass_sq",
+          "coverage": "full",
+          "note": "For positive trace-one input evolved unitarily and compressed orthogonally, the escaped mass is in [0,1] and gives the exact penalty."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvqnnWitness25.twoLayer_parameterCounts",
+          "coverage": "restricted",
+          "note": "Recovers 24 and 42 with one real parameter per squeezer, and 28 and 48 with two independent real components."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}
