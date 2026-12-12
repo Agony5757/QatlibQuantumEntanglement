@@ -61,6 +61,18 @@ theorem effective_product_expectation {ι κ : Type*} [Fintype ι] [Fintype κ]
   refine Finset.sum_congr rfl fun i _ => ?_
   rw [Complex.mul_re (↑(p i)), Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero]
 
+/-- The trace adjoint of uniform input noise preserves the separable cone
+provided it sends each positive product effect into that cone. -/
+theorem adjoint_separable_of_product_positive
+    (Ψ : Matrix (ι × κ) (ι × κ) ℂ →ₗ[ℂ] Matrix (ι × κ) (ι × κ) ℂ)
+    (hΨ : ∀ P : Matrix ι ι ℂ, ∀ Q : Matrix κ κ ℂ,
+      P.PosSemidef → Q.PosSemidef → IsSeparable (Ψ (P ⊗ₖ Q)))
+    {E : Matrix (ι × κ) (ι × κ) ℂ} (hE : IsSeparable E) :
+    IsSeparable (Ψ E) := by
+  obtain ⟨n, P, Q, hP, hQ, rfl⟩ := hE
+  rw [map_sum]
+  exact IsSeparable.sum _ fun i _ => hΨ (P i) (Q i) (hP i) (hQ i)
+
 end ProductEffects
 
 variable {D E : ℕ}

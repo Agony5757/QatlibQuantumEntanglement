@@ -150,4 +150,25 @@ theorem rectangular_traceNorm_sum_le {I : Type*} (T : I → Matrix m n ℂ) (S :
 
 end TraceNorm
 
+/-- Adding zero rows and columns above and to the left preserves the trace norm. -/
+theorem traceNorm_zeroPadded {m n p q : Type*}
+    [Fintype m] [Fintype n] [Fintype p] [Fintype q] [DecidableEq m] [DecidableEq n]
+    (A : Matrix m n ℂ) :
+    (Matrix.fromBlocks (0 : Matrix p q ℂ) (0 : Matrix p n ℂ) (0 : Matrix m q ℂ) A).traceNorm =
+      A.traceNorm := by
+  let L : Matrix (p ⊕ m) m ℂ := inrMatrix
+  let R : Matrix (q ⊕ n) n ℂ := inrMatrix
+  have h : L * A * R.conjTranspose = Matrix.fromBlocks 0 0 0 A := by
+    simp [L, R, inrMatrix, Matrix.conjTranspose_fromRows_eq_fromCols_conjTranspose]
+    ext i j
+    cases i <;> cases j <;> simp
+  rw [← h]
+  calc
+    _ = (L * A).traceNorm := by
+      apply Matrix.traceNorm_isometry_right
+      convert (inrMatrix_iso (m := q) (n := n))
+    _ = A.traceNorm := by
+      apply Matrix.traceNorm_isometry_left
+      convert (inrMatrix_iso (m := p) (n := m))
+
 end QatlibQuantumEntanglement.Concepts.Separability.RectangularTraceNorm

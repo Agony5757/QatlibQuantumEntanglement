@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Hui Zhao",
+    "Mei-Ming Zhang",
+    "Naihuan Jing",
+    "Zhi-Xi Wang"
+  ],
+  "year": "2020",
+  "cite_key": "ZhaoEtAl2020MultipartiteBloch",
+  "doi": "10.1007/s11128-019-2504-2",
+  "summary": "Separability criteria for multipartite states from augmented Bloch blocks.",
+  "id": "MultiBloch20",
+  "title": "Separability criteria based on Bloch representation of density matrices",
+  "arxiv_id": "2004.11525",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2004.11525v1",
+    "version": "v1",
+    "sha256": "3f2f6b0f9dae8ef512ffc9b5aafc6c40c82344664774f7928aa023da98c6586f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Theorem 2, Eqs. (15)–(20); §3, Theorem 5, Eqs. (38)–(39)",
+      "statement": "The three-factor coefficient block factors on products, and its trace norm is bounded on separable mixtures.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2–4, remaining partition criteria and worked examples",
+      "statement": "The other bipartitions, higher-party cases and worked examples give the stated detection bounds.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the product formula directly from traces of local observables."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock_traceNorm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace norm of the exact finite operator mixture is bounded by the product of local lengths."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.fullySeparable_traceNorm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Yields the printed dimension-dependent bound under its local radii."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.grouped_lastCoefficients",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the coefficients of the H marginal in the grouped HE case."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the source trace-norm bounds for different partitions and its worked examples.",
+      "boundary": "The exact three-factor block and product-mixture bound are formalized with local coefficient bounds. For a grouped fourth party the remaining coefficients are exactly those of the third party's marginal. General Bloch radius identities, the other partition bounds and worked examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.fullySeparable_traceNorm_le",
+          "coverage": "partial_support",
+          "note": "Yields the printed dimension-dependent bound under its local radii."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.grouped_lastCoefficients",
+          "coverage": "partial_support",
+          "note": "Evaluates the coefficients of the H marginal in the grouped HE case."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock_product",
+          "coverage": "partial_support",
+          "note": "Verifies the product formula directly from traces of local observables."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock_traceNorm_le",
+          "coverage": "partial_support",
+          "note": "Trace norm of the exact finite operator mixture is bounded by the product of local lengths."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}

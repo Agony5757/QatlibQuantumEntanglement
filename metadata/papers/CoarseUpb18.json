@@ -1,0 +1,191 @@
+{
+  "authors": [
+    "Lin Chen",
+    "Kai Wang",
+    "Yi Shen",
+    "Yize Sun",
+    "Lijun Zhao"
+  ],
+  "year": "2018",
+  "cite_key": "ChenEtAl2018CoarseUpb",
+  "summary": "Coarse-grained unextendible product families and positive-partial-transpose entangled states.",
+  "id": "CoarseUpb18",
+  "title": "Constructing $2\\times2\\times4$ and $4\\times4$ unextendible product bases and positive-partial-transpose entangled states",
+  "arxiv_id": "1810.08932",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1810.08932v1",
+    "version": "v1",
+    "sha256": "1ae78498bb34a3a55d45e2ff4c6031cb6ca14941586d1cc8b1b32dccca655319"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Proposition 8, Eq. (13), and §IV, Eqs. (19), (26)",
+      "statement": "The displayed nine orthogonal product rows determine a rank-seven PPT entangled complement in 4×4 and 2×2×4.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, size classifications and geometric entanglement",
+      "statement": "The stated counts and generic constructions hold, with the reported closed geometric entanglement value for a special state.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.productRows_orthonormal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies all nine source rows at four fixed nondegenerate rational local angles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.productRows_overlap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Factors each product overlap into its two local overlaps."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.productRows_unextendible",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks nonzero local minors covering all 512 assignments of zero overlap."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the normalized complement formula with scale 1/7."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_ppt_density",
+      "claims": [
+        "c001"
+      ],
+      "note": "The concrete normalized complement is PSD, trace-one and PPT at AB|CD."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_rank",
+      "claims": [
+        "c001"
+      ],
+      "note": "The concrete complement has exactly the source rank seven."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.partialTransposeSites_complement",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every subset of the four local transpositions leaves the concrete complement unchanged."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_entangled_of_unextendible",
+      "claims": [
+        "c001"
+      ],
+      "note": "Specializes the orthogonal-family complement theorem to the source rows."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_entangled",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonseparability follows for the concrete AB|CD state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_no_threeFactor_decomposition",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same state has no three-factor positive product decomposition."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the coarse-grained unextendible product bases and rank-seven complement construction.",
+      "boundary": "One rational specialization of the explicit nine-row family is proved unextendible in 4×4. Its complementary state has rank seven, is PPT, and is entangled in both stated groupings. The generic angle family and size classifications remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_entangled",
+          "coverage": "restricted",
+          "note": "Nonseparability follows for the concrete AB|CD state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_entangled_of_unextendible",
+          "coverage": "restricted",
+          "note": "Specializes the orthogonal-family complement theorem to the source rows."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_eq",
+          "coverage": "restricted",
+          "note": "Identifies the normalized complement formula with scale 1/7."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_no_threeFactor_decomposition",
+          "coverage": "restricted",
+          "note": "The same state has no three-factor positive product decomposition."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_ppt_density",
+          "coverage": "restricted",
+          "note": "The concrete normalized complement is PSD, trace-one and PPT at AB|CD."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.complement_rank",
+          "coverage": "restricted",
+          "note": "The concrete complement has exactly the source rank seven."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.partialTransposeSites_complement",
+          "coverage": "restricted",
+          "note": "Every subset of the four local transpositions leaves the concrete complement unchanged."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.productRows_orthonormal",
+          "coverage": "restricted",
+          "note": "Verifies all nine source rows at four fixed nondegenerate rational local angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.productRows_overlap",
+          "coverage": "restricted",
+          "note": "Factors each product overlap into its two local overlaps."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CoarseUpb18.productRows_unextendible",
+          "coverage": "restricted",
+          "note": "Checks nonzero local minors covering all 512 assignments of zero overlap."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the geometric measure of entanglement for the source's selected state.",
+      "boundary": "The optimization defining the geometric measure and its closed values remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}

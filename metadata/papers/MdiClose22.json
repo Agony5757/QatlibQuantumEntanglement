@@ -1,0 +1,114 @@
+{
+  "authors": [
+    "Kornikar Sen",
+    "Chirag Srivastava",
+    "Ujjwal Sen"
+  ],
+  "year": "2022",
+  "cite_key": "SenEtAl2022ClosingMdiNoise",
+  "doi": "10.1103/physreva.108.052426",
+  "summary": "Robustness and detection loopholes of nonlinear measurement-device-independent entanglement witnesses.",
+  "id": "MdiClose22",
+  "title": "Closing loopholes of measurement-device-independent nonlinear entanglement witnesses",
+  "arxiv_id": "2203.07192",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2203.07192v1",
+    "version": "v1",
+    "sha256": "7bc57ffa340984857eec38f04fa31b0619cc36ad00abf3dbe30c84b2abff10f5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.A, Eq. (11), Theorem 1 and Corollary 1.1",
+      "statement": "Uniform input noise preserves the separable nonlinear score when its adjoint preserves the separable cone.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, detection efficiencies and Example 1",
+      "statement": "Missing and additional outcome events lead to the reported efficiency-dependent detection bounds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV.B, nonuniform input noise and comparisons",
+      "statement": "The nonuniform noise conditions and examples give the reported false-detection regions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiClose22.uniformNonlinearPayoff_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the noisy nonlinear bound using the scaled functional and the normalized separable adjoint effect."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiClose22.localNoiseAdjoint_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the source's local-positivity condition on a tensor product of adjoints."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiClose22.noisyProbability_eq_zero_of_reference_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows every noisy pairing vanishes when the reference is zero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the uniform and local noisy-input criteria and the other identified loopholes.",
+      "boundary": "The separable bound holds for a common linear input map with separability-preserving trace adjoint and positive reference trace. The zero-reference boundary and tensor-product adjoints are proved. The source's loss and nonuniform noise examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiClose22.localNoiseAdjoint_separable",
+          "coverage": "partial_support",
+          "note": "Proves the source's local-positivity condition on a tensor product of adjoints."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiClose22.noisyProbability_eq_zero_of_reference_zero",
+          "coverage": "partial_support",
+          "note": "Shows every noisy pairing vanishes when the reference is zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiClose22.uniformNonlinearPayoff_nonneg",
+          "coverage": "partial_support",
+          "note": "Proves the noisy nonlinear bound using the scaled functional and the normalized separable adjoint effect."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the detection-efficiency bounds in the loss and additional-event models.",
+      "boundary": "The two efficiency thresholds and their experimental tradeoff remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "authors": [
+    "S. Ishizaka",
+    "M. B. Plenio"
+  ],
+  "year": "2005",
+  "cite_key": "IshizakaPlenio2005PptMregs",
+  "doi": "10.1103/physreva.72.059907",
+  "summary": "Regularized entanglement obstructions for GHZ, W and PPT-assisted generating sets.",
+  "id": "PptMregs05",
+  "title": "Multi-particle entanglement under asymptotic positive partial transpose preserving operations",
+  "arxiv_id": "quant-ph/0503025",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0503025v2",
+    "version": "v2",
+    "sha256": "bdf7a09b096ba87c3ca43a4332d5ab643a90a0d85251d631a93acde552abe8d0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1), (3), (6), (11)",
+      "statement": "The GHZ and W marginal spectra give the indicated strict entropy comparisons.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (11)–(17)",
+      "statement": "The two entropy measures obstruct reversible GHZ/W and W/EPR-to-GHZ conversion.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (7)–(11) and (18)–(24)",
+      "statement": "The regularized entropy, distillation yield, subadditivity and remaining generating-set bounds have the stated operational values.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_traceRight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the GHZ marginal with two equal weights."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_traceRight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the W one-party marginal with weights 2/3 and 1/3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_traceLeft",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the Bell-plus-zero W marginal as an operator."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_marginal_entropy",
+      "claims": [
+        "c001"
+      ],
+      "note": "Gives the one-bit entropy of the diagonal GHZ marginal."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.wEntropy_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the W entropy with log₂(3) − 2/3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.entropy_comparisons",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves both strict bounds by exact integer inequalities between powers of 2 and 3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_w_balance_impossible",
+      "claims": [
+        "c002"
+      ],
+      "note": "The balance implications contradict the source lower bound on the tripartite value."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_epr_ghz_balance_impossible",
+      "claims": [
+        "c002"
+      ],
+      "note": "The three cut balances conflict with the joint bound for nonnegative EPR counts and positive W rate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Compute the source marginals and the entropy comparisons from the fixed GHZ and W states.",
+      "boundary": "The A-cut marginals, the W two-party decomposition and the exact binary entropy inequalities are proved. Other symmetry actions, regularized entropy of entanglement and strict subadditivity examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.entropy_comparisons",
+          "coverage": "partial_support",
+          "note": "Proves both strict bounds by exact integer inequalities between powers of 2 and 3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_marginal_entropy",
+          "coverage": "partial_support",
+          "note": "Gives the one-bit entropy of the diagonal GHZ marginal."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_traceRight",
+          "coverage": "partial_support",
+          "note": "Computes the GHZ marginal with two equal weights."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.wEntropy_eq",
+          "coverage": "partial_support",
+          "note": "Identifies the W entropy with log₂(3) − 2/3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_traceLeft",
+          "coverage": "partial_support",
+          "note": "Computes the Bell-plus-zero W marginal as an operator."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_traceRight",
+          "coverage": "partial_support",
+          "note": "Computes the W one-party marginal with weights 2/3 and 1/3."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify the obstruction to reversible PPT interconversion and the conditions for a generating set.",
+      "boundary": "The copy-rate equations are incompatible under the source's monotone values and lower bound. Operational monotonicity, additivity and continuity under asymptotically faithful transformations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_w_balance_impossible",
+          "coverage": "restricted",
+          "note": "The balance implications contradict the source lower bound on the tripartite value."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_epr_ghz_balance_impossible",
+          "coverage": "restricted",
+          "note": "The three cut balances conflict with the joint bound for nonnegative EPR counts and positive W rate."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the entanglement balances and the operational EPR yield used in the obstruction.",
+      "boundary": "The W/EPR copy balances are formalized. The 1/9 distillation construction and its achieved rate remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.ghz_w_balance_impossible",
+          "coverage": "restricted",
+          "note": "The balance implications contradict the source lower bound on the tripartite value."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMregs05.w_epr_ghz_balance_impossible",
+          "coverage": "restricted",
+          "note": "The three cut balances conflict with the joint bound for nonnegative EPR counts and positive W rate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}

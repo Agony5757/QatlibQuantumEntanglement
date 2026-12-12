@@ -1,0 +1,79 @@
+{
+  "paper_id": "EnhRealign20",
+  "source_sha256": "ed7845fdc2391c7b4e0f4b7021d6385f8827761e306b8c326bbbe4973aa1534a",
+  "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af",
+  "dimensions": {
+    "math": {
+      "target": "Prove the equivalence between centered realignment and all weighted linear witness tests.",
+      "boundary": "The finite centered decomposition and the implication to all weighted tests are proved. The scalar minimum for positive purity defects is proved. The remaining converse from finite witnesses and the general operator-basis realization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EnhRealign20.weightedCorrelation_eq": {
+              "coverage": "full",
+              "note": "Exact block identity splitting the centered tensor from the marginal outer product."
+            },
+            "QatlibQuantumEntanglement.Papers.EnhRealign20.weightedCorrelation_traceNorm_le_of_enhanced": {
+              "coverage": "full",
+              "note": "Proves the inequality using the rank-one norm and a two-term Cauchy–Schwarz bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EnhRealign20.tilt_tendsto": {
+              "coverage": "restricted",
+              "note": "Exact η²/2 scalar limit of the rotated square-root entry, after rationalization."
+            },
+            "QatlibQuantumEntanglement.Papers.EnhRealign20.limitingWitness_scalar_min": {
+              "coverage": "restricted",
+              "note": "For positive purity defects the scalar minimum is attained at the square-root ratio."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Recover the limiting tilted witness and its optimized score from finite parameters.",
+      "boundary": "The scaled square-root term of the tilted identity coefficient has the exact η²/2 limit. The full orthogonal witness construction and operator limit remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EnhRealign20.tilt_tendsto": {
+              "coverage": "restricted",
+              "note": "Exact η²/2 scalar limit of the rotated square-root entry, after rationalization."
+            },
+            "QatlibQuantumEntanglement.Papers.EnhRealign20.limitingWitness_scalar_min": {
+              "coverage": "restricted",
+              "note": "For positive purity defects the scalar minimum is attained at the square-root ratio."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

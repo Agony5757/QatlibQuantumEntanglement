@@ -1,0 +1,52 @@
+{
+  "paper_id": "MultiBloch20",
+  "source_sha256": "3f2f6b0f9dae8ef512ffc9b5aafc6c40c82344664774f7928aa023da98c6586f",
+  "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af",
+  "dimensions": {
+    "math": {
+      "target": "Verify the source trace-norm bounds for different partitions and its worked examples.",
+      "boundary": "The exact three-factor block and product-mixture bound are formalized with local coefficient bounds. For a grouped fourth party the remaining coefficients are exactly those of the third party's marginal. General Bloch radius identities, the other partition bounds and worked examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock_product": {
+              "coverage": "partial_support",
+              "note": "Verifies the product formula directly from traces of local observables."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock_traceNorm_le": {
+              "coverage": "partial_support",
+              "note": "Trace norm of the exact finite operator mixture is bounded by the product of local lengths."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiBloch20.fullySeparable_traceNorm_le": {
+              "coverage": "partial_support",
+              "note": "Yields the printed dimension-dependent bound under its local radii."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiBloch20.grouped_lastCoefficients": {
+              "coverage": "partial_support",
+              "note": "Evaluates the coefficients of the H marginal in the grouped HE case."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
