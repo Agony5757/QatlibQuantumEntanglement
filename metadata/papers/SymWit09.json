@@ -133,16 +133,81 @@
         "c002"
       ],
       "note": "The first and middle conditions of Eq. (11) are equivalent for trace-one symmetric states."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst_hermitian",
+      "claims": [
+        "c002"
+      ],
+      "note": "Hermiticity of the first partial transpose supplies the Hermitian spectral problem."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.exists_least_eigenvalue_correlation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (9) bounds every trace-square-one Hermitian observable and gives an observable attaining equality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.phaseProductState_symmetric_ppt",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.phaseProductState_transposed_observable_counterexample",
+      "claims": [],
+      "supplemental": "s001"
     }
   ],
-  "supplemental_results": [],
-  "errata": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The tensor square of a positive-Y qubit state is symmetric and PPT, with transposed-observable Pauli-Y expectation minus one.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§2, Observation 3",
+        "note": "An explicit counterexample to the stated nonnegativity for all observables."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "Observation 3's transposed-observable expectation can be negative on a symmetric PPT state. The Pauli-Y expectation in the tensor square of the positive-Y eigenstate is minus one.",
+      "source": {
+        "locator": "§2, Observation 3, p. 2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0908.3679v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Lean proves symmetric support, PPT, and the exact negative correlation in the same state."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.phaseProductState_symmetric_ppt",
+          "file": "QatlibQuantumEntanglement/Papers/SymWit09/TransposedObservable.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.phaseProductState_transposed_observable_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/SymWit09/TransposedObservable.lean"
+        }
+      ]
+    }
+  ],
   "relations": [],
   "coverage_claims": {
     "math": {
       "rank": "C",
       "target": "Relate partial transpose, realignment, correlation and covariance for symmetric bipartite states and establish witness constructions.",
-      "boundary": "Observation 1, the normalized single-correlation PPT test, all three positivity equivalences of Eq. (11), the supplied orthogonal expansion criterion, and the nonnegative convex-mixture bound are verified. The exact minimum-eigenvalue bound, Observations 3 and 5, existence of the full source expansion, and the optimized numerical witness remain open.",
+      "boundary": "Observation 1, both the most-negative-eigenvalue bound and its attainment in Observation 2, the Eq. (11) covariance equivalences, and the supplied expansion and convex-mixture criteria are verified. Observation 3 has a symmetric PPT counterexample. Observation 5, existence of the general expansion, and the specific optimized numerical witness remain open.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.covariance_eq_centered",
@@ -158,6 +223,11 @@
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.exists_component_correlation_ge",
           "coverage": "partial_support",
           "note": "For nonnegative expansion coefficients the weighted-square score of a local mixture is bounded by at least one component's score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.exists_least_eigenvalue_correlation",
+          "coverage": "equivalent",
+          "note": "Eq. (9) bounds every trace-square-one Hermitian observable and gives an observable attaining equality."
         },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.exists_negative_correlation_iff",
@@ -183,6 +253,11 @@
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_ppt",
           "coverage": "partial_support",
           "note": "The first and third conditions of Eq. (11) are equivalent for a real-spanning Hermitian family."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst_hermitian",
+          "coverage": "partial_support",
+          "note": "Hermiticity of the first partial transpose supplies the Hermitian spectral problem."
         },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.realignment_of_symmetric",
@@ -234,6 +309,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "c65c7f1dd3a00e5f9c94d33e76cbac7a089cf003"
+    "library_commit": "f0342cf00e33f7f4c9b9eeb47158844688027915"
   }
 }

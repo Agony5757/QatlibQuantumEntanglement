@@ -1,11 +1,11 @@
 {
   "paper_id": "BlochSep25",
   "source_sha256": "86d60586c72a565397bd463b4aea8d02c4f76bcf36312db19808dde3f7c4e15f",
-  "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768",
+  "library_commit": "f0342cf00e33f7f4c9b9eeb47158844688027915",
   "dimensions": {
     "math": {
       "target": "Relate the Hill–Wootters concurrence to the partial-transpose spectrum and obtain the determinant test for arbitrary mixed two-qubit states.",
-      "boundary": "Equations (6) and (8) give the pure-state spectra. For the computational-basis mixture in Eq. (49), Eq. (55) is proved and its strictly negative determinant certifies nonseparability when the entangled component has nonzero weight. The reduction from Eq. (47), the spin-flip eigenvalues, and the general mixed-state result remain open.",
+      "boundary": "The complete pure-state spectral calculation, arbitrary normalized product-ket basis reduction in the two-projector family, its Eq. (55) determinant, and the equivalent separability criterion in that family are verified. A negative partial-transpose determinant certifies entanglement on general two-qubit states. The converse for arbitrary mixed states and the Hill–Wootters spin-flip spectral derivation remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -39,8 +39,13 @@
         },
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochSep25.not_separable_of_negative_partialTranspose_det": {
+              "coverage": "partial_support",
+              "note": "Negative partial-transpose determinant implies nonseparability for any two-qubit state."
+            }
+          }
         },
         "c003": {
           "core": true,
@@ -49,7 +54,7 @@
         },
         "c004": {
           "core": true,
-          "extent": "restricted",
+          "extent": "substantial",
           "evidence": {
             "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_zeroKetMixture_det": {
               "coverage": "restricted",
@@ -58,6 +63,22 @@
             "QatlibQuantumEntanglement.Papers.BlochSep25.zeroKetMixture_not_separable": {
               "coverage": "partial_support",
               "note": "For 0 ≤ p < 1 and nonzero pure concurrence, the determinant is strictly negative and separability would contradict positive partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_productKetMixture_det": {
+              "coverage": "equivalent",
+              "note": "Equation (55) after the local determinant-one rotations from any normalized product ket."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.productKetMixture_not_separable": {
+              "coverage": "partial_support",
+              "note": "Positive pure-state concurrence and nonzero weight imply entanglement throughout this mixture family."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.productKetMixture_separable_iff": {
+              "coverage": "partial_support",
+              "note": "Separability in the normalized family is equivalent to zero pure-state weight or zero pure concurrence."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.productKetMixture_entangled_iff_negative_det": {
+              "coverage": "partial_support",
+              "note": "The same mixture family has a complete entanglement test by the negative determinant."
             }
           }
         }
