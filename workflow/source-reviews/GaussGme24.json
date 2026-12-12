@@ -1,0 +1,61 @@
+{
+  "paper_id": "GaussGme24",
+  "source_sha256": "12df51d3029023888b706db12fffeea470c16d5517c32b178fbc9e8d6a8ddd5c",
+  "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe",
+  "dimensions": {
+    "math": {
+      "target": "Verify covariance physicality, complementary boundary conditions and the Gaussian witnesses.",
+      "boundary": "The reduced physical covariance condition follows from finite reflection and averaging. The positive zero-pairing lemma and zero eigenvalue consequence are exact. The optimization and genuine-separability criteria remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GaussGme24.trace_mul_eq_zero_iff_mul_eq_zero": {
+              "coverage": "full",
+              "note": "The trace becomes the squared Hilbert–Schmidt norm of the product of positive square roots."
+            },
+            "QatlibQuantumEntanglement.Papers.GaussGme24.exists_zero_eigenvalue_of_zero_pairing": {
+              "coverage": "full",
+              "note": "A nonzero complementary positive factor forces an actual zero eigenvalue."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GaussGme24.reduced_physical_of_full": {
+              "coverage": "full",
+              "note": "Reflects the transposed physicality matrix and averages convexly to cancel the cross covariance."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the numerical scaling and solver and experiment comparisons.",
+      "boundary": "The covariance reduction decreases the free model parameters. The claimed solver runtimes, scaling comparisons and numerical procedures remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "authors": [
+    "Changchun Feng",
+    "Lin Chen",
+    "Chang Xu",
+    "Yi Shen"
+  ],
+  "year": "2022",
+  "cite_key": "FengEtAl2022QutritInert",
+  "summary": "A partial-transpose eigenvector model for two-qutrit entanglement witnesses.",
+  "id": "QutritInert22",
+  "title": "Inertia of two-qutrit entanglement witnesses",
+  "arxiv_id": "2204.09252",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2204.09252v1",
+    "version": "v1",
+    "sha256": "13e3090b32a3c4f95e74f57962e54bbd6a1a4c984da41ec6ed4202ee748327f7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorems 16–17 and the pure Schmidt model",
+      "statement": "The partial transpose has squared Schmidt coefficients on equal indices and both signs of the products on each distinct pair.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemmas 10–12, Theorems 16–17 and Examples 18–19",
+      "statement": "The two-qutrit witness and NPT-state inertia families have the stated classifications.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.schmidt_partialTranspose_mulVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite operator is exactly the coefficient-weighted swap."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.diagonal_eigenvector",
+      "claims": [
+        "c001"
+      ],
+      "note": "An equal-index ket has its squared Schmidt coefficient as eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.symmetric_pair_eigenvector",
+      "claims": [
+        "c001"
+      ],
+      "note": "Symmetric pairs have the positive-sign product eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.antisymmetric_pair_eigenvector",
+      "claims": [
+        "c001"
+      ],
+      "note": "Antisymmetric pairs have the negative-sign product eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.qutrit_three_independent_negative_eigenvectors",
+      "claims": [
+        "c001"
+      ],
+      "note": "Three exact independent eigenvectors are constructed in the full-rank two-qutrit case."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the possible two-qutrit witness and partial-transpose inertias.",
+      "boundary": "A weighted swap describes the pure Schmidt model. Its equal-index, symmetric and antisymmetric eigenvectors are exact. Full Schmidt rank on two qutrits gives three independent negative eigenvectors. General mixed-state and witness classification remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.antisymmetric_pair_eigenvector",
+          "coverage": "partial_support",
+          "note": "Antisymmetric pairs have the negative-sign product eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.diagonal_eigenvector",
+          "coverage": "partial_support",
+          "note": "An equal-index ket has its squared Schmidt coefficient as eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.qutrit_three_independent_negative_eigenvectors",
+          "coverage": "partial_support",
+          "note": "Three exact independent eigenvectors are constructed in the full-rank two-qutrit case."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.schmidt_partialTranspose_mulVec",
+          "coverage": "partial_support",
+          "note": "The finite operator is exactly the coefficient-weighted swap."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritInert22.symmetric_pair_eigenvector",
+          "coverage": "partial_support",
+          "note": "Symmetric pairs have the positive-sign product eigenvalue."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "authors": [
+    "Ming Li",
+    "Jing Wang",
+    "Shao-Ming Fei",
+    "Xianqing Li-Jost"
+  ],
+  "year": "2014",
+  "cite_key": "LiEtAl2014MultiSep",
+  "doi": "10.1103/physreva.89.022325",
+  "summary": "Spectral norm separability bounds in real Bloch correlation coefficients.",
+  "id": "MultiSep14",
+  "title": "Quantum Separability Criteria for Arbitrary Dimensional Multipartite States",
+  "arxiv_id": "1402.4428",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1402.4428v1",
+    "version": "v1",
+    "sha256": "e8ddf13b34b750a8ee0cea68827fcd7a110921347cec642bd243930c1fee1bff"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (3)–(7)",
+      "statement": "The pairing of a coefficient correlation matrix with a test matrix is bounded by the test matrix's largest singular value times local radii.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2, Eqs. (14)–(17)",
+      "statement": "Product tensor coefficient lengths and unfoldings give the reported separability bounds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Corollaries and examples following Theorems 1–2",
+      "statement": "The local Bloch radii and detection comparisons hold in the stated state models.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiSep14.abs_pairing_rankOne_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source bilinear pairing is controlled by the actual rectangular L2 operator norm."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiSep14.abs_pairing_mixture_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite product coefficient mixtures satisfy the operator norm bound at the given radii."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiSep14.sum_tensor_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "The exact squared coefficient length of a product array factors over all finite sites."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify operator norm bounds, local coefficient radii and multipartite unfoldings.",
+      "boundary": "Actual rectangular spectral norm bounds the finite product and mixture pairings. The multipartite product factorization holds for arbitrary finite sites. Applying all Bloch radius constants to the original state model remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiSep14.abs_pairing_mixture_le",
+          "coverage": "restricted",
+          "note": "Finite product coefficient mixtures satisfy the operator norm bound at the given radii."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiSep14.abs_pairing_rankOne_le",
+          "coverage": "restricted",
+          "note": "The source bilinear pairing is controlled by the actual rectangular L2 operator norm."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiSep14.sum_tensor_sq",
+          "coverage": "restricted",
+          "note": "The exact squared coefficient length of a product array factors over all finite sites."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe"
+  }
+}

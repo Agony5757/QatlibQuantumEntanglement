@@ -1,0 +1,113 @@
+{
+  "authors": [
+    "E. Shchukin",
+    "P. van Loock"
+  ],
+  "year": "2024",
+  "cite_key": "ShchukinVanLoock2024GaussGme",
+  "doi": "10.1103/drmr-qf2q",
+  "summary": "Covariance matrix physicality and the Gaussian genuine-entanglement witness program.",
+  "id": "GaussGme24",
+  "title": "Revisiting Gaussian genuine entanglement witnesses with modern software",
+  "arxiv_id": "2412.09757",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.09757v3",
+    "version": "v3",
+    "sha256": "12df51d3029023888b706db12fffeea470c16d5517c32b178fbc9e8d6a8ddd5c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1 and Eq. (23)",
+      "statement": "Positive matrices with vanishing trace pairing multiply to zero, and a nonzero complementary factor turns the other matrix into a boundary point.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (13), (19)–(20)",
+      "statement": "A physical covariance matrix remains physical upon removing its position-momentum cross block.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 1, Eq. (26) and later primal and dual SDP examples",
+      "statement": "The conic witness problems and software produce the reported optima and computational behavior.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GaussGme24.trace_mul_eq_zero_iff_mul_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace becomes the squared Hilbert–Schmidt norm of the product of positive square roots."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GaussGme24.exists_zero_eigenvalue_of_zero_pairing",
+      "claims": [
+        "c001"
+      ],
+      "note": "A nonzero complementary positive factor forces an actual zero eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GaussGme24.reduced_physical_of_full",
+      "claims": [
+        "c002"
+      ],
+      "note": "Reflects the transposed physicality matrix and averages convexly to cancel the cross covariance."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify covariance physicality, complementary boundary conditions and the Gaussian witnesses.",
+      "boundary": "The reduced physical covariance condition follows from finite reflection and averaging. The positive zero-pairing lemma and zero eigenvalue consequence are exact. The optimization and genuine-separability criteria remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GaussGme24.exists_zero_eigenvalue_of_zero_pairing",
+          "coverage": "full",
+          "note": "A nonzero complementary positive factor forces an actual zero eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GaussGme24.reduced_physical_of_full",
+          "coverage": "full",
+          "note": "Reflects the transposed physicality matrix and averages convexly to cancel the cross covariance."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GaussGme24.trace_mul_eq_zero_iff_mul_eq_zero",
+          "coverage": "full",
+          "note": "The trace becomes the squared Hilbert–Schmidt norm of the product of positive square roots."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the numerical scaling and solver and experiment comparisons.",
+      "boundary": "The covariance reduction decreases the free model parameters. The claimed solver runtimes, scaling comparisons and numerical procedures remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe"
+  }
+}
