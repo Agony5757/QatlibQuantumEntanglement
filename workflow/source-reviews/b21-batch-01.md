@@ -115,11 +115,17 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   trusted-input decompositions hold. The proof bounds the quadratic
   correction of Eq. (2) with the product decomposition and weighted
   Cauchy–Schwarz. Zero effective trace gives the zero effective operator.
-- The ordinary consumer uses local dimensions two and three for the
-  physical Born pairing and separable-state sign. The identification
-  with the largest squared Schmidt coefficient, ideal-projection
-  detection of Eq. (6), and the Section IV positive-map examples remain
-  to be verified.
+- If the maximally mixed reference probability is zero, every input in
+  the same separable model has zero joint-outcome probability.
+- Equation (6) holds with the two normalized maximally entangled
+  projections. For any trace-one shared matrix, the joint Born
+  probability for each input equals the ideal trace pairing divided
+  by $d_A d_B$. The reference scale equals $1/(d_A d_B)$, yielding
+  exactly the scaled nonlinear functional and the same negative-sign
+  detection. The ordinary consumer uses local dimensions two and three
+  for the physical Born pairing, separable-state sign, and ideal
+  detection. The largest-Schmidt-coefficient identification and the
+  Section IV positive-map examples remain open.
 
 ## MubWit15 · 1507.06979v5
 

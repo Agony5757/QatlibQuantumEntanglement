@@ -76,6 +76,33 @@ private theorem separableState_of_trace_one [NeZero D] [NeZero E]
   simp only [TensorGate, Matrix.smul_kronecker, Matrix.kronecker_smul]
   rw [smul_comm]
 
+/-- If the maximally mixed reference outcome has zero probability,
+every trusted input has zero joint-outcome probability on the same
+separable source decomposition. -/
+theorem jointOutcomeProbability_zero_of_reference_zero {I : Type*} [Fintype I] [NeZero D] [NeZero E]
+    (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ)
+    (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ)
+    (p : I → ℝ) (σ : I → Operator D) (ω : I → Operator E)
+    (hM : M.PosSemidef) (hN : N.PosSemidef)
+    (hp : ∀ i, 0 ≤ p i) (hσ : ∀ i, (σ i).PosSemidef) (hω : ∀ i, (ω i).PosSemidef)
+    (hzero : jointOutcomeProbability M N ((D : ℂ)⁻¹ • (1 : Operator D))
+      (∑ i, (p i : ℂ) • TensorGate (σ i) (ω i)) ((E : ℂ)⁻¹ • (1 : Operator E)) = 0)
+    (τ : Operator D) (ν : Operator E) :
+    jointOutcomeProbability M N τ (∑ i, (p i : ℂ) • TensorGate (σ i) (ω i)) ν = 0 := by
+  let L i := localOutcomeEffect M (σ i)
+  let R i := localOutcomeEffect N (ω i)
+  have hL i := localOutcomeEffect_posSemidef M _ hM (hσ i)
+  have hR i := localOutcomeEffect_posSemidef N _ hN (hω i)
+  have htrace := jointOutcomeProbability_reference_scale M N p σ ω
+  rw [hzero, mul_zero] at htrace
+  have ht : (effective p L R).trace = 0 := by
+    rw [← trace_eq_real_of_psd (effective_separable p L R hp hL hR).posSemidef]
+    rw [← htrace, Complex.ofReal_zero]
+  rw [jointOutcomeProbability_eq_effective]
+  change expectation (effective p L R) _ = 0
+  rw [effective_eq_zero_of_trace_eq_zero p L R hp hL hR ht]
+  simp [expectation]
+
 /-- The Eq. (3) score is nonnegative on a separable mixture for arbitrary
 positive outcome operators and a positive reference trace. Trusted
 operators are supplied as transposed products, with the three witness

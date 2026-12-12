@@ -2,6 +2,7 @@ module
 
 import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
 import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
+import QatlibQuantumEntanglement.Papers.MdiNonlin21.IdealMeasurement
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependence
 import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
@@ -182,6 +183,20 @@ example (ρ H A : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ)
       Normalized a → Normalized b → Complex.normSq (star ψ ⬝ᵥ TensorState a b) ≤ s) :
     0 ≤ MdiNonlin21.functional s ρ (MdiNonlin21.parentWitness φ) H A :=
   MdiNonlin21.functional_nonneg_of_separable ρ H A φ ψ s hs hρ hH hA hX hψ
+
+example (ρ : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ) (hρ : ρ.trace = 1)
+    (τ : Fin 2 → Operator 2) (ν : Fin 2 → Operator 3)
+    (α β γ : Fin 2 → ℝ) (s : ℝ) (hs : s ≠ 0) :
+    let k := (2 : ℝ) * 3 * MdiNonlin21.jointOutcomeProbability
+      (MdiNonlin21.bellOutcome 2) (MdiNonlin21.bellOutcome 3)
+      ((2 : ℂ)⁻¹ • (1 : Operator 2)) ρ ((3 : ℂ)⁻¹ • (1 : Operator 3))
+    let T j := (τ j).transpose ⊗ₖ (ν j).transpose
+    MdiNonlin21.payoff s k (fun j => MdiNonlin21.jointOutcomeProbability
+      (MdiNonlin21.bellOutcome 2) (MdiNonlin21.bellOutcome 3) (τ j) ρ (ν j)) α β γ < 0 ↔
+      MdiNonlin21.functional s ρ (∑ j, (α j : ℂ) • T j) (∑ j, (β j : ℂ) • T j)
+        (∑ j, (γ j : ℂ) • T j) < 0 := by
+  simpa only [Nat.cast_ofNat] using
+    MdiNonlin21.idealOutcome_payoff_negative_iff ρ hρ τ ν α β γ s hs
 
 example (A : Matrix (Fin 2) (Fin 2) ℂ) (B : Matrix (Fin 3) (Fin 3) ℂ)
     (hA : A.trace = 1) (hB : B.trace = 1)

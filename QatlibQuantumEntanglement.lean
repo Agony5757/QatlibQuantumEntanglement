@@ -8,6 +8,7 @@ public import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
 public import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
 public import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
+public import QatlibQuantumEntanglement.Papers.MdiNonlin21.IdealMeasurement
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependence
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
