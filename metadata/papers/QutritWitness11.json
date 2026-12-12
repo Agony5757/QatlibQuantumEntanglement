@@ -1,0 +1,114 @@
+{
+  "authors": [
+    "Dariusz Chruściński",
+    "Filip A. Wudarski"
+  ],
+  "year": "2011",
+  "cite_key": "ChruscinskiWudarski2011QutritGeometry",
+  "summary": "Geometry of the two-qutrit circulant Choi witness family.",
+  "id": "QutritWitness11",
+  "title": "Geometry of entanglement witnesses for two qutrits",
+  "arxiv_id": "1105.4821",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1105.4821v1",
+    "version": "v1",
+    "sha256": "7687d37162702122aad0564397f123a38ec6788e7382a8c031f2bd5fcea939c0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Proposition 1 and Eqs. (11)–(12)",
+      "statement": "On a+b+c=2 the explicit Choi family is decomposable on the line b=c, and off the line a PPT tester has negative pairing.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Theorem 1, Eq. (9), and §§3–4",
+      "statement": "The full map region, duality formula and rotationally parametrized optimal witness families have the reported geometry.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.circulantWitness_decomposable_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact decomposition iff equality of the two cyclic coefficients, in the nonnegative parameter plane."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source tester is positive for every positive parameter."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester_partialTranspose_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Its partial transpose is a sum of positive two-coordinate blocks."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester_witness_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact signed pairing in the unnormalized convention."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Characterize the circulant witnesses and verify the PPT tests, duality and optimality.",
+      "boundary": "In the source parameter plane the explicit Choi matrix has a decomposable representation exactly at b = c. The complete positive-map region, rotational parametrization and optimality results remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.circulantWitness_decomposable_iff",
+          "coverage": "full",
+          "note": "Exact decomposition iff equality of the two cyclic coefficients, in the nonnegative parameter plane."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester_partialTranspose_posSemidef",
+          "coverage": "full",
+          "note": "Its partial transpose is a sum of positive two-coordinate blocks."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester_posSemidef",
+          "coverage": "full",
+          "note": "The source tester is positive for every positive parameter."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester_witness_trace",
+          "coverage": "full",
+          "note": "Computes the exact signed pairing in the unnormalized convention."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}

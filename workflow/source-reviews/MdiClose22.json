@@ -1,0 +1,60 @@
+{
+  "paper_id": "MdiClose22",
+  "source_sha256": "7bc57ffa340984857eec38f04fa31b0619cc36ad00abf3dbe30c84b2abff10f5",
+  "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af",
+  "dimensions": {
+    "math": {
+      "target": "Verify the uniform and local noisy-input criteria and the other identified loopholes.",
+      "boundary": "The separable bound holds for a common linear input map with separability-preserving trace adjoint and positive reference trace. The zero-reference boundary and tensor-product adjoints are proved. The source's loss and nonuniform noise examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MdiClose22.uniformNonlinearPayoff_nonneg": {
+              "coverage": "partial_support",
+              "note": "Proves the noisy nonlinear bound using the scaled functional and the normalized separable adjoint effect."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiClose22.localNoiseAdjoint_separable": {
+              "coverage": "partial_support",
+              "note": "Proves the source's local-positivity condition on a tensor product of adjoints."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiClose22.noisyProbability_eq_zero_of_reference_zero": {
+              "coverage": "partial_support",
+              "note": "Shows every noisy pairing vanishes when the reference is zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the detection-efficiency bounds in the loss and additional-event models.",
+      "boundary": "The two efficiency thresholds and their experimental tradeoff remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

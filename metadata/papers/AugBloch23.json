@@ -1,0 +1,127 @@
+{
+  "authors": [
+    "Xue-Na Zhu",
+    "Jing Wang",
+    "Gui Bao",
+    "Ming Li",
+    "Shu-Qian Shen",
+    "Shao-Ming Fei"
+  ],
+  "year": "2023",
+  "cite_key": "ZhuEtAl2023AugmentedBloch",
+  "doi": "10.1007/s11128-023-03935-0",
+  "summary": "Bipartite separability criteria built from augmented Bloch correlation matrices.",
+  "id": "AugBloch23",
+  "title": "A Family of Bipartite Separability Criteria Based on Bloch Representation of Density Matrices",
+  "arxiv_id": "2305.00460",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2305.00460v2",
+    "version": "v2",
+    "sha256": "d82d1982f2b778aca4f866bc57e7bf3eec967f9d5d805dcabd8e429fb2ca659d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (2), (6)–(7), Theorem 1",
+      "statement": "A separable state obeys the weighted Bloch trace-norm bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, Theorem 2, Eq. (8)",
+      "statement": "Balanced scalar parameters give the reduced trace-norm bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§II–III, Corollary 1, second matrix family and examples",
+      "statement": "Parameter vectors can be replaced by their lengths, and the second augmented family detects the reported examples.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.augmentedBloch_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "Actual operator correlation matrix factors on product inputs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.blochCoefficients_sq_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace-one positivity and the stated coordinate expansion imply the local squared radius."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.augmentedBloch_separable_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite mixtures obey the stated two-factor trace-norm bound under the local radius conditions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.balanced_radius_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "The two square-root factors simplify exactly when the squared parameters are balanced."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify both augmented Bloch criteria, parameter compression, balanced bounds and examples.",
+      "boundary": "Theorem 1 holds for a finite product decomposition with the stated local Bloch expansion. The squared local Bloch radius is justified by positivity, and the balanced-radius identity is proved. Arbitrary parameter compression, the W family in §III and the numerical examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.augmentedBloch_product",
+          "coverage": "partial_support",
+          "note": "Actual operator correlation matrix factors on product inputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.augmentedBloch_separable_bound",
+          "coverage": "partial_support",
+          "note": "Finite mixtures obey the stated two-factor trace-norm bound under the local radius conditions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.balanced_radius_bound",
+          "coverage": "partial_support",
+          "note": "The two square-root factors simplify exactly when the squared parameters are balanced."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AugBloch23.blochCoefficients_sq_le",
+          "coverage": "partial_support",
+          "note": "Trace-one positivity and the stated coordinate expansion imply the local squared radius."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}

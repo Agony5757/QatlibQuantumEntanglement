@@ -1,0 +1,145 @@
+{
+  "authors": [
+    "R. Augusiak",
+    "J. Bae",
+    "J. Tura",
+    "M. Lewenstein"
+  ],
+  "year": "2013",
+  "cite_key": "AugusiakEtAl2013SpaOptimality",
+  "doi": "10.1088/1751-8113/47/6/065301",
+  "summary": "Optimality tests for entanglement witnesses and the structural physical approximation threshold.",
+  "id": "SpaOptimal13",
+  "title": "Checking the optimality of entanglement witnesses: an application to structural physical approximations",
+  "arxiv_id": "1304.2040",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1304.2040v2",
+    "version": "v2",
+    "sha256": "d7d3d045a0f3d30e57b5bb800ef17321ac4bd5941b9ba400ca38aeb6dd1bfc0e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§1, Eqs. (3)–(4)",
+      "statement": "The spanning zero-product condition excludes nonzero positive subtraction.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§1, Eq. (5)",
+      "statement": "Structural physical approximation adds the minimum identity mixture required for positivity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§2–3, Eqs. (15)–(18)",
+      "statement": "The local second-order contribution of the proposed witness is strictly positive away from zero perturbations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§3, nonoptimality of the proposed witness and numerical test",
+      "statement": "The specific witness permits global subtraction by a nonzero positive operator.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.sub_positive_annihilates_zeroProductVectors",
+      "claims": [
+        "c001"
+      ],
+      "note": "From the block-positive difference, a positive summand must annihilate each zero product vector."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.positiveSubtraction_eq_zero_of_spanning",
+      "claims": [
+        "c001"
+      ],
+      "note": "The product span is contained in the kernel, giving the spanning criterion."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.approximation_posSemidef_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "The smallest shifted eigenvalue characterizes positivity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.approximation_posSemidef_iff_le_threshold",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact positivity threshold for the source's witness weight p."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.quadraticContribution_pos",
+      "claims": [
+        "c003"
+      ],
+      "note": "The normalized source polynomial is positive for b > 0, b ≠ 1 and any phase coefficient in [-1,1]."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the positive-subtraction, structural physical approximation and nonoptimality arguments.",
+      "boundary": "Spanning zero product vectors rule out nonzero positive subtraction, and the exact minimum-eigenvalue threshold is proved. The local quadratic contribution is strictly positive in the stated parameter range. The full global subtraction construction and source examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.approximation_posSemidef_iff",
+          "coverage": "full",
+          "note": "The smallest shifted eigenvalue characterizes positivity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.approximation_posSemidef_iff_le_threshold",
+          "coverage": "full",
+          "note": "Exact positivity threshold for the source's witness weight p."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.positiveSubtraction_eq_zero_of_spanning",
+          "coverage": "full",
+          "note": "The product span is contained in the kernel, giving the spanning criterion."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.quadraticContribution_pos",
+          "coverage": "full",
+          "note": "The normalized source polynomial is positive for b > 0, b ≠ 1 and any phase coefficient in [-1,1]."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaOptimal13.sub_positive_annihilates_zeroProductVectors",
+          "coverage": "full",
+          "note": "From the block-positive difference, a positive summand must annihilate each zero product vector."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e5fb093499ba060cd1609d88078566bffb23f9af"
+  }
+}
