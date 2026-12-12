@@ -385,6 +385,38 @@
     "statement": "theorem kayWitness_printed_equation5_eq_zero : ∀ (a : ℝ),\n  -1 < a →\n    (QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness\n            (QatlibQuantumEntanglement.Papers.BoundWit24.kayPrintedAngleCoefficient a)\n            (QatlibQuantumEntanglement.Papers.BoundWit24.kayPrintedAngleCoefficient a) *\n          QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).trace =\n      0",
     "statement_sha256": "1af21a3e2655be0968c822182843de6ddb1c8917518d1a58f4abf9904390fef2"
   },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/MeasurementIndependence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependence",
+    "note": "The Eq. (3) score is nonnegative on a separable mixture for arbitrary\npositive outcome operators and a positive reference trace. Trusted\noperators are supplied as transposed products, with the three witness\ndecompositions required by Eq. (3).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem arbitraryOutcome_payoff_nonneg : ∀ {D E : ℕ} {I : Type u_1} {S : Type u_2} [inst : Fintype I] [inst_1 : Fintype S] [NeZero D] [NeZero E]\n  (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ) (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ)\n  (σ : I → Qatlib.Foundations.PureStateMath.Operator D) (ω : I → Qatlib.Foundations.PureStateMath.Operator E)\n  (τ : S → Qatlib.Foundations.PureStateMath.Operator D) (ν : S → Qatlib.Foundations.PureStateMath.Operator E)\n  (α β γ : S → ℝ) (φ ψ : Qatlib.Foundations.PureStateMath.QState (Fin D × Fin E)) (s k : ℝ),\n  0 < s →\n    0 < k →\n      M.PosSemidef →\n        N.PosSemidef →\n          (∀ (i : I), 0 ≤ p i) →\n            (∀ (i : I), Matrix.PosSemidef (σ i)) →\n              (∀ (i : I), Matrix.PosSemidef (ω i)) →\n                k =\n                    ↑D * ↑E *\n                      QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability M N ((↑D)⁻¹ • 1)\n                        (∑ i, ↑(p i) • Qatlib.Foundations.PureStateMath.TensorGate (σ i) (ω i)) ((↑E)⁻¹ • 1) →\n                  ∑ j,\n                        ↑(α j) •\n                          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j)) (Matrix.transpose (ν j)) =\n                      QatlibQuantumEntanglement.Papers.MdiNonlin21.parentWitness φ →\n                    (∑ j,\n                          ↑(β j) •\n                            Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j))\n                              (Matrix.transpose (ν j))).IsHermitian →\n                      (∑ j,\n                            ↑(γ j) •\n                              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j))\n                                (Matrix.transpose (ν j))).IsHermitian →\n                        QatlibQuantumEntanglement.Papers.MdiNonlin21.witnessSignal φ ψ =\n                            ∑ j,\n                                ↑(β j) •\n                                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j))\n                                    (Matrix.transpose (ν j)) +\n                              Complex.I •\n                                ∑ j,\n                                  ↑(γ j) •\n                                    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j))\n                                      (Matrix.transpose (ν j)) →\n                          (∀ (a : Qatlib.Foundations.PureStateMath.QState (Fin D))\n                              (b : Qatlib.Foundations.PureStateMath.QState (Fin E)),\n                              Qatlib.Foundations.PureStateMath.Normalized a →\n                                Qatlib.Foundations.PureStateMath.Normalized b →\n                                  Complex.normSq (star ψ ⬝ᵥ Qatlib.Foundations.PureStateMath.TensorState a b) ≤ s) →\n                            0 ≤\n                              QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff s k\n                                (fun j =>\n                                  QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability M N (τ j)\n                                    (∑ i, ↑(p i) • Qatlib.Foundations.PureStateMath.TensorGate (σ i) (ω i)) (ν j))\n                                α β γ",
+    "statement_sha256": "cf6e8897d580969aa2e385de11b96cbe3a100958e16559a1dcc1e6f7f5bec6c1"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_product_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/LocalOutcome.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome",
+    "note": "For a separable decomposition, the effective product formula is\nthe classical average of the two local Born traces for arbitrary\noutcome operators. Local tensor factors put the trusted input first.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem arbitraryOutcome_product_probability : ∀ {D E : ℕ} {I : Type u_1} [inst : Fintype I] (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ)\n  (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ) (σ : I → Qatlib.Foundations.PureStateMath.Operator D)\n  (ω : I → Qatlib.Foundations.PureStateMath.Operator E) (τ : Qatlib.Foundations.PureStateMath.Operator D)\n  (ν : Qatlib.Foundations.PureStateMath.Operator E),\n  QatlibQuantumEntanglement.Papers.MdiNonlin21.expectation\n      (QatlibQuantumEntanglement.Papers.MdiNonlin21.effective p\n        (fun i => QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect M (σ i)) fun i =>\n        QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect N (ω i))\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose τ) (Matrix.transpose ν)) =\n    ∑ i,\n      p i *\n        ((M * Qatlib.Foundations.PureStateMath.TensorGate τ (σ i)).trace *\n            (N * Qatlib.Foundations.PureStateMath.TensorGate ν (ω i)).trace).re",
+    "statement_sha256": "77a2961d59b6cf203c734a5393ff85dffb11f9d27e756b2a28a6a5785da89421"
+  },
   "QatlibQuantumEntanglement.Papers.MdiNonlin21.conditioned_separable": {
     "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/EffectiveOperator.lean",
     "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator",
@@ -432,6 +464,102 @@
     ],
     "statement": "theorem effective_product_expectation : ∀ {I : Type u_2} [inst : Fintype I] {ι : Type u_4} {κ : Type u_5} [inst_1 : Fintype ι] [inst_2 : Fintype κ] (p : I → ℝ)\n  (L : I → Matrix ι ι ℂ) (R : I → Matrix κ κ ℂ) (τ : Matrix ι ι ℂ) (ω : Matrix κ κ ℂ),\n  QatlibQuantumEntanglement.Papers.MdiNonlin21.expectation\n      (QatlibQuantumEntanglement.Papers.MdiNonlin21.effective p L R)\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) τ.transpose ω.transpose) =\n    ∑ i, p i * ((L i * τ.transpose).trace * (R i * ω.transpose).trace).re",
     "statement_sha256": "edc2ccfcc08165515efd2136d19a8dd800ee5c37b46f15b06620efb3b7f3282d"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_separable": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/EffectiveOperator.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator",
+    "note": "Positive local outcome operators give a separable effective operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem effective_separable : ∀ {ι : Type u_1} {κ : Type u_2} {I : Type u_3} [inst : Fintype I] (p : I → ℝ) (A : I → Matrix ι ι ℂ)\n  (B : I → Matrix κ κ ℂ),\n  (∀ (i : I), 0 ≤ p i) →\n    (∀ (i : I), (A i).PosSemidef) →\n      (∀ (i : I), (B i).PosSemidef) →\n        Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n          (QatlibQuantumEntanglement.Papers.MdiNonlin21.effective p A B)",
+    "statement_sha256": "5c3cc9bd1b869fb358995b45d9f77fda6602a515bb53e364149310348bb83147"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.functional_nonneg_of_separable": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/WitnessSign.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.WitnessSign",
+    "note": "A normalized separable state has nonnegative Eq. (2) value whenever\ns bounds the squared overlaps of ψ with normalized product states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem functional_nonneg_of_separable : ∀ {D E : ℕ} (ρ H A : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ)\n  (φ ψ : Qatlib.Foundations.PureStateMath.QState (Fin D × Fin E)) (s : ℝ),\n  0 < s →\n    Qatlib.Concepts.FiniteLocc.LOCCProgram.IsSeparableState ρ →\n      H.IsHermitian →\n        A.IsHermitian →\n          QatlibQuantumEntanglement.Papers.MdiNonlin21.witnessSignal φ ψ = H + Complex.I • A →\n            (∀ (a : Qatlib.Foundations.PureStateMath.QState (Fin D))\n                (b : Qatlib.Foundations.PureStateMath.QState (Fin E)),\n                Qatlib.Foundations.PureStateMath.Normalized a →\n                  Qatlib.Foundations.PureStateMath.Normalized b →\n                    Complex.normSq (star ψ ⬝ᵥ Qatlib.Foundations.PureStateMath.TensorState a b) ≤ s) →\n              0 ≤\n                QatlibQuantumEntanglement.Papers.MdiNonlin21.functional s ρ\n                  (QatlibQuantumEntanglement.Papers.MdiNonlin21.parentWitness φ) H A",
+    "statement_sha256": "c38c19dc9ccf52a41f812a085fa90a8569c41fa99074e6a50455de41c2a2fdad"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_eq_effective": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/LocalOutcome.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome",
+    "note": "For a separable input decomposition, the physical joint Born trace\nis Eq. (4)'s effective product pairing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem jointOutcomeProbability_eq_effective : ∀ {D E : ℕ} {I : Type u_1} [inst : Fintype I] (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ)\n  (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ) (σ : I → Qatlib.Foundations.PureStateMath.Operator D)\n  (ω : I → Qatlib.Foundations.PureStateMath.Operator E) (τ : Qatlib.Foundations.PureStateMath.Operator D)\n  (ν : Qatlib.Foundations.PureStateMath.Operator E),\n  QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability M N τ\n      (∑ i, ↑(p i) • Qatlib.Foundations.PureStateMath.TensorGate (σ i) (ω i)) ν =\n    QatlibQuantumEntanglement.Papers.MdiNonlin21.expectation\n      (QatlibQuantumEntanglement.Papers.MdiNonlin21.effective p\n        (fun i => QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect M (σ i)) fun i =>\n        QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect N (ω i))\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose τ) (Matrix.transpose ν))",
+    "statement_sha256": "c3b7673400f118e3d2a3513e755c156633c92cd6e1051f15741080c8e2b2592c"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_reference_scale": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/LocalOutcome.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome",
+    "note": "The maximally mixed reference probability, multiplied by both local\ndimensions, gives the real trace of the effective operator in Eq. (4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem jointOutcomeProbability_reference_scale : ∀ {D E : ℕ} {I : Type u_1} [inst : Fintype I] [NeZero D] [NeZero E] (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ)\n  (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ) (σ : I → Qatlib.Foundations.PureStateMath.Operator D)\n  (ω : I → Qatlib.Foundations.PureStateMath.Operator E),\n  ↑D * ↑E *\n      QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability M N ((↑D)⁻¹ • 1)\n        (∑ i, ↑(p i) • Qatlib.Foundations.PureStateMath.TensorGate (σ i) (ω i)) ((↑E)⁻¹ • 1) =\n    (QatlibQuantumEntanglement.Papers.MdiNonlin21.effective p\n          (fun i => QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect M (σ i)) fun i =>\n          QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect N (ω i)).trace.re",
+    "statement_sha256": "db26112b667f67aa2cc92cdee5313013a0368c54108da9fd38ad0b0b1441a5ed"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/LocalOutcome.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome",
+    "note": "The effective operator for any positive local measurement outcome and\npositive share is positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem localOutcomeEffect_posSemidef : ∀ {D E : ℕ} (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (σ : Qatlib.Foundations.PureStateMath.Operator E),\n  M.PosSemidef →\n    Matrix.PosSemidef σ → Matrix.PosSemidef (QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect M σ)",
+    "statement_sha256": "297baa64b7d45a589eb449d3fc9a3109f21e8a29287db16550b618dc240d80c4"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/LocalOutcome.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome",
+    "note": "Taking a Born trace against a trusted input and the shared factor\nequals pairing that input's transpose with the effective operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiNonlin21"
+      }
+    ],
+    "statement": "theorem localOutcomeEffect_trace : ∀ {D E : ℕ} (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (σ : Qatlib.Foundations.PureStateMath.Operator E)\n  (τ : Qatlib.Foundations.PureStateMath.Operator D),\n  (QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect M σ * Matrix.transpose τ).trace =\n    (M * Qatlib.Foundations.PureStateMath.TensorGate τ σ).trace",
+    "statement_sha256": "0c5832a55f9fe10a99cdca3d1cb88f9e27cff40f05e44bb4d05b0cbcd8144df7"
   },
   "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_functional": {
     "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/Payoff.lean",

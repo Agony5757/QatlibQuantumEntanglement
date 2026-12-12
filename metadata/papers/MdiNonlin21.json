@@ -70,6 +70,62 @@
         "c001"
       ],
       "note": "Under the effective-effect model, the observed three-score payoff at nonzero reference trace K is K times Eq. (2) on the normalized effective operator."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "The unnormalized finite product mixture of positive effective operators is separable."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The transposed partial trace of the local outcome operator against a positive share is positive."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The local Born trace equals the pairing with the transposed trusted input."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_product_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the product-of-local-traces expression used in Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_eq_effective",
+      "claims": [
+        "c001"
+      ],
+      "note": "The physical joint measurement trace on the separable mixture equals the effective product pairing."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_reference_scale",
+      "claims": [
+        "c001"
+      ],
+      "note": "The maximally mixed joint reference probability times the two dimensions gives K."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.functional_nonneg_of_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (2) nonnegative on normalized separable states given a positive bound on squared product overlaps."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (3) is nonnegative for arbitrary positive outcomes and the stated model, using a supplied squared-product-overlap bound."
     }
   ],
   "supplemental_results": [],
@@ -79,8 +135,18 @@
     "math": {
       "rank": "C",
       "target": "Derive the MDI nonlinear functional and certify its sign and detection properties under the stated measurement models.",
-      "boundary": "The effective positive product mixture is separable after trace normalization and vanishes at zero trace. The Eq. (4) pairing and the Eq. (3) reduction to K times the functional in Eq. (2) are verified under the effective-effect model and trusted-input decompositions. The underlying arbitrary-POVM derivation, nonlinear sign inequality, and ideal-measurement detection remain open.",
+      "boundary": "For finite separable mixtures and arbitrary positive local outcome operators, the joint Born formula, positive effective effects, and physical maximally mixed reference scale are proved. With a positive reference and a positive product-overlap bound, the exact Eq. (3) payoff is nonnegative. The identification of the sharp overlap bound with a Schmidt coefficient, ideal-projection detection, and positive-map examples remain open.",
       "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg",
+          "coverage": "equivalent",
+          "note": "Eq. (3) is nonnegative for arbitrary positive outcomes and the stated model, using a supplied squared-product-overlap bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_product_probability",
+          "coverage": "partial_support",
+          "note": "Derives the product-of-local-traces expression used in Eq. (4)."
+        },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.conditioned_separable",
           "coverage": "partial_support",
@@ -95,6 +161,36 @@
           "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_product_expectation",
           "coverage": "partial_support",
           "note": "Eq. (4) trace pairing expands into weighted products of local pairings on transposed trusted inputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_separable",
+          "coverage": "partial_support",
+          "note": "The unnormalized finite product mixture of positive effective operators is separable."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.functional_nonneg_of_separable",
+          "coverage": "partial_support",
+          "note": "Proves Eq. (2) nonnegative on normalized separable states given a positive bound on squared product overlaps."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_eq_effective",
+          "coverage": "partial_support",
+          "note": "The physical joint measurement trace on the separable mixture equals the effective product pairing."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_reference_scale",
+          "coverage": "partial_support",
+          "note": "The maximally mixed joint reference probability times the two dimensions gives K."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_posSemidef",
+          "coverage": "partial_support",
+          "note": "The transposed partial trace of the local outcome operator against a positive share is positive."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_trace",
+          "coverage": "partial_support",
+          "note": "The local Born trace equals the pairing with the transposed trusted input."
         },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_functional",
@@ -118,6 +214,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768"
+    "library_commit": "705512f09cb5f825f5267c20dfcf29aeb9d29c6a"
   }
 }
