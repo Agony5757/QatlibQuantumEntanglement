@@ -15,4 +15,7 @@ public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
 public import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Spanning
+public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BipartiteCriterion
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
+public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
+public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures

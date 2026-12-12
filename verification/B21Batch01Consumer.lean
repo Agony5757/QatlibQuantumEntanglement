@@ -13,6 +13,7 @@ import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
 import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
 import QatlibQuantumEntanglement.Papers.TensorWit14.Spanning
+import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BipartiteCriterion
 import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
 
 open Matrix
@@ -116,3 +117,18 @@ example (A : Matrix (Fin 2) (Fin 2) ℂ) (B : Matrix (Fin 3) (Fin 3) ℂ)
   simp only [one_mul] at hf
   rw [hf]
   exact Matrix.rank_vecMulVec_le _ _
+
+example (ρ : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ) (hρ : IsSeparableMixed ρ)
+    (G : Fin 3 → Matrix (Fin 2) (Fin 2) ℂ) (H : Fin 8 → Matrix (Fin 3) (Fin 3) ℂ)
+    (hG : ∀ i, (G i).trace = 0) (hH : ∀ i, (H i).trace = 0)
+    (hGorth : ∀ i j, ((G i).conjTranspose * G j).trace = if i = j then 2 else 0)
+    (hHorth : ∀ i j, ((H i).conjTranspose * H j).trace = if i = j then 3 else 0)
+    (u v α β : Fin 1 → ℂ) :
+    (TwoQubitPpt09.extendedOf ρ G H 1 1 u v α β).traceNorm ≤
+      Real.sqrt (Complex.normSq (u 0) + Complex.normSq (α 0)) *
+      Real.sqrt (Complex.normSq (v 0) + 2 * Complex.normSq (β 0)) := by
+  have h := TwoQubitPpt09.extendedOf_traceNorm_le_of_separable ρ hρ G H
+    2 3 (by norm_num) (by norm_num) hG hH hGorth hHorth u v α β
+  norm_num [Fintype.sum_unique, mul_div_assoc, mul_comm] at h
+  have hnum (x : ℝ) : 6 * (x / 3) = 2 * x := by ring
+  simpa only [hnum] using h

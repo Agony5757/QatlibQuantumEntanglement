@@ -32,15 +32,15 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 
 ## TwoQubitPpt09 · 2510.24110v2
 
-- Section III A, Eqs. (1)–(6), and Appendix C.1. Use arbitrary finite
+- Section III A, Eqs. (1)–(6), and Appendix C.1. The proof uses arbitrary finite
   positive local dimensions, orthogonal local operator bases with the
   identity as the first element, traceless remaining elements, and the
-  specified local Hilbert–Schmidt normalizations. Prove the product
-  factorization of the parameterized block correlation tensor for all
-  parameter vectors, the local Frobenius bound of Lemma 1, and the
+  specified local Hilbert–Schmidt normalizations. The product
+  factorization and the local Frobenius bound of Lemma 1 give the
   trace-norm bound of Theorem 1 for a finite convex mixture of product
-  density operators. Target a consumer with two distinct local dimensions
-  using Qatlib's separable-mixture model.
+  density operators. Bessel's inequality applies to the adjoints of
+  the local traceless observables. The consumer instantiates distinct
+  local dimensions in Qatlib's separable-mixture model.
 - Sections III B and IV and the corresponding appendices give relation
   and multipartite claims. Distinguish the generalized matricizations,
   full separability, and mixtures over distinct partitions for
