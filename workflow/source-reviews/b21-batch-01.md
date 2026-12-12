@@ -83,7 +83,7 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 
 ## MdiNonlin21 · 2106.05796v2
 
-- Sections II–III, Eqs. (1)–(5), including the zero-denominator branch.
+- Sections II–III, Eqs. (1)–(5), with a separate zero-denominator boundary.
   Start from the partial transpose of a rank-one operator, its Hermitian
   and anti-Hermitian components, and a finite trusted input ensemble.
   For separable source states and arbitrary local positive effects,

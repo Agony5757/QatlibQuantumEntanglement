@@ -1,0 +1,88 @@
+{
+  "id": "SymWit09",
+  "title": "Separability criteria and entanglement witnesses for symmetric quantum states",
+  "authors": [
+    "Géza Tóth",
+    "Otfried Gühne"
+  ],
+  "year": "2009",
+  "cite_key": "TothGuhne2009",
+  "arxiv_id": "0908.3679",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0908.3679v3",
+    "version": "v3",
+    "sha256": "61630b617cbcb4c56519d1d41c698063f6468f3beea3d50aec433a0ae503b547"
+  },
+  "summary": "Relate partial transpose, realignment, correlation and covariance for symmetric bipartite states and establish witness constructions.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Observation 1, Eqs. (4)–(7), p. 2",
+      "statement": "For states supported on the symmetric subspace, left multiplication of the realigned matrix by the flip yields the first-factor partial transpose and the matrix-unit correlation matrix.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Observations 2–5, Eqs. (9)–(12), p. 2",
+      "statement": "The stated spectral and covariance criteria coincide for symmetric states, and a suitable normalized local observable detects any negative partial transpose using a single correlation measurement.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3–4, pp. 3–5",
+      "statement": "The symmetric operator Schmidt expansion supports the specified product-state witness optimizations, including examples of symmetric PPT entanglement.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.realignment_of_symmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (7) in matrix entries with the one-sided swap identity implied by symmetric support."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Relate partial transpose, realignment, correlation and covariance for symmetric bipartite states and establish witness constructions.",
+      "boundary": "The proof establishes the operator identities of Observation 1 over finite equal factors, using the symmetric-support row identity. Spectral, covariance and witness-optimization results stay open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.realignment_of_symmetric",
+          "coverage": "equivalent",
+          "note": "Eq. (7) in matrix entries with the one-sided swap identity implied by symmetric support."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Single-correlation-measurement detection in Observation 2.",
+      "boundary": "The exact measurement-count construction and optimal observable remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+  }
+}

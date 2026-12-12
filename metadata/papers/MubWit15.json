@@ -1,0 +1,87 @@
+{
+  "id": "MubWit15",
+  "title": "Nonlinear entanglement witnesses for four qubits in mutually unbiased bases",
+  "authors": [
+    "K. Aghayar",
+    "A. Heshmati",
+    "M. A. Jafarizadeh"
+  ],
+  "year": "2015",
+  "cite_key": "AghayarEtAl2015",
+  "arxiv_id": "1507.06979",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1507.06979v5",
+    "version": "v5",
+    "sha256": "6b2c31c273dd903e928660da0659a4676453bb999df6ae221185d573f7ac59ca"
+  },
+  "summary": "Verify the four-qubit PPT region, nonlinear witness envelope and thermal examples for the source's diagonal family.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (3)–(14), Appendix A",
+      "statement": "The four-qubit density matrix is diagonal in the specified sixteen-vector basis. Its partial transposes give the stated four-probability inequalities for the PPT region.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4 and Appendix B",
+      "statement": "The stated product-state feasible regions and envelope optimization give linear and nonlinear witnesses on the PPT family.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Thermal entanglement section, Eq. (6) and subsequent examples",
+      "statement": "The Gibbs weights derived from the specified Hamiltonians give the reported temperature-dependent entanglement tests.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture_apply_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The explicit sixteen-projector mixture has vanishing entries away from complementary pairs and the diagonal."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the four-qubit PPT region, nonlinear witness envelope and thermal examples for the source's diagonal family.",
+      "boundary": "The sixteen-projector form and computational-basis support of Eq. (5) are represented. The PPT inequalities across the listed cuts, product-state feasible region, witness signs, and thermal conclusions stay open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture_apply_eq_zero",
+          "coverage": "partial_support",
+          "note": "The explicit sixteen-projector mixture has vanishing entries away from complementary pairs and the diagonal."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source states no independent resource bound or sampling requirement."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+  }
+}

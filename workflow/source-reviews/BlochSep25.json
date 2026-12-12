@@ -1,0 +1,70 @@
+{
+  "paper_id": "BlochSep25",
+  "source_sha256": "86d60586c72a565397bd463b4aea8d02c4f76bcf36312db19808dde3f7c4e15f",
+  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "dimensions": {
+    "math": {
+      "target": "Relate the Hill–Wootters concurrence to the partial-transpose spectrum and obtain the determinant test for arbitrary mixed two-qubit states.",
+      "boundary": "The proofs give the pure-state spectra and determinant for arbitrary normalized two-qubit vectors. The mixed-state spectral count, rank-two mixture, and general concurrence criterion stay open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochSep25.reduced_det_shift_roots": {
+              "coverage": "equivalent",
+              "note": "Eq. (6) roots with multiplicity for the first marginal of an arbitrary normalized pure two-qubit vector."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_shift_roots": {
+              "coverage": "equivalent",
+              "note": "Eq. (8) roots with multiplicity for the partial transpose of an arbitrary normalized pure two-qubit projector."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_eq_neg_concurrence_pow": {
+              "coverage": "partial_support",
+              "note": "The determinant consequence of Eq. (8), specialized to arbitrary normalized pure states."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.pureConcurrence_le_one": {
+              "coverage": "partial_support",
+              "note": "The upper bound for normalized pure-state concurrence used in the roots of Eqs. (6) and (8)."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.reduced_det_shift_concurrence": {
+              "coverage": "partial_support",
+              "note": "The normalized marginal characteristic quadratic underlying Eq. (6)."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_shift_concurrence": {
+              "coverage": "partial_support",
+              "note": "The quadratic factors underlying Eq. (8)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source states no independent resource bound or sampling requirement.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "paper_id": "RandWit24",
+  "source_sha256": "9a380b4b1f4a0f4181f91331bf50caa4b5bacbb81aacba7c935dd15c90a3fb8a",
+  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "dimensions": {
+    "math": {
+      "target": "Verify the randomized measurement average and the resulting separability bounds under the source's local measurement-error model.",
+      "boundary": "The diagonal sign group in Appendix C gives exact computational-basis pinching in any finite dimension. The continuous integration and quantitative error bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_eq_diagonal": {
+              "coverage": "restricted",
+              "note": "The matrix entries of the finite sign group average give the same diagonal operator as Eq. (12)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Infidelity-order witness bounds, Eqs. (17)–(18).",
+      "boundary": "The separable threshold optimization and error remainder estimates remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Controlled sign/phase randomization with the specified gate-error models.",
+      "boundary": "The sign matrices specify the ideal average only. Their gate-level implementation and gate errors remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Sampling and fixed state-copy comparison in §V.",
+      "boundary": "No copy-complexity or concentration bound has been formalized.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

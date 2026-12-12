@@ -1,0 +1,49 @@
+{
+  "paper_id": "TensorWit14",
+  "source_sha256": "873e99e0661852071eb0613740e22326a161e193f728a7ae4c3743cb51435528",
+  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "dimensions": {
+    "math": {
+      "target": "Verify tensor extensions preserving witness properties across the enlarged bipartition.",
+      "boundary": "Trace pairing and strictly negative expectation on an extended product input are verified when the real ancillary pairings are positive. Positivity on every enlarged separable input, preservation of indecomposability and spanning, and the MDI construction stay open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend_mul_extend": {
+              "coverage": "partial_support",
+              "note": "Trace pairing of Eq. (3) with a tensor-extended input splits into three factors."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_detects": {
+              "coverage": "restricted",
+              "note": "Strict negativity transfers when the two ancillary trace pairings are positive real numbers."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source states no independent resource bound or sampling requirement.",
+      "claims": {}
+    }
+  }
+}

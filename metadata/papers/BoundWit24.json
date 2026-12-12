@@ -1,0 +1,97 @@
+{
+  "id": "BoundWit24",
+  "title": "Using linear and nonlinear entanglement witnesses to generate and detect bound entangled states on an IBM quantum processor",
+  "authors": [
+    "Vaishali Gulati",
+    "Gayatri Singh",
+    "Kavita Dorai"
+  ],
+  "year": "2024",
+  "cite_key": "GulatiSinghDorai2024",
+  "arxiv_id": "2408.07769",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.07769v1",
+    "version": "v1",
+    "sha256": "eaedd0e4f3bcf4c855231b2142e8125c160a82483a7db431fd5e1099d78c6dec"
+  },
+  "summary": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (1)–(6)",
+      "statement": "The eight-projector GHZ mixture has diagonal and antidiagonal support and the stated Pauli expansion. Linear and nonlinear witnesses for the class have the stated expectation formulas.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eqs. (7)–(15)",
+      "statement": "The selected witness families yield the analytical signs claimed for the stated PPT entangled examples with their parameter ranges.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV, preparation circuits and controls",
+      "statement": "The stated preparation circuits and expectation measurements implement the selected GHZ-diagonal mixtures and observables under the specified preparation and readout model.",
+      "aspects": [
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV, 10,000-shot experiment",
+      "statement": "The specified independent preparations and measurements at the reported shot budget give the corresponding hardware expectation estimates.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_apply_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (1) computational-basis support for arbitrary weights on the eight GHZ vectors."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
+      "boundary": "The eight-projector mixture of Eq. (1) has proved diagonal and antidiagonal support. PPT tests, witness evaluation and experimental circuit conclusions stay open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_apply_eq_zero",
+          "coverage": "partial_support",
+          "note": "Eq. (1) computational-basis support for arbitrary weights on the eight GHZ vectors."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The preparation and measurement circuits used for the selected mixed states.",
+      "boundary": "The preparation channel, basis changes and readout model remain open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The shot budget and estimation in the reported hardware protocol.",
+      "boundary": "There is no formal sampling-resource or experimental validation result."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "paper_id": "BoundWit24",
+  "source_sha256": "eaedd0e4f3bcf4c855231b2142e8125c160a82483a7db431fd5e1099d78c6dec",
+  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "dimensions": {
+    "math": {
+      "target": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
+      "boundary": "The eight-projector mixture of Eq. (1) has proved diagonal and antidiagonal support. PPT tests, witness evaluation and experimental circuit conclusions stay open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_apply_eq_zero": {
+              "coverage": "partial_support",
+              "note": "Eq. (1) computational-basis support for arbitrary weights on the eight GHZ vectors."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The preparation and measurement circuits used for the selected mixed states.",
+      "boundary": "The preparation channel, basis changes and readout model remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The shot budget and estimation in the reported hardware protocol.",
+      "boundary": "There is no formal sampling-resource or experimental validation result.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

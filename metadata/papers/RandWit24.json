@@ -1,0 +1,100 @@
+{
+  "id": "RandWit24",
+  "title": "Protecting entanglement witnesses with randomized measurements",
+  "authors": [
+    "Jing-Tao Qiu",
+    "Wei-Jie Jiang",
+    "Xiao-Dong Yu"
+  ],
+  "year": "2024",
+  "cite_key": "QiuJiangYu2024",
+  "arxiv_id": "2407.18463",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.18463v2",
+    "version": "v2",
+    "sha256": "9a380b4b1f4a0f4181f91331bf50caa4b5bacbb81aacba7c935dd15c90a3fb8a"
+  },
+  "summary": "Verify the randomized measurement average and the resulting separability bounds under the source's local measurement-error model.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§III–IV, Eqs. (7), (12), Appendix C, pp. 9–10",
+      "statement": "Uniform conjugation over target-basis diagonal phases gives diagonal pinching. The finite diagonal-sign group realizes the same averaged effect.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV, Eqs. (13)–(18), Appendices B–C",
+      "statement": "The specified witness threshold admits the stated leading-order bounds in local measurement infidelity, with and without randomization.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§V and Appendices D–E",
+      "statement": "The controlled randomized operations with modeled gate noise lead to the stated effective errors on joint measurement outcomes.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§V and Fig. 2",
+      "statement": "Sampling of the randomized protocol has the reported precision behavior at fixed copy budget, analyzed through Hoeffding's inequality.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_eq_diagonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "The matrix entries of the finite sign group average give the same diagonal operator as Eq. (12)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the randomized measurement average and the resulting separability bounds under the source's local measurement-error model.",
+      "boundary": "The diagonal sign group in Appendix C gives exact computational-basis pinching in any finite dimension. The continuous integration and quantitative error bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_eq_diagonal",
+          "coverage": "restricted",
+          "note": "The matrix entries of the finite sign group average give the same diagonal operator as Eq. (12)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Infidelity-order witness bounds, Eqs. (17)–(18).",
+      "boundary": "The separable threshold optimization and error remainder estimates remain open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Controlled sign/phase randomization with the specified gate-error models.",
+      "boundary": "The sign matrices specify the ideal average only. Their gate-level implementation and gate errors remain open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Sampling and fixed state-copy comparison in §V.",
+      "boundary": "No copy-complexity or concentration bound has been formalized."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "TensorWit14",
+  "title": "Tensor product extension of entanglement witnesses and their connection with measurement device independent entanglement",
+  "authors": [
+    "Adam Rutkowski",
+    "Paweł Horodecki"
+  ],
+  "year": "2014",
+  "cite_key": "RutkowskiHorodecki2014",
+  "arxiv_id": "1403.3711",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1403.3711v3",
+    "version": "v3",
+    "sha256": "873e99e0661852071eb0613740e22326a161e193f728a7ae4c3743cb51435528"
+  },
+  "summary": "Verify tensor extensions preserving witness properties across the enlarged bipartition.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Definition 1, Theorem 1, Eqs. (1)–(3)",
+      "statement": "Extending a Hermitian entanglement witness by two positive semidefinite ancillary operators gives an entanglement witness across (A′A)|(BB′), as stated in the source.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Theorems 2–3, pp. 3–5",
+      "statement": "The extension preserves indecomposability and the stated spanning properties of the zero-product-vector families under the corresponding hypotheses.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2, Theorem 4 and §3",
+      "statement": "The nontrivial extension detects the constructed enlarged states and relates the extension to the stated measurement-device-independent witness construction.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend_mul_extend",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace pairing of Eq. (3) with a tensor-extended input splits into three factors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_detects",
+      "claims": [
+        "c001"
+      ],
+      "note": "Strict negativity transfers when the two ancillary trace pairings are positive real numbers."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_left",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_right",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The witness extension is zero whenever either ancillary operator is zero.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§2, Eq. (3)",
+        "note": "Boundary counterexample to the strict detection part of Theorem 1."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "Theorem 1 allows a zero positive-semidefinite ancillary factor. Equation (3) then gives the zero operator, which cannot meet Definition 1's strict detection requirement.",
+      "source": {
+        "locator": "§2, Definition 1, Theorem 1 and Eq. (3)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1403.3711v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Kronecker multiplication by either zero factor gives the zero matrix for every original witness."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_left",
+          "file": "QatlibQuantumEntanglement/Papers/TensorWit14/Detection.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_right",
+          "file": "QatlibQuantumEntanglement/Papers/TensorWit14/Detection.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify tensor extensions preserving witness properties across the enlarged bipartition.",
+      "boundary": "Trace pairing and strictly negative expectation on an extended product input are verified when the real ancillary pairings are positive. Positivity on every enlarged separable input, preservation of indecomposability and spanning, and the MDI construction stay open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_detects",
+          "coverage": "restricted",
+          "note": "Strict negativity transfers when the two ancillary trace pairings are positive real numbers."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend_mul_extend",
+          "coverage": "partial_support",
+          "note": "Trace pairing of Eq. (3) with a tensor-extended input splits into three factors."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source states no independent resource bound or sampling requirement."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+  }
+}
