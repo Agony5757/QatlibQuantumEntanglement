@@ -1,0 +1,127 @@
+{
+  "authors": [
+    "AmirHossein Tangestaninejad",
+    "Vahid Karimipour"
+  ],
+  "year": "2025",
+  "cite_key": "TangestaninejadKarimipour2025",
+  "doi": "10.1103/hh1v-n3gv",
+  "summary": "Nonlinear witness matrices obtained from the envelope of a family of linear entanglement witnesses.",
+  "id": "WitEnvelope25",
+  "title": "Bending hyperplanes: nonlinear entanglement witnesses via envelopes of linear witnesses",
+  "arxiv_id": "2506.23262",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2506.23262v3",
+    "version": "v3",
+    "sha256": "df708e7638028c33df2491ad5a2302b7d2a0e1571f1be03e8e901095d31a4b99"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Theorem 1, Eq. (2), p. 3",
+      "statement": "The symmetrized matrix of swapped local-basis entries is positive semidefinite on separable states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§4, Eqs. (5)–(15), and §5, Theorem 2",
+      "statement": "The source constructs the family of partially transposed Schmidt projectors, its envelope, and an extension to positive maps.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_posSemidef_of_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 1 with separate local label maps, allowing unequal local dimensions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_posSemidef_of_ppt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same matrix is positive on every PPT operator."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_eq_compression",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equation (2) is the transpose average of the paired-basis compression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.not_separable_of_not_posSemidef_transposeWitness",
+      "claims": [
+        "c001"
+      ],
+      "note": "Failure of positivity of the symmetrized matrix certifies nonseparability."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_weighted_score",
+      "claims": [
+        "c002"
+      ],
+      "note": "The symmetrized score in Eqs. (7)–(9) equals the unsymmetrized trace sum for real weights."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Prove the transpose witness, the envelope characterization, and the positive-map extensions.",
+      "boundary": "Theorem 1 and its negative-direction test are verified, also for arbitrary PPT inputs and paired labels in unequal local dimensions. The quadratic identity behind the envelope holds. Stationary envelopes, optimized examples and Theorem 2 remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.not_separable_of_not_posSemidef_transposeWitness",
+          "coverage": "partial_support",
+          "note": "Failure of positivity of the symmetrized matrix certifies nonseparability."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_eq_compression",
+          "coverage": "partial_support",
+          "note": "Equation (2) is the transpose average of the paired-basis compression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_posSemidef_of_ppt",
+          "coverage": "partial_support",
+          "note": "The same matrix is positive on every PPT operator."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_posSemidef_of_separable",
+          "coverage": "generalization",
+          "note": "Theorem 1 with separate local label maps, allowing unequal local dimensions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_weighted_score",
+          "coverage": "partial_support",
+          "note": "The symmetrized score in Eqs. (7)–(9) equals the unsymmetrized trace sum for real weights."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e"
+  }
+}

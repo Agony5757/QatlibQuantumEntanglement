@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Salman Beigi",
+    "Peter W. Shor"
+  ],
+  "year": "2009",
+  "cite_key": "BeigiShor2009",
+  "doi": "10.1063/1.3364793",
+  "summary": "A family of PPT states whose distance from the separable set approaches the maximum in high local dimension.",
+  "id": "PptApprox09",
+  "title": "Approximating the Set of Separable States Using the Positive Partial Transpose Test",
+  "arxiv_id": "0902.1806",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0902.1806v2",
+    "version": "v2",
+    "sha256": "a7b28a04f3ad28ebfd61e2472a01436b9d70aa6b2b7c1b065b3ae71ab6b335eb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, tensor-power construction before Eq. (7), pp. 6–7",
+      "statement": "Every tensor power of a bipartite PPT state is still a PPT state across all Alice copies versus all Bob copies.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§I, Theorem 1, p. 2; §III, Eqs. (6)–(21), pp. 6–10",
+      "statement": "For every positive tolerance, sufficiently large local dimensions admit a PPT state at trace distance at least one minus that tolerance from all separable states.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.ppt_density_tensorPower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact preservation of positivity, normalization and PPT for all finite copy counts in the grouped bipartition."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.partialTranspose_tensorPower",
+      "claims": [
+        "c001"
+      ],
+      "note": "The partial-transpose identity underlying the PPT preservation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.trace_tensorPower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace equals the corresponding scalar power."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.tensorPower_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Kronecker products and the index regrouping preserve positive semidefiniteness."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Show PPT preservation and establish the finite-dimensional quantitative separation used in Theorem 1.",
+      "boundary": "All regrouped tensor powers preserve the PPT density constraints. A seed separable-set distance and the distance estimates for tensor powers remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.partialTranspose_tensorPower",
+          "coverage": "partial_support",
+          "note": "The partial-transpose identity underlying the PPT preservation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.ppt_density_tensorPower",
+          "coverage": "equivalent",
+          "note": "Exact preservation of positivity, normalization and PPT for all finite copy counts in the grouped bipartition."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.tensorPower_posSemidef",
+          "coverage": "partial_support",
+          "note": "Kronecker products and the index regrouping preserve positive semidefiniteness."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptApprox09.trace_tensorPower",
+          "coverage": "partial_support",
+          "note": "Trace equals the corresponding scalar power."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Prove the trace distance from separable states can be at least 1 minus epsilon at sufficiently large local dimensions.",
+      "boundary": "No trace-distance lower bound, concentration estimate, or de Finetti limit has been proved in this delivery."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e"
+  }
+}

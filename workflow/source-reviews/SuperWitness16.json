@@ -1,0 +1,54 @@
+{
+  "paper_id": "SuperWitness16",
+  "source_sha256": "147db3e617dd14b65a63cc9c41fe9f54eb7c7d463a280a996a8cf3c488f24b44",
+  "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e",
+  "dimensions": {
+    "math": {
+      "target": "Characterize finer and optimal states by detection sets and feasible separable remainders.",
+      "boundary": "Two inequalities of Lemma A1 and the separable-remainder direction of Lemma A2 are verified. The infimum characterization, distinguishability and support-based optimality theorems remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_nonpos_of_finer": {
+              "coverage": "partial_support",
+              "note": "Lemma A1(i) on the cone of Hermitian operators nonnegative on separable inputs, with a detecting witness given."
+            },
+            "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_le_of_finer_of_neg": {
+              "coverage": "partial_support",
+              "note": "Lemma A1(ii) on trace-one operators with a negative witness expectation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SuperWitness16.finer_than_separable_mixture": {
+              "coverage": "partial_support",
+              "note": "The sufficient direction for a separable remainder and a weight in the interval from zero inclusive to one exclusive."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

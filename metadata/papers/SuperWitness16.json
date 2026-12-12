@@ -1,0 +1,109 @@
+{
+  "authors": [
+    "Bang-Hai Wang"
+  ],
+  "year": "2016",
+  "cite_key": "Wang2016SuperWitness",
+  "summary": "Detection-set order and optimal states viewed as witnesses of witnesses.",
+  "id": "SuperWitness16",
+  "title": "The hierarchies of \"witnesses\" and the properties and characterization of entangled states as super entanglement witnesses",
+  "arxiv_id": "1605.04073",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1605.04073v1",
+    "version": "v1",
+    "sha256": "147db3e617dd14b65a63cc9c41fe9f54eb7c7d463a280a996a8cf3c488f24b44"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Supplementary Information, Lemma A1(i)–(iv), pp. 5–6",
+      "statement": "Finer states obey comparison inequalities at zero, negative and positive expectation, and the detection ratio characterizes equality.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Supplementary Information, Lemma A2, p. 6",
+      "statement": "The finer-state order is characterized by an affine mixture identity with a stated condition on the remainder.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Main text, Lemmas 2–3 and Theorems 1–3, pp. 3–4",
+      "statement": "Detection sets distinguish states, and states supported on a subspace without product vectors are optimal.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_nonpos_of_finer",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma A1(i) on the cone of Hermitian operators nonnegative on separable inputs, with a detecting witness given."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_le_of_finer_of_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma A1(ii) on trace-one operators with a negative witness expectation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperWitness16.finer_than_separable_mixture",
+      "claims": [
+        "c002"
+      ],
+      "note": "The sufficient direction for a separable remainder and a weight in the interval from zero inclusive to one exclusive."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Characterize finer and optimal states by detection sets and feasible separable remainders.",
+      "boundary": "Two inequalities of Lemma A1 and the separable-remainder direction of Lemma A2 are verified. The infimum characterization, distinguishability and support-based optimality theorems remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_le_of_finer_of_neg",
+          "coverage": "partial_support",
+          "note": "Lemma A1(ii) on trace-one operators with a negative witness expectation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_nonpos_of_finer",
+          "coverage": "partial_support",
+          "note": "Lemma A1(i) on the cone of Hermitian operators nonnegative on separable inputs, with a detecting witness given."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperWitness16.finer_than_separable_mixture",
+          "coverage": "partial_support",
+          "note": "The sufficient direction for a separable remainder and a weight in the interval from zero inclusive to one exclusive."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "authors": [
+    "Gleb A. Skorobagatko"
+  ],
+  "year": "2020",
+  "cite_key": "Skorobagatko2020",
+  "doi": "10.1038/s41598-021-94804-2",
+  "summary": "Proposed causal tests for separability, including two determinants of the partial transpose in the two-qubit setting.",
+  "id": "CausalSep20",
+  "title": "Universal separability criterion for arbitrary density matrices from causal properties of separable and entangled quantum states",
+  "arxiv_id": "2012.09428",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.09428v2",
+    "version": "v2",
+    "sha256": "68c6b36a03663a51afb4e230f4f5f9e997c8f1cc3d102ba060626a90d3aeb7b1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.B–C, Eqs. (2)–(3), pp. 4–5",
+      "statement": "The source asserts that a two-qubit state is PPT exactly when the two specified complementary-pair principal minors are nonnegative.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV and subsequent examples, Eqs. (14)–(15), pp. 8–12",
+      "statement": "The source proposes generalized criteria using complementary configurations and examines equal-connected state families.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalSep20.pptMinor_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the implication from PPT to both determinant inequalities."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalSep20.rotatedBell_two_minors_zero_not_ppt",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The normalized rotated Bell state has both proposed minors zero and a partial transpose with a strictly negative quadratic form.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II.B, Eq. (2), pp. 4–5",
+        "note": "An exact finite counterexample to the sufficiency direction."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "The two specified principal minors are necessary for PPT. They can both vanish on a positive trace-one two-qubit state with a negative partial-transpose quadratic form.",
+      "source": {
+        "locator": "§II.B, Eq. (2), pp. 4–5",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2012.09428v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Lean checks the two determinants and the strict negative quadratic form on the same normalized pure state."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalSep20.rotatedBell_two_minors_zero_not_ppt",
+          "file": "QatlibQuantumEntanglement/Papers/CausalSep20/TwoQubitMinors.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Assess the equivalence of the two proposed determinants with PPT on two qubits and the generalized causal criterion.",
+      "boundary": "PPT implies both inequalities. The converse for arbitrary two-qubit states is false: the displayed pure-state counterexample has both minors zero while its partial transpose has a negative quadratic form. The higher-dimensional equal-connected and general claims are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalSep20.pptMinor_nonneg",
+          "coverage": "partial_support",
+          "note": "Proves the implication from PPT to both determinant inequalities."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e"
+  }
+}
