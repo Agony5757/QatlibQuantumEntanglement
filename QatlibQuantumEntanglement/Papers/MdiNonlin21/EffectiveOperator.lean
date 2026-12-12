@@ -25,7 +25,8 @@ noncomputable def effective (p : I → ℝ) (A : I → Matrix ι ι ℂ)
     (B : I → Matrix κ κ ℂ) : Matrix (ι × κ) (ι × κ) ℂ :=
   ∑ i, (p i : ℂ) • (A i ⊗ₖ B i)
 
-private theorem effective_separable
+/-- Positive local outcome operators give a separable effective operator. -/
+theorem effective_separable
     (p : I → ℝ) (A : I → Matrix ι ι ℂ) (B : I → Matrix κ κ ℂ)
     (hp : ∀ i, 0 ≤ p i) (hA : ∀ i, (A i).PosSemidef) (hB : ∀ i, (B i).PosSemidef) :
     IsSeparable (effective p A B) := by

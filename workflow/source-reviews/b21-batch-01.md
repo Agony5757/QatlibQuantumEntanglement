@@ -96,23 +96,22 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 
 ## MdiNonlin21 · 2106.05796v2
 
-- Sections II–III, Eqs. (1)–(5), with a separate zero-denominator boundary.
-  Start from the partial transpose of a rank-one operator, its Hermitian
-  and anti-Hermitian components, and a finite trusted input ensemble.
-  For separable source states and arbitrary local positive effects,
-  derive the effective positive apparatus operators and the normalized
-  separable operator when the maximally mixed input event has positive
-  probability. The effective-operator model gives the product input
-  probability and the exact factorization of Eq. (3) as $K$ times
-  Eq. (2) on the conditioned operator. Here $K$ is the reference outcome
-  probability times $d_A d_B$. The full POVM derivation and nonnegative
-  sign still require the largest squared Schmidt coefficient bound.
-- Check the zero-probability case before division. An ordinary consumer
-  should instantiate two separate input systems and the joint outcome
-  $(1,1)$, call the nonnegative-sign result for a separable source,
-  then check the distinct ideal-measurement detection statement.
-  Section IV's positive-map examples require independent model and
-  outcome verification.
+- Sections II–III, Eqs. (1)–(5). The joint Born trace on the finite
+  separable decomposition equals the product pairing of Eq. (4).
+  The effective operators are positive for any positive local outcome
+  operators. The maximally mixed reference probability times $d_A d_B$
+  equals $K$, the real trace of the effective operator.
+- When $K>0$, the conditioned operator is separable and has unit trace.
+  Equation (3) is nonnegative when the supplied positive scalar bounds
+  squared overlaps with normalized product states and the three
+  trusted-input decompositions hold. The proof bounds the quadratic
+  correction of Eq. (2) with the product decomposition and weighted
+  Cauchy–Schwarz. Zero effective trace gives the zero effective operator.
+- The ordinary consumer uses local dimensions two and three for the
+  physical Born pairing and separable-state sign. The identification
+  with the largest squared Schmidt coefficient, ideal-projection
+  detection of Eq. (6), and the Section IV positive-map examples remain
+  to be verified.
 
 ## MubWit15 · 1507.06979v5
 

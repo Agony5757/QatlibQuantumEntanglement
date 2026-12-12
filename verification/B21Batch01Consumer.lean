@@ -2,8 +2,7 @@ module
 
 import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
 import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
-import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
-import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
+import QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependence
 import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
@@ -128,6 +127,25 @@ example (p : Fin 2 → ℝ) (A : Fin 2 → Matrix (Fin 2) (Fin 2) ℂ)
     MdiNonlin21.expectation (MdiNonlin21.effective p A B) (τ.transpose ⊗ₖ ω.transpose) =
       ∑ i, p i * ((A i * τ.transpose).trace * (B i * ω.transpose).trace).re :=
   MdiNonlin21.effective_product_expectation p A B τ ω
+
+example (M : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (N : Matrix (Fin 3 × Fin 3) (Fin 3 × Fin 3) ℂ)
+    (p : Fin 2 → ℝ) (σ : Fin 2 → Operator 2) (ω : Fin 2 → Operator 3)
+    (τ : Operator 2) (ν : Operator 3) :
+    MdiNonlin21.jointOutcomeProbability M N τ (∑ i, (p i : ℂ) • TensorGate (σ i) (ω i)) ν =
+      MdiNonlin21.expectation
+        (MdiNonlin21.effective p (fun i => MdiNonlin21.localOutcomeEffect M (σ i))
+          (fun i => MdiNonlin21.localOutcomeEffect N (ω i))) (τ.transpose ⊗ₖ ν.transpose) :=
+  MdiNonlin21.jointOutcomeProbability_eq_effective M N p σ ω τ ν
+
+example (ρ H A : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ)
+    (φ ψ : QState (Fin 2 × Fin 3)) (s : ℝ) (hs : 0 < s) (hρ : IsSeparableState ρ)
+    (hH : H.IsHermitian) (hA : A.IsHermitian)
+    (hX : MdiNonlin21.witnessSignal φ ψ = H + Complex.I • A)
+    (hψ : ∀ (a : QState (Fin 2)) (b : QState (Fin 3)),
+      Normalized a → Normalized b → Complex.normSq (star ψ ⬝ᵥ TensorState a b) ≤ s) :
+    0 ≤ MdiNonlin21.functional s ρ (MdiNonlin21.parentWitness φ) H A :=
+  MdiNonlin21.functional_nonneg_of_separable ρ H A φ ψ s hs hρ hH hA hX hψ
 
 example (A : Matrix (Fin 2) (Fin 2) ℂ) (B : Matrix (Fin 3) (Fin 3) ℂ)
     (hA : A.trace = 1) (hB : B.trace = 1)
