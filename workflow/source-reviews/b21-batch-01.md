@@ -61,7 +61,7 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   a normalized Hermitian observable with a negative same-observable
   correlation. The proof uses the adjoint-invariant real subspace of
   vectorized observables. The exact minimum-eigenvalue bound and
-  Observations 3–5 remain open.
+  Observations 3 and 5 remain open.
 - Sections 3–4, Eqs. (13), (14), (22)–(23). For a supplied symmetric
   same-observable expansion, the correlations are weighted squares.
   Under trace orthogonality the expansion is PPT exactly when its
@@ -70,6 +70,14 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   Existence of the decomposition in the source's full scope and the
   specific numerical witness remain open. Swap invariance by conjugation
   alone is weaker than symmetric support.
+- Observation 4, Eqs. (10)–(11). Centering each observable by its
+  marginal gives the connected correlation. For a trace-one state
+  supported on the symmetric subspace and a Hermitian family spanning
+  all local Hermitian operators over the reals, the covariance matrix,
+  the correlation matrix, and the partial transpose are positive
+  semidefinite under equivalent conditions.
+  The ordinary two-qubit consumer uses a four-observable family with
+  that spanning condition.
 
 ## TensorWit14 · 1403.3711v3
 
@@ -130,18 +138,17 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 
 ## RandWit24 · 2407.18463v2
 
-- Sections III–IV, the single-measurement twirl and the multipartite
-  witness expansion of Eqs. (13)–(18), and Appendix C. For specified
-  ideal projectors and actual local measurement effects, verify
-  which entries survive the average over diagonal phase conjugations.
-  For the finite implementation, the consumer should show the same
-  averaged effect for the discrete design of Appendix C.
-- Compare worst-case shifts over separable states under the paper's
-  infidelity metric at small $\varepsilon$. Preserve the tensor-local
-  dimensions, signs of the witness coefficients, and the stated
-  linear/quadratic error orders. Gate-dependent noise, gate-independent
-  noise, and sampling in Section V and Appendices D–F need their own
-  model and evidence.
+- Sections III–IV and Appendix C. The finite sign twirl gives Eq. (12)
+  and preserves the infidelity of Eq. (1) in the target basis. From a
+  complete positive measurement with infidelity at most $\varepsilon$,
+  every tuned effect satisfies both Loewner bounds of Eq. (17).
+- In the bipartite case of Eqs. (13)–(18), the ideal score is assumed
+  nonnegative for a positive trace-one test state. Write
+  $a=d_A\varepsilon$ and $b=d_B\varepsilon$, both at most one. The
+  tuned score is bounded below by $(a+b-ab)$ times the sum of the
+  negative witness coefficients. The ordinary $2\times3$ consumer
+  verifies the coefficient $5\varepsilon-6\varepsilon^2$. General
+  multipartite, gate-noise, and sampling estimates remain open.
 
 ## BoundWit24 · 2408.07769v1
 

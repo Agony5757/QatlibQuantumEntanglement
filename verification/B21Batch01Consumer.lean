@@ -4,8 +4,8 @@ import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
 import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependence
 import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
-import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
-import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
+import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
+import QatlibQuantumEntanglement.Papers.SymWit09.Covariance
 import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
@@ -41,6 +41,15 @@ example (ρ : Matrix (Fin 3 × Fin 3) (Fin 3 × Fin 3) ℂ)
       A.IsHermitian ∧ (A * A).trace = 1 ∧ (ρ * (A ⊗ₖ A)).trace.re < 0 :=
   SymWit09.exists_normalized_negative_correlation ρ hHerm hρ h
 
+example (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (hHerm : ρ.IsHermitian) (hρ : ∀ p q, ρ p.swap q = ρ p q) (ht : ρ.trace = 1)
+    (M : Fin 4 → Matrix (Fin 2) (Fin 2) ℂ) (hM : ∀ i, (M i).IsHermitian)
+    (hspan : ∀ A : Matrix (Fin 2) (Fin 2) ℂ, A.IsHermitian →
+      ∃ x : Fin 4 → ℝ, A = ∑ i, (x i : ℂ) • M i) :
+    (SymWit09.observableCovariance ρ M).PosSemidef ↔
+      (SymWit09.partialTransposeFirst ρ).PosSemidef :=
+  SymWit09.observableCovariance_posSemidef_iff_ppt ρ hHerm hρ ht M hM hspan
+
 example (c : Fin 2 → ℝ) (M : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ)
     (ρ : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ) (p : Fin 2 → ℝ)
     (hc : ∀ k, 0 ≤ c k) (hM : ∀ k, (M k).IsHermitian)
@@ -61,6 +70,33 @@ example (W ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
 example (M : Matrix (Fin 2) (Fin 2) ℂ) : RandWit24.signTwirled M 0 1 = 0 := by
   rw [RandWit24.signTwirled_eq_diagonal]
   simp
+
+example (L : Fin 2 → Fin 2 → Matrix (Fin 2) (Fin 2) ℂ)
+    (R : Fin 2 → Fin 3 → Matrix (Fin 3) (Fin 3) ℂ)
+    (i : Fin 2 → Fin 2) (j : Fin 2 → Fin 3) (w : Fin 2 → ℝ)
+    (ρ : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ) (hρ : ρ.PosSemidef) (htrace : ρ.trace = 1)
+    (ε : ℝ) (hε : 0 ≤ ε) (hmax : ε ≤ 1 / 3)
+    (hL : ∀ μ t, (L μ t).PosSemidef) (hR : ∀ μ t, (R μ t).PosSemidef)
+    (hcL : ∀ μ, ∑ t, L μ t = 1) (hcR : ∀ μ, ∑ t, R μ t = 1)
+    (hiL : ∀ μ, RandWit24.measurementInfidelity (L μ) ≤ ε)
+    (hiR : ∀ μ, RandWit24.measurementInfidelity (R μ) ≤ ε)
+    (hW : 0 ≤ (ρ * (∑ μ, (w μ : ℂ) •
+      (RandWit24.targetProjector (i μ) ⊗ₖ RandWit24.targetProjector (j μ)))).trace.re) :
+    (5 * ε - 6 * ε ^ 2) * (∑ μ, if w μ < 0 then w μ else 0) ≤
+      (ρ * (∑ μ, (w μ : ℂ) •
+        (RandWit24.signTwirled (L μ (i μ)) ⊗ₖ RandWit24.signTwirled (R μ (j μ))))).trace.re := by
+  have hl : (Fintype.card (Fin 2) : ℝ) * ε ≤ 1 := by
+    norm_num
+    linarith
+  have hr : (Fintype.card (Fin 3) : ℝ) * ε ≤ 1 := by
+    norm_num
+    linarith
+  have h := RandWit24.bipartite_signTwirled_witness_lower_bound L R i j w ρ hρ htrace
+    ε hε hl hr hL hR hcL hcR hiL hiR hW
+  dsimp only at h
+  norm_num only [Fintype.card_fin, Nat.cast_ofNat] at h
+  have hcoeff : 2 * ε + 3 * ε - 2 * ε * (3 * ε) = 5 * ε - 6 * ε ^ 2 := by ring
+  rwa [hcoeff] at h
 
 example (W : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ)
     (P : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix (Fin 4) (Fin 4) ℂ)

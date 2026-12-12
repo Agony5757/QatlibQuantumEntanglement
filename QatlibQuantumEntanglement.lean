@@ -16,7 +16,10 @@ public import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt
 public import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
+public import QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds
+public import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
 public import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
+public import QatlibQuantumEntanglement.Papers.SymWit09.Covariance
 public import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 public import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
