@@ -1,0 +1,129 @@
+{
+  "authors": [
+    "Dariusz Chruściński",
+    "Anindita Bera",
+    "Joonwoo Bae",
+    "Beatrix C. Hiesmayr"
+  ],
+  "year": "2025",
+  "cite_key": "ChruscinskiEtAl2025MirroredWitnesses",
+  "doi": "10.1038/s41598-025-10985-0",
+  "summary": "An explicit mirrored pair of nondecomposable optimal qutrit witnesses built from mutually unbiased bases.",
+  "id": "MirrorWit25",
+  "title": "A mirrored pair of optimal non-decomposable entanglement witnesses for two qudits does exist",
+  "arxiv_id": "2503.04158",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.04158v1",
+    "version": "v1",
+    "sha256": "847cd62998b57903b0f16d9a6971521272c12b3bc1a64b1a9992099b25fa12db"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Proposition 4 and Eqs. (14)–(16), pp. 4–5",
+      "statement": "The printed qutrit matrices sum to four times the identity and each detects the corresponding PPT state with expectation minus two fifths, certifying nondecomposability.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Eqs. (7)–(13), Table 1, and Proposition 5",
+      "statement": "The mutually unbiased basis maps produce witnesses across complementary splits and the pair is optimal in the nondecomposable cone.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.witness_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reflection identity for the explicit split used in Eq. (14)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.firstState_ppt",
+      "claims": [
+        "c001"
+      ],
+      "note": "First Eq. (15) state is positive, trace one and PPT."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.secondState_ppt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Second Eq. (15) state is positive, trace one and PPT."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.mirrored_pair_expectations",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both exact expectations from Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.mirrored_pair_not_decomposable",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two printed matrices cannot be positive-plus-partial-transpose-positive decompositions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Certify the mirrored pair and their associated PPT states, block positivity and optimality.",
+      "boundary": "For the printed matrices of one complementary split, the scalar reflection, PPT density conditions, strict negative expectations and nondecomposability are verified. Block positivity from the map construction, other splits and bi-spanning optimality are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.firstState_ppt",
+          "coverage": "equivalent",
+          "note": "First Eq. (15) state is positive, trace one and PPT."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.mirrored_pair_expectations",
+          "coverage": "equivalent",
+          "note": "Both exact expectations from Eq. (16)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.mirrored_pair_not_decomposable",
+          "coverage": "equivalent",
+          "note": "The two printed matrices cannot be positive-plus-partial-transpose-positive decompositions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.secondState_ppt",
+          "coverage": "equivalent",
+          "note": "Second Eq. (15) state is positive, trace one and PPT."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorWit25.witness_sum",
+          "coverage": "equivalent",
+          "note": "Reflection identity for the explicit split used in Eq. (14)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}

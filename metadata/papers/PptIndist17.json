@@ -1,0 +1,144 @@
+{
+  "authors": [
+    "Yinan Li",
+    "Xin Wang",
+    "Runyao Duan"
+  ],
+  "year": "2017",
+  "cite_key": "LiWangDuan2017PptIndistinguishability",
+  "doi": "10.1103/physreva.95.052346",
+  "summary": "PPT-definiteness as a sufficient obstruction to perfect or unambiguous discrimination with arbitrarily many copies.",
+  "id": "PptIndist17",
+  "title": "Indistinguishability of bipartite states by positive-partial-transpose operations in the many-copy scenario",
+  "arxiv_id": "1702.00231",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1702.00231v2",
+    "version": "v2",
+    "sha256": "31e7b26a66431f9bb56215620eda7faff3bad49739aa2716ceddaf9f0b324c10"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 3, Eq. (1), p. 3",
+      "statement": "A PPT-definite operator remains PPT-definite under tensor powers, and its power pairs strictly positively with a nonzero PPT effect.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Lemma 2, Eq. (2), and Theorem 4, pp. 2–3",
+      "statement": "PPT-definite support rules out discrimination of the stated ensembles and yields specific strongly PPT-unextendible examples.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the obstruction for PPT-definite support and connect it to distinguishability of state ensembles.",
+      "boundary": "The grouped tensor preservation and strictly positive trace pairing in Lemma 3 are verified. The general support and measurement protocol bridges, SDP formulation and state examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower",
+          "coverage": "equivalent",
+          "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower",
+          "coverage": "generalization",
+          "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower",
+          "coverage": "equivalent",
+          "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Rule out unambiguous discrimination at all copy counts under the stated support condition.",
+      "boundary": "The positive pairing obstruction is valid at every finite copy count. The full operational indistinguishability theorem is not established.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower",
+          "coverage": "equivalent",
+          "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower",
+          "coverage": "generalization",
+          "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower",
+          "coverage": "equivalent",
+          "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Certify impossibility with measurements whose effects are PPT.",
+      "boundary": "No nonzero PPT effect can have zero pairing with the PPT-definite tensor power. Translating this into a full protocol theorem remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower",
+          "coverage": "equivalent",
+          "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower",
+          "coverage": "generalization",
+          "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower",
+          "coverage": "equivalent",
+          "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}

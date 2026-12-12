@@ -1,0 +1,77 @@
+{
+  "paper_id": "PptCost24",
+  "source_sha256": "637c06d5c6be433e11fbe654195412b75ba16b3769f65e08f51b4b3250e43c56",
+  "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7",
+  "dimensions": {
+    "math": {
+      "target": "Derive the finite hierarchy and the gap bound to the general exact PPT formation cost.",
+      "boundary": "The finite chains are modeled with both Loewner inequalities per level, the input trace is a lower bound, and the optimum is attained on PPT states. The exact hierarchy limit and nonadditivity example are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptCost24.trace_le_of_chiFeasible": {
+              "coverage": "partial_support",
+              "note": "For every chain satisfying Eq. (6), the final trace is at least the input trace."
+            },
+            "QatlibQuantumEntanglement.Papers.PptCost24.chi_obj_isLeast_one_of_ppt": {
+              "coverage": "partial_support",
+              "note": "The exact minimum of Eq. (6) is attained and equals one at every level on a trace-one PPT input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Prove the state-uniform exponential error bound and the limit identifying exact PPT cost.",
+      "boundary": "The finite PPT evaluation establishes no general convergence rate or operational asymptotic result.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Compute the exact PPT formation cost to a prescribed accuracy and prove the stated runtime.",
+      "boundary": "The finite objective is evaluated on PPT inputs. The conversion to an asymptotic cost and runtime bound have not been proved.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptCost24.trace_le_of_chiFeasible": {
+              "coverage": "partial_support",
+              "note": "For every chain satisfying Eq. (6), the final trace is at least the input trace."
+            },
+            "QatlibQuantumEntanglement.Papers.PptCost24.chi_obj_isLeast_one_of_ppt": {
+              "coverage": "partial_support",
+              "note": "The exact minimum of Eq. (6) is attained and equals one at every level on a trace-one PPT input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

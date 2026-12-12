@@ -1,0 +1,115 @@
+{
+  "authors": [
+    "Kil-Chan Ha",
+    "Seung-Hyeok Kye"
+  ],
+  "year": "2012",
+  "cite_key": "HaKye2012Optimality",
+  "doi": "10.1103/physreva.86.034301",
+  "summary": "Optimality and co-optimality of indecomposable Choi-type witnesses across the faces of the positivity region.",
+  "id": "ChoiOptimal12",
+  "title": "Optimality for indecomposable entanglement witnesses",
+  "arxiv_id": "1204.6596",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1204.6596v1",
+    "version": "v1",
+    "sha256": "040c1ef7ca33d5a78e9a881cb375c478646ed1c1b670a2cff8f910d6f97c9c9e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§I, Eqs. (1)–(2), pp. 1–2",
+      "statement": "The generalized Choi family has the specified nine-by-nine matrix; positivity of the map requires the sum of its three parameters to be at least two and the stated additional product bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, Fig. 1 and Table I, pp. 2–4",
+      "statement": "The source classifies spanning, co-spanning, optimality and co-optimality for the Choi-family faces and gives an indecomposable optimal witness that fails bi-optimality.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_uniform_product_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "The uniform product vector has expectation three times the sum of a, b and c minus six in Eq. (2)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.two_le_sum_of_block_positive",
+      "claims": [
+        "c001"
+      ],
+      "note": "Product nonnegativity implies the first necessary inequality of Eq. (1)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_mulVec_correlated",
+      "claims": [
+        "c001"
+      ],
+      "note": "The all-correlated computational vector has eigenvalue a minus two for Eq. (2)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_not_posSemidef_of_lt_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "A negative eigenvalue certifies failure of positive semidefiniteness of the Choi matrix when a is below two."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify positivity and decomposability conditions for the Choi family and classify optimality across faces.",
+      "boundary": "Two exact tests for the printed Choi matrices prove the sum constraint from block positivity and certify nonpositivity when a is below two. The remaining positivity inequalities, decomposability boundary and face classification are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_mulVec_correlated",
+          "coverage": "partial_support",
+          "note": "The all-correlated computational vector has eigenvalue a minus two for Eq. (2)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_not_posSemidef_of_lt_two",
+          "coverage": "partial_support",
+          "note": "A negative eigenvalue certifies failure of positive semidefiniteness of the Choi matrix when a is below two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_uniform_product_expectation",
+          "coverage": "partial_support",
+          "note": "The uniform product vector has expectation three times the sum of a, b and c minus six in Eq. (2)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiOptimal12.two_le_sum_of_block_positive",
+          "coverage": "partial_support",
+          "note": "Product nonnegativity implies the first necessary inequality of Eq. (1)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}

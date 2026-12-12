@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Ludovico Lami",
+    "Francesco Anna Mele",
+    "Bartosz Regula"
+  ],
+  "year": "2024",
+  "cite_key": "LamiMeleRegula2024PptCost",
+  "doi": "10.1103/physrevlett.134.090202",
+  "summary": "A convergent semidefinite hierarchy for the asymptotic exact entanglement cost under PPT operations.",
+  "id": "PptCost24",
+  "title": "Computable entanglement cost under positive partial transpose operations",
+  "arxiv_id": "2405.09613",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.09613v2",
+    "version": "v2",
+    "sha256": "637c06d5c6be433e11fbe654195412b75ba16b3769f65e08f51b4b3250e43c56"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(6), p. 3, finite chi hierarchy",
+      "statement": "The chi hierarchy is a sequence of finite semidefinite objectives with the specified alternating partial transpose and paired Loewner bounds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1 and 3, End Matter and Supplemental Material",
+      "statement": "The finite hierarchy converges exponentially fast to the exact asymptotic PPT cost, yielding the stated efficient approximation algorithm.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 4 and End Matter",
+      "statement": "An explicit state refutes additivity of the kappa entanglement.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptCost24.trace_le_of_chiFeasible",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every chain satisfying Eq. (6), the final trace is at least the input trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptCost24.chi_obj_isLeast_one_of_ppt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact minimum of Eq. (6) is attained and equals one at every level on a trace-one PPT input."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the finite hierarchy and the gap bound to the general exact PPT formation cost.",
+      "boundary": "The finite chains are modeled with both Loewner inequalities per level, the input trace is a lower bound, and the optimum is attained on PPT states. The exact hierarchy limit and nonadditivity example are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptCost24.chi_obj_isLeast_one_of_ppt",
+          "coverage": "partial_support",
+          "note": "The exact minimum of Eq. (6) is attained and equals one at every level on a trace-one PPT input."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptCost24.trace_le_of_chiFeasible",
+          "coverage": "partial_support",
+          "note": "For every chain satisfying Eq. (6), the final trace is at least the input trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Prove the state-uniform exponential error bound and the limit identifying exact PPT cost.",
+      "boundary": "The finite PPT evaluation establishes no general convergence rate or operational asymptotic result."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Compute the exact PPT formation cost to a prescribed accuracy and prove the stated runtime.",
+      "boundary": "The finite objective is evaluated on PPT inputs. The conversion to an asymptotic cost and runtime bound have not been proved.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptCost24.chi_obj_isLeast_one_of_ppt",
+          "coverage": "partial_support",
+          "note": "The exact minimum of Eq. (6) is attained and equals one at every level on a trace-one PPT input."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptCost24.trace_le_of_chiFeasible",
+          "coverage": "partial_support",
+          "note": "For every chain satisfying Eq. (6), the final trace is at least the input trace."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}

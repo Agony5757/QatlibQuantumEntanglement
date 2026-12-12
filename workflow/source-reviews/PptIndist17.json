@@ -1,0 +1,98 @@
+{
+  "paper_id": "PptIndist17",
+  "source_sha256": "31e7b26a66431f9bb56215620eda7faff3bad49739aa2716ceddaf9f0b324c10",
+  "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7",
+  "dimensions": {
+    "math": {
+      "target": "Derive the obstruction for PPT-definite support and connect it to distinguishability of state ensembles.",
+      "boundary": "The grouped tensor preservation and strictly positive trace pairing in Lemma 3 are verified. The general support and measurement protocol bridges, SDP formulation and state examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower": {
+              "coverage": "equivalent",
+              "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+            },
+            "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower": {
+              "coverage": "generalization",
+              "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+            },
+            "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower": {
+              "coverage": "equivalent",
+              "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Rule out unambiguous discrimination at all copy counts under the stated support condition.",
+      "boundary": "The positive pairing obstruction is valid at every finite copy count. The full operational indistinguishability theorem is not established.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower": {
+              "coverage": "equivalent",
+              "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+            },
+            "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower": {
+              "coverage": "generalization",
+              "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+            },
+            "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower": {
+              "coverage": "equivalent",
+              "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Certify impossibility with measurements whose effects are PPT.",
+      "boundary": "No nonzero PPT effect can have zero pairing with the PPT-definite tensor power. Translating this into a full protocol theorem remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptIndist17.pptDefinite_tensorPower": {
+              "coverage": "equivalent",
+              "note": "Preserves positive semidefiniteness and positive definite partial transpose across the grouped bipartition at all copy counts."
+            },
+            "QatlibQuantumEntanglement.Papers.PptIndist17.positive_pairing_tensorPower": {
+              "coverage": "generalization",
+              "note": "Strict positive trace pairing in Eq. (1), with only positivity of the effect's partial transpose needed."
+            },
+            "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower": {
+              "coverage": "equivalent",
+              "note": "Any effect with positive partial transpose and zero trace pairing under these hypotheses is zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

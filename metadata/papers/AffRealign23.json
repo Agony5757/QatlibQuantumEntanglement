@@ -1,0 +1,103 @@
+{
+  "authors": [
+    "Vahid Jannesary",
+    "Vahid Karimipour",
+    "Dariusz Chruściński"
+  ],
+  "year": "2023",
+  "cite_key": "AffinePositiveMaps2023Realignment",
+  "summary": "Affine Bloch-coordinate maps between unequal dimensions and a realignment-like family of criteria.",
+  "id": "AffRealign23",
+  "title": "A class of entanglement witnesses and a realignment-like criterion",
+  "arxiv_id": "2308.07019",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2308.07019v6",
+    "version": "v6",
+    "sha256": "2c9e4dcb0c64d62a4a6bd267b04daf13d02b19eefff1a2573712e7fe5647cac1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2, Theorem 1 and Eqs. (11)–(16), pp. 3–4",
+      "statement": "The affine radius inequality is sufficient for positivity of the stated maps.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Theorems 2–3 and Eq. (39), pp. 7–8",
+      "statement": "A weighted trace-norm bound holds for separable states, and the specified zero-weight case is equivalent to the witness class.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AffRealign23.affine_norm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Output norm and output trace-coordinate inequality for arbitrary real finite coordinate spaces."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AffRealign23.posSemidef_of_trace_purity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral proof of the trace and purity sufficient condition used in the paper."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AffRealign23.affine_output_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sufficient condition yields positivity of a Hermitian output with the supplied source trace and purity identities."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Certify the affine positivity condition and the realignment equivalence in unequal local dimensions.",
+      "boundary": "The affine norm bound, spectral proof of Mehta's criterion, and positivity whenever the output has the source's trace and purity coordinates are proved. Construction and rank-one extension of the full map family, Eq. (39), and realignment equivalence are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AffRealign23.affine_norm_le",
+          "coverage": "partial_support",
+          "note": "Output norm and output trace-coordinate inequality for arbitrary real finite coordinate spaces."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AffRealign23.affine_output_posSemidef",
+          "coverage": "partial_support",
+          "note": "The sufficient condition yields positivity of a Hermitian output with the supplied source trace and purity identities."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AffRealign23.posSemidef_of_trace_purity",
+          "coverage": "partial_support",
+          "note": "Spectral proof of the trace and purity sufficient condition used in the paper."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}
