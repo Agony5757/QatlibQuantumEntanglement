@@ -144,11 +144,16 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 
 ## BoundWit24 · 2408.07769v1
 
-- Sections II–III, Eqs. (1)–(2) and the linear and nonlinear witness
-  expressions. Use a normalized three-qubit GHZ-basis mixture, and
-  verify both the stated partial-transpose constraints and the sign of
-  each witness on the claimed analytical families. Use a fixed
-  parameter value with checked hypotheses in an ordinary consumer.
+- Sections II–III, Eqs. (1) and (7). For each single-qubit transpose
+  of the eight-projector GHZ mixture, the sum of weights in each pair
+  must dominate the absolute difference of weights in the pair linked
+  by the transpose. The Lean criterion is an equivalence for any real
+  weights. The Kay matrix has the entries of Eq. (7), is positive and
+  trace one for $a\ge 2$, and has all three partial transposes positive
+  exactly at $a\ge 2$ on the normalization branch $a>-1$. The ordinary
+  consumer uses $a=2$ and $a=3/2$.
+- The Pauli expansion of Eq. (2), the witness signs, and the remaining
+  state families await their own proof.
 - Track the state-preparation and measurement circuit using the
   paper's ancillas and stated readout assumptions. The IBM-device
   observations, sampling, and experimental estimates are distinct

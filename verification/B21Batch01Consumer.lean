@@ -1,7 +1,7 @@
 module
 
 import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
-import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
+import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
@@ -86,6 +86,16 @@ example (ψ : QState (Fin 2 × Fin 2)) :
 example (w : (Bool × Bool) → Bool → ℝ) :
     BoundWit24.ghzMixture w (false, false, false) (true, false, true) = 0 :=
   BoundWit24.ghzMixture_apply_eq_zero w _ _ (by decide) (by decide)
+
+example : BoundWit24.AllCutsPositive (BoundWit24.kayMatrix 2) ∧
+    (BoundWit24.kayMatrix 2).PosSemidef ∧ (BoundWit24.kayMatrix 2).trace = 1 :=
+  ⟨(BoundWit24.kayMatrix_allCutsPositive_iff 2 (by norm_num)).mpr (by norm_num),
+    BoundWit24.kayMatrix_density 2 (by norm_num)⟩
+
+example : ¬ BoundWit24.AllCutsPositive (BoundWit24.kayMatrix (3 / 2)) := by
+  intro h
+  have hmin := (BoundWit24.kayMatrix_allCutsPositive_iff (3 / 2) (by norm_num)).mp h
+  norm_num at hmin
 
 example (w : (Bool × Bool × Bool) → Bool → ℝ) :
     MubWit15.fourQubitMixture w (false, false, false, false) (true, false, true, true) = 0 :=

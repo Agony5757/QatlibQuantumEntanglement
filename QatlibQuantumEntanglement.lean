@@ -1,9 +1,11 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis
+public import QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt
 public import QatlibQuantumEntanglement.Concepts.Separability.PPT
 public import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
 public import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
+public import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
