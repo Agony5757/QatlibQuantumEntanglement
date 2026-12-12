@@ -290,4 +290,37 @@ theorem partialTransposeLowLeft_mixture_posSemidef_iff
 
 end LowLeft
 
+section RelabeledCut
+
+variable {κ τ : Type*}
+
+/-- Transpose the low-subsystem factor brought to the left by the given
+basis identification and return to the original computational order. -/
+def partialTransposeOnLow (r : κ × τ ≃ ι) (X : Matrix (Bool × ι) (Bool × ι) ℂ) :
+    Matrix (Bool × ι) (Bool × ι) ℂ :=
+  let labels := Equiv.prodCongr (Equiv.refl Bool) r
+  (partialTransposeLowLeft (X.submatrix labels labels)).submatrix labels.symm labels.symm
+
+variable [Fintype κ] [DecidableEq κ] [Fintype τ] [DecidableEq τ]
+
+/-- The weight criterion after transposing a specified group of the low
+tensor factors, expressed in terms of the original pair labels. -/
+theorem partialTransposeOnLow_mixture_posSemidef_iff
+    (r : κ × τ ≃ ι) (e : ι ≃ ι) (f : κ ≃ κ) (hf : Function.Involutive f)
+    (g : τ ≃ τ) (hr : ∀ a, r (Equiv.prodCongr f g a) = e (r a)) (w : ι → Bool → ℝ) :
+    (partialTransposeOnLow r (mixture e w)).PosSemidef ↔
+      ∀ p,
+        let q := r (f (r.symm p).1, (r.symm p).2)
+        |w q false - w q true| ≤ w p false + w p true := by
+  unfold partialTransposeOnLow
+  rw [Matrix.posSemidef_submatrix_equiv, mixture_submatrix e (Equiv.prodCongr f g) r hr,
+    partialTransposeLowLeft_mixture_posSemidef_iff f hf g]
+  constructor
+  · intro h p
+    simpa using h (r.symm p).1 (r.symm p).2
+  · intro h x y
+    simpa using h (r (x, y))
+
+end RelabeledCut
+
 end QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis

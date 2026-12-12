@@ -1,10 +1,10 @@
 module
 
 import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
-import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
+import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
-import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
+import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
 import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
@@ -96,6 +96,20 @@ example : ¬ BoundWit24.AllCutsPositive (BoundWit24.kayMatrix (3 / 2)) := by
   intro h
   have hmin := (BoundWit24.kayMatrix_allCutsPositive_iff (3 / 2) (by norm_num)).mp h
   norm_num at hmin
+
+example :
+    (BoundWit24.kayWitness (Real.sqrt 2 / 2) (Real.sqrt 2 / 2) *
+      BoundWit24.kayMatrix 2).trace.re < 0 := by
+  apply BoundWit24.kayWitness_pi_div_four_negative 2 (by norm_num)
+  have hs : 1 < Real.sqrt 2 := by
+    rw [Real.lt_sqrt (by norm_num : (0 : ℝ) ≤ 1)]
+    norm_num
+  linarith
+
+example :
+    (MubWit15.fourQubitPartialTranspose .AC (MubWit15.fourQubitMixture MubWit15.exampleWeights)).PosSemidef ∧
+      MubWit15.envelopeAtOne MubWit15.exampleWeights 1 (-1) < 0 :=
+  ⟨MubWit15.eq44_density_ppt.2.2 .AC, MubWit15.eq44_envelope_negative 1⟩
 
 example (w : (Bool × Bool × Bool) → Bool → ℝ) :
     MubWit15.fourQubitMixture w (false, false, false, false) (true, false, true, true) = 0 :=

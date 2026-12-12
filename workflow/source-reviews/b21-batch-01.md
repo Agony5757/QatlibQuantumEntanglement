@@ -116,16 +116,18 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 
 ## MubWit15 · 1507.06979v5
 
-- Section 2, Eqs. (3)–(14), and Appendix A. Construct the 16 orthogonal
-  four-qubit projectors and their diagonal mixture with nonnegative
-  normalized weights. For the subsystem transposes listed in the
-  paper, block-diagonalize the transposed matrix and connect positivity
-  to the explicit four-weight inequalities of Eq. (7). Test concrete
-  weights and an explicit bipartition in the consumer.
-- Sections 3–4 and Appendix B. Establish the product-state feasibility
-  and witness optimization separately. A nonlinear expression evaluated
-  on selected weights and positivity of several partial transposes
-  require separate evidence before concluding PPT entanglement.
+- Section 2, Eqs. (5) and (7)–(14). Partial transposition exchanges
+  off-diagonal weight differences within disjoint two-by-two blocks.
+  The seven specified cuts have the 28 numbered four-weight sets, and
+  positivity is equivalent to the four inequalities of Eq. (7) for
+  every set in the relevant cut.
+- Section 4, Eqs. (40) and (44)–(46). The 16 weights of Eq. (44)
+  yield a positive matrix of trace one, and the Lean criterion proves
+  PPT for all seven cuts. Setting the mixing parameter to one in
+  Eq. (40) gives the exact value $1+\sqrt{2}a_1$. The ordinary
+  consumer uses cut AC and $a_1=-1$. The general product-state bound,
+  optimization leading to the envelope, and thermal examples remain
+  open.
 
 ## RandWit24 · 2407.18463v2
 
@@ -152,8 +154,15 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   trace one for $a\ge 2$, and has all three partial transposes positive
   exactly at $a\ge 2$ on the normalization branch $a>-1$. The ordinary
   consumer uses $a=2$ and $a=3/2$.
-- The Pauli expansion of Eq. (2), the witness signs, and the remaining
-  state families await their own proof.
+- Section III.A, Eq. (8). The Pauli witness has exact trace
+  $(a-2(c+s))/(1+a)$ with angular coefficients $c,s$. At the source's
+  $\theta=\pi/4$ choice it is strictly negative for
+  $2\le a<2\sqrt{2}$. The ordinary consumer evaluates $a=2$.
+- Substituting the Kay coefficients into the printed Eq. (5) gives
+  $c=s=a/4$, which makes Eq. (8) zero. Section III.A reports negative
+  values for that substitution, including at $a=2$. The full Pauli
+  expansion, the product-state witness bound, and the other state
+  families remain open.
 - Track the state-preparation and measurement circuit using the
   paper's ancillas and stated readout assumptions. The IBM-device
   observations, sampling, and experimental estimates are distinct
