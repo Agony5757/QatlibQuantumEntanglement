@@ -1,11 +1,11 @@
 {
   "paper_id": "RandWit24",
   "source_sha256": "9a380b4b1f4a0f4181f91331bf50caa4b5bacbb81aacba7c935dd15c90a3fb8a",
-  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "library_commit": "c65c7f1dd3a00e5f9c94d33e76cbac7a089cf003",
   "dimensions": {
     "math": {
       "target": "Verify the randomized measurement average and the resulting separability bounds under the source's local measurement-error model.",
-      "boundary": "The diagonal sign group in Appendix C gives exact computational-basis pinching in any finite dimension. The continuous integration and quantitative error bounds remain open.",
+      "boundary": "The finite sign pinching preserves infidelity and proves the Loewner bounds of Eq. (17). For the bipartite case of Eq. (18) in the target computational bases, the exact factor is a+b−ab with a=d_A ε and b=d_B ε. Continuous phase integration, the corresponding unrandomized bound, and general multipartite and noisy-gate cases remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -14,13 +14,34 @@
             "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_eq_diagonal": {
               "coverage": "restricted",
               "note": "The matrix entries of the finite sign group average give the same diagonal operator as Eq. (12)."
+            },
+            "QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity_signTwirled": {
+              "coverage": "partial_support",
+              "note": "The diagonal-sign average keeps Eq. (1)'s infidelity unchanged."
             }
           }
         },
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RandWit24.tuned_effect_basis_bounds": {
+              "coverage": "partial_support",
+              "note": "The diagonal lower bound and off-diagonal-label probability upper bound of Appendix C Eq. (C4)."
+            },
+            "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_effect_bounds": {
+              "coverage": "partial_support",
+              "note": "Both Eq. (17) Loewner inequalities hold for a complete positive measurement."
+            },
+            "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_tuned_witness_lower_bound": {
+              "coverage": "partial_support",
+              "note": "The bipartite lower bound with both local budgets and the exact coefficient a+b−ab."
+            },
+            "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_signTwirled_witness_lower_bound": {
+              "coverage": "partial_support",
+              "note": "The same exact bound derived for actual finite-sign-twirled measurements with infidelity at most ε."
+            }
+          }
         },
         "c003": {
           "core": true,
@@ -31,12 +52,21 @@
     },
     "asymptotic": {
       "target": "Infidelity-order witness bounds, Eqs. (17)–(18).",
-      "boundary": "The separable threshold optimization and error remainder estimates remain open.",
+      "boundary": "For two factors and a,b≤1, the randomized witness threshold has a verified finite-error lower bound with linear coefficient d_A+d_B and exact quadratic correction −d_A d_B. Unrandomized and general multipartite estimates remain open.",
       "claims": {
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_tuned_witness_lower_bound": {
+              "coverage": "partial_support",
+              "note": "The bipartite lower bound with both local budgets and the exact coefficient a+b−ab."
+            },
+            "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_signTwirled_witness_lower_bound": {
+              "coverage": "partial_support",
+              "note": "The same exact bound derived for actual finite-sign-twirled measurements with infidelity at most ε."
+            }
+          }
         }
       }
     },

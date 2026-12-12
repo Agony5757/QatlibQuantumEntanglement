@@ -98,6 +98,41 @@
         "c003"
       ],
       "note": "For nonnegative expansion coefficients the weighted-square score of a local mixture is bounded by at least one component's score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.covariance_eq_centered",
+      "claims": [
+        "c002"
+      ],
+      "note": "Connected correlation in Eq. (10) equals the ordinary correlation after subtracting both marginals."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.covariances_nonneg_iff_ppt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Nonnegative covariances on all Hermitian observables are equivalent to PPT under symmetric support."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_ppt",
+      "claims": [
+        "c002"
+      ],
+      "note": "The first and third conditions of Eq. (11) are equivalent for a real-spanning Hermitian family."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCorrelations_posSemidef_iff_ppt",
+      "claims": [
+        "c002"
+      ],
+      "note": "The middle and third conditions of Eq. (11) are equivalent."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_correlations",
+      "claims": [
+        "c002"
+      ],
+      "note": "The first and middle conditions of Eq. (11) are equivalent for trace-one symmetric states."
     }
   ],
   "supplemental_results": [],
@@ -107,8 +142,18 @@
     "math": {
       "rank": "C",
       "target": "Relate partial transpose, realignment, correlation and covariance for symmetric bipartite states and establish witness constructions.",
-      "boundary": "The operator identities of Observation 1, the normalized single-correlation PPT test from Observation 2, the sign criterion for a supplied orthogonal symmetric expansion, and the convex-mixture bound for nonnegative coefficients are verified. The exact minimum-eigenvalue bound, covariance equivalences, existence of the source expansion, and the specific optimized numerical witness remain open.",
+      "boundary": "Observation 1, the normalized single-correlation PPT test, all three positivity equivalences of Eq. (11), the supplied orthogonal expansion criterion, and the nonnegative convex-mixture bound are verified. The exact minimum-eigenvalue bound, Observations 3 and 5, existence of the full source expansion, and the optimized numerical witness remain open.",
       "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.covariance_eq_centered",
+          "coverage": "partial_support",
+          "note": "Connected correlation in Eq. (10) equals the ordinary correlation after subtracting both marginals."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.covariances_nonneg_iff_ppt",
+          "coverage": "partial_support",
+          "note": "Nonnegative covariances on all Hermitian observables are equivalent to PPT under symmetric support."
+        },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.exists_component_correlation_ge",
           "coverage": "partial_support",
@@ -123,6 +168,21 @@
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.exists_normalized_negative_correlation",
           "coverage": "restricted",
           "note": "Proves existence of a Hermitian observable with trace-square one and strictly negative same-observable correlation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCorrelations_posSemidef_iff_ppt",
+          "coverage": "partial_support",
+          "note": "The middle and third conditions of Eq. (11) are equivalent."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_correlations",
+          "coverage": "partial_support",
+          "note": "The first and middle conditions of Eq. (11) are equivalent for trace-one symmetric states."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_ppt",
+          "coverage": "partial_support",
+          "note": "The first and third conditions of Eq. (11) are equivalent for a real-spanning Hermitian family."
         },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.SymWit09.realignment_of_symmetric",
@@ -174,6 +234,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "e78775e931c0fc0f064967a5d6d3c1881da24c6c"
+    "library_commit": "c65c7f1dd3a00e5f9c94d33e76cbac7a089cf003"
   }
 }

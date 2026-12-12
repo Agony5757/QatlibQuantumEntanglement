@@ -688,6 +688,70 @@
     "statement": "theorem fourQubitPartialTranspose_publishedWeights_iff : ∀ (cut : QatlibQuantumEntanglement.Papers.MubWit15.Cut) (w : Bool × Bool × Bool → Bool → ℝ),\n  (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose cut\n        (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture w)).PosSemidef ↔\n    ∀ (i : Fin 4),\n      have a :=\n        QatlibQuantumEntanglement.Papers.MubWit15.sourcePairLabel\n          (QatlibQuantumEntanglement.Papers.MubWit15.equationPairs cut i).1;\n      have b :=\n        QatlibQuantumEntanglement.Papers.MubWit15.sourcePairLabel\n          (QatlibQuantumEntanglement.Papers.MubWit15.equationPairs cut i).2;\n      QatlibQuantumEntanglement.Papers.MubWit15.WeightBlock (w a false) (w a true) (w b false) (w b true)",
     "statement_sha256": "c36981ac9d01a851270b4266400d917ef70ac4f807e380629a1dba75205abf55"
   },
+  "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_signTwirled_witness_lower_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/RandWit24/WitnessError.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandWit24.WitnessError",
+    "note": "The discrete sign implementation gives the bipartite Eq. (18) bound\nfor measurements specified in the target computational bases. Each\nterm may use its own laboratory measurement and selected outcomes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RandWit24"
+      }
+    ],
+    "statement": "theorem bipartite_signTwirled_witness_lower_bound : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Fintype κ]\n  [inst_3 : DecidableEq κ] {S : Type u_3} [inst_4 : Fintype S] [Nonempty ι] [Nonempty κ] (L : S → ι → Matrix ι ι ℂ)\n  (R : S → κ → Matrix κ κ ℂ) (i : S → ι) (j : S → κ) (w : S → ℝ) (ρ : Matrix (ι × κ) (ι × κ) ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (ε : ℝ),\n        0 ≤ ε →\n          ↑(Fintype.card ι) * ε ≤ 1 →\n            ↑(Fintype.card κ) * ε ≤ 1 →\n              (∀ (μ : S) (t : ι), (L μ t).PosSemidef) →\n                (∀ (μ : S) (t : κ), (R μ t).PosSemidef) →\n                  (∀ (μ : S), ∑ t, L μ t = 1) →\n                    (∀ (μ : S), ∑ t, R μ t = 1) →\n                      (∀ (μ : S), QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity (L μ) ≤ ε) →\n                        (∀ (μ : S), QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity (R μ) ≤ ε) →\n                          0 ≤\n                              (ρ *\n                                    ∑ μ,\n                                      ↑(w μ) •\n                                        Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n                                          (QatlibQuantumEntanglement.Papers.RandWit24.targetProjector (i μ))\n                                          (QatlibQuantumEntanglement.Papers.RandWit24.targetProjector (j μ))).trace.re →\n                            have a := ↑(Fintype.card ι) * ε;\n                            have b := ↑(Fintype.card κ) * ε;\n                            ((a + b - a * b) * ∑ μ, if w μ < 0 then w μ else 0) ≤\n                              (ρ *\n                                    ∑ μ,\n                                      ↑(w μ) •\n                                        Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n                                          (QatlibQuantumEntanglement.Papers.RandWit24.signTwirled (L μ (i μ)))\n                                          (QatlibQuantumEntanglement.Papers.RandWit24.signTwirled (R μ (j μ)))).trace.re",
+    "statement_sha256": "e41787f895f18d4367b3292ab4389985a6c806b9fe1406d90f20927ef802668c"
+  },
+  "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_tuned_witness_lower_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/RandWit24/WitnessError.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandWit24.WitnessError",
+    "note": "A finite-error lower bound for the bipartite witness score in\nEq. (18). The local inequalities are Eq. (17), with budgets a and b.\nThe coefficient a+b-ab retains the exact second-order correction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RandWit24"
+      }
+    ],
+    "statement": "theorem bipartite_tuned_witness_lower_bound : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Fintype κ]\n  [inst_3 : DecidableEq κ] {S : Type u_3} [inst_4 : Fintype S] (P M : S → Matrix ι ι ℂ) (Q N : S → Matrix κ κ ℂ)\n  (w : S → ℝ) (ρ : Matrix (ι × κ) (ι × κ) ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (a b : ℝ),\n        0 ≤ a →\n          a ≤ 1 →\n            0 ≤ b →\n              b ≤ 1 →\n                (∀ (μ : S), (P μ).PosSemidef) →\n                  (∀ (μ : S), (Q μ).PosSemidef) →\n                    (∀ (μ : S), Q μ ≤ 1) →\n                      (∀ (μ : S), (M μ).PosSemidef) →\n                        (∀ (μ : S), M μ ≤ 1) →\n                          (∀ (μ : S), (N μ).PosSemidef) →\n                            (∀ (μ : S), ↑(1 - a) • P μ ≤ M μ) →\n                              (∀ (μ : S), ↑(1 - b) • Q μ ≤ N μ) →\n                                (∀ (μ : S), M μ ≤ ↑(1 - a) • P μ + ↑a • 1) →\n                                  (∀ (μ : S), N μ ≤ ↑(1 - b) • Q μ + ↑b • 1) →\n                                    0 ≤\n                                        (ρ *\n                                              ∑ μ,\n                                                ↑(w μ) •\n                                                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (P μ) (Q μ)).trace.re →\n                                      ((a + b - a * b) * ∑ μ, if w μ < 0 then w μ else 0) ≤\n                                        (ρ *\n                                              ∑ μ,\n                                                ↑(w μ) •\n                                                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (M μ) (N μ)).trace.re",
+    "statement_sha256": "2e94e095c7445a655e3eb05d51f17fdb74b6447db53ed194b5c6d6f3af86e80d"
+  },
+  "QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity_signTwirled": {
+    "file": "QatlibQuantumEntanglement/Papers/RandWit24/InfidelityBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds",
+    "note": "The diagonal pinching preserves the target measurement infidelity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandWit24"
+      }
+    ],
+    "statement": "theorem measurementInfidelity_signTwirled : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (M : ι → Matrix ι ι ℂ),\n  (QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity fun i =>\n      QatlibQuantumEntanglement.Papers.RandWit24.signTwirled (M i)) =\n    QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity M",
+    "statement_sha256": "b83514ad5c4caf758bd8c5daa6121b772928d2dfacd05cfe4f19b46231a6703a"
+  },
+  "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_effect_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/RandWit24/InfidelityBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds",
+    "note": "The two Loewner-order bounds of Eq. (17) for the tuned outcome.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RandWit24"
+      }
+    ],
+    "statement": "theorem signTwirled_effect_bounds : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι] (M : ι → Matrix ι ι ℂ),\n  (∀ (i : ι), (M i).PosSemidef) →\n    ∑ i, M i = 1 →\n      ∀ (ε : ℝ),\n        QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity M ≤ ε →\n          ∀ (i : ι),\n            have δ := ↑(Fintype.card ι) * ε;\n            ↑(1 - δ) • QatlibQuantumEntanglement.Papers.RandWit24.targetProjector i ≤\n                QatlibQuantumEntanglement.Papers.RandWit24.signTwirled (M i) ∧\n              QatlibQuantumEntanglement.Papers.RandWit24.signTwirled (M i) ≤\n                ↑(1 - δ) • QatlibQuantumEntanglement.Papers.RandWit24.targetProjector i + ↑δ • 1",
+    "statement_sha256": "d98ce6d72e9da6048e831a1f906092cb24c2ab60cd154f3e1cc01662087db0b3"
+  },
   "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_eq_diagonal": {
     "file": "QatlibQuantumEntanglement/Papers/RandWit24/DiscreteTwirling.lean",
     "module": "QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling",
@@ -703,6 +767,54 @@
     ],
     "statement": "theorem signTwirled_eq_diagonal : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (M : Matrix ι ι ℂ),\n  QatlibQuantumEntanglement.Papers.RandWit24.signTwirled M = Matrix.diagonal fun i => M i i",
     "statement_sha256": "9daf928b550e452c4cadb4042949db49d9d3bb2f5b27a867c0503a35df86880a"
+  },
+  "QatlibQuantumEntanglement.Papers.RandWit24.tuned_effect_basis_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/RandWit24/InfidelityBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds",
+    "note": "The entrywise tuned-measurement error bounds of Eq. (17).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RandWit24"
+      }
+    ],
+    "statement": "theorem tuned_effect_basis_bounds : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι] (M : ι → Matrix ι ι ℂ),\n  (∀ (i : ι), (M i).PosSemidef) →\n    ∑ i, M i = 1 →\n      ∀ (ε : ℝ),\n        QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity M ≤ ε →\n          ∀ (i : ι),\n            1 - ↑(Fintype.card ι) * ε ≤ (M i i i).re ∧\n              (M i i i).re ≤ 1 ∧ ∀ (j : ι), j ≠ i → (M i j j).re ≤ ↑(Fintype.card ι) * ε",
+    "statement_sha256": "2459fa637f20ae0d4cd3baf5ed372143b88ae00d08b73e288bec05960c5dddc5"
+  },
+  "QatlibQuantumEntanglement.Papers.SymWit09.covariance_eq_centered": {
+    "file": "QatlibQuantumEntanglement/Papers/SymWit09/Covariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymWit09.Covariance",
+    "note": "The covariance is the correlation of the observables centered on\ntheir own marginals, as in the proof of Eq. (11).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SymWit09"
+      }
+    ],
+    "statement": "theorem covariance_eq_centered : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  ρ.trace = 1 →\n    ∀ (A B : Matrix ι ι ℂ),\n      QatlibQuantumEntanglement.Papers.SymWit09.covariance ρ A B =\n        QatlibQuantumEntanglement.Papers.SymWit09.correlation ρ\n          (A + ↑(-QatlibQuantumEntanglement.Papers.SymWit09.correlation ρ A 1) • 1)\n          (B + ↑(-QatlibQuantumEntanglement.Papers.SymWit09.correlation ρ 1 B) • 1)",
+    "statement_sha256": "ea19a022a7806e8e095cf00e5077d84fa3009671cb770454d7d7c68595ffd48d"
+  },
+  "QatlibQuantumEntanglement.Papers.SymWit09.covariances_nonneg_iff_ppt": {
+    "file": "QatlibQuantumEntanglement/Papers/SymWit09/Covariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymWit09.Covariance",
+    "note": "On symmetric support, nonnegative covariance for every Hermitian\nobservable is equivalent to positive partial transpose.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SymWit09"
+      }
+    ],
+    "statement": "theorem covariances_nonneg_iff_ppt : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  ρ.IsHermitian →\n    (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n      ρ.trace = 1 →\n        ((∀ (A : Matrix ι ι ℂ), A.IsHermitian → 0 ≤ QatlibQuantumEntanglement.Papers.SymWit09.covariance ρ A A) ↔\n          (QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst ρ).PosSemidef)",
+    "statement_sha256": "92093f5faffd23c60cc1cc65b41c035f7ad191847fa87e7dcfa18617a1255e7e"
   },
   "QatlibQuantumEntanglement.Papers.SymWit09.exists_component_correlation_ge": {
     "file": "QatlibQuantumEntanglement/Papers/SymWit09/ObservableExpansion.lean",
@@ -751,6 +863,54 @@
     ],
     "statement": "theorem exists_normalized_negative_correlation : ∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  ρ.IsHermitian →\n    (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n      ¬(QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst ρ).PosSemidef →\n        ∃ A, A.IsHermitian ∧ (A * A).trace = 1 ∧ (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A A).trace.re < 0",
     "statement_sha256": "a3c01aced86357bb607c7f32f54b19eecf6770576c1faaaf28a9ed4bf0b441cb"
+  },
+  "QatlibQuantumEntanglement.Papers.SymWit09.observableCorrelations_posSemidef_iff_ppt": {
+    "file": "QatlibQuantumEntanglement/Papers/SymWit09/Covariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymWit09.Covariance",
+    "note": "The middle and last positivity conditions in Eq. (11) are\nequivalent for any real-spanning Hermitian family.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SymWit09"
+      }
+    ],
+    "statement": "theorem observableCorrelations_posSemidef_iff_ppt : ∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] {S : Type u_2} [inst_2 : Fintype S] (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  ρ.IsHermitian →\n    (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n      ∀ (M : S → Matrix ι ι ℂ),\n        (∀ (i : S), (M i).IsHermitian) →\n          (∀ (A : Matrix ι ι ℂ), A.IsHermitian → ∃ x, A = ∑ i, ↑(x i) • M i) →\n            ((QatlibQuantumEntanglement.Papers.SymWit09.observableCorrelations ρ M).PosSemidef ↔\n              (QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst ρ).PosSemidef)",
+    "statement_sha256": "3e858c596e075c302dabd25d47069c15bde02e24ac98197a667b64647411dbba"
+  },
+  "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_correlations": {
+    "file": "QatlibQuantumEntanglement/Papers/SymWit09/Covariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymWit09.Covariance",
+    "note": "All three positive-semidefinite conditions in Eq. (11) coincide on\nsymmetric support for a trace-one state and a spanning Hermitian family.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SymWit09"
+      }
+    ],
+    "statement": "theorem observableCovariance_posSemidef_iff_correlations : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {S : Type u_2} [inst_2 : Fintype S]\n  (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  ρ.IsHermitian →\n    (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n      ρ.trace = 1 →\n        ∀ (M : S → Matrix ι ι ℂ),\n          (∀ (i : S), (M i).IsHermitian) →\n            (∀ (A : Matrix ι ι ℂ), A.IsHermitian → ∃ x, A = ∑ i, ↑(x i) • M i) →\n              ((QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance ρ M).PosSemidef ↔\n                (QatlibQuantumEntanglement.Papers.SymWit09.observableCorrelations ρ M).PosSemidef)",
+    "statement_sha256": "6cb8204c934ddc9ea12735c79fb4de331838d817e495c68405d1b2d2e11fe99b"
+  },
+  "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_ppt": {
+    "file": "QatlibQuantumEntanglement/Papers/SymWit09/Covariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymWit09.Covariance",
+    "note": "Observation 4 for any real-spanning family of Hermitian observables.\nThe covariance matrix is positive semidefinite exactly when the first\npartial transpose is positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SymWit09"
+      }
+    ],
+    "statement": "theorem observableCovariance_posSemidef_iff_ppt : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {S : Type u_2} [inst_2 : Fintype S]\n  (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  ρ.IsHermitian →\n    (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n      ρ.trace = 1 →\n        ∀ (M : S → Matrix ι ι ℂ),\n          (∀ (i : S), (M i).IsHermitian) →\n            (∀ (A : Matrix ι ι ℂ), A.IsHermitian → ∃ x, A = ∑ i, ↑(x i) • M i) →\n              ((QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance ρ M).PosSemidef ↔\n                (QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst ρ).PosSemidef)",
+    "statement_sha256": "0fa32de8e32af2c2aef0e8234dbc81d2e6b5b87a64b76201c598d611cd1fb2b7"
   },
   "QatlibQuantumEntanglement.Papers.SymWit09.realignment_of_symmetric": {
     "file": "QatlibQuantumEntanglement/Papers/SymWit09/Realignment.lean",
