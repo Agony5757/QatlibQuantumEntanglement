@@ -1,11 +1,11 @@
 {
   "paper_id": "BoundWit24",
   "source_sha256": "eaedd0e4f3bcf4c855231b2142e8125c160a82483a7db431fd5e1099d78c6dec",
-  "library_commit": "c0be742a2f5ce1abefc7a253f780967ba67a3288",
+  "library_commit": "68d50f3a274509c6e2bd6c19d27238601a78d419",
   "dimensions": {
     "math": {
       "target": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
-      "boundary": "The GHZ mixture and the Kay matrix in Eqs. (1) and (7) have verified entries. The three partial-transpose tests for a GHZ-diagonal mixture and the Kay PPT threshold are proved. The Kay trace-one positive state is validated for a at least 2. The Pauli expansion, witness signs and further state families remain open.",
+      "boundary": "The three PPT criteria, Kay entries and trace-one PSD range are proved. The Eq. (8) linear expectation is negative at the pi/4 choice for 2 ≤ a < 2√2. The printed Eq. (5) substitution yields zero. The general product-state witness bound, full Pauli decomposition, and the other state families remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -44,6 +44,14 @@
             "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_density": {
               "coverage": "partial_support",
               "note": "The Kay family in Eq. (7) has unit trace and is positive semidefinite for a at least 2."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_expectation": {
+              "coverage": "equivalent",
+              "note": "Exact trace of the Eq. (8) Kay Pauli witness against the Eq. (7) matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_pi_div_four_negative": {
+              "coverage": "partial_support",
+              "note": "The pi/4 choice gives a strict negative expectation on the indicated interval of PPT states."
             }
           }
         }

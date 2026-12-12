@@ -99,16 +99,72 @@
         "c002"
       ],
       "note": "The Kay family in Eq. (7) has unit trace and is positive semidefinite for a at least 2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_expectation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact trace of the Eq. (8) Kay Pauli witness against the Eq. (7) matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_pi_div_four_negative",
+      "claims": [
+        "c002"
+      ],
+      "note": "The pi/4 choice gives a strict negative expectation on the indicated interval of PPT states."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_printed_equation5_eq_zero",
+      "claims": [],
+      "supplemental": "s001"
     }
   ],
-  "supplemental_results": [],
-  "errata": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Substitution of the printed Eq. (5) into the Eq. (8) Kay witness gives zero expectation.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II Eq. (5) and §III.A Eqs. (7)–(8)",
+        "note": "Algebraic consistency check for the reported Kay values."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The printed Eq. (5) coefficients give zero expectation in Eq. (8) for the Kay example. The reported value at a = 2 in Section III.A is negative.",
+      "source": {
+        "locator": "§II, Eq. (5), and §III.A, Eqs. (7)–(8) and the reported Kay values",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2408.07769v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Both Kay angular coefficients in Eq. (5) simplify to a/4. Substitution into the trace formula (a − 2(c+s))/(1+a) gives zero."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_printed_equation5_eq_zero",
+          "file": "QatlibQuantumEntanglement/Papers/BoundWit24/KayWitness.lean"
+        }
+      ]
+    }
+  ],
   "relations": [],
   "coverage_claims": {
     "math": {
       "rank": "C",
       "target": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
-      "boundary": "The GHZ mixture and the Kay matrix in Eqs. (1) and (7) have verified entries. The three partial-transpose tests for a GHZ-diagonal mixture and the Kay PPT threshold are proved. The Kay trace-one positive state is validated for a at least 2. The Pauli expansion, witness signs and further state families remain open.",
+      "boundary": "The three PPT criteria, Kay entries and trace-one PSD range are proved. The Eq. (8) linear expectation is negative at the pi/4 choice for 2 ≤ a < 2√2. The printed Eq. (5) substitution yields zero. The general product-state witness bound, full Pauli decomposition, and the other state families remain open.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_apply_eq_zero",
@@ -144,6 +200,16 @@
           "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_pair_entry",
           "coverage": "partial_support",
           "note": "The diagonal and antidiagonal values in Eq. (7); the Eq. (1) support result supplies the remaining entries."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_expectation",
+          "coverage": "equivalent",
+          "note": "Exact trace of the Eq. (8) Kay Pauli witness against the Eq. (7) matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_pi_div_four_negative",
+          "coverage": "partial_support",
+          "note": "The pi/4 choice gives a strict negative expectation on the indicated interval of PPT states."
         }
       ]
     },
@@ -164,6 +230,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "c0be742a2f5ce1abefc7a253f780967ba67a3288"
+    "library_commit": "68d50f3a274509c6e2bd6c19d27238601a78d419"
   }
 }

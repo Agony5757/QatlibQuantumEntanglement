@@ -62,6 +62,15 @@
     "statement": "theorem partialTransposeLowLeft_submatrix : ∀ {κ : Type u_2} {τ : Type u_3} (X : Matrix (Bool × κ × τ) (Bool × κ × τ) ℂ),\n  have r :=\n    ((Equiv.prodAssoc κ Bool τ).symm.trans ((Equiv.prodComm κ Bool).prodCongr (Equiv.refl τ))).trans\n      (Equiv.prodAssoc Bool κ τ);\n  (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft X).submatrix ⇑r ⇑r =\n    Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef (X.submatrix ⇑r ⇑r)",
     "statement_sha256": "5d4ffef9e4414872a04141b11906eac9bb5331b7d2d149418c1f3da0287ecf56"
   },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeOnLow_mixture_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "The weight criterion after transposing a specified group of the low\ntensor factors, expressed in terms of the original pair labels.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem partialTransposeOnLow_mixture_posSemidef_iff : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {κ : Type u_2} {τ : Type u_3} [Fintype κ] [DecidableEq κ]\n  [Fintype τ] [DecidableEq τ] (r : κ × τ ≃ ι) (e : ι ≃ ι) (f : κ ≃ κ),\n  Function.Involutive ⇑f →\n    ∀ (g : τ ≃ τ),\n      (∀ (a : κ × τ), r ((f.prodCongr g) a) = e (r a)) →\n        ∀ (w : ι → Bool → ℝ),\n          (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeOnLow r\n                (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w)).PosSemidef ↔\n            ∀ (p : ι),\n              have q := r (f (r.symm p).1, (r.symm p).2);\n              |w q false - w q true| ≤ w p false + w p true",
+    "statement_sha256": "b597dffea00b304bb07590cad79b40e54d54e408d2e48f266caac6cfa5c1f493"
+  },
   "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTranspose_mixture_pair": {
     "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
     "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
@@ -329,6 +338,53 @@
     "statement": "theorem kayMatrix_pair_entry : ∀ (a : ℝ) (p : Bool × Bool) (b c : Bool),\n  QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex\n        QatlibQuantumEntanglement.Papers.BoundWit24.flipPair p b)\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex\n        QatlibQuantumEntanglement.Papers.BoundWit24.flipPair p c) =\n    if b = c then ↑(QatlibQuantumEntanglement.Papers.BoundWit24.kayDiagonal a p / (8 + 8 * a))\n    else ↑(QatlibQuantumEntanglement.Papers.BoundWit24.kayAntidiagonal p / (8 + 8 * a))",
     "statement_sha256": "accbe21c5c9133671a1dfc14c0aa886251e1fd31b124e8178b2b65eeb3392114"
   },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_expectation": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/KayWitness.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness",
+    "note": "The exact linear expectation on the normalized Kay family.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem kayWitness_expectation : ∀ (a c s : ℝ),\n  -1 < a →\n    (QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness c s *\n          QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).trace =\n      ↑((a - 2 * (c + s)) / (1 + a))",
+    "statement_sha256": "374e0647a73928af3e1c63a0568754579bdbe59eeb2f72ff1cc2b26c662b6008"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_pi_div_four_negative": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/KayWitness.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness",
+    "note": "At θ = π/4, the linear expectation is strictly negative on the\nPPT part of the Kay family with a < 2√2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem kayWitness_pi_div_four_negative : ∀ (a : ℝ),\n  2 ≤ a →\n    a < 2 * √2 →\n      (QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness (√2 / 2) (√2 / 2) *\n              QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).trace.re <\n        0",
+    "statement_sha256": "2211bc82ec00aec7bb43431413fc83e6346694325cc243456477f48affee276a"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_printed_equation5_eq_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/KayWitness.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness",
+    "note": "The printed Eq. (5) coefficients for the Kay example give zero\nexpectation in Eq. (8).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "BoundWit24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem kayWitness_printed_equation5_eq_zero : ∀ (a : ℝ),\n  -1 < a →\n    (QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness\n            (QatlibQuantumEntanglement.Papers.BoundWit24.kayPrintedAngleCoefficient a)\n            (QatlibQuantumEntanglement.Papers.BoundWit24.kayPrintedAngleCoefficient a) *\n          QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).trace =\n      0",
+    "statement_sha256": "1af21a3e2655be0968c822182843de6ddb1c8917518d1a58f4abf9904390fef2"
+  },
   "QatlibQuantumEntanglement.Papers.MdiNonlin21.conditioned_separable": {
     "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/EffectiveOperator.lean",
     "module": "QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator",
@@ -393,6 +449,69 @@
     "statement": "theorem payoff_eq_scaled_functional : ∀ {I : Type u_2} {S : Type u_3} [inst : Fintype I] [inst_1 : Fintype S] {ι : Type u_4} {κ : Type u_5}\n  [inst_2 : Fintype ι] [inst_3 : Fintype κ] (p : I → ℝ) (L : I → Matrix ι ι ℂ) (R : I → Matrix κ κ ℂ)\n  (D : S → Matrix (ι × κ) (ι × κ) ℂ) (α β γ : S → ℝ) (s k : ℝ),\n  s ≠ 0 →\n    k ≠ 0 →\n      have B := QatlibQuantumEntanglement.Papers.MdiNonlin21.effective p L R;\n      have ρ := (↑k)⁻¹ • B;\n      QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff s k\n          (fun j => QatlibQuantumEntanglement.Papers.MdiNonlin21.expectation B (D j)) α β γ =\n        k *\n          QatlibQuantumEntanglement.Papers.MdiNonlin21.functional s ρ (∑ j, ↑(α j) • D j) (∑ j, ↑(β j) • D j)\n            (∑ j, ↑(γ j) • D j)",
     "statement_sha256": "aa91b61b9cb2bb5b34d5823ac8c47acc03871ba23a89113dd97d1e0220d18e4d"
   },
+  "QatlibQuantumEntanglement.Papers.MubWit15.eq44_density_ppt": {
+    "file": "QatlibQuantumEntanglement/Papers/MubWit15/FourQubitPpt.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt",
+    "note": "The state of Eq. (44) is positive semidefinite, of trace one, and\npositive under every partial transpose in Eqs. (8)–(14).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MubWit15"
+      }
+    ],
+    "statement": "theorem eq44_density_ppt : (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture\n      QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights).PosSemidef ∧\n  (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture\n          QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights).trace =\n      1 ∧\n    ∀ (cut : QatlibQuantumEntanglement.Papers.MubWit15.Cut),\n      (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose cut\n          (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture\n            QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights)).PosSemidef",
+    "statement_sha256": "2f362f4e0846be0259f50e4ab3c29ad8b9fcfef4c27354388f5c2be0b349fcc5"
+  },
+  "QatlibQuantumEntanglement.Papers.MubWit15.eq44_envelope_negative": {
+    "file": "QatlibQuantumEntanglement/Papers/MubWit15/Envelope.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MubWit15.Envelope",
+    "note": "The branch a₁ = −1 of Eq. (46) has strict negative value.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MubWit15"
+      }
+    ],
+    "statement": "theorem eq44_envelope_negative : ∀ (a₀ : ℝ),\n  QatlibQuantumEntanglement.Papers.MubWit15.envelopeAtOne QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights a₀\n      (-1) <\n    0",
+    "statement_sha256": "43be5c28f2b4fe18af647fa5e48573bba51fe640cedc0d46e67aaa2ed8eee46e"
+  },
+  "QatlibQuantumEntanglement.Papers.MubWit15.eq44_envelope_value": {
+    "file": "QatlibQuantumEntanglement/Papers/MubWit15/Envelope.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MubWit15.Envelope",
+    "note": "Eq. (46) for the weights in Eq. (44) and mixing parameter one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MubWit15"
+      }
+    ],
+    "statement": "theorem eq44_envelope_value : ∀ (a₀ a₁ : ℝ),\n  QatlibQuantumEntanglement.Papers.MubWit15.envelopeAtOne QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights a₀\n      a₁ =\n    1 + √2 * a₁",
+    "statement_sha256": "6f20f59a8837ba0b7e8778be380bc58c9811d782e12d02a182b4ccc39cbf551b"
+  },
+  "QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights_pairSum": {
+    "file": "QatlibQuantumEntanglement/Papers/MubWit15/FourQubitPpt.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt",
+    "note": "Every complementary pair has total weight 1 / 8 in Eq. (44).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MubWit15",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem exampleWeights_pairSum : ∀ (p : Bool × Bool × Bool),\n  QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights p false +\n      QatlibQuantumEntanglement.Papers.MubWit15.exampleWeights p true =\n    1 / 8",
+    "statement_sha256": "a94dd6ead2f1570ea3fbc69a198074fbc250fed3fe92f8da9ce7a153b82b80e6"
+  },
   "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture_apply_eq_zero": {
     "file": "QatlibQuantumEntanglement/Papers/MubWit15/FourQubitMixture.lean",
     "module": "QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture",
@@ -408,6 +527,38 @@
     ],
     "statement": "theorem fourQubitMixture_apply_eq_zero : ∀ (w : Bool × Bool × Bool → Bool → ℝ) (p q : Bool × Bool × Bool × Bool),\n  p ≠ q → q ≠ (!p.1, !p.2.1, !p.2.2.1, !p.2.2.2) → QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture w p q = 0",
     "statement_sha256": "a0234a6c466ca3bc0f6e1427d0897a6efb3f39f498dd54cc1c3aa3fce170c89b"
+  },
+  "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/MubWit15/FourQubitPpt.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt",
+    "note": "For each of the seven cuts, positive partial transpose is equivalent\nto Eq. (7) on all the pairs of labels linked by that cut.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MubWit15"
+      }
+    ],
+    "statement": "theorem fourQubitPartialTranspose_posSemidef_iff : ∀ (cut : QatlibQuantumEntanglement.Papers.MubWit15.Cut) (w : Bool × Bool × Bool → Bool → ℝ),\n  (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose cut\n        (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture w)).PosSemidef ↔\n    ∀ (p : Bool × Bool × Bool),\n      QatlibQuantumEntanglement.Papers.MubWit15.WeightBlock (w p false) (w p true)\n        (w (QatlibQuantumEntanglement.Papers.MubWit15.cutPartner cut p) false)\n        (w (QatlibQuantumEntanglement.Papers.MubWit15.cutPartner cut p) true)",
+    "statement_sha256": "62f67270906d3859c37adc9b9eefef10b0024661817328f2459cc8fba61fc540"
+  },
+  "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose_publishedWeights_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/MubWit15/FourQubitPpt.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt",
+    "note": "The numbered forms of Eqs. (7)–(14) characterize positivity of each\npartial transpose, with four sets of four inequalities per cut.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MubWit15"
+      }
+    ],
+    "statement": "theorem fourQubitPartialTranspose_publishedWeights_iff : ∀ (cut : QatlibQuantumEntanglement.Papers.MubWit15.Cut) (w : Bool × Bool × Bool → Bool → ℝ),\n  (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose cut\n        (QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture w)).PosSemidef ↔\n    ∀ (i : Fin 4),\n      have a :=\n        QatlibQuantumEntanglement.Papers.MubWit15.sourcePairLabel\n          (QatlibQuantumEntanglement.Papers.MubWit15.equationPairs cut i).1;\n      have b :=\n        QatlibQuantumEntanglement.Papers.MubWit15.sourcePairLabel\n          (QatlibQuantumEntanglement.Papers.MubWit15.equationPairs cut i).2;\n      QatlibQuantumEntanglement.Papers.MubWit15.WeightBlock (w a false) (w a true) (w b false) (w b true)",
+    "statement_sha256": "c36981ac9d01a851270b4266400d917ef70ac4f807e380629a1dba75205abf55"
   },
   "QatlibQuantumEntanglement.Papers.RandWit24.signTwirled_eq_diagonal": {
     "file": "QatlibQuantumEntanglement/Papers/RandWit24/DiscreteTwirling.lean",
