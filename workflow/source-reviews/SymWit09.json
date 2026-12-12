@@ -1,0 +1,115 @@
+{
+  "paper_id": "SymWit09",
+  "source_sha256": "61630b617cbcb4c56519d1d41c698063f6468f3beea3d50aec433a0ae503b547",
+  "library_commit": "f0342cf00e33f7f4c9b9eeb47158844688027915",
+  "dimensions": {
+    "math": {
+      "target": "Relate partial transpose, realignment, correlation and covariance for symmetric bipartite states and establish witness constructions.",
+      "boundary": "Observation 1, both the most-negative-eigenvalue bound and its attainment in Observation 2, the Eq. (11) covariance equivalences, and the supplied expansion and convex-mixture criteria are verified. Observation 3 has a symmetric PPT counterexample. Observation 5, existence of the general expansion, and the specific optimized numerical witness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SymWit09.realignment_of_symmetric": {
+              "coverage": "equivalent",
+              "note": "Eq. (7) in matrix entries with the one-sided swap identity implied by symmetric support."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SymWit09.trace_same_observable_eq_quadratic": {
+              "coverage": "partial_support",
+              "note": "The same-observable correlation equals the partial-transpose quadratic form on the transposed vectorization of a Hermitian observable."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.exists_negative_correlation_iff": {
+              "coverage": "restricted",
+              "note": "Negative same-observable correlation is equivalent to failure of PPT under Hermiticity and symmetric support."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.exists_normalized_negative_correlation": {
+              "coverage": "restricted",
+              "note": "Proves existence of a Hermitian observable with trace-square one and strictly negative same-observable correlation."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.covariance_eq_centered": {
+              "coverage": "partial_support",
+              "note": "Connected correlation in Eq. (10) equals the ordinary correlation after subtracting both marginals."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.covariances_nonneg_iff_ppt": {
+              "coverage": "partial_support",
+              "note": "Nonnegative covariances on all Hermitian observables are equivalent to PPT under symmetric support."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_ppt": {
+              "coverage": "partial_support",
+              "note": "The first and third conditions of Eq. (11) are equivalent for a real-spanning Hermitian family."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.observableCorrelations_posSemidef_iff_ppt": {
+              "coverage": "partial_support",
+              "note": "The middle and third conditions of Eq. (11) are equivalent."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.observableCovariance_posSemidef_iff_correlations": {
+              "coverage": "partial_support",
+              "note": "The first and middle conditions of Eq. (11) are equivalent for trace-one symmetric states."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst_hermitian": {
+              "coverage": "partial_support",
+              "note": "Hermiticity of the first partial transpose supplies the Hermitian spectral problem."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.exists_least_eigenvalue_correlation": {
+              "coverage": "equivalent",
+              "note": "Eq. (9) bounds every trace-square-one Hermitian observable and gives an observable attaining equality."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SymWit09.sameObservableExpansion_correlation": {
+              "coverage": "partial_support",
+              "note": "Equation (23) for a finite same-observable expansion with Hermitian local matrices."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.sameObservableExpansion_ppt": {
+              "coverage": "partial_support",
+              "note": "Positive coefficient direction for symmetric support as in Observation 6."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.sameObservableExpansion_ppt_iff": {
+              "coverage": "restricted",
+              "note": "Both sign directions in the setting of a supplied trace-orthonormal same-observable expansion."
+            },
+            "QatlibQuantumEntanglement.Papers.SymWit09.exists_component_correlation_ge": {
+              "coverage": "partial_support",
+              "note": "For nonnegative expansion coefficients the weighted-square score of a local mixture is bounded by at least one component's score."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Single-correlation-measurement detection in Observation 2.",
+      "boundary": "The proved normalized Hermitian observable certifies a non-PPT symmetric-support state through one same-observable expectation, as in Observation 2. No sample bound is claimed.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SymWit09.exists_normalized_negative_correlation": {
+              "coverage": "equivalent",
+              "note": "One evaluated correlation suffices after the source's symmetric-support hypothesis, with the observable normalized by trace-square one."
+            }
+          }
+        }
+      }
+    }
+  }
+}

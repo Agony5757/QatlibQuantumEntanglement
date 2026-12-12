@@ -1,0 +1,303 @@
+{
+  "id": "MdiNonlin21",
+  "title": "Measurement-device-independent nonlinear entanglement witnesses",
+  "authors": [
+    "Kornikar Sen",
+    "Chirag Srivastava",
+    "Ujjwal Sen"
+  ],
+  "year": "2021",
+  "cite_key": "SenEtAl2021",
+  "arxiv_id": "2106.05796",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2106.05796v2",
+    "version": "v2",
+    "sha256": "18d6c7c545101e1079e3e6bcf3b0934b77e64b2d47a223b4ca7ae5b00c4ab60a"
+  },
+  "summary": "Derive the MDI nonlinear functional and certify its sign and detection properties under the stated measurement models.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§II–III, Eqs. (1)–(5)",
+      "statement": "For the trusted input ensemble and arbitrary local POVMs, the MDI nonlinear functional is nonnegative on every separable source state. The proof conditions the effective local positive operators on the maximally mixed reference outcome.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eq. (6)",
+      "statement": "For the particular maximally entangled joint projections on both sides, the MDI functional detects every state detected by the corresponding nonlinear witness.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV",
+      "statement": "The positive-map variant extends detection to the stated PPT entangled examples under the corresponding input and measurement assumptions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.conditioned_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Separable, trace-one effective operator of Eq. (5) for finite PSD local factors and positive reference trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_eq_zero_of_trace_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Zero trace of the unnormalized effective PSD operator forces the operator to vanish."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_product_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (4) trace pairing expands into weighted products of local pairings on transposed trusted inputs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_functional",
+      "claims": [
+        "c001"
+      ],
+      "note": "Under the effective-effect model, the observed three-score payoff at nonzero reference trace K is K times Eq. (2) on the normalized effective operator."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "The unnormalized finite product mixture of positive effective operators is separable."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The transposed partial trace of the local outcome operator against a positive share is positive."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The local Born trace equals the pairing with the transposed trusted input."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_product_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the product-of-local-traces expression used in Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_eq_effective",
+      "claims": [
+        "c001"
+      ],
+      "note": "The physical joint measurement trace on the separable mixture equals the effective product pairing."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_reference_scale",
+      "claims": [
+        "c001"
+      ],
+      "note": "The maximally mixed joint reference probability times the two dimensions gives K."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.functional_nonneg_of_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (2) nonnegative on normalized separable states given a positive bound on squared product overlaps."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (3) is nonnegative for arbitrary positive outcomes and the stated model, using a supplied squared-product-overlap bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_of_expectations",
+      "claims": [
+        "c001"
+      ],
+      "note": "The common-scale identity for the observed payoff and the normalized functional."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_zero_of_reference_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "A zero physical reference probability forces all other joint probabilities to vanish in the separable outcome model."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.bellOutcome_normalized_projector",
+      "claims": [
+        "c002"
+      ],
+      "note": "The Bell outcome operator is a projector onto the normalized equal-index Bell vector."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_bell",
+      "claims": [
+        "c002"
+      ],
+      "note": "The ideal joint Born trace is the input-transposed pairing divided by the product of the local dimensions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.bell_reference_scale",
+      "claims": [
+        "c002"
+      ],
+      "note": "The ideal maximally mixed reference probability times the dimension product is the inverse dimension product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.idealOutcome_payoff_eq_functional",
+      "claims": [
+        "c002"
+      ],
+      "note": "Equation (6) holds for the trace-one shared model and nonzero witness normalization."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.idealOutcome_payoff_negative_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "The ideal observed payoff is strictly negative exactly when the supplied witness functional is strictly negative."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the MDI nonlinear functional and certify its sign and detection properties under the stated measurement models.",
+      "boundary": "For finite separable mixtures and arbitrary positive local outcome operators, the joint Born formula, physical maximally mixed reference scale, zero-reference boundary, and Eq. (3) nonnegativity with a squared-product-overlap bound are verified. For the ideal two Bell projections on any trace-one shared matrix, Eq. (6) proves equality of the negative-detection conditions. The sharp Schmidt-overlap identification and the positive-map examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg",
+          "coverage": "equivalent",
+          "note": "Eq. (3) is nonnegative for arbitrary positive outcomes and the stated model, using a supplied squared-product-overlap bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_product_probability",
+          "coverage": "partial_support",
+          "note": "Derives the product-of-local-traces expression used in Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.bellOutcome_normalized_projector",
+          "coverage": "partial_support",
+          "note": "The Bell outcome operator is a projector onto the normalized equal-index Bell vector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.bell_reference_scale",
+          "coverage": "partial_support",
+          "note": "The ideal maximally mixed reference probability times the dimension product is the inverse dimension product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.conditioned_separable",
+          "coverage": "partial_support",
+          "note": "Separable, trace-one effective operator of Eq. (5) for finite PSD local factors and positive reference trace."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_eq_zero_of_trace_eq_zero",
+          "coverage": "partial_support",
+          "note": "Zero trace of the unnormalized effective PSD operator forces the operator to vanish."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_product_expectation",
+          "coverage": "partial_support",
+          "note": "Eq. (4) trace pairing expands into weighted products of local pairings on transposed trusted inputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_separable",
+          "coverage": "partial_support",
+          "note": "The unnormalized finite product mixture of positive effective operators is separable."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.functional_nonneg_of_separable",
+          "coverage": "partial_support",
+          "note": "Proves Eq. (2) nonnegative on normalized separable states given a positive bound on squared product overlaps."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.idealOutcome_payoff_eq_functional",
+          "coverage": "equivalent",
+          "note": "Equation (6) holds for the trace-one shared model and nonzero witness normalization."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.idealOutcome_payoff_negative_iff",
+          "coverage": "equivalent",
+          "note": "The ideal observed payoff is strictly negative exactly when the supplied witness functional is strictly negative."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_bell",
+          "coverage": "partial_support",
+          "note": "The ideal joint Born trace is the input-transposed pairing divided by the product of the local dimensions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_eq_effective",
+          "coverage": "partial_support",
+          "note": "The physical joint measurement trace on the separable mixture equals the effective product pairing."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_reference_scale",
+          "coverage": "partial_support",
+          "note": "The maximally mixed joint reference probability times the two dimensions gives K."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_zero_of_reference_zero",
+          "coverage": "partial_support",
+          "note": "A zero physical reference probability forces all other joint probabilities to vanish in the separable outcome model."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_posSemidef",
+          "coverage": "partial_support",
+          "note": "The transposed partial trace of the local outcome operator against a positive share is positive."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.localOutcomeEffect_trace",
+          "coverage": "partial_support",
+          "note": "The local Born trace equals the pairing with the transposed trusted input."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_functional",
+          "coverage": "partial_support",
+          "note": "Under the effective-effect model, the observed three-score payoff at nonzero reference trace K is K times Eq. (2) on the normalized effective operator."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_of_expectations",
+          "coverage": "partial_support",
+          "note": "The common-scale identity for the observed payoff and the normalized functional."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source states no independent resource bound or sampling requirement."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eb51f66fdb7fa769e448e5b427450226035af17d"
+  }
+}

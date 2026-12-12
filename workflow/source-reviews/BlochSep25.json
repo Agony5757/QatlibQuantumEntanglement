@@ -1,0 +1,100 @@
+{
+  "paper_id": "BlochSep25",
+  "source_sha256": "86d60586c72a565397bd463b4aea8d02c4f76bcf36312db19808dde3f7c4e15f",
+  "library_commit": "f0342cf00e33f7f4c9b9eeb47158844688027915",
+  "dimensions": {
+    "math": {
+      "target": "Relate the Hill–Wootters concurrence to the partial-transpose spectrum and obtain the determinant test for arbitrary mixed two-qubit states.",
+      "boundary": "The complete pure-state spectral calculation, arbitrary normalized product-ket basis reduction in the two-projector family, its Eq. (55) determinant, and the equivalent separability criterion in that family are verified. A negative partial-transpose determinant certifies entanglement on general two-qubit states. The converse for arbitrary mixed states and the Hill–Wootters spin-flip spectral derivation remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochSep25.reduced_det_shift_roots": {
+              "coverage": "equivalent",
+              "note": "Eq. (6) roots with multiplicity for the first marginal of an arbitrary normalized pure two-qubit vector."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_shift_roots": {
+              "coverage": "equivalent",
+              "note": "Eq. (8) roots with multiplicity for the partial transpose of an arbitrary normalized pure two-qubit projector."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_eq_neg_concurrence_pow": {
+              "coverage": "partial_support",
+              "note": "The determinant consequence of Eq. (8), specialized to arbitrary normalized pure states."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.pureConcurrence_le_one": {
+              "coverage": "partial_support",
+              "note": "The upper bound for normalized pure-state concurrence used in the roots of Eqs. (6) and (8)."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.reduced_det_shift_concurrence": {
+              "coverage": "partial_support",
+              "note": "The normalized marginal characteristic quadratic underlying Eq. (6)."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_shift_concurrence": {
+              "coverage": "partial_support",
+              "note": "The quadratic factors underlying Eq. (8)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochSep25.not_separable_of_negative_partialTranspose_det": {
+              "coverage": "partial_support",
+              "note": "Negative partial-transpose determinant implies nonseparability for any two-qubit state."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_zeroKetMixture_det": {
+              "coverage": "restricted",
+              "note": "Eq. (55) for the rotated family of Eq. (49), with Y defined by the expression in Eq. (53)."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.zeroKetMixture_not_separable": {
+              "coverage": "partial_support",
+              "note": "For 0 ≤ p < 1 and nonzero pure concurrence, the determinant is strictly negative and separability would contradict positive partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_productKetMixture_det": {
+              "coverage": "equivalent",
+              "note": "Equation (55) after the local determinant-one rotations from any normalized product ket."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.productKetMixture_not_separable": {
+              "coverage": "partial_support",
+              "note": "Positive pure-state concurrence and nonzero weight imply entanglement throughout this mixture family."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.productKetMixture_separable_iff": {
+              "coverage": "partial_support",
+              "note": "Separability in the normalized family is equivalent to zero pure-state weight or zero pure concurrence."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.productKetMixture_entangled_iff_negative_det": {
+              "coverage": "partial_support",
+              "note": "The same mixture family has a complete entanglement test by the negative determinant."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source states no independent resource bound or sampling requirement.",
+      "claims": {}
+    }
+  }
+}

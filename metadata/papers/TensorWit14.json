@@ -1,0 +1,290 @@
+{
+  "id": "TensorWit14",
+  "title": "Tensor product extension of entanglement witnesses and their connection with measurement device independent entanglement",
+  "authors": [
+    "Adam Rutkowski",
+    "Paweł Horodecki"
+  ],
+  "year": "2014",
+  "cite_key": "RutkowskiHorodecki2014",
+  "arxiv_id": "1403.3711",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1403.3711v3",
+    "version": "v3",
+    "sha256": "873e99e0661852071eb0613740e22326a161e193f728a7ae4c3743cb51435528"
+  },
+  "summary": "Verify tensor extensions preserving witness properties across the enlarged bipartition.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Definition 1, Theorem 1, Eqs. (1)–(3)",
+      "statement": "Extending a Hermitian entanglement witness by two positive semidefinite ancillary operators gives an entanglement witness across (A′A)|(BB′), as stated in the source.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Theorems 2–3, pp. 3–5",
+      "statement": "The extension preserves indecomposability and the stated spanning properties of the zero-product-vector families under the corresponding hypotheses.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2, Theorem 4 and §3",
+      "statement": "The nontrivial extension detects the constructed enlarged states and relates the extension to the stated measurement-device-independent witness construction.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend_mul_extend",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace pairing of Eq. (3) with a tensor-extended input splits into three factors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_detects",
+      "claims": [
+        "c001"
+      ],
+      "note": "Strict negativity transfers when the two ancillary trace pairings are positive real numbers."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_left",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_right",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace of the extension factors, furnishing the unit-trace extended detector input."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "The extended witness is Hermitian when all three input operators are Hermitian."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The extended detecting density is positive for three positive input operators."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_nonneg_of_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "The extension is nonnegative on the full separable cone across (A′A)|(BB′), including singular auxiliary factors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_isWitness",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 1 on finite spaces with each positive ancillary factor assumed nonzero. The proof constructs the extended detecting density explicitly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.decomposable_of_extend",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compression of a decomposition yields a decomposition of the input witness when both factors are nonzero PSD."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_indecomposable",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 2 for finite ancillary factors with the nonzero correction from Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_hasSpanningProperty",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 3 for the witness itself, using zero trace pairing of rank-one product inputs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.partialTransposeRef_extend",
+      "claims": [
+        "c002"
+      ],
+      "note": "The first-factor transpose transposes the first ancillary matrix and the first factor of the original witness."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_partialTranspose_hasSpanningProperty",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 3 for the first-factor partially transposed witness in the enlarged bipartition."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.IsWitness.hermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "The Hermiticity field of the witness model in Definition 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.IsWitness.nonneg_on_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "The separable-cone positivity field of the witness model in Definition 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.IsWitness.detects",
+      "claims": [
+        "c001"
+      ],
+      "note": "The density-operator detection field of the witness model in Definition 1."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The witness extension is zero whenever either ancillary operator is zero.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§2, Eq. (3)",
+        "note": "Boundary counterexample to the strict detection part of Theorem 1."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "Theorem 1 allows a zero positive-semidefinite ancillary factor. Equation (3) then gives the zero operator, which cannot meet Definition 1's strict detection requirement.",
+      "source": {
+        "locator": "§2, Definition 1, Theorem 1 and Eq. (3)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1403.3711v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Kronecker multiplication by either zero factor gives the zero matrix for every original witness."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_left",
+          "file": "QatlibQuantumEntanglement/Papers/TensorWit14/Detection.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_zero_right",
+          "file": "QatlibQuantumEntanglement/Papers/TensorWit14/Detection.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify tensor extensions preserving witness properties across the enlarged bipartition.",
+      "boundary": "In finite dimensions the tensor extension preserves Hermiticity, nonnegativity against every separable input, and detects an extended density with maximally mixed auxiliary factors. A zero auxiliary factor is a counterexample to the claim of strict detection as stated. With nonzero positive factors, indecomposability is preserved. Spanning and its partially transposed variant are proved. Theorem 4 and the measurement-device-independent interpretation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.decomposable_of_extend",
+          "coverage": "partial_support",
+          "note": "Compression of a decomposition yields a decomposition of the input witness when both factors are nonzero PSD."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_detects",
+          "coverage": "restricted",
+          "note": "Strict negativity transfers when the two ancillary trace pairings are positive real numbers."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_hasSpanningProperty",
+          "coverage": "equivalent",
+          "note": "Theorem 3 for the witness itself, using zero trace pairing of rank-one product inputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_indecomposable",
+          "coverage": "restricted",
+          "note": "Theorem 2 for finite ancillary factors with the nonzero correction from Theorem 1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_isHermitian",
+          "coverage": "partial_support",
+          "note": "The extended witness is Hermitian when all three input operators are Hermitian."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_isWitness",
+          "coverage": "restricted",
+          "note": "Theorem 1 on finite spaces with each positive ancillary factor assumed nonzero. The proof constructs the extended detecting density explicitly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_nonneg_of_separable",
+          "coverage": "partial_support",
+          "note": "The extension is nonnegative on the full separable cone across (A′A)|(BB′), including singular auxiliary factors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_partialTranspose_hasSpanningProperty",
+          "coverage": "equivalent",
+          "note": "Theorem 3 for the first-factor partially transposed witness in the enlarged bipartition."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.extend_posSemidef",
+          "coverage": "partial_support",
+          "note": "The extended detecting density is positive for three positive input operators."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.partialTransposeRef_extend",
+          "coverage": "partial_support",
+          "note": "The first-factor transpose transposes the first ancillary matrix and the first factor of the original witness."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend",
+          "coverage": "partial_support",
+          "note": "The trace of the extension factors, furnishing the unit-trace extended detector input."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend_mul_extend",
+          "coverage": "partial_support",
+          "note": "Trace pairing of Eq. (3) with a tensor-extended input splits into three factors."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source states no independent resource bound or sampling requirement."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768"
+  }
+}

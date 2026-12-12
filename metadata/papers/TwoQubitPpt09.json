@@ -1,0 +1,150 @@
+{
+  "id": "TwoQubitPpt09",
+  "title": "Quantum separability criteria from bipartite systems to multipartite systems based on generalized Bloch representation",
+  "authors": [
+    "Linwei Li",
+    "Chunlin Yang",
+    "Hongmei Yao",
+    "Aimin Xu",
+    "Zhaobing Fan",
+    "Shao-Ming Fei"
+  ],
+  "year": "2025",
+  "cite_key": "LiEtAl2025",
+  "arxiv_id": "2510.24110",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.24110v2",
+    "version": "v2",
+    "sha256": "e3e52f62cf3597b5f01237ed14f0478a920129f95e860dfcaa8bef94c990140a"
+  },
+  "summary": "Prove the normalized Bloch-coefficient and extended-correlation trace-norm bounds for bipartite and multipartite separability.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III A, Lemma 1 and Theorem 1, Eqs. (1)–(6), Appendix C.1",
+      "statement": "For trace-one bipartite separable quantum states in the stated normalized operator bases, the trace norm of the extended correlation matrix is at most the product of the two local parameter-dependent Frobenius bounds. Product inputs give the augmented-vector factorization in Appendix C.1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III B–C, Eqs. (7)–(12) and Tables I–II",
+      "statement": "The specified PPT and other example states show detection ranges for the proposed bipartite bound and its relations to published separability criteria.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV, Lemmas 2–3 and Theorems 2–3, Appendix C",
+      "statement": "Generalized matricizations yield criteria for the stated classes of multipartite separability, distinguishing full separability and mixtures across bipartitions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extended_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "The four blocks factor for trace-one product inputs with independently rescaled local trace functionals. No basis-dependent norm bound is used."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_mix",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalized convex combination commutes with the extended Bloch tensor of Eq. (5)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.augmented_sum_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared local augmented-vector lengths in the product-state calculation of Appendix C.1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_separable_traceNorm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace norm bound for the mixture once local squared coefficient bounds are supplied."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.local_coefficients_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 for trace-one positive operators and finite orthogonal traceless families, via Bessel's inequality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_traceNorm_le_of_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 1, Eq. (6), for the fixed normalized separable-state model in Qatlib, with independent local dimensions and parameter-vector lengths."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Prove the normalized Bloch-coefficient and extended-correlation trace-norm bounds for bipartite and multipartite separability.",
+      "boundary": "Lemma 1 and the bipartite criterion of Theorem 1 are proved for finite nonempty local systems and the stated Hilbert–Schmidt-orthogonal traceless families. The extension is affine on normalized mixtures and uses the rectangular trace norm. The numerical detection ranges and multipartite criteria remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.augmented_sum_normSq",
+          "coverage": "partial_support",
+          "note": "The squared local augmented-vector lengths in the product-state calculation of Appendix C.1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_mix",
+          "coverage": "partial_support",
+          "note": "The normalized convex combination commutes with the extended Bloch tensor of Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_separable_traceNorm_le",
+          "coverage": "partial_support",
+          "note": "The trace norm bound for the mixture once local squared coefficient bounds are supplied."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_traceNorm_le_of_separable",
+          "coverage": "equivalent",
+          "note": "Theorem 1, Eq. (6), for the fixed normalized separable-state model in Qatlib, with independent local dimensions and parameter-vector lengths."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extended_product",
+          "coverage": "partial_support",
+          "note": "The four blocks factor for trace-one product inputs with independently rescaled local trace functionals. No basis-dependent norm bound is used."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.local_coefficients_bound",
+          "coverage": "equivalent",
+          "note": "Lemma 1 for trace-one positive operators and finite orthogonal traceless families, via Bessel's inequality."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source states no independent resource bound or sampling requirement."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2f31881134fc76357db27f5663e087e42794013"
+  }
+}

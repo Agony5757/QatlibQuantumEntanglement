@@ -1,0 +1,87 @@
+{
+  "paper_id": "BoundWit24",
+  "source_sha256": "eaedd0e4f3bcf4c855231b2142e8125c160a82483a7db431fd5e1099d78c6dec",
+  "library_commit": "68d50f3a274509c6e2bd6c19d27238601a78d419",
+  "dimensions": {
+    "math": {
+      "target": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
+      "boundary": "The three PPT criteria, Kay entries and trace-one PSD range are proved. The Eq. (8) linear expectation is negative at the pi/4 choice for 2 ≤ a < 2√2. The printed Eq. (5) substitution yields zero. The general product-state witness bound, full Pauli decomposition, and the other state families remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_apply_eq_zero": {
+              "coverage": "partial_support",
+              "note": "Eq. (1) computational-basis support for arbitrary weights on the eight GHZ vectors."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeA_posSemidef_iff": {
+              "coverage": "partial_support",
+              "note": "A partial-transpose positivity criterion derived for the Eq. (1) projector mixture, on the first qubit."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeB_posSemidef_iff": {
+              "coverage": "partial_support",
+              "note": "The criterion for partial transpose on the second qubit."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeC_posSemidef_iff": {
+              "coverage": "partial_support",
+              "note": "The criterion for partial transpose on the third qubit with the two low computational labels exchanged."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_pair_entry": {
+              "coverage": "partial_support",
+              "note": "The diagonal and antidiagonal values in Eq. (7); the Eq. (1) support result supplies the remaining entries."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_allCutsPositive_iff": {
+              "coverage": "partial_support",
+              "note": "The stated Kay PPT threshold, with all three cuts and the normalization branch a greater than -1."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_density": {
+              "coverage": "partial_support",
+              "note": "The Kay family in Eq. (7) has unit trace and is positive semidefinite for a at least 2."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_expectation": {
+              "coverage": "equivalent",
+              "note": "Exact trace of the Eq. (8) Kay Pauli witness against the Eq. (7) matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness_pi_div_four_negative": {
+              "coverage": "partial_support",
+              "note": "The pi/4 choice gives a strict negative expectation on the indicated interval of PPT states."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The preparation and measurement circuits used for the selected mixed states.",
+      "boundary": "The preparation channel, basis changes and readout model remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The shot budget and estimation in the reported hardware protocol.",
+      "boundary": "There is no formal sampling-resource or experimental validation result.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

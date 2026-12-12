@@ -1,0 +1,66 @@
+{
+  "paper_id": "MubWit15",
+  "source_sha256": "6b2c31c273dd903e928660da0659a4676453bb999df6ae221185d573f7ac59ca",
+  "library_commit": "68d50f3a274509c6e2bd6c19d27238601a78d419",
+  "dimensions": {
+    "math": {
+      "target": "Verify the four-qubit PPT region, nonlinear witness envelope and thermal examples for the source's diagonal family.",
+      "boundary": "The Eq. (5) form and support, the positivity equivalences for the 28 four-weight sets in Eqs. (7)–(14), and the trace-one PPT example of Eq. (44) are verified. The Eq. (40) value at mixing parameter one agrees with Eq. (46) and is strictly negative for a₁ = −1. General product-state bounds, the envelope derivation, and the thermal claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitMixture_apply_eq_zero": {
+              "coverage": "partial_support",
+              "note": "The explicit sixteen-projector mixture has vanishing entries away from complementary pairs and the diagonal."
+            },
+            "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose_posSemidef_iff": {
+              "coverage": "partial_support",
+              "note": "The general block criterion for any of the seven cuts."
+            },
+            "QatlibQuantumEntanglement.Papers.MubWit15.fourQubitPartialTranspose_publishedWeights_iff": {
+              "coverage": "equivalent",
+              "note": "All four numbered sets and their four inequalities for each of the seven cuts in Eqs. (7)–(14)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MubWit15.eq44_density_ppt": {
+              "coverage": "partial_support",
+              "note": "The specified Eq. (44) mixture is positive semidefinite, has unit trace, and satisfies all seven PPT cuts."
+            },
+            "QatlibQuantumEntanglement.Papers.MubWit15.eq44_envelope_value": {
+              "coverage": "partial_support",
+              "note": "Derives Eq. (46) from the Eq. (40) functional at mixing parameter one with the Eq. (44) weights."
+            },
+            "QatlibQuantumEntanglement.Papers.MubWit15.eq44_envelope_negative": {
+              "coverage": "partial_support",
+              "note": "The branch a₁ = −1 has value 1 − √2 < 0."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source target uses fixed or finite-dimensional identities and does not assert an asymptotic estimate.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source does not specify a gate-level circuit with a theorem about its implementation.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source states no independent resource bound or sampling requirement.",
+      "claims": {}
+    }
+  }
+}
