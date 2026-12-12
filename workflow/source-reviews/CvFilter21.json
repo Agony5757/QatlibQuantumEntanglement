@@ -1,0 +1,73 @@
+{
+  "paper_id": "CvFilter21",
+  "source_sha256": "d382c470a85e80a8146577addd13b31530eaadcae0443b0bb143419d69b08c2a",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the weak criterion, the filtering argument and the continuous-variable Gaussian formulas.",
+      "boundary": "Finite filters preserve the positive-product decomposition and normalize at nonzero trace. The finite weak trace criterion is bounded by the PPT condition. Fock, Gaussian and amplification models remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvFilter21.trace_realign_kronecker": {
+              "coverage": "restricted",
+              "note": "Computes Eq. (25) in the finite preferred basis."
+            },
+            "QatlibQuantumEntanglement.Papers.CvFilter21.trace_realign_eq_trace_flip_partialTranspose": {
+              "coverage": "restricted",
+              "note": "Identifies the exact finite partial-transpose flip pairing."
+            },
+            "QatlibQuantumEntanglement.Papers.CvFilter21.trace_realign_re_le_one_of_ppt": {
+              "coverage": "restricted",
+              "note": "The positive complement of the flip bounds the weak value on every finite trace-one PPT input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvFilter21.filter_kronecker": {
+              "coverage": "restricted",
+              "note": "A product filter applies separately to its two factors."
+            },
+            "QatlibQuantumEntanglement.Papers.CvFilter21.filter_positive_product_sum": {
+              "coverage": "restricted",
+              "note": "Every finite positive-product sum remains one after the filter."
+            },
+            "QatlibQuantumEntanglement.Papers.CvFilter21.filter_normalized_trace": {
+              "coverage": "restricted",
+              "note": "Dividing by the nonzero success trace gives a trace-one branch."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the operational readout, success probabilities and efficiency of the proposed continuous-variable filter.",
+      "boundary": "The trace-normalized finite branch is proved. Probabilities and resource cost for noiseless filters and the optical apparatus remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

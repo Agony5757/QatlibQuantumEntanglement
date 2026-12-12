@@ -1,0 +1,69 @@
+{
+  "paper_id": "PptExtreme07",
+  "source_sha256": "06bac31be78e2c38d7bc71b691a7c498aa2fc8ecc2b1189c99574747a271ae11",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the exact extremality criterion, rank bound and proposed search method.",
+      "boundary": "A trace-one finite PPT state is extreme exactly when its traceless Hermitian two-support directions vanish. The rank inequality, algorithm and numerical classification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptExtreme07.positive_combination_mulVec_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Both weighted quadratic contributions must vanish."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptExtreme07.supported_direction_posSemidef": {
+              "coverage": "full",
+              "note": "An operator-norm bound in pseudoinverse square-root coordinates gives both feasible signs."
+            },
+            "QatlibQuantumEntanglement.Papers.PptExtreme07.difference_annihilates_both_kernels": {
+              "coverage": "full",
+              "note": "Any strict PPT segment difference is in both support spaces."
+            },
+            "QatlibQuantumEntanglement.Papers.PptExtreme07.exists_ppt_endpoints_of_supported": {
+              "coverage": "full",
+              "note": "Constructs a common positive scale for positive state and positive partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.PptExtreme07.pptExtreme_iff_supported_traceless_eq_zero": {
+              "coverage": "full",
+              "note": "Proves the complete finite two-way criterion."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated iteration bound and cost of the rank-reducing search.",
+      "boundary": "The finite local step's existence is proved by a positive radius. Rank-drop iteration counts and search cost remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

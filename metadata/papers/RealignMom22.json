@@ -1,0 +1,221 @@
+{
+  "authors": [
+    "Tinggui Zhang",
+    "Naihuan Jing",
+    "Shao-Ming Fei"
+  ],
+  "year": "2022",
+  "cite_key": "ZhangEtAl2022RealignMom",
+  "doi": "10.1007/s11128-022-03630-6",
+  "summary": "Finite trace moments of realignment and centered realignment.",
+  "id": "RealignMom22",
+  "title": "Quantum separability criteria based on realignment moments",
+  "arxiv_id": "2209.05066",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2209.05066v1",
+    "version": "v1",
+    "sha256": "0bc79df6a0c91e19299b7338cad776894e51a832f4a1b393d9940a5374b78cbc"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and its proof",
+      "statement": "The second realignment moment squared is bounded by the product of first and third, hence by the third when CCNR holds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 2–3, the Gram and Hankel families",
+      "statement": "The two moment Hankel families have nonnegative quadratic forms.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Corollary 1 and the preceding enhanced realignment inequality",
+      "statement": "The printed centered bound uses the product of the two marginal purity defects as coefficient.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Examples 1–2",
+      "statement": "The reported thresholds hold on the stated two example families.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.second_sq_le_first_mul_third",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cauchy–Schwarz on finite nonnegative singular values."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.second_sq_le_third_of_first_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the first-moment premise from CCNR."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the first Gram square-root trace moment with the actual trace norm."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_second_sq_le_third_of_traceNorm_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the inequality directly to rectangular realigned matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.hankel_quadratic_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Expands both positive families as weighted squared polynomials."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.centered_second_sq_le_sqrt_mul_third",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_eq_trace_pow_of_posSemidef",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.centeredCorrelatedRealignment_moment_two_three",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.correlatedBits_marginals",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.correlatedBits_violates_printed_centered_bound",
+      "claims": [],
+      "supplemental": "s002"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The printed product coefficient must be replaced by its square root in the bound deduced from enhanced realignment.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Theorem 1 and the proof preceding Corollary 1",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The classically correlated bit mixture has equal half-identity marginals and centered realignment moments 1/4 and 1/8. They violate the printed bound.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Corollary 1, centered mixed-state test",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "The centered realignment criterion is missing the square root on the purity defects.",
+      "source": {
+        "locator": "Corollary 1, p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2209.05066v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The separable equal mixture of the two matched basis outcomes has squared second moment 1/16 and a printed right-hand side of 1/32."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.centered_second_sq_le_sqrt_mul_third",
+          "file": "QatlibQuantumEntanglement/Papers/RealignMom22/MomentBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.correlatedBits_violates_printed_centered_bound",
+          "file": "QatlibQuantumEntanglement/Papers/RealignMom22/MomentBounds.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the moment, Hankel, centered and concrete detection claims.",
+      "boundary": "The exact singular-moment and both Hankel inequalities are proved, with an actual Gram matrix moment. A separable correlated mixture violates the centered printed bound, while the square-root coefficient follows from the preceding norm estimate. General centered examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.hankel_quadratic_nonneg",
+          "coverage": "full",
+          "note": "Expands both positive families as weighted squared polynomials."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_one",
+          "coverage": "full",
+          "note": "Identifies the first Gram square-root trace moment with the actual trace norm."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_second_sq_le_third_of_traceNorm_le_one",
+          "coverage": "full",
+          "note": "Applies the inequality directly to rectangular realigned matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.second_sq_le_first_mul_third",
+          "coverage": "full",
+          "note": "Cauchy–Schwarz on finite nonnegative singular values."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RealignMom22.second_sq_le_third_of_first_le_one",
+          "coverage": "full",
+          "note": "Uses the first-moment premise from CCNR."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}

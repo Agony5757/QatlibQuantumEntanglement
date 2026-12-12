@@ -1,0 +1,44 @@
+{
+  "paper_id": "FullSpanWit15",
+  "source_sha256": "31d22f0bab6ff5c1697a5f3a624ba335b1ab39cbcd6fc94f10b6712fb779baf1",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the exposed-face equivalence, all-subset spanning and concrete three-qubit witnesses.",
+      "boundary": "The span equivalence with trivial positive annihilator face is proved in finite matrices. Full multipartite partial conjugation and the three-qubit witnesses remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FullSpanWit15.span_eq_top_iff_positive_face_trivial": {
+              "coverage": "partial_support",
+              "note": "The finite matrix annihilator equivalence builds a rank-one separating operator for a proper span."
+            },
+            "QatlibQuantumEntanglement.Papers.FullSpanWit15.zeroProducts_span_iff_positive_face_trivial": {
+              "coverage": "partial_support",
+              "note": "Applies the equivalence to the witness zero-product vectors."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

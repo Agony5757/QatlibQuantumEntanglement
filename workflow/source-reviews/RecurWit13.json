@@ -1,0 +1,54 @@
+{
+  "paper_id": "RecurWit13",
+  "source_sha256": "3103131b06ba73ee3d945e15e634835e31c422e8e76f748e42ec0b47cdfa3bd7",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify recursive normalization, positivity, indecomposability and optimality.",
+      "boundary": "The trace of the general step and positivity of the explicit qubit reduction are proved. Higher positivity, the remaining Choi representations and witness properties remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RecurWit13.recursionStep_trace": {
+              "coverage": "partial_support",
+              "note": "The dimension normalization cancels in the general step's diagonal-block trace."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RecurWit13.qubitReduction_entries": {
+              "coverage": "full",
+              "note": "Computes the four printed entries."
+            },
+            "QatlibQuantumEntanglement.Papers.RecurWit13.qubitReduction_posSemidef": {
+              "coverage": "full",
+              "note": "Positive inputs decompose into rank-one matrices with positive rank-one images."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

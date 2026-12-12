@@ -1,0 +1,90 @@
+{
+  "authors": [
+    "Seung-Hyeok Kye"
+  ],
+  "year": "2015",
+  "cite_key": "Kye2015FullSpanWit",
+  "doi": "10.1088/1751-8113/48/23/235303",
+  "summary": "The positive part of a witness's exposed face and multipartite full spanning.",
+  "id": "FullSpanWit15",
+  "title": "Three-qubit entanglement witnesses with the full spanning properties",
+  "arxiv_id": "1501.00768",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1501.00768v1",
+    "version": "v1",
+    "sha256": "31d22f0bab6ff5c1697a5f3a624ba335b1ab39cbcd6fc94f10b6712fb779baf1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (3) and Proposition 2.2",
+      "statement": "The zero-product vectors span precisely when the exposed face contains no nonzero completely positive representative.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2.3 and Theorem 3.1",
+      "statement": "The full multipartite spanning equivalence holds and the explicit three-qubit family achieves it.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullSpanWit15.span_eq_top_iff_positive_face_trivial",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite matrix annihilator equivalence builds a rank-one separating operator for a proper span."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullSpanWit15.zeroProducts_span_iff_positive_face_trivial",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the equivalence to the witness zero-product vectors."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the exposed-face equivalence, all-subset spanning and concrete three-qubit witnesses.",
+      "boundary": "The span equivalence with trivial positive annihilator face is proved in finite matrices. Full multipartite partial conjugation and the three-qubit witnesses remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullSpanWit15.span_eq_top_iff_positive_face_trivial",
+          "coverage": "partial_support",
+          "note": "The finite matrix annihilator equivalence builds a rank-one separating operator for a proper span."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullSpanWit15.zeroProducts_span_iff_positive_face_trivial",
+          "coverage": "partial_support",
+          "note": "Applies the equivalence to the witness zero-product vectors."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}

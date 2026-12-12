@@ -1,0 +1,138 @@
+{
+  "authors": [
+    "Jon Magne Leinaas",
+    "Jan Myrheim",
+    "Eirik Ovrum"
+  ],
+  "year": "2007",
+  "cite_key": "LeinaasEtAl2007PptExtreme",
+  "doi": "10.1103/physreva.76.034304",
+  "summary": "Finite PPT extremality via perturbations in two support spaces.",
+  "id": "PptExtreme07",
+  "title": "Extreme points of the set of density matrices with positive partial transpose",
+  "arxiv_id": "0704.3348",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0704.3348v1",
+    "version": "v1",
+    "sha256": "06bac31be78e2c38d7bc71b691a7c498aa2fc8ecc2b1189c99574747a271ae11"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (6)–(8)",
+      "statement": "The kernel of a strictly positive PSD mixture is the intersection of the two kernels.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, Eqs. (10)–(14)",
+      "statement": "A PPT state is extreme exactly when no nonzero traceless Hermitian direction is supported on both its positive slices.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (13), (16)–(19), §III and Table 1",
+      "statement": "The projection iteration, rank inequality and numerical rank families have the stated properties.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.positive_combination_mulVec_eq_zero_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both weighted quadratic contributions must vanish."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.supported_direction_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "An operator-norm bound in pseudoinverse square-root coordinates gives both feasible signs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.difference_annihilates_both_kernels",
+      "claims": [
+        "c002"
+      ],
+      "note": "Any strict PPT segment difference is in both support spaces."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.exists_ppt_endpoints_of_supported",
+      "claims": [
+        "c002"
+      ],
+      "note": "Constructs a common positive scale for positive state and positive partial transpose."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.pptExtreme_iff_supported_traceless_eq_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the complete finite two-way criterion."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the exact extremality criterion, rank bound and proposed search method.",
+      "boundary": "A trace-one finite PPT state is extreme exactly when its traceless Hermitian two-support directions vanish. The rank inequality, algorithm and numerical classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.difference_annihilates_both_kernels",
+          "coverage": "full",
+          "note": "Any strict PPT segment difference is in both support spaces."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.exists_ppt_endpoints_of_supported",
+          "coverage": "full",
+          "note": "Constructs a common positive scale for positive state and positive partial transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.positive_combination_mulVec_eq_zero_iff",
+          "coverage": "full",
+          "note": "Both weighted quadratic contributions must vanish."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.pptExtreme_iff_supported_traceless_eq_zero",
+          "coverage": "full",
+          "note": "Proves the complete finite two-way criterion."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptExtreme07.supported_direction_posSemidef",
+          "coverage": "full",
+          "note": "An operator-norm bound in pseudoinverse square-root coordinates gives both feasible signs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated iteration bound and cost of the rank-reducing search.",
+      "boundary": "The finite local step's existence is proved by a positive radius. Rank-drop iteration counts and search cost remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}

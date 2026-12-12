@@ -1,0 +1,75 @@
+{
+  "paper_id": "RenyiPpt08",
+  "source_sha256": "98a140a8b8ce8e93d4377c71a21ea874e68c0581aae99d3aa2e33eaf7fce850c",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the replica construction, exchangeability argument and minimal Rényi-2 additivity.",
+      "boundary": "The finite Kraus identity and normalization of the positive interaction functional are proved. The PPT-inducing hypothesis to interaction positivity, exchangeable extension and additivity upper bound remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_replica_eq_output_pairing": {
+              "coverage": "partial_support",
+              "note": "Bilinear identity on two arbitrary finite inputs for the given Kraus array."
+            },
+            "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_replica_eq_output_purity": {
+              "coverage": "partial_support",
+              "note": "Identical inputs recover the trace square in Eq. (1)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaFunctional_nonneg": {
+              "coverage": "full",
+              "note": "Positivity follows from the positive Kronecker operator and actual regrouped vector."
+            },
+            "QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaFunctional_normalized": {
+              "coverage": "full",
+              "note": "A nonzero denominator normalizes the functional while preserving positivity."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_purity_kronecker": {
+              "coverage": "restricted",
+              "note": "Gives the product-output direction via multiplicative trace purity."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the exchangeability extension and mean-field limit used in the proof.",
+      "boundary": "The two-copy functional is finite and exact. The infinite extension, mean-field Hamiltonian limit and associated representation remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
