@@ -24,6 +24,19 @@ open scoped ComplexConjugate
 noncomputable def pureConcurrence (ψ : QState (Fin 2 × Fin 2)) : ℝ :=
   2 * ‖(bipartiteMatrix ψ).det‖
 
+/-- The concurrence of a normalized pure two-qubit state is at most one. -/
+theorem pureConcurrence_le_one (ψ : QState (Fin 2 × Fin 2)) (hψ : Normalized ψ) :
+    pureConcurrence ψ ≤ 1 := by
+  have hsum : ‖ψ (0, 0)‖ ^ 2 + ‖ψ (0, 1)‖ ^ 2 +
+      (‖ψ (1, 0)‖ ^ 2 + ‖ψ (1, 1)‖ ^ 2) = 1 := by
+    simpa only [Normalized, Fintype.sum_prod_type, Fin.sum_univ_two] using hψ
+  have hnorm := norm_sub_le (ψ (0, 0) * ψ (1, 1)) (ψ (0, 1) * ψ (1, 0))
+  rw [norm_mul, norm_mul] at hnorm
+  rw [pureConcurrence, Matrix.det_fin_two]
+  change 2 * ‖ψ (0, 0) * ψ (1, 1) - ψ (0, 1) * ψ (1, 0)‖ ≤ 1
+  nlinarith only [hsum, hnorm, sq_nonneg (‖ψ (0, 0)‖ - ‖ψ (1, 1)‖),
+    sq_nonneg (‖ψ (0, 1)‖ - ‖ψ (1, 0)‖)]
+
 private theorem det_fin_four (M : Matrix (Fin 4) (Fin 4) ℂ) :
     M.det =
       M 0 0 * (!![M 1 1, M 1 2, M 1 3; M 2 1, M 2 2, M 2 3; M 3 1, M 3 2, M 3 3]).det -
@@ -117,6 +130,52 @@ theorem partialTranspose_det_shift_concurrence
   have hw : (∑ i, ψ i * conj (ψ i)) = (1 : ℂ) := by
     exact (outerProduct_density hψ).2
   simpa only [hw, concurrence_half_sq, one_mul] using partialTranspose_det_shift ψ x
+
+private theorem reduced_quadratic_roots
+    (ψ : QState (Fin 2 × Fin 2)) (hψ : Normalized ψ) (x : ℂ) :
+    let C := pureConcurrence ψ
+    let d := Real.sqrt (1 - C ^ 2)
+    (x - (((1 + d) / 2 : ℝ) : ℂ)) * (x - (((1 - d) / 2 : ℝ) : ℂ)) =
+      x ^ 2 - x + ((C / 2 : ℝ) : ℂ) ^ 2 := by
+  dsimp only
+  let C := pureConcurrence ψ
+  let d := Real.sqrt (1 - C ^ 2)
+  have hC₀ : 0 ≤ C := by unfold C pureConcurrence; positivity
+  have hd : d ^ 2 = 1 - C ^ 2 := by
+    exact Real.sq_sqrt (by nlinarith only [hC₀, pureConcurrence_le_one ψ hψ, sq_nonneg (1 - C)])
+  have hsum : (((1 + d) / 2 : ℝ) : ℂ) + (((1 - d) / 2 : ℝ) : ℂ) = 1 := by
+    exact_mod_cast (show (1 + d) / 2 + (1 - d) / 2 = (1 : ℝ) by ring)
+  have hprod : (((1 + d) / 2 : ℝ) : ℂ) * (((1 - d) / 2 : ℝ) : ℂ) =
+      ((C / 2 : ℝ) : ℂ) ^ 2 := by
+    exact_mod_cast (show (1 + d) / 2 * ((1 - d) / 2) = (C / 2) ^ 2 by
+      nlinarith only [hd])
+  calc
+    _ = x ^ 2 - ((((1 + d) / 2 : ℝ) : ℂ) + (((1 - d) / 2 : ℝ) : ℂ)) * x +
+        ((((1 + d) / 2 : ℝ) : ℂ) * (((1 - d) / 2 : ℝ) : ℂ)) := by ring
+    _ = _ := by rw [hsum, one_mul, hprod]
+
+/-- The characteristic polynomial of the first marginal splits at the two
+roots of Eq. (6), with multiplicities. -/
+theorem reduced_det_shift_roots
+    (ψ : QState (Fin 2 × Fin 2)) (hψ : Normalized ψ) (x : ℂ) :
+    let d := Real.sqrt (1 - pureConcurrence ψ ^ 2)
+    (x • (1 : Matrix (Fin 2) (Fin 2) ℂ) - PartialTrace (outerProduct ψ)).det =
+      (x - (((1 + d) / 2 : ℝ) : ℂ)) * (x - (((1 - d) / 2 : ℝ) : ℂ)) :=
+  (reduced_det_shift_concurrence ψ hψ x).trans (reduced_quadratic_roots ψ hψ x).symm
+
+/-- The characteristic polynomial of the partially transposed projector
+splits at the four roots of Eq. (8), with multiplicities. -/
+theorem partialTranspose_det_shift_roots
+    (ψ : QState (Fin 2 × Fin 2)) (hψ : Normalized ψ) (x : ℂ) :
+    let C := pureConcurrence ψ
+    let d := Real.sqrt (1 - C ^ 2)
+    (x • (1 : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) -
+      PartialTranspose (outerProduct ψ)).det =
+      (x - ((C / 2 : ℝ) : ℂ)) * (x + ((C / 2 : ℝ) : ℂ)) *
+        ((x - (((1 + d) / 2 : ℝ) : ℂ)) * (x - (((1 - d) / 2 : ℝ) : ℂ))) := by
+  dsimp only
+  rw [partialTranspose_det_shift_concurrence ψ hψ, reduced_quadratic_roots ψ hψ]
+  ring
 
 /-- In the pure two-qubit case the determinant of the partial transpose is
 minus the fourth power of half the concurrence, by Eq. (8). -/
