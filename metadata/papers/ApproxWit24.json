@@ -1,0 +1,132 @@
+{
+  "authors": [
+    "Samuel Dai",
+    "Ning Bao"
+  ],
+  "year": "2024",
+  "cite_key": "DaiBao2024ApproxWit",
+  "summary": "Approximate witness detection and a spherical model for convex-body approximation.",
+  "id": "ApproxWit24",
+  "title": "Entanglement Detection by Approximate Entanglement Witnesses",
+  "arxiv_id": "2402.14755",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2402.14755v2",
+    "version": "v2",
+    "sha256": "316da0346b20c596b10d25ffb98d9613b254a85fe45456ed3e3ac71b66d40bae"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.1, cap definition, Eqs. (4)–(5)",
+      "statement": "Removing the displayed caps leaves a polytope approximating the ball.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§4.1 and footnote 6, geometric covering step",
+      "statement": "A covering of unit directions controls the radial approximation of the retained halfspaces.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 4.1 and §5",
+      "statement": "The revised facet budget gives the stated relative-volume limit and transfer to subsequent models.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ApproxWit24.covering_halfspaces_sandwich",
+      "claims": [
+        "c002"
+      ],
+      "note": "Correctly oriented halfspaces of offset s contain radius s and lie within radius s divided by 1−ε²/2 for Euclidean covering radius ε."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ApproxWit24.printedCapIntersection_empty_of_opposite",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "With two opposite normals and a positive offset the surviving set is empty. The radial sandwich is obtained for halfspaces of the reverse orientation.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§4.1, definition of the caps and Eq. (4), p. 5",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "The printed inequality removes the side of the ball facing away from the cap normal.",
+      "source": {
+        "locator": "§4.1, definition of the caps and Eq. (4), p. 5",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2402.14755v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With two opposite normals and a positive offset the surviving set is empty. The radial sandwich is obtained for halfspaces of the reverse orientation."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ApproxWit24.printedCapIntersection_empty_of_opposite",
+          "file": "QatlibQuantumEntanglement/Papers/ApproxWit24/CapOrientation.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the cap construction and radial bounds behind the spherical approximation.",
+      "boundary": "The literal cap-complement formula is empty for opposite normals at positive offset. Correctly oriented halfspaces from a unit covering lattice give exact inner and outer radius bounds. The transfer to the geometry of separable operator states remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ApproxWit24.covering_halfspaces_sandwich",
+          "coverage": "restricted",
+          "note": "Correctly oriented halfspaces of offset s contain radius s and lie within radius s divided by 1−ε²/2 for Euclidean covering radius ε."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the facet-size versus relative-volume asymptotics of the revised spherical model.",
+      "boundary": "Finite radial bounds are proved for a genuine covering set. The covering count and relative-volume limit in Theorem 4.1 remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated number of witness hyperplanes and the covering requirement.",
+      "boundary": "The geometric statements use the given normal family. Constructing a normal family with the reported exponential facet budget remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

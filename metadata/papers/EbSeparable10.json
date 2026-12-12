@@ -1,0 +1,155 @@
+{
+  "authors": [
+    "Bang-Hai Wang",
+    "Qin Li",
+    "Dongyang Long"
+  ],
+  "year": "2010",
+  "cite_key": "WangLiLong2010EbSeparable",
+  "doi": "10.1088/1751-8113/44/18/185305",
+  "summary": "Separable-state preparation by local entanglement-breaking branches.",
+  "id": "EbSeparable10",
+  "title": "The Origin of Separable States and Separability Criteria from Entanglement-breaking Channels",
+  "arxiv_id": "1004.3496",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1004.3496v3",
+    "version": "v3",
+    "sha256": "ee95350b0785f01882c28cd8fe8faf273d32340f82c6d61ad5f24a1ba46c3df4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Eqs. (8)–(13)",
+      "statement": "Every separable operator can be prepared from maximally entangled input using a local entanglement-breaking map.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Discussion following Eq. (13), including the trace-decreasing branch example",
+      "statement": "The normalized maximally entangled input produces the target on a successful branch.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–IV",
+      "statement": "The remaining criteria and connections with positive maps and output channels hold in their stated settings.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_maxEntInput",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact maximally entangled input produces the transpose of each local effect tensored with its prepared state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_from_maxEntInput",
+      "claims": [
+        "c001"
+      ],
+      "note": "Realizes every finite equal-dimension positive product sum after choosing the transposed first factors as effects."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_pairing",
+      "claims": [
+        "c002"
+      ],
+      "note": "The branch trace equals the pairing against the effects weighted by prepared traces."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_nonincreasing_of_target_trace",
+      "claims": [
+        "c002"
+      ],
+      "note": "A trace-one target makes the associated branch trace nonincreasing on all positive inputs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_successTrace",
+      "claims": [
+        "c002"
+      ],
+      "note": "For equal local dimensions the normalized input gives success weight 1/d and the map is trace nonincreasing."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the local map realization of separable states and the separability criteria from entanglement-breaking maps.",
+      "boundary": "For equal finite dimensions, each positive product sum is realized by a measure–prepare map acting on the maximally entangled input with transposed measurement effects. The trace-one target yields a trace-nonincreasing branch. The unequal-dimension extension, trace-preserving completions and other separability criteria remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_maxEntInput",
+          "coverage": "restricted",
+          "note": "The exact maximally entangled input produces the transpose of each local effect tensored with its prepared state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_nonincreasing_of_target_trace",
+          "coverage": "partial_support",
+          "note": "A trace-one target makes the associated branch trace nonincreasing on all positive inputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_pairing",
+          "coverage": "partial_support",
+          "note": "The branch trace equals the pairing against the effects weighted by prepared traces."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_from_maxEntInput",
+          "coverage": "restricted",
+          "note": "Realizes every finite equal-dimension positive product sum after choosing the transposed first factors as effects."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_successTrace",
+          "coverage": "partial_support",
+          "note": "For equal local dimensions the normalized input gives success weight 1/d and the map is trace nonincreasing."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "B",
+      "target": "Verify the postselection success probability with normalized maximally entangled input.",
+      "boundary": "For a normalized target and equal local dimension d the success probability of the trace-nonincreasing branch is exactly 1/d. The general rectangular construction remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_nonincreasing_of_target_trace",
+          "coverage": "partial_support",
+          "note": "A trace-one target makes the associated branch trace nonincreasing on all positive inputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_pairing",
+          "coverage": "partial_support",
+          "note": "The branch trace equals the pairing against the effects weighted by prepared traces."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_successTrace",
+          "coverage": "partial_support",
+          "note": "For equal local dimensions the normalized input gives success weight 1/d and the map is trace nonincreasing."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

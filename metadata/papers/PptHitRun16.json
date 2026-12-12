@@ -1,0 +1,133 @@
+{
+  "authors": [
+    "Konrad Szymański",
+    "Benoît Collins",
+    "Tomasz Szarek",
+    "Karol Życzkowski"
+  ],
+  "year": "2016",
+  "cite_key": "SzymanskiEtAl2016PptHitRun",
+  "doi": "10.1088/1751-8121/aa70f5",
+  "summary": "Geometry and hit-and-run sampling of the positive-partial-transpose state space.",
+  "id": "PptHitRun16",
+  "title": "Convex set of quantum states with positive partial transpose analysed by hit and run algorithm",
+  "arxiv_id": "1611.01194",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1611.01194v2",
+    "version": "v2",
+    "sha256": "186311db187798e899836b46edd75eb2d94fa2a1aef4dcb1e52eaa0efdfd06aa"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, geometry of the state and PPT bodies",
+      "statement": "The trace-one center, radius formula and partial transpose give the stated inscribed PPT ball.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2.1, Eqs. (2.1)–(2.3), §§4–5",
+      "statement": "The hit-and-run chain has the reported convergence, sample costs and limiting spectral distributions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared distance on the trace-one Hermitian slice is the purity minus 1/d."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_partialTranspose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Partial transpose preserves the squared distance from the mixed state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.ppt_of_centeredTraceSquare",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every Hermitian trace-one matrix within the given squared radius is positive and has positive partial transpose."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.pure_centeredTraceSquare",
+      "claims": [
+        "c001"
+      ],
+      "note": "A computational pure state has the printed exterior squared radius."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.faceCenter_centeredTraceSquare",
+      "claims": [
+        "c001"
+      ],
+      "note": "A computational face center has the printed interior squared radius."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the geometry of the PPT body and the model for hit-and-run sampling.",
+      "boundary": "The centered trace-square identity, partial-transpose invariance and the inscribed PPT ball are proved in finite dimensions. Computational pure states and coordinate-face centers give the stated radial values. The transition law and sample statistics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_eq",
+          "coverage": "partial_support",
+          "note": "The squared distance on the trace-one Hermitian slice is the purity minus 1/d."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_partialTranspose",
+          "coverage": "partial_support",
+          "note": "Partial transpose preserves the squared distance from the mixed state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.faceCenter_centeredTraceSquare",
+          "coverage": "partial_support",
+          "note": "A computational face center has the printed interior squared radius."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.ppt_of_centeredTraceSquare",
+          "coverage": "partial_support",
+          "note": "Every Hermitian trace-one matrix within the given squared radius is positive and has positive partial transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptHitRun16.pure_centeredTraceSquare",
+          "coverage": "partial_support",
+          "note": "A computational pure state has the printed exterior squared radius."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify convergence to the uniform distribution and the reported large-dimension spectral law.",
+      "boundary": "The finite geometric constants have exact formulas. Doeblin convergence, total variation rates and the spectral limit remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the cost comparison and required sampling budgets for the PPT body.",
+      "boundary": "Only the finite geometric conditions are proved. Runtime and statistical-efficiency comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

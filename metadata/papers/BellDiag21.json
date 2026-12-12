@@ -1,0 +1,152 @@
+{
+  "authors": [
+    "Anindita Bera",
+    "Filip A. Wudarski",
+    "Gniewomir Sarbicki",
+    "Dariusz Chruściński"
+  ],
+  "year": "2021",
+  "cite_key": "BeraEtAl2021BellDiag",
+  "doi": "10.1103/physreva.105.052401",
+  "summary": "Four-dimensional Bell diagonal witnesses, their midpoint decomposition and optimization.",
+  "id": "BellDiag21",
+  "title": "A class of Bell diagonal entanglement witnesses in $\\mathbb{C}^4 \\otimes \\mathbb{C}^4$: optimization and the spanning property",
+  "arxiv_id": "2112.15183",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2112.15183v1",
+    "version": "v1",
+    "sha256": "5579fc4c7fb8f9bb7385e009e44a0a83254dd4f4a4fc9514b12546aabc7f3571"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.B, Eqs. (30) and (36)–(38)",
+      "statement": "At the class-I midpoint the witness decomposes into positive rank-one and partial-transposed positive contributions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV.B, text accompanying Eq. (38)",
+      "statement": "The matrix A in the midpoint decomposition is positive definite.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§IV.A–C, Theorems 1–2 and Appendices A–C",
+      "statement": "The angle families give the stated zero-product spans, witness subtractions and optimality properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.midpoint_decomposition",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact 16-dimensional matrix identity realizes Eq. (36)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The weighted antisymmetric blocks form a diagonal congruence of the positive complement of the flip."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_not_posDef",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_annihilates",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The matrix is a diagonal congruence of the positive complement of the flip. It annihilates each equal-index computational ket, so the stated positive definiteness fails.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§IV.B, Eq. (38), p. 5",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The positive matrix A of Eq. (38) is singular.",
+      "source": {
+        "locator": "§IV.B, Eq. (38), p. 5",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2112.15183v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The matrix is a diagonal congruence of the positive complement of the flip. It annihilates each equal-index computational ket, so the stated positive definiteness fails."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_not_posDef",
+          "file": "QatlibQuantumEntanglement/Papers/BellDiag21/MidpointDecomposition.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_annihilates",
+          "file": "QatlibQuantumEntanglement/Papers/BellDiag21/MidpointDecomposition.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the two angle families, the midpoint decomposition and the optimality and spanning arguments.",
+      "boundary": "The exact class-I midpoint decomposition and positive semidefinite summand are proved. The summand has a kernel containing every equal-index computational ket. The generic optimizations, spanning results and class-II family remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_posSemidef",
+          "coverage": "full",
+          "note": "The weighted antisymmetric blocks form a diagonal congruence of the positive complement of the flip."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag21.midpoint_decomposition",
+          "coverage": "full",
+          "note": "The exact 16-dimensional matrix identity realizes Eq. (36)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

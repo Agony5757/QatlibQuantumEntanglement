@@ -603,6 +603,37 @@
     "statement": "theorem posSemidef_of_trace_purity : ∀ {I : Type u_1} [inst : Fintype I] [DecidableEq I] {Y : Matrix I I ℂ},\n  Y.IsHermitian → 0 ≤ Y.trace.re → (↑(Fintype.card I) - 1) * (Y * Y).trace.re ≤ Y.trace.re ^ 2 → Y.PosSemidef",
     "statement_sha256": "e541291bb0615c127bf1d2b25436a1bd6ab2f30594459fadc552891894a5d200"
   },
+  "QatlibQuantumEntanglement.Papers.ApproxWit24.covering_halfspaces_sandwich": {
+    "file": "QatlibQuantumEntanglement/Papers/ApproxWit24/CapOrientation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ApproxWit24.CapOrientation",
+    "note": "A unit-normal covering set gives both radial bounds for the\ncorrectly oriented halfspace approximation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ApproxWit24"
+      }
+    ],
+    "statement": "theorem covering_halfspaces_sandwich : ∀ {E : Type u_1} {ι : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (normal : ι → E),\n  (∀ (i : ι), ‖normal i‖ = 1) →\n    ∀ {offset ε : ℝ},\n      0 ≤ offset →\n        0 ≤ ε →\n          0 < 1 - ε ^ 2 / 2 →\n            (∀ (u : E), ‖u‖ = 1 → ∃ i, ‖u - normal i‖ ≤ ε) →\n              Metric.closedBall 0 offset ⊆ QatlibQuantumEntanglement.Papers.ApproxWit24.inwardHalfspaces normal offset ∧\n                QatlibQuantumEntanglement.Papers.ApproxWit24.inwardHalfspaces normal offset ⊆\n                  Metric.closedBall 0 (offset / (1 - ε ^ 2 / 2))",
+    "statement_sha256": "58ffe06e5027d1b59aa771e441213bcd1622b12c406963e8b688807245e89843"
+  },
+  "QatlibQuantumEntanglement.Papers.ApproxWit24.printedCapIntersection_empty_of_opposite": {
+    "file": "QatlibQuantumEntanglement/Papers/ApproxWit24/CapOrientation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ApproxWit24.CapOrientation",
+    "note": "Opposite unit directions make the literal Eq. (4) intersection\nempty at a strictly positive offset.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ApproxWit24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem printedCapIntersection_empty_of_opposite : ∀ {E : Type u_1} {ι : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (normal : ι → E)\n  {offset : ℝ},\n  0 < offset →\n    ∀ (i j : ι),\n      normal j = -normal i → QatlibQuantumEntanglement.Papers.ApproxWit24.printedCapIntersection normal offset = ∅",
+    "statement_sha256": "5c9ea7edf00ccfe6ee8c660593fc30ec7e9e851eba854a60938b0c686592ce21"
+  },
   "QatlibQuantumEntanglement.Papers.AugBloch23.augmentedBloch_product": {
     "file": "QatlibQuantumEntanglement/Papers/AugBloch23/AugmentedCorrelation.lean",
     "module": "QatlibQuantumEntanglement.Papers.AugBloch23.AugmentedCorrelation",
@@ -666,6 +697,68 @@
     ],
     "statement": "theorem blochCoefficients_sq_le : ∀ {A : Type u_1} {I : Type u_3} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Fintype I] [Nonempty A]\n  (ρ : Matrix A A ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (P : I → Matrix A A ℂ) (r : I → ℝ),\n        ρ = (↑(Fintype.card A))⁻¹ • (1 + ∑ i, ↑(r i) • P i) →\n          (∀ (i : I), (ρ * P i).trace = 2 * ↑(r i) / ↑(Fintype.card A)) →\n            ∑ i, r i ^ 2 ≤ ↑(Fintype.card A) * (↑(Fintype.card A) - 1) / 2",
     "statement_sha256": "8e5158bb7b79e270a6be110eac86f987e78d11da0708867de5ee47b1077efbc8"
+  },
+  "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_annihilates": {
+    "file": "QatlibQuantumEntanglement/Papers/BellDiag21/MidpointDecomposition.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BellDiag21.MidpointDecomposition",
+    "note": "A diagonal computational ket lies in the kernel of Eq. (38).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "BellDiag21",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem antisymmetricSummand_annihilates : ∀ (i : Fin 4), QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand.mulVec (Pi.single (i, i) 1) = 0",
+    "statement_sha256": "044365255b38b14e6081fd9811de2fc2d63ba60e8b9b38c669a852952d11fa10"
+  },
+  "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_not_posDef": {
+    "file": "QatlibQuantumEntanglement/Papers/BellDiag21/MidpointDecomposition.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BellDiag21.MidpointDecomposition",
+    "note": "The positive summand in the midpoint decomposition is singular.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "BellDiag21",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem antisymmetricSummand_not_posDef : ¬QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand.PosDef",
+    "statement_sha256": "aabb80c5d2f9bcecb672c22b231e8c52e89194592064f2a8141809db7fe2e4b3"
+  },
+  "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/BellDiag21/MidpointDecomposition.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BellDiag21.MidpointDecomposition",
+    "note": "The midpoint summand is positive, by diagonal congruence of the\npositive complement of the flip.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellDiag21"
+      }
+    ],
+    "statement": "theorem antisymmetricSummand_posSemidef : QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand.PosSemidef",
+    "statement_sha256": "6910c4d0e12b3dab8102eff1a954ed362bea9993d6703932ad9c74a23982efe5"
+  },
+  "QatlibQuantumEntanglement.Papers.BellDiag21.midpoint_decomposition": {
+    "file": "QatlibQuantumEntanglement/Papers/BellDiag21/MidpointDecomposition.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BellDiag21.MidpointDecomposition",
+    "note": "Eq. (36). The midpoint is the sum of twice the alternating projector\nand the partial transpose of the matrix in Eq. (38).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellDiag21"
+      }
+    ],
+    "statement": "theorem midpoint_decomposition : QatlibQuantumEntanglement.Papers.BellDiag21.midpointWitness =\n  2 • Qatlib.Foundations.PPTMatrix.OperatorCones.pureState QatlibQuantumEntanglement.Papers.BellDiag21.alternatingKet +\n    Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n      QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand",
+    "statement_sha256": "8a105ca4b99a7dc904c2c70100ff5978bfe72a6d1b77ad22faf85bb91938393c"
   },
   "QatlibQuantumEntanglement.Papers.BlindGraph23.colorFidelity_lowerBound": {
     "file": "QatlibQuantumEntanglement/Papers/BlindGraph23/ColorProjectors.lean",
@@ -1671,6 +1764,86 @@
     ],
     "statement": "theorem exists_density_shift : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] [Nonempty I] {W : Matrix I I ℂ},\n  W.IsHermitian → ∃ ρ c scale, ρ.PosSemidef ∧ ρ.trace = 1 ∧ 0 ≤ c ∧ 0 < scale ∧ ρ - ↑c • 1 = ↑scale • W",
     "statement_sha256": "3b7a6560e9c40d6140d1e90673135121e2375556f47c25ef0995f9820cdc8ae3"
+  },
+  "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_maxEntInput": {
+    "file": "QatlibQuantumEntanglement/Papers/EbSeparable10/SeparablePreparation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation",
+    "note": "The unnormalized maximally entangled input yields the transpose of\neach measurement effect tensored with its prepared output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EbSeparable10"
+      }
+    ],
+    "statement": "theorem measurePrepare_maxEntInput : ∀ {d k : ℕ} (K σ : Fin k → Matrix (Fin d) (Fin d) ℂ),\n  (Qatlib.Foundations.PPTMatrix.OperatorCones.refMap (Fin d)\n        (Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ))\n      (Qatlib.Foundations.PPTMatrix.OperatorCones.pureState (Qatlib.Papers.PPTCompose26.Composition.omegaVec d)) =\n    ∑ a, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((K a).conjTranspose * K a).transpose (σ a)",
+    "statement_sha256": "d24b5408ada26c6d948cd38919985311a47cb47d918df09bacb208b3773e3f68"
+  },
+  "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_nonincreasing_of_target_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/EbSeparable10/SeparablePreparation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation",
+    "note": "Unit trace of the target product sum makes the constructed\ncompletely positive branch trace nonincreasing on positive inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "EbSeparable10"
+      }
+    ],
+    "statement": "theorem measurePrepare_trace_nonincreasing_of_target_trace : ∀ {d k : ℕ} (K A σ : Fin k → Matrix (Fin d) (Fin d) ℂ),\n  (∀ (a : Fin k), (K a).conjTranspose * K a = (A a).transpose) →\n    (∀ (a : Fin k), (σ a).PosSemidef) →\n      (∑ a, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (A a) (σ a)).trace = 1 →\n        ∀ (X : Matrix (Fin d) (Fin d) ℂ),\n          X.PosSemidef → ((Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ) X).trace.re ≤ X.trace.re",
+    "statement_sha256": "4871b0b2ab44a0a623cbc7bb6bc6c64102da9c61722c2855a7b524379134a746"
+  },
+  "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_trace_pairing": {
+    "file": "QatlibQuantumEntanglement/Papers/EbSeparable10/SeparablePreparation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation",
+    "note": "Tracing the branch output gives a trace pairing against the\nmeasurement effects weighted by the prepared traces.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "EbSeparable10"
+      }
+    ],
+    "statement": "theorem measurePrepare_trace_pairing : ∀ {d k : ℕ} (K σ : Fin k → Matrix (Fin d) (Fin d) ℂ) (X : Matrix (Fin d) (Fin d) ℂ),\n  ((Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ) X).trace =\n    ((∑ a, (σ a).trace • ((K a).conjTranspose * K a)) * X).trace",
+    "statement_sha256": "56d5182f58f5dd6628951f2673709c4949d8ee167fb66e104a50db18b409dcec"
+  },
+  "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_from_maxEntInput": {
+    "file": "QatlibQuantumEntanglement/Papers/EbSeparable10/SeparablePreparation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation",
+    "note": "Every finite positive product decomposition in equal local\ndimensions is obtained by a measure-and-prepare branch. The normalized\ninput yields the target multiplied by the reciprocal local dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EbSeparable10"
+      }
+    ],
+    "statement": "theorem positiveProducts_from_maxEntInput : ∀ {d k : ℕ} (A σ : Fin k → Matrix (Fin d) (Fin d) ℂ),\n  (∀ (i : Fin k), (A i).PosSemidef) →\n    (∀ (i : Fin k), (σ i).PosSemidef) →\n      ∃ K,\n        (∀ (a : Fin k), (K a).conjTranspose * K a = (A a).transpose) ∧\n          Qatlib.Foundations.PPTMatrix.OperatorCones.IsEntanglementBreaking\n              (Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ) ∧\n            (Qatlib.Foundations.PPTMatrix.OperatorCones.refMap (Fin d)\n                  (Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ))\n                QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector =\n              (↑d)⁻¹ • ∑ a, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (A a) (σ a)",
+    "statement_sha256": "7f42562920ec3f54eb4c117f55cc91c92c3e0d580fb6911a34eb3ca5475314ad"
+  },
+  "QatlibQuantumEntanglement.Papers.EbSeparable10.positiveProducts_successTrace": {
+    "file": "QatlibQuantumEntanglement/Papers/EbSeparable10/SeparablePreparation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation",
+    "note": "When the selected target has trace one, the branch from the normalized\nmaximally entangled state has success weight 1/d.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "EbSeparable10"
+      }
+    ],
+    "statement": "theorem positiveProducts_successTrace : ∀ {d k : ℕ} (A σ : Fin k → Matrix (Fin d) (Fin d) ℂ),\n  (∀ (i : Fin k), (A i).PosSemidef) →\n    (∀ (i : Fin k), (σ i).PosSemidef) →\n      (∑ a, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (A a) (σ a)).trace = 1 →\n        ∃ K,\n          Qatlib.Foundations.PPTMatrix.OperatorCones.IsEntanglementBreaking\n              (Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ) ∧\n            ((Qatlib.Foundations.PPTMatrix.OperatorCones.refMap (Fin d)\n                      (Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ))\n                    QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector).trace =\n                (↑d)⁻¹ ∧\n              ∀ (X : Matrix (Fin d) (Fin d) ℂ),\n                X.PosSemidef → ((Qatlib.Papers.PPTCompose26.Composition.measurePrepareMap K σ) X).trace.re ≤ X.trace.re",
+    "statement_sha256": "d75c3a8b7ae1319e5dbbfd5518072dd98a64f1beb6a98c4e945136ace05d441d"
   },
   "QatlibQuantumEntanglement.Papers.EdgeWitness00.exists_identity_shift_witness": {
     "file": "QatlibQuantumEntanglement/Papers/EdgeWitness00/KernelWitness.lean",
@@ -3010,6 +3183,102 @@
     "statement": "theorem tripartiteBlock_traceNorm_le : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} {I : Type u_5} {J : Type u_6} {K : Type u_7} {S : Type u_8}\n  [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : Fintype C] [inst_3 : DecidableEq A] [inst_4 : DecidableEq B]\n  [inst_5 : Fintype I] [inst_6 : Fintype J] [inst_7 : Fintype K] [inst_8 : Fintype S] [DecidableEq I] [DecidableEq J]\n  [DecidableEq K] (P : I → Matrix A A ℂ) (Q : J → Matrix B B ℂ) (R : K → Matrix C C ℂ) (p : S → ℝ)\n  (X : S → Matrix A A ℂ) (Y : S → Matrix B B ℂ) (Z : S → Matrix C C ℂ) {a b c : ℝ},\n  (∀ (s : S), 0 ≤ p s) →\n    ∑ s, p s = 1 →\n      (∀ (s : S), (X s).trace = 1) →\n        (∀ (s : S), (Y s).trace = 1) →\n          (∀ (s : S),\n              (QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm fun i =>\n                    (X s * P i).trace) ^\n                  2 ≤\n                a) →\n            (∀ (s : S),\n                (QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm fun j =>\n                      (Y s * Q j).trace) ^\n                    2 ≤\n                  b) →\n              (∀ (s : S),\n                  (QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm fun k =>\n                      (Z s * R k).trace) ≤\n                    c) →\n                (QatlibQuantumEntanglement.Papers.MultiBloch20.tripartiteBlock P Q R\n                      (∑ s,\n                        ↑(p s) •\n                          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (X s)\n                            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Y s) (Z s)))).traceNorm ≤\n                  √(1 + a) * (√(1 + b) * c)",
     "statement_sha256": "ae3e2f214505bf50a9ac1d5ee9c5ca7bd3b1539f9d34c18768651047dffb59bd"
   },
+  "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_attains_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiMirror25/GhzMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror",
+    "note": "A product computational state with one excited bit attains the\ncanonical upper threshold.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMirror25"
+      }
+    ],
+    "statement": "theorem canonicalGhzWitness_attains_upper : ∀ {n : ℕ},\n  2 ≤ n →\n    ∃ s,\n      (QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness n * Matrix.single s s 1).trace.re =\n        QatlibQuantumEntanglement.Papers.MultiMirror25.ghzScale n / 2",
+    "statement_sha256": "cd1ba7e108173d1992bd9b60d6df85be3f74b5e184604be5a86d2fb4722c7bb4"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiMirror25/GhzMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror",
+    "note": "The canonical witness has unit trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMirror25"
+      }
+    ],
+    "statement": "theorem canonicalGhzWitness_trace : ∀ {n : ℕ} [NeZero n], 2 ≤ n → (QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness n).trace = 1",
+    "statement_sha256": "e51f88f5e17414946b8c04b805a9a15bb32df333697448cc4e048fb7cbd12e52"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiMirror25/GhzMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror",
+    "note": "The exact mirrored score is bounded above by the original\nthreshold on all positive trace-one states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMirror25"
+      }
+    ],
+    "statement": "theorem canonicalGhzWitness_upper : ∀ {n : ℕ} [NeZero n],\n  2 ≤ n →\n    ∀\n      (ρ :\n        Matrix (QatlibQuantumEntanglement.Papers.MultiMirror25.Bits n)\n          (QatlibQuantumEntanglement.Papers.MultiMirror25.Bits n) ℂ),\n      ρ.PosSemidef →\n        ρ.trace = 1 →\n          (QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness n * ρ).trace.re ≤\n            QatlibQuantumEntanglement.Papers.MultiMirror25.ghzScale n / 2",
+    "statement_sha256": "404e56ef981ddba12b1a02f8feea854cb4d528fe73c9832e28f48704c30840bd"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzMirror_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiMirror25/GhzMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror",
+    "note": "The upper witness threshold gives the unnormalized mirror as\na positive multiple of the GHZ projector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMirror25"
+      }
+    ],
+    "statement": "theorem ghzMirror_eq : ∀ {n : ℕ},\n  ↑(QatlibQuantumEntanglement.Papers.MultiMirror25.ghzScale n / 2) • 1 -\n      QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness n =\n    ↑(QatlibQuantumEntanglement.Papers.MultiMirror25.ghzScale n) •\n      QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector n",
+    "statement_sha256": "213ce846ab67d8e9af55db1cc5ad0b42fae29785bbde2710090577424787c260"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzMirror_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiMirror25/GhzMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror",
+    "note": "Dividing the unnormalized mirror by its trace yields the\ncanonical GHZ projector in the normalized convention.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMirror25"
+      }
+    ],
+    "statement": "theorem ghzMirror_normalized : ∀ {n : ℕ},\n  2 ≤ n →\n    ↑(QatlibQuantumEntanglement.Papers.MultiMirror25.ghzScale n)⁻¹ •\n        (↑(QatlibQuantumEntanglement.Papers.MultiMirror25.ghzScale n / 2) • 1 -\n          QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness n) =\n      QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector n",
+    "statement_sha256": "b532762885e9f3eddb73024c063216aee672a18ac7f36626e551e4b46c2ebfe8"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector_density": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiMirror25/GhzMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror",
+    "note": "The two endpoint configurations give a trace-one positive projector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMirror25"
+      }
+    ],
+    "statement": "theorem ghzProjector_density : ∀ (n : ℕ) [NeZero n],\n  (QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector n).PosSemidef ∧\n    (QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector n).trace = 1",
+    "statement_sha256": "d09e2a034f69f243f732e90248a00d7ae4a4e9e145322226bdb80df8f08c12bc"
+  },
   "QatlibQuantumEntanglement.Papers.MultiUpb22.complementState_not_separable": {
     "file": "QatlibQuantumEntanglement/Papers/MultiUpb22/ComplementState.lean",
     "module": "QatlibQuantumEntanglement.Papers.MultiUpb22.ComplementState",
@@ -3041,6 +3310,70 @@
     ],
     "statement": "theorem complementState_ppt_density : ∀ {A : Type u_1} {B : Type u_2} {K : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : Fintype K]\n  [inst_3 : DecidableEq A] [inst_4 : DecidableEq B] [inst_5 : DecidableEq K] (a : K → A → ℂ) (b : K → B → ℂ),\n  (QatlibQuantumEntanglement.Papers.MultiUpb22.productColumns a b).conjTranspose *\n        QatlibQuantumEntanglement.Papers.MultiUpb22.productColumns a b =\n      1 →\n    Fintype.card K < Fintype.card (A × B) →\n      (QatlibQuantumEntanglement.Papers.MultiUpb22.complementState a b).PosSemidef ∧\n        (QatlibQuantumEntanglement.Papers.MultiUpb22.complementState a b).trace = 1 ∧\n          (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n              (QatlibQuantumEntanglement.Papers.MultiUpb22.complementState a b)).PosSemidef",
     "statement_sha256": "6753d50e31ebaef00d90cc7a2cca6a10a798db34269ce779557edd39b65008ef"
+  },
+  "QatlibQuantumEntanglement.Papers.MumWitness19.mumImage_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/MumWitness19/RescaledMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement",
+    "note": "The trace-one MUM map is positive under the efficiency and\ncentered purity hypotheses of Theorem 1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MumWitness19"
+      }
+    ],
+    "statement": "theorem mumImage_posSemidef : ∀ {I : Type u_1} {A : Type u_2} {J : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype A]\n  [inst_3 : DecidableEq A] [inst_4 : Fintype J] [inst_5 : DecidableEq J] (P : A → J → Matrix I I ℂ)\n  (O : A → Matrix J J ℝ) (κ : ℝ) (X : Matrix I I ℂ),\n  2 ≤ Fintype.card I →\n    0 < ↑(Fintype.card I) * κ - 1 →\n      X.IsHermitian →\n        X.trace = 0 →\n          (X * X).trace.re ≤ (↑(Fintype.card I) - 1) / ↑(Fintype.card I) →\n            (∀ (a : A) (j : J), (P a j).IsHermitian) →\n              (∀ (a : A) (j : J), (P a j).trace = 1) →\n                Fintype.card J = Fintype.card I →\n                  (∀ (a : A), ∑ j, P a j = 1) →\n                    (∀ (a : A) (i : J) (b : A) (j : J),\n                        (P a i * P b j).trace.re =\n                          if a = b then if i = j then κ else (1 - κ) / (↑(Fintype.card I) - 1)\n                          else 1 / ↑(Fintype.card I)) →\n                      (∀ (a : A), (O a).transpose * O a = 1) →\n                        (∀ (a : A) (j : J), ∑ i, O a i j = 1) →\n                          (QatlibQuantumEntanglement.Papers.MumWitness19.mumImage P O κ X).PosSemidef ∧\n                            (QatlibQuantumEntanglement.Papers.MumWitness19.mumImage P O κ X).trace = 1",
+    "statement_sha256": "585d7ed193fb12a11ad039ab1f7a46247b826fdd385000fd55b7a3c5c7d7f058"
+  },
+  "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_gram": {
+    "file": "QatlibQuantumEntanglement/Papers/MumWitness19/RescaledMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement",
+    "note": "Affine rescaling multiplies the centered Gram entry by the square\nof the rescaling factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MumWitness19"
+      }
+    ],
+    "statement": "theorem recenter_gram : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (P Q : Matrix I I ℂ) (t : ℝ),\n  0 < Fintype.card I →\n    P.trace = 1 →\n      Q.trace = 1 →\n        (QatlibQuantumEntanglement.Papers.MumWitness19.recenter P t *\n                QatlibQuantumEntanglement.Papers.MumWitness19.recenter Q t).trace.re =\n          t ^ 2 * (P * Q).trace.re + (1 - t ^ 2) / ↑(Fintype.card I)",
+    "statement_sha256": "624986becd6756e73aa4d2f8336081387fac1a258cba2b07af1b505fc3a8b2d6"
+  },
+  "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_mum_gram": {
+    "file": "QatlibQuantumEntanglement/Papers/MumWitness19/RescaledMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement",
+    "note": "The MUM Gram conditions become the MUB Gram conditions after scaling\nthe centered effects by the reciprocal efficiency factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MumWitness19"
+      }
+    ],
+    "statement": "theorem recenter_mum_gram : ∀ {I : Type u_1} {A : Type u_2} {J : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq J] (P : A → J → Matrix I I ℂ) (κ t : ℝ),\n  2 ≤ Fintype.card I →\n    0 < ↑(Fintype.card I) * κ - 1 →\n      t ^ 2 = (↑(Fintype.card I) - 1) / (↑(Fintype.card I) * κ - 1) →\n        (∀ (a : A) (j : J), (P a j).trace = 1) →\n          (∀ (a : A) (i : J) (b : A) (j : J),\n              (P a i * P b j).trace.re =\n                if a = b then if i = j then κ else (1 - κ) / (↑(Fintype.card I) - 1) else 1 / ↑(Fintype.card I)) →\n            ∀ (a : A) (i : J) (b : A) (j : J),\n              (QatlibQuantumEntanglement.Papers.MumWitness19.recenter (P a i) t *\n                      QatlibQuantumEntanglement.Papers.MumWitness19.recenter (P b j) t).trace.re =\n                if a = b then if i = j then 1 else 0 else 1 / ↑(Fintype.card I)",
+    "statement_sha256": "1d280a6527a1a6d42a1208417ffe5ee2588420ae9151adb56c45036fecdc2b83"
+  },
+  "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_trace_complete": {
+    "file": "QatlibQuantumEntanglement/Papers/MumWitness19/RescaledMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement",
+    "note": "The rescaled effects keep trace one and form a complete family when\nthe number of outcomes is the system dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MumWitness19"
+      }
+    ],
+    "statement": "theorem recenter_trace_complete : ∀ {I : Type u_1} {J : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype J] (P : J → Matrix I I ℂ)\n  (t : ℝ),\n  0 < Fintype.card I →\n    Fintype.card J = Fintype.card I →\n      (∀ (j : J), (P j).trace = 1) →\n        ∑ j, P j = 1 →\n          (∀ (j : J), (QatlibQuantumEntanglement.Papers.MumWitness19.recenter (P j) t).trace = 1) ∧\n            ∑ j, QatlibQuantumEntanglement.Papers.MumWitness19.recenter (P j) t = 1",
+    "statement_sha256": "a3f035a8434deda07039278bd9245e6c9e716b56d0f0fed7ffdc2beb87369286"
   },
   "QatlibQuantumEntanglement.Papers.OptimalWit11.no_positive_subtraction_iff_no_rankOne_subtraction": {
     "file": "QatlibQuantumEntanglement/Papers/OptimalWit11/RankOneSubtraction.lean",
@@ -3375,6 +3708,86 @@
     ],
     "statement": "theorem trace_le_of_chiFeasible : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] {ρ S : Matrix (A × B) (A × B) ℂ} {p : ℕ},\n  QatlibQuantumEntanglement.Papers.PptCost24.ChiFeasible ρ p S → ρ.trace.re ≤ S.trace.re",
     "statement_sha256": "f8ddbba01e678035e920220273cd1170aa3f4d3dc1955ce078213820a85b4803"
+  },
+  "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/PptHitRun16/PptBall.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PptHitRun16.PptBall",
+    "note": "The radial statistic is the purity defect from the mixed state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PptHitRun16"
+      }
+    ],
+    "statement": "theorem centeredTraceSquare_eq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (X : Matrix I I ℂ),\n  0 < Fintype.card I →\n    X.trace = 1 →\n      QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare X = (X * X).trace.re - (↑(Fintype.card I))⁻¹",
+    "statement_sha256": "0d97c2922c45fbe3aa23b3fa20aa084832b9f16eacf70cb5cec9389d9dbeedd6"
+  },
+  "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_partialTranspose": {
+    "file": "QatlibQuantumEntanglement/Papers/PptHitRun16/PptBall.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PptHitRun16.PptBall",
+    "note": "Partial transpose preserves the radial statistic of trace-one\nHermitian matrices, including the scale used in §4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PptHitRun16"
+      }
+    ],
+    "statement": "theorem centeredTraceSquare_partialTranspose : ∀ {A : Type u_2} {B : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] (X : Matrix (A × B) (A × B) ℂ),\n  0 < Fintype.card (A × B) →\n    X.trace = 1 →\n      QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare\n          (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef X) =\n        QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare X",
+    "statement_sha256": "19570f7a2c66335d2a672fbfd7119293a3b151c5a21bedffc08ce3a20fe62c7c"
+  },
+  "QatlibQuantumEntanglement.Papers.PptHitRun16.faceCenter_centeredTraceSquare": {
+    "file": "QatlibQuantumEntanglement/Papers/PptHitRun16/PptBall.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PptHitRun16.PptBall",
+    "note": "The face center realizes the inner radius appearing in §4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PptHitRun16"
+      }
+    ],
+    "statement": "theorem faceCenter_centeredTraceSquare : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (i : I),\n  2 ≤ Fintype.card I →\n    QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare\n        (QatlibQuantumEntanglement.Papers.PptHitRun16.faceCenter i) =\n      (↑(Fintype.card I) * (↑(Fintype.card I) - 1))⁻¹",
+    "statement_sha256": "45a444917993b44cfc0ad159170d7913c61ec77e709987a552f7a56828c12c9a"
+  },
+  "QatlibQuantumEntanglement.Papers.PptHitRun16.ppt_of_centeredTraceSquare": {
+    "file": "QatlibQuantumEntanglement/Papers/PptHitRun16/PptBall.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PptHitRun16.PptBall",
+    "note": "The entire stated inscribed ball is contained in the PPT state\nspace, in every finite bipartite dimension d at least two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PptHitRun16"
+      }
+    ],
+    "statement": "theorem ppt_of_centeredTraceSquare : ∀ {A : Type u_2} {B : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] (X : Matrix (A × B) (A × B) ℂ),\n  2 ≤ Fintype.card (A × B) →\n    X.IsHermitian →\n      X.trace = 1 →\n        QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare X ≤\n            (↑(Fintype.card (A × B)) * (↑(Fintype.card (A × B)) - 1))⁻¹ →\n          X.PosSemidef ∧ (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef X).PosSemidef",
+    "statement_sha256": "bc3881a2dd49d85296753ee1bfcfeb225456a93e470d02b8adf17d2a80f61b6c"
+  },
+  "QatlibQuantumEntanglement.Papers.PptHitRun16.pure_centeredTraceSquare": {
+    "file": "QatlibQuantumEntanglement/Papers/PptHitRun16/PptBall.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PptHitRun16.PptBall",
+    "note": "A rank-one computational state attains the exterior radius\nfrom the trace-one center.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PptHitRun16"
+      }
+    ],
+    "statement": "theorem pure_centeredTraceSquare : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (i : I),\n  0 < Fintype.card I →\n    QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare (Matrix.single i i 1) = 1 - (↑(Fintype.card I))⁻¹",
+    "statement_sha256": "1010e08f18724509e0817712e250edd5fb3ecab65e4862fd906d93addc12abfe"
   },
   "QatlibQuantumEntanglement.Papers.PptIndist17.effect_eq_zero_of_zero_pairing_tensorPower": {
     "file": "QatlibQuantumEntanglement/Papers/PptIndist17/DefinitePairing.lean",
@@ -4223,6 +4636,54 @@
     ],
     "statement": "theorem trace_realPart_eq_one : ∀ {n : Type u_1} [inst : Fintype n] {X : Matrix n n ℂ},\n  X.IsHermitian → X.trace = 1 → (QatlibQuantumEntanglement.Papers.RealWitness24.realPart X).trace = 1",
     "statement_sha256": "99e89530dda6807b86410ce5050c6d93e1da977a7cadeae12d8b2a50ae79812e"
+  },
+  "QatlibQuantumEntanglement.Papers.RelativWit09.bellColumns_orthonormal": {
+    "file": "QatlibQuantumEntanglement/Papers/RelativWit09/WignerSpin.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RelativWit09.WignerSpin",
+    "note": "The four single-particle Bell kets are orthonormal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RelativWit09"
+      }
+    ],
+    "statement": "theorem bellColumns_orthonormal : QatlibQuantumEntanglement.Papers.RelativWit09.bellColumns.conjTranspose *\n    QatlibQuantumEntanglement.Papers.RelativWit09.bellColumns =\n  1",
+    "statement_sha256": "eca9d9bd9320973aa60987aef172c9191a219d38804c2255e8bfffa1f1f21adf"
+  },
+  "QatlibQuantumEntanglement.Papers.RelativWit09.diagonalWitness_min": {
+    "file": "QatlibQuantumEntanglement/Papers/RelativWit09/DiagonalOptimization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RelativWit09.DiagonalOptimization",
+    "note": "The optimizer of the trace score for a real diagonal correlation\nmatrix has the source nuclear-norm score and is attained by a sign matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RelativWit09"
+      }
+    ],
+    "statement": "theorem diagonalWitness_min : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (a : I → ℝ),\n  IsLeast {r | ∃ O, O.transpose * O = 1 ∧ r = 1 + (O * Matrix.diagonal a).trace} (1 - ∑ i, |a i|)",
+    "statement_sha256": "9b181da5e74cc2ee47c1ad9f43615477f675c11d933deea29643769372d96aca"
+  },
+  "QatlibQuantumEntanglement.Papers.RelativWit09.wignerSpin_mem_unitaryGroup": {
+    "file": "QatlibQuantumEntanglement/Papers/RelativWit09/WignerSpin.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RelativWit09.WignerSpin",
+    "note": "The Appendix A normalization makes the spin factor unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RelativWit09"
+      }
+    ],
+    "statement": "theorem wignerSpin_mem_unitaryGroup : ∀ (c x y z : ℝ),\n  c ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = 1 → QatlibQuantumEntanglement.Papers.RelativWit09.wignerSpin c x y z ∈ 𝐔[Fin 2]",
+    "statement_sha256": "2dcbc98b013e37f55e7599c0d328b12681c42f0f06f658adf17565bd101d1730"
   },
   "QatlibQuantumEntanglement.Papers.SicWitness20.sic_centered_second_moment_le": {
     "file": "QatlibQuantumEntanglement/Papers/SicWitness20/QubitMoments.lean",
@@ -5450,6 +5911,86 @@
     ],
     "statement": "theorem weight_le_of_ppt : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] [Nonempty A] [Nonempty B] (f : A ↪ B) (x : ℝ) {i j : A},\n  i ≠ j →\n    (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n          (QatlibQuantumEntanglement.Papers.WernerPopescu17.noisyGhz f x)).PosSemidef →\n      x ≤ 1 / (↑(Fintype.card B) + 1)",
     "statement_sha256": "0229cc715c3e7a9c5cb8b4d5e60c1d55352ffcdfdb618755a2095520e12b9ebe"
+  },
+  "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_eq_pauli": {
+    "file": "QatlibQuantumEntanglement/Papers/WeylSep20/QubitWeyl.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeylSep20.QubitWeyl",
+    "note": "The four qubit Weyl observables are identity and the Pauli operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeylSep20"
+      }
+    ],
+    "statement": "theorem qubitWeyl_eq_pauli : QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylObservable 0 0 = 1 ∧\n  QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylObservable 0 1 =\n      Qatlib.Concepts.ChannelTheory.Stinespring.pauliX ∧\n    QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylObservable 1 0 =\n        Qatlib.Concepts.ChannelTheory.Stinespring.pauliZ ∧\n      QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylObservable 1 1 =\n        Qatlib.Concepts.ChannelTheory.Stinespring.pauliY",
+    "statement_sha256": "bab262d46c63e0685c04f03db3d3c036fc94d8c29fd8c0d85607bc35cd83add8"
+  },
+  "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_expansion": {
+    "file": "QatlibQuantumEntanglement/Papers/WeylSep20/QubitWeyl.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeylSep20.QubitWeyl",
+    "note": "The actual Weyl trace coefficients reconstruct each trace-one\nHermitian matrix in the two-dimensional case of Eq. (6).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeylSep20"
+      }
+    ],
+    "statement": "theorem qubitWeyl_expansion : ∀ (ρ : Matrix (Fin 2) (Fin 2) ℂ),\n  ρ.IsHermitian →\n    ρ.trace = 1 →\n      ρ =\n        (1 / 2) •\n          (1 +\n            ∑ i,\n              ↑(ρ * QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis i).trace.re •\n                QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis i)",
+    "statement_sha256": "6489ba96531b021f71bc757d8f7d6a72ab0e1ce3b75c7651af5ce0fae4c1a11d"
+  },
+  "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_gram": {
+    "file": "QatlibQuantumEntanglement/Papers/WeylSep20/QubitWeyl.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeylSep20.QubitWeyl",
+    "note": "The Gram identities used in the two-dimensional case of Eq. (5).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeylSep20"
+      }
+    ],
+    "statement": "theorem qubitWeyl_gram : ∀ (i j : Fin 3),\n  (QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis i *\n          QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis j).trace.re =\n    if i = j then 2 else 0",
+    "statement_sha256": "7449f3f8859a720b6129fbd456e1f000e1c052aaa05f037a54069ed7c5e92aa1"
+  },
+  "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_radius": {
+    "file": "QatlibQuantumEntanglement/Papers/WeylSep20/QubitWeyl.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeylSep20.QubitWeyl",
+    "note": "The local Weyl coefficients of a positive trace-one qubit state\nhave Euclidean squared radius at most one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeylSep20"
+      }
+    ],
+    "statement": "theorem qubitWeyl_radius : ∀ (ρ : Matrix (Fin 2) (Fin 2) ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      (QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm fun i =>\n            (ρ * QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis i).trace) ^\n          2 ≤\n        1",
+    "statement_sha256": "2b92b3b5c7d331da312edde0ce59d320a16f11c3c5d19827ebbad81bac375703"
+  },
+  "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_separable_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/WeylSep20/QubitWeyl.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeylSep20.QubitWeyl",
+    "note": "Theorem 1 specialized to the constructed Weyl observables in local\ndimension two, for finite mixtures of positive trace-one products.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "WeylSep20"
+      }
+    ],
+    "statement": "theorem qubitWeyl_separable_bound : ∀ {S : Type u_1} {U : Type u_2} {V : Type u_3} [inst : Fintype S] [inst_1 : Fintype U] [inst_2 : Fintype V]\n  [DecidableEq U] [DecidableEq V] (α : U → ℂ) (β : V → ℂ) (p : S → ℝ) (X Y : S → Matrix (Fin 2) (Fin 2) ℂ),\n  (∀ (s : S), 0 ≤ p s) →\n    ∑ s, p s = 1 →\n      (∀ (s : S), (X s).trace = 1) →\n        (∀ (s : S), (Y s).trace = 1) →\n          (∀ (s : S), (X s).PosSemidef) →\n            (∀ (s : S), (Y s).PosSemidef) →\n              (QatlibQuantumEntanglement.Papers.AugBloch23.augmentedBloch α β\n                    QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis\n                    QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeylBasis\n                    (∑ s, ↑(p s) • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (X s) (Y s))).traceNorm ≤\n                √(QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm α ^ 2 + 1) *\n                  √(QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm β ^ 2 + 1)",
+    "statement_sha256": "02c680e3647b1aaee33b3d99214b1fbd0c0aa90431f5d64a8de859cb6192a31e"
   },
   "QatlibQuantumEntanglement.Papers.WitEnvelope25.not_separable_of_not_posSemidef_transposeWitness": {
     "file": "QatlibQuantumEntanglement/Papers/WitEnvelope25/TransposeWitness.lean",

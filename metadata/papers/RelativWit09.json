@@ -1,0 +1,110 @@
+{
+  "authors": [
+    "M. A. Jafarizadeh",
+    "M. Mahdian"
+  ],
+  "year": "2009",
+  "cite_key": "JafarizadehMahdian2009RelativWit",
+  "summary": "Relativistic spin–momentum witnesses in a finite two-particle model.",
+  "id": "RelativWit09",
+  "title": "Quantifying entanglement of two relativistic particles via decomposable optimal entanglement witnesses",
+  "arxiv_id": "0911.2307",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0911.2307v1",
+    "version": "v1",
+    "sha256": "760bf7bf6bef56ddfc9bf1990f362937ba6aab554924d9dd9941e3162396f221"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2.2) and Appendix A Eqs. (A-iii)–(A-v)",
+      "statement": "The spin–momentum Bell basis is orthonormal and the normalized spin factor is unitary.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (3.20)–(3.23)",
+      "statement": "The trace witness optimization gives one minus the nuclear norm of the correlation matrix.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§2–4 and Appendices A–B",
+      "statement": "The two-particle boost, physical correlation matrices and optimized scores yield the reported classification.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RelativWit09.bellColumns_orthonormal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the printed four single-particle columns including their relative signs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RelativWit09.wignerSpin_mem_unitaryGroup",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the exact Pauli spin matrix under the source real normalization condition."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RelativWit09.diagonalWitness_min",
+      "claims": [
+        "c002"
+      ],
+      "note": "In the real diagonal case the exact optimum is one minus the sum of absolute diagonal coefficients, attained by an orthogonal sign matrix."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the spin–momentum basis, Wigner rotation model and correlation witness optimization.",
+      "boundary": "The four single-particle Bell columns and the normalized spin rotation are exact. The trace optimum is attained in the finite real diagonal correlation case. The two-particle state families, full relativistic transport and the remaining correlation optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RelativWit09.bellColumns_orthonormal",
+          "coverage": "partial_support",
+          "note": "Checks the printed four single-particle columns including their relative signs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RelativWit09.diagonalWitness_min",
+          "coverage": "restricted",
+          "note": "In the real diagonal case the exact optimum is one minus the sum of absolute diagonal coefficients, attained by an orthogonal sign matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RelativWit09.wignerSpin_mem_unitaryGroup",
+          "coverage": "partial_support",
+          "note": "Verifies the exact Pauli spin matrix under the source real normalization condition."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

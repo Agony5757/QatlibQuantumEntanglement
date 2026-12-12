@@ -1,0 +1,137 @@
+{
+  "authors": [
+    "Jingmei Chang",
+    "Meiyu Cui",
+    "Tinggui Zhang",
+    "Shao-Ming Fei"
+  ],
+  "year": "2020",
+  "cite_key": "ChangEtAl2020WeylSep",
+  "doi": "10.1088/1674-1056/27/3/030302",
+  "summary": "Heisenberg–Weyl operator coordinates and separable correlation trace-norm bounds.",
+  "id": "WeylSep20",
+  "title": "Separability criteria based on Heisenberg-Weyl representation of density matrices",
+  "arxiv_id": "2002.00164",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2002.00164v1",
+    "version": "v1",
+    "sha256": "a5592c1d063a7e525020c542d81b60832669af68aeb6121eda4c01dac96a95df"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (2)–(8) and Lemma 1",
+      "statement": "The Weyl observables form an orthogonal Hermitian basis with the stated trace expansion and purity bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Eqs. (9)–(11)",
+      "statement": "Separable inputs satisfy the augmented Weyl correlation trace-norm bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 2 and the numerical examples",
+      "statement": "The higher-dimensional and multipartite criteria detect the stated families.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_eq_pauli",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the actual four qubit displacement combinations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_gram",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact nonidentity Gram matrix in the two-level realization."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_expansion",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every trace-one Hermitian qubit matrix has the actual Weyl trace expansion."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_radius",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every positive trace-one qubit input satisfies the unit Bloch radius bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_separable_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the actual bound in local dimension two for finite positive trace-one product mixtures."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Weyl orthogonality, local purity radii and the bipartite and multipartite criteria.",
+      "boundary": "The two-dimensional displacement and Hermitian observable formulas give the Pauli basis. The actual Gram and trace expansions yield the unit local radius and an augmented trace-norm bound on every finite mixture of positive trace-one qubit products. Higher dimensions and multipartite examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_eq_pauli",
+          "coverage": "restricted",
+          "note": "Computes the actual four qubit displacement combinations."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_expansion",
+          "coverage": "restricted",
+          "note": "Every trace-one Hermitian qubit matrix has the actual Weyl trace expansion."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_gram",
+          "coverage": "restricted",
+          "note": "Exact nonidentity Gram matrix in the two-level realization."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_radius",
+          "coverage": "restricted",
+          "note": "Every positive trace-one qubit input satisfies the unit Bloch radius bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeylSep20.qubitWeyl_separable_bound",
+          "coverage": "restricted",
+          "note": "Proves the actual bound in local dimension two for finite positive trace-one product mixtures."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}
