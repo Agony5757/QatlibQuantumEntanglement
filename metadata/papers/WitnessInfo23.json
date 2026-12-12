@@ -1,0 +1,124 @@
+{
+  "authors": [
+    "Paulo J. Cavalcanti",
+    "Giovanni Scala",
+    "Antonio Mandarino",
+    "Cosmo Lupo"
+  ],
+  "year": "2023",
+  "cite_key": "CavalcantiEtAl2023WitnessInformation",
+  "summary": "How much information about entanglement is retained by a witness value and by its sign.",
+  "id": "WitnessInfo23",
+  "title": "Information theoretical perspective on the method of Entanglement Witnesses",
+  "arxiv_id": "2308.07744",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2308.07744v1",
+    "version": "v1",
+    "sha256": "3eb18d6f476f85aaca57cfae668999f12cc2612ce6a49e83a6e8b64351e6f3f3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (1)–(5), pp. 2–3",
+      "statement": "The sign of the witness expectation is a coarse-graining of its full value, so its mutual information with the entanglement label cannot exceed the information in the full value.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV and figures",
+      "statement": "The paper estimates witness information and hidden information for named families of sampled states and witnesses.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.mutualInformationBits_map_left_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Data processing under arbitrary deterministic measurable maps of a coordinate, with both marginals transformed as required."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.sign_information_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sign comparison for arbitrary real-witness joint probability laws."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.measurable_witnessSign",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source's negative-sign indicator defines the required measurable coarse-graining."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Relate witness-value and sign distributions and evaluate information quantities.",
+      "boundary": "Data processing is proved for any probability law of the witness value and label, using bit-scaled relative entropy. No numerical distribution over quantum ensembles is certified.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.measurable_witnessSign",
+          "coverage": "partial_support",
+          "note": "The source's negative-sign indicator defines the required measurable coarse-graining."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.mutualInformationBits_map_left_le",
+          "coverage": "generalization",
+          "note": "Data processing under arbitrary deterministic measurable maps of a coordinate, with both marginals transformed as required."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.sign_information_le",
+          "coverage": "equivalent",
+          "note": "The sign comparison for arbitrary real-witness joint probability laws."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Quantify the bits about entanglement lost by sign coarse-graining in the sampled families.",
+      "boundary": "The information in the sign is bounded by that in the full witness value. Dataset-dependent estimates and strict gaps are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.measurable_witnessSign",
+          "coverage": "partial_support",
+          "note": "The source's negative-sign indicator defines the required measurable coarse-graining."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.mutualInformationBits_map_left_le",
+          "coverage": "generalization",
+          "note": "Data processing under arbitrary deterministic measurable maps of a coordinate, with both marginals transformed as required."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInfo23.sign_information_le",
+          "coverage": "equivalent",
+          "note": "The sign comparison for arbitrary real-witness joint probability laws."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}

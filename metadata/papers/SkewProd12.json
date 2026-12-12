@@ -1,0 +1,92 @@
+{
+  "authors": [
+    "Jie-Hui Huang",
+    "Li-Yun Hu",
+    "Lei Wang",
+    "Shi-Yao Zhu"
+  ],
+  "year": "2012",
+  "cite_key": "SkewOperators2012Separability",
+  "summary": "Pure-state separability and concurrence diagnostics using tensors of antisymmetric matrix units.",
+  "id": "SkewProd12",
+  "title": "Separability criterion for bipartite states and its generalization to multipartite systems",
+  "arxiv_id": "1212.0082",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1212.0082v1",
+    "version": "v1",
+    "sha256": "ec51355708a2e52cd07b613ff782aeb472fa8ae870484e54bccfebaba8985407"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1a)–(1b), pp. 1–2",
+      "statement": "A bipartite pure state factors exactly when every specified conjugate-ket overlap vanishes.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (3)–(4) and subsequent sections",
+      "statement": "The overlap family gives concurrence, an equivalent purity expression and proposed mixed-state and multipartite extensions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SkewProd12.skewPairing_eq_twice_minor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact finite identity for the overlap with the tensor of two skew matrix units."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SkewProd12.isProductState_iff_skewPairing_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The full finite bipartite criterion, including arbitrary local dimensions and a zero-vector boundary case."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Certify the skew-operator pure-state criterion and its proposed concurrence and mixed-state extensions.",
+      "boundary": "The pairing equals twice the coefficient minor, and all minors vanish exactly for product vectors in arbitrary finite bipartite dimensions. The purity formula, mixed convex roof and multipartite extension are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SkewProd12.isProductState_iff_skewPairing_eq_zero",
+          "coverage": "generalization",
+          "note": "The full finite bipartite criterion, including arbitrary local dimensions and a zero-vector boundary case."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SkewProd12.skewPairing_eq_twice_minor",
+          "coverage": "equivalent",
+          "note": "Exact finite identity for the overlap with the tensor of two skew matrix units."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}

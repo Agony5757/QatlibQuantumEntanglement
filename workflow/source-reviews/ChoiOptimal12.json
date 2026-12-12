@@ -1,0 +1,52 @@
+{
+  "paper_id": "ChoiOptimal12",
+  "source_sha256": "040c1ef7ca33d5a78e9a881cb375c478646ed1c1b670a2cff8f910d6f97c9c9e",
+  "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7",
+  "dimensions": {
+    "math": {
+      "target": "Verify positivity and decomposability conditions for the Choi family and classify optimality across faces.",
+      "boundary": "Two exact tests for the printed Choi matrices prove the sum constraint from block positivity and certify nonpositivity when a is below two. The remaining positivity inequalities, decomposability boundary and face classification are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_uniform_product_expectation": {
+              "coverage": "partial_support",
+              "note": "The uniform product vector has expectation three times the sum of a, b and c minus six in Eq. (2)."
+            },
+            "QatlibQuantumEntanglement.Papers.ChoiOptimal12.two_le_sum_of_block_positive": {
+              "coverage": "partial_support",
+              "note": "Product nonnegativity implies the first necessary inequality of Eq. (1)."
+            },
+            "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_mulVec_correlated": {
+              "coverage": "partial_support",
+              "note": "The all-correlated computational vector has eigenvalue a minus two for Eq. (2)."
+            },
+            "QatlibQuantumEntanglement.Papers.ChoiOptimal12.choiMatrix_not_posSemidef_of_lt_two": {
+              "coverage": "partial_support",
+              "note": "A negative eigenvalue certifies failure of positive semidefiniteness of the Choi matrix when a is below two."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

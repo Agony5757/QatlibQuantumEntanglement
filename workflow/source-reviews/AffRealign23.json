@@ -1,0 +1,48 @@
+{
+  "paper_id": "AffRealign23",
+  "source_sha256": "2c9e4dcb0c64d62a4a6bd267b04daf13d02b19eefff1a2573712e7fe5647cac1",
+  "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7",
+  "dimensions": {
+    "math": {
+      "target": "Certify the affine positivity condition and the realignment equivalence in unequal local dimensions.",
+      "boundary": "The affine norm bound, spectral proof of Mehta's criterion, and positivity whenever the output has the source's trace and purity coordinates are proved. Construction and rank-one extension of the full map family, Eq. (39), and realignment equivalence are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AffRealign23.affine_norm_le": {
+              "coverage": "partial_support",
+              "note": "Output norm and output trace-coordinate inequality for arbitrary real finite coordinate spaces."
+            },
+            "QatlibQuantumEntanglement.Papers.AffRealign23.posSemidef_of_trace_purity": {
+              "coverage": "partial_support",
+              "note": "Spectral proof of the trace and purity sufficient condition used in the paper."
+            },
+            "QatlibQuantumEntanglement.Papers.AffRealign23.affine_output_posSemidef": {
+              "coverage": "partial_support",
+              "note": "The sufficient condition yields positivity of a Hermitian output with the supplied source trace and purity identities."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

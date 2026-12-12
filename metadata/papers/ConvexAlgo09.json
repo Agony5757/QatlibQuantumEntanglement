@@ -1,0 +1,92 @@
+{
+  "authors": [
+    "M. A. Jafarizadeh",
+    "K. Aghayar",
+    "A. Heshmati"
+  ],
+  "year": "2009",
+  "cite_key": "JafarizadehEtAl2009ConvexWitnesses",
+  "doi": "10.1088/1742-5468/2009/04/p04004",
+  "summary": "Supporting inequalities and convex optimization for families of linear and nonlinear entanglement witnesses.",
+  "id": "ConvexAlgo09",
+  "title": "A general algorithm for manipulating non-linear and linear entanglement witnesses by using exact convex optimization",
+  "arxiv_id": "0901.4510",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0901.4510v1",
+    "version": "v1",
+    "sha256": "9148223948a28e0b87408d508b4e9ca4faa72b99b0dda3e50b68a7b491bfa0e6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Example 1, Eqs. (2.3)–(2.4), pp. 6–7",
+      "statement": "The six Pauli correlators satisfy the signed bound one for each orientation listed in Eq. (2.4).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2 Example 2, §3 and Appendix B",
+      "statement": "The paper derives a nonlinear feasible region, its exact witness minimization, and linear and nonlinear detection families.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvexAlgo09.signedPauliScore_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact bound for all prescribed sign orientations on the three local unit balls, with Pauli correlators expressed as product coordinates."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvexAlgo09.exists_signedPauliScore_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "The bound is attained by unit coordinate vectors."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Certify feasible-region constraints, tight supporting objectives, and the nonlinear witness optimization.",
+      "boundary": "The sharp bound of the six specified Pauli coordinates is verified on local Bloch unit balls. Extending these coordinates to arbitrary mixed separable states and completing the nonlinear optimizations are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvexAlgo09.exists_signedPauliScore_eq_one",
+          "coverage": "partial_support",
+          "note": "The bound is attained by unit coordinate vectors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvexAlgo09.signedPauliScore_le_one",
+          "coverage": "partial_support",
+          "note": "Exact bound for all prescribed sign orientations on the three local unit balls, with Pauli correlators expressed as product coordinates."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "79ffead0400febcc4d623bb993b4a24fc4f89be7"
+  }
+}
