@@ -1,0 +1,123 @@
+{
+  "authors": [
+    "Kil-Chan Ha",
+    "Seung-Hyeok Kye"
+  ],
+  "year": "2011",
+  "cite_key": "HaKye2011ChoiFamily",
+  "doi": "10.1103/physreva.84.024302",
+  "summary": "The boundary-parameter vectors of the generalized qutrit Choi witness.",
+  "id": "ChoiFamily11",
+  "title": "One parameter family of indecomposable optimal entanglement witnesses arising from generalized Choi maps",
+  "arxiv_id": "1107.2720",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1107.2720v1",
+    "version": "v1",
+    "sha256": "3819fb62eb6b0c15bf80aee45f67a514b7436c75f63a4e0d18f0934718eff717"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2)",
+      "statement": "Inside the stated boundary the parameter t is positive and obeys both displayed equations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 proof, uniform and fourth vector",
+      "statement": "The listed product vectors give zero expectation for the qutrit witness.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 1 and Eqs. (3)–(4)",
+      "statement": "The full spans give optimality and indecomposability on the stated parameter intervals and endpoints.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.boundary_parameter",
+      "claims": [
+        "c001"
+      ],
+      "note": "The positivity and linear equations follow algebraically from the stated product constraint."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.uniform_product_is_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes the exact normalized witness score for the first printed product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.fourthProduct_expectation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Verifies the source's cubic expression with the normalization included."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.fourthProduct_is_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "The fourth product score vanishes under the interior scaling relation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the parameterization, product annihilation and optimal witness theorem.",
+      "boundary": "The positive boundary parameter and two concrete zero products are established for the normalized Choi witness. The complete vector families, spans, optimality and indecomposability remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.boundary_parameter",
+          "coverage": "full",
+          "note": "The positivity and linear equations follow algebraically from the stated product constraint."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.fourthProduct_expectation",
+          "coverage": "restricted",
+          "note": "Verifies the source's cubic expression with the normalization included."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.fourthProduct_is_zero",
+          "coverage": "restricted",
+          "note": "The fourth product score vanishes under the interior scaling relation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiFamily11.uniform_product_is_zero",
+          "coverage": "restricted",
+          "note": "Computes the exact normalized witness score for the first printed product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}

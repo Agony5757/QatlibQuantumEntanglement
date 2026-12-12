@@ -1,0 +1,48 @@
+{
+  "paper_id": "BellDiag05",
+  "source_sha256": "3c60b5ad768ebdadb433c4c6f3c61631942b1d969dba06d671f09cb15044026d",
+  "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e",
+  "dimensions": {
+    "math": {
+      "target": "Verify the source's feasible regions and analytic optimization and witness examples.",
+      "boundary": "The actual two-qubit objective is minimized over all normalized products on both source intervals. The larger multi-qubit and qutrit feasible regions, optimality and detection examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BellDiag05.bell_probabilities_bounds": {
+              "coverage": "restricted",
+              "note": "The two normalized product probabilities lie in the exact qubit interval [0,1/2]."
+            },
+            "QatlibQuantumEntanglement.Papers.BellDiag05.objective_min_first": {
+              "coverage": "restricted",
+              "note": "An explicit computational product attains the first two-qubit optimum."
+            },
+            "QatlibQuantumEntanglement.Papers.BellDiag05.objective_min_second": {
+              "coverage": "restricted",
+              "note": "An explicit balanced complex product attains the second two-qubit optimum."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

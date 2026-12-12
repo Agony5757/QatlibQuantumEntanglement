@@ -1,0 +1,54 @@
+{
+  "paper_id": "EquiFrame24",
+  "source_sha256": "7c2df7cff085ebc6b01ab14386544700538dcc294d72a4ea030c02b574331fc0",
+  "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e",
+  "dimensions": {
+    "math": {
+      "target": "Verify the coincidence formulas and positive-map and correlation-criterion applications.",
+      "boundary": "The conical moment implies the full coincidence identity. The nonnegative centered block variation and partial-sum step are proved. Frame construction, positive maps and applications remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EquiFrame24.coincidence_eq_purity_of_conical_design": {
+              "coverage": "full",
+              "note": "Pairs the moment operator with two copies and evaluates the trace of the flip exactly."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EquiFrame24.block_variation_nonneg": {
+              "coverage": "restricted",
+              "note": "The squared-sum correction in each block is nonnegative by finite Cauchy–Schwarz."
+            },
+            "QatlibQuantumEntanglement.Papers.EquiFrame24.partial_centered_coincidence_le": {
+              "coverage": "restricted",
+              "note": "Sums the nonnegative centered energies on a selected subset under common scaling."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

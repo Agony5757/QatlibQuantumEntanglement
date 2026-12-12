@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "M. A. Jafarizadeh",
+    "M. Rezaee",
+    "S. K. A. Seyed Yagoobi"
+  ],
+  "year": "2005",
+  "cite_key": "JafarizadehEtAl2005BellDiag",
+  "doi": "10.1103/physreva.72.062106",
+  "summary": "Bell-diagonal witness optimization over finite product probabilities.",
+  "id": "BellDiag05",
+  "title": "Bell states diagonal entanglement witnesses",
+  "arxiv_id": "quant-ph/0507035",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0507035v2",
+    "version": "v2",
+    "sha256": "3c60b5ad768ebdadb433c4c6f3c61631942b1d969dba06d671f09cb15044026d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4 Eqs. (4-22)–(4-28) and the two simplex intervals",
+      "statement": "The GHZ-sign overlap probabilities give the product optimization for the selected weights.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–6 and Appendix C",
+      "statement": "The other feasible regions and critical witness families have their stated general and qutrit properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag05.bell_probabilities_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two normalized product probabilities lie in the exact qubit interval [0,1/2]."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag05.objective_min_first",
+      "claims": [
+        "c001"
+      ],
+      "note": "An explicit computational product attains the first two-qubit optimum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellDiag05.objective_min_second",
+      "claims": [
+        "c001"
+      ],
+      "note": "An explicit balanced complex product attains the second two-qubit optimum."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the source's feasible regions and analytic optimization and witness examples.",
+      "boundary": "The actual two-qubit objective is minimized over all normalized products on both source intervals. The larger multi-qubit and qutrit feasible regions, optimality and detection examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag05.bell_probabilities_bounds",
+          "coverage": "restricted",
+          "note": "The two normalized product probabilities lie in the exact qubit interval [0,1/2]."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag05.objective_min_first",
+          "coverage": "restricted",
+          "note": "An explicit computational product attains the first two-qubit optimum."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellDiag05.objective_min_second",
+          "coverage": "restricted",
+          "note": "An explicit balanced complex product attains the second two-qubit optimum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}

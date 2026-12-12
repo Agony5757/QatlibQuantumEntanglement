@@ -1,0 +1,135 @@
+{
+  "authors": [
+    "Tohya Hiroshima"
+  ],
+  "year": "2010",
+  "cite_key": "Hiroshima2010WernerSos",
+  "summary": "The single-copy Werner test and the sum-of-squares formulation of bound entanglement.",
+  "id": "WernerSos10",
+  "title": "A problem of existence of bound entangled states with non-positive partial transpose and the Hilbert's 17th problem",
+  "arxiv_id": "1007.1830",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1007.1830v1",
+    "version": "v1",
+    "sha256": "0126b8019635618f62296066be172d7ec705e64e490a69a82e4260057a905505"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Werner example preceding §II and §§II–III",
+      "statement": "Partial transposition replaces the swap by the unnormalized maximally entangled projector; above the inverse-dimension threshold this produces NPT.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, the one-copy Schmidt-rank-two region",
+      "statement": "For α through one half, a Schmidt-rank-two vector cannot have negative expectation in the one-copy test.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§II–IV and the displayed quartic Gram argument",
+      "statement": "The many-copy problem and the non-SOS polynomial have the stated connection and obstructions.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.partialTranspose_wernerNumerator",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact entrywise formula for the numerator after partial transpose."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.partialWerner_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "The quadratic form on a normalized vector is one minus the coefficient times squared diagonal overlap."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.partialWerner_not_posSemidef_of_one_lt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The unnormalized maximally entangled vector realizes a negative expectation when dα exceeds one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.twoTerm_overlap_sq_le_two",
+      "claims": [
+        "c002"
+      ],
+      "note": "Finite Cauchy–Schwarz gives an overlap squared of at most two for the normalized two-term Schmidt data."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.oneCopy_nonnegative",
+      "claims": [
+        "c002"
+      ],
+      "note": "Combines the overlap bound and the actual Werner quadratic form."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Werner partial transpose, single-copy thresholds and the polynomial claims.",
+      "boundary": "The exact numerator and one-copy expectation are proved. The maximally entangled ket detects the NPT threshold, and all normalized two-term Schmidt vectors meet the nonnegative bound through one half. The other threshold and polynomial obstruction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.oneCopy_nonnegative",
+          "coverage": "partial_support",
+          "note": "Combines the overlap bound and the actual Werner quadratic form."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.partialTranspose_wernerNumerator",
+          "coverage": "partial_support",
+          "note": "Exact entrywise formula for the numerator after partial transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.partialWerner_expectation",
+          "coverage": "partial_support",
+          "note": "The quadratic form on a normalized vector is one minus the coefficient times squared diagonal overlap."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.partialWerner_not_posSemidef_of_one_lt",
+          "coverage": "partial_support",
+          "note": "The unnormalized maximally entangled vector realizes a negative expectation when dα exceeds one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerSos10.twoTerm_overlap_sq_le_two",
+          "coverage": "partial_support",
+          "note": "Finite Cauchy–Schwarz gives an overlap squared of at most two for the normalized two-term Schmidt data."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the all-copy distillability argument and the limiting range of the proposed criteria.",
+      "boundary": "The source's finite one-copy interval is verified on the stated side. Larger copy counts and their limit remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}
