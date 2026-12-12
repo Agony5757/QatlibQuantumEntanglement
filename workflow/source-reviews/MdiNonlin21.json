@@ -1,11 +1,11 @@
 {
   "paper_id": "MdiNonlin21",
   "source_sha256": "18d6c7c545101e1079e3e6bcf3b0934b77e64b2d47a223b4ca7ae5b00c4ab60a",
-  "library_commit": "705512f09cb5f825f5267c20dfcf29aeb9d29c6a",
+  "library_commit": "eb51f66fdb7fa769e448e5b427450226035af17d",
   "dimensions": {
     "math": {
       "target": "Derive the MDI nonlinear functional and certify its sign and detection properties under the stated measurement models.",
-      "boundary": "For finite separable mixtures and arbitrary positive local outcome operators, the joint Born formula, positive effective effects, and physical maximally mixed reference scale are proved. With a positive reference and a positive product-overlap bound, the exact Eq. (3) payoff is nonnegative. The identification of the sharp overlap bound with a Schmidt coefficient, ideal-projection detection, and positive-map examples remain open.",
+      "boundary": "For finite separable mixtures and arbitrary positive local outcome operators, the joint Born formula, physical maximally mixed reference scale, zero-reference boundary, and Eq. (3) nonnegativity with a squared-product-overlap bound are verified. For the ideal two Bell projections on any trace-one shared matrix, Eq. (6) proves equality of the negative-detection conditions. The sharp Schmidt-overlap identification and the positive-map examples remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -58,13 +58,42 @@
             "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg": {
               "coverage": "equivalent",
               "note": "Eq. (3) is nonnegative for arbitrary positive outcomes and the stated model, using a supplied squared-product-overlap bound."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_of_expectations": {
+              "coverage": "partial_support",
+              "note": "The common-scale identity for the observed payoff and the normalized functional."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_zero_of_reference_zero": {
+              "coverage": "partial_support",
+              "note": "A zero physical reference probability forces all other joint probabilities to vanish in the separable outcome model."
             }
           }
         },
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.bellOutcome_normalized_projector": {
+              "coverage": "partial_support",
+              "note": "The Bell outcome operator is a projector onto the normalized equal-index Bell vector."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.jointOutcomeProbability_bell": {
+              "coverage": "partial_support",
+              "note": "The ideal joint Born trace is the input-transposed pairing divided by the product of the local dimensions."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.bell_reference_scale": {
+              "coverage": "partial_support",
+              "note": "The ideal maximally mixed reference probability times the dimension product is the inverse dimension product."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.idealOutcome_payoff_eq_functional": {
+              "coverage": "equivalent",
+              "note": "Equation (6) holds for the trace-one shared model and nonzero witness normalization."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.idealOutcome_payoff_negative_iff": {
+              "coverage": "equivalent",
+              "note": "The ideal observed payoff is strictly negative exactly when the supplied witness functional is strictly negative."
+            }
+          }
         },
         "c003": {
           "core": true,
