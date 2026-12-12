@@ -1,0 +1,121 @@
+{
+  "authors": [
+    "Xiaofei Qi",
+    "Jinchuan Hou"
+  ],
+  "year": "2011",
+  "cite_key": "QiHou2011OptimalWitnesses",
+  "doi": "10.1103/physreva.85.022334",
+  "summary": "A finite-dimensional characterization of optimality and constructions of indecomposable optimal witnesses.",
+  "id": "OptimalWit11",
+  "title": "A characterization of optimal entanglement witnesses",
+  "arxiv_id": "1109.2300",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1109.2300v1",
+    "version": "v1",
+    "sha256": "140fa417dc5a69c2e8b89a925ae623b1212c5cefc6f05dbf7b533f5483de62be"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Theorem 2.2 and its proof",
+      "statement": "Optimality is characterized by failure of positivity after subtracting any single Kraus conjugation from the positive map.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Theorem 3.2",
+      "statement": "The realigned Choi-type family gives the specified optimal, indecomposable or nonoptimal witnesses.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalWit11.no_positive_subtraction_iff_no_rankOne_subtraction",
+      "claims": [
+        "c001"
+      ],
+      "note": "On the finite witness side, the proof reduces all nonzero positive subtractions to the nonzero rank-one tests."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalWit11.zero_subtraction_blockPositive",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "In the block-positive representation, the projector of the zero vector is zero, so its subtraction leaves block positivity unchanged.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§2, Theorem 2.2, p. 4",
+        "note": "Exact Lean evidence for the identified limitation."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "The quantifier on the single-conjugation subtraction must exclude the zero operator.",
+      "source": {
+        "locator": "§2, Theorem 2.2, p. 4",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1109.2300v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "In the block-positive representation, the projector of the zero vector is zero, so its subtraction leaves block positivity unchanged."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalWit11.zero_subtraction_blockPositive",
+          "file": "QatlibQuantumEntanglement/Papers/OptimalWit11/RankOneSubtraction.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the rank-one and positive-map optimality criteria and their model examples.",
+      "boundary": "The exact finite block-positive cone criterion reduces arbitrary nonzero positive subtraction to nonzero rank-one subtraction. The map-side bridge and specific optimal families are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalWit11.no_positive_subtraction_iff_no_rankOne_subtraction",
+          "coverage": "partial_support",
+          "note": "On the finite witness side, the proof reduces all nonzero positive subtractions to the nonzero rank-one tests."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}

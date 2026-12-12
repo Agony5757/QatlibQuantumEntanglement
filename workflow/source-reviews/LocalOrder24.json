@@ -1,0 +1,55 @@
+{
+  "paper_id": "LocalOrder24",
+  "source_sha256": "98bfd9c59d8890cb603d62b66093480ec1ccab1f0d43f9db853196e46efb0a55",
+  "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f",
+  "dimensions": {
+    "math": {
+      "target": "Assess the local ordering and separability claims and verify the printed witnesses.",
+      "boundary": "The local density order is precisely Loewner order, under which the bipartite difference is positive semidefinite. The explicit Eq. (12) expression is negative on a normalized separable state. The multipartite and nonlinear constructions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalOrder24.densityOrdered_iff_le": {
+              "coverage": "equivalent",
+              "note": "The local order of Definition 1 is exactly the Loewner order in finite dimension."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalOrder24.ordered_product_difference_posSemidef": {
+              "coverage": "partial_support",
+              "note": "For the bipartite model, the local order hypotheses force positivity on all vectors."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalOrder24.ordered_product_difference_nonneg": {
+              "coverage": "partial_support",
+              "note": "Nonnegative expectation for every positive bipartite input, so strict detection is incompatible with these local hypotheses."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Certify the experimental measurement and noise claims for the proposed entanglement detectors.",
+      "boundary": "No valid two-setting detector or robustness certificate is established. The Eq. (12) expression fails the required nonnegativity on separable inputs.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "authors": [
+    "Zachary P. Bradshaw",
+    "Margarite L. LaBorde"
+  ],
+  "year": "2025",
+  "cite_key": "BradshawLaBorde2025PptMoments",
+  "summary": "Moment-based tests equivalent to positive partial transpose and a partition formula for their coefficients.",
+  "id": "PptMoments25",
+  "title": "A Closed Form for Moment-Based Entanglement Tests Associated to the PPT Criterion",
+  "arxiv_id": "2503.17525",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.17525v1",
+    "version": "v1",
+    "sha256": "248f5557d597cc566885e4c10caac9730deb4053722cd550b0725d688255b2cf"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemmas 1 and 3 and Eqs. (13)–(14), pp. 2–4",
+      "statement": "Positivity is equivalent to the nonnegativity of all elementary symmetric tests, and Newton's recurrence relates these tests to trace moments for the partial transpose.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1, Theorem 1, and Lemma 5 with subsequent algorithm discussion",
+      "statement": "The paper derives a closed partition expression and relates the hierarchy to moments acquired through quantum cyclic permutations.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.posSemidef_iff_esymm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact PSD equivalence for every finite Hermitian spectrum, including zeros."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.trace_pow_re_eq_power_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The power sum is the real trace of the corresponding matrix power."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.newton_trace_recurrence",
+      "claims": [
+        "c001"
+      ],
+      "note": "Newton's exact trace-moment recurrence in antidiagonal notation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.partialTranspose_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Single-factor partial transposition preserves Hermiticity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.ppt_iff_esymm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applying the finite PSD equivalence to the partial transpose gives the PPT test equivalence."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Prove the elementary symmetric characterization, recurrence, and closed form for the PPT tests.",
+      "boundary": "The finite spectral PSD and PPT equivalences, trace moment identities and Newton recurrence are proved. The partition closed form is open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.newton_trace_recurrence",
+          "coverage": "equivalent",
+          "note": "Newton's exact trace-moment recurrence in antidiagonal notation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.partialTranspose_isHermitian",
+          "coverage": "partial_support",
+          "note": "Single-factor partial transposition preserves Hermiticity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.posSemidef_iff_esymm_nonneg",
+          "coverage": "equivalent",
+          "note": "Exact PSD equivalence for every finite Hermitian spectrum, including zeros."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.ppt_iff_esymm_nonneg",
+          "coverage": "equivalent",
+          "note": "Applying the finite PSD equivalence to the partial transpose gives the PPT test equivalence."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMoments25.trace_pow_re_eq_power_sum",
+          "coverage": "equivalent",
+          "note": "The power sum is the real trace of the corresponding matrix power."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Certify the cyclic-permutation circuits used to acquire trace moments.",
+      "boundary": "Only the spectral trace identities are formalized; no circuit correctness theorem is supplied."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Certify the stated algorithmic extraction and statistical use of trace moments.",
+      "boundary": "The acquisition and estimation resource or performance guarantees have not been formalized."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}

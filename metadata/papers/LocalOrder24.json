@@ -1,0 +1,146 @@
+{
+  "authors": [
+    "Joshua Carlo A. Casapao",
+    "Eric A. Galapon"
+  ],
+  "year": "2024",
+  "cite_key": "CasapaoGalapon2024LocalOrder",
+  "summary": "A proposed construction of entanglement witnesses from differences of locally ordered positive product observables.",
+  "id": "LocalOrder24",
+  "title": "Entanglement witnesses with local partial ordering",
+  "arxiv_id": "2409.17689",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2409.17689v1",
+    "version": "v1",
+    "sha256": "98bfd9c59d8890cb603d62b66093480ec1ccab1f0d43f9db853196e46efb0a55"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Definition 1 and Proposition 1, Eq. (3), p. 2",
+      "statement": "Local positive observables are ordered by all density expectations, and the proposed difference of positive product observables is nonnegative on fully separable states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Example 1, Eqs. (12)–(13), pp. 3–4",
+      "statement": "The two printed Bell-state constructions are claimed to act as entanglement witnesses and to have the stated measurement and white-noise properties.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.densityOrdered_iff_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The local order of Definition 1 is exactly the Loewner order in finite dimension."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.ordered_product_difference_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the bipartite model, the local order hypotheses force positivity on all vectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.ordered_product_difference_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegative expectation for every positive bipartite input, so strict detection is incompatible with these local hypotheses."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.printedBellWitness_product_counterexample",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The tensor square of the normalized ket proportional to (2, 1) gives expectation minus 58195359 divided by 1677721600 in Eq. (12).",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§III, Example 1, Eq. (12), p. 3",
+        "note": "Exact Lean evidence for the identified limitation."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The printed difference of product observables is negative on a normalized pure product state.",
+      "source": {
+        "locator": "§III, Example 1, Eq. (12), p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2409.17689v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The tensor square of the normalized ket proportional to (2, 1) gives expectation minus 58195359 divided by 1677721600 in Eq. (12)."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.printedBellWitness_product_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/LocalOrder24/OrderObstruction.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Assess the local ordering and separability claims and verify the printed witnesses.",
+      "boundary": "The local density order is precisely Loewner order, under which the bipartite difference is positive semidefinite. The explicit Eq. (12) expression is negative on a normalized separable state. The multipartite and nonlinear constructions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.densityOrdered_iff_le",
+          "coverage": "equivalent",
+          "note": "The local order of Definition 1 is exactly the Loewner order in finite dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.ordered_product_difference_nonneg",
+          "coverage": "partial_support",
+          "note": "Nonnegative expectation for every positive bipartite input, so strict detection is incompatible with these local hypotheses."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalOrder24.ordered_product_difference_posSemidef",
+          "coverage": "partial_support",
+          "note": "For the bipartite model, the local order hypotheses force positivity on all vectors."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Certify the experimental measurement and noise claims for the proposed entanglement detectors.",
+      "boundary": "No valid two-setting detector or robustness certificate is established. The Eq. (12) expression fails the required nonnegativity on separable inputs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}

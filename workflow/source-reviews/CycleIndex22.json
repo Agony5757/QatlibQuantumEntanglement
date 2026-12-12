@@ -1,0 +1,72 @@
+{
+  "paper_id": "CycleIndex22",
+  "source_sha256": "aa58dd25156900238a0eb193796bb6f8d324c8b62b65f760fe545b2492495ce5",
+  "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f",
+  "dimensions": {
+    "math": {
+      "target": "Compute permutation-test acceptance by the cycle index for general copy counts and groups.",
+      "boundary": "The exact two- and three-copy formulas are proved directly. General permutation groups and the all-copy cycle expansion are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CycleIndex22.twoCopyAcceptance_eq_trace_powers": {
+              "coverage": "partial_support",
+              "note": "Exact two-copy cycle-index expansion."
+            },
+            "QatlibQuantumEntanglement.Papers.CycleIndex22.twoCopyAcceptance_of_trace_one": {
+              "coverage": "partial_support",
+              "note": "Two-copy acceptance reduces to the normalized purity expression."
+            },
+            "QatlibQuantumEntanglement.Papers.CycleIndex22.trace_three_cycle": {
+              "coverage": "partial_support",
+              "note": "Forward three-cycle contributes the third trace moment."
+            },
+            "QatlibQuantumEntanglement.Papers.CycleIndex22.trace_inverse_three_cycle": {
+              "coverage": "partial_support",
+              "note": "Inverse three-cycle contributes the third trace moment."
+            },
+            "QatlibQuantumEntanglement.Papers.CycleIndex22.threeCopyAcceptance_eq_trace_powers": {
+              "coverage": "partial_support",
+              "note": "Exact three-copy cycle-index expansion."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Show the asserted monotonicity and limiting behavior as the copy count grows.",
+      "boundary": "Exact two- and three-copy identities do not establish the monotonicity or limit.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Realize the permutation symmetry tests in the controlled-unitary circuit model.",
+      "boundary": "The proof evaluates only the finite operator averages. No circuit realization is certified.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the gate and space costs of the proposed tests.",
+      "boundary": "The proposed circuit resources have not been certified.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

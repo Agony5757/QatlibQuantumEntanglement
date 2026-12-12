@@ -1,0 +1,44 @@
+{
+  "paper_id": "DensityShift11",
+  "source_sha256": "392f0761254c6e724524e81e1c39af754397f0899dd6a5c32c8798c8a7baf42f",
+  "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f",
+  "dimensions": {
+    "math": {
+      "target": "Verify the density-matrix representation and the proposed criteria for choosing its shift parameter.",
+      "boundary": "Every Hermitian detector has a density-shift representation up to positive scale, and the sign of its expectations is preserved. Separation of every entangled state and the explicit sufficient parameter bounds are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DensityShift11.exists_density_shift": {
+              "coverage": "generalization",
+              "note": "Every Hermitian operator in nonempty finite dimension is a positive multiple of a density-shift operator after rearranging the normalization."
+            },
+            "QatlibQuantumEntanglement.Papers.DensityShift11.density_shift_detects_iff": {
+              "coverage": "equivalent",
+              "note": "A density-shift representation with positive scale preserves strict negative expectation on all test inputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "authors": [
+    "Gniewomir Sarbicki"
+  ],
+  "year": "2007",
+  "cite_key": "Sarbicki2007WitnessSpectra",
+  "doi": "10.1088/1751-8113/41/37/375303",
+  "summary": "Spectral restrictions on Schmidt witnesses, including bounds on negative subspaces.",
+  "id": "WitnessSpect07",
+  "title": "Spectral properties of entanglement witnesses",
+  "arxiv_id": "0711.1936",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0711.1936v3",
+    "version": "v3",
+    "sha256": "a21f70512fd5e1124be13bce15b16c0b2457829ef2e6d60f9ea79bbc8ee38efb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Theorem 1(ii), p. 4",
+      "statement": "A vector of tested Schmidt rank inside the kernel-plus-negative sector has no negative component.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Proposition 1",
+      "statement": "An eigenvector of a negative eigenvalue of a k-Schmidt witness has Schmidt rank greater than k.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§2–3, Theorem 3 and Propositions 2–3",
+      "statement": "The source bounds the dimension of the negative space and obtains further spectral restrictions on Schmidt witnesses.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessSpect07.negative_coordinate_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "If the positive coordinates vanish, a nonnegative spectral weighted expectation forces every negative coordinate to vanish."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessSpect07.rank_gt_of_negative_eigenvector",
+      "claims": [
+        "c002"
+      ],
+      "note": "The exact proposition for finite complex bipartite systems in the Qatlib Schmidt rank model."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the eigenvector and signature restrictions for Schmidt witnesses.",
+      "boundary": "An exact negative eigenvector has Schmidt rank above the tested rank. The spectral-coordinate implication on the nonpositive sector is proved. The tangent-space condition, dimension bound and examples are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessSpect07.negative_coordinate_eq_zero",
+          "coverage": "partial_support",
+          "note": "If the positive coordinates vanish, a nonnegative spectral weighted expectation forces every negative coordinate to vanish."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessSpect07.rank_gt_of_negative_eigenvector",
+          "coverage": "equivalent",
+          "note": "The exact proposition for finite complex bipartite systems in the Qatlib Schmidt rank model."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}
