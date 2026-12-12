@@ -1,0 +1,69 @@
+{
+  "paper_id": "PhBell07",
+  "source_sha256": "abaaacab42a845ac76a0221944eff66153d6199cc9cef76e1747f856a4392b72",
+  "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0",
+  "dimensions": {
+    "math": {
+      "target": "Verify the quadratic criterion, the generalized Werner example and the local-POVM formulation.",
+      "boundary": "The real Schmidt chart and its exact quadratic criterion, including the degenerate leading coefficient, are proved. The generalized Werner PPT threshold follows from the transferred coherence. The tetrahedral POVM coordinates and full local-unitary and qubit–qutrit equivalences remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PhBell07.quadratic_nonneg_iff": {
+              "coverage": "partial_support",
+              "note": "Universal real nonnegativity holds exactly when both diagonal coefficients are nonnegative and the discriminant is nonpositive."
+            },
+            "QatlibQuantumEntanglement.Papers.PhBell07.coefficient_quadratic_nonneg_iff": {
+              "coverage": "partial_support",
+              "note": "Converts this discriminant to the squared source coefficients."
+            },
+            "QatlibQuantumEntanglement.Papers.PhBell07.schmidtExpectation_quadratic": {
+              "coverage": "partial_support",
+              "note": "The actual partial-transpose trace expectation equals the scaled quadratic in the fixed basis."
+            },
+            "QatlibQuantumEntanglement.Papers.PhBell07.schmidtExpectation_nonneg_iff": {
+              "coverage": "partial_support",
+              "note": "Equates the real Schmidt chart to both diagonal bounds and the source squared inequality."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PhBell07.generalizedWerner_ppt_iff": {
+              "coverage": "full",
+              "note": "For physical weights and real Schmidt coefficients, the exact PPT condition is (1 + 4 |s c|) p ≤ 1."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify implementation by the fixed local POVM and its joint outcome probabilities.",
+      "boundary": "The matrix witness expectation is proved in computational bases. The four-outcome local realization and corresponding comparison of measurement settings remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "paper_id": "PptPovm12",
+  "source_sha256": "bb0463a0c52f9af31c4db5b5c1fd631ee367c78688f49ac1376f7d341461813e",
+  "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0",
+  "dimensions": {
+    "math": {
+      "target": "Verify the PPT distinction results for the orthogonal complement, the many-copy pair and the Bell examples.",
+      "boundary": "Strict PPT definiteness of the maximally entangled complement and its unambiguous discrimination obstruction are exact. The classification of orthonormal bases, distinguishing constructions and catalytic example remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptPovm12.complementDensity_pptDefinite": {
+              "coverage": "full",
+              "note": "For every local dimension at least two, the normalized complement is positive with trace one and strictly positive partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.PptPovm12.no_unambiguous_ppt_effect": {
+              "coverage": "full",
+              "note": "For every grouped copy count the effect for identifying the maximally entangled state has zero pairing whenever its PPT effect has zero pairing with the complement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify that the maximally entangled state and its orthogonal complement cannot be distinguished unambiguously by PPT POVMs at any copy count.",
+      "boundary": "The normalized complement has positive definite partial transpose, and arbitrary finite grouped powers force the outcome identifying the other state to vanish. This proves the stated all-copy obstruction.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptPovm12.complementDensity_pptDefinite": {
+              "coverage": "full",
+              "note": "For every local dimension at least two, the normalized complement is positive with trace one and strictly positive partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.PptPovm12.no_unambiguous_ppt_effect": {
+              "coverage": "full",
+              "note": "For every grouped copy count the effect for identifying the maximally entangled state has zero pairing whenever its PPT effect has zero pairing with the complement."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the entangled auxiliary-state cost for distinguishing three Bell states.",
+      "boundary": "The sufficient and necessary auxiliary Schmidt weights and the operational discrimination protocol remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

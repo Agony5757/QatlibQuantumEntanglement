@@ -1,0 +1,70 @@
+{
+  "paper_id": "BlindGraph23",
+  "source_sha256": "f9f889ea4d6a198cb4cb531218934f4ef38c02f1088cb99c35fb7fe0c4953512",
+  "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0",
+  "dimensions": {
+    "math": {
+      "target": "Verify the graph witness fidelity bound and the implications of passing the source verification test.",
+      "boundary": "The all-pass commuting-projection bound is exact. A three-vertex path label refutes the replacement of all-pass scoring by parity scoring. The required sampling theorem and protocol soundness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlindGraph23.colorIntersection_lowerBound": {
+              "coverage": "full",
+              "note": "For commuting orthogonal projections the joint projection dominates their sum minus identity."
+            },
+            "QatlibQuantumEntanglement.Papers.BlindGraph23.colorFidelity_lowerBound": {
+              "coverage": "full",
+              "note": "Trace pairing with a positive trace-one state gives the exact Eq. (4) constants."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the fidelity and confidence bounds as the number of qubits and registers grows.",
+      "boundary": "The result is a finite operator inequality. The sampling and scaling statements in Theorem 1 and Appendix A remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify preparation and verification of the source two-color graph state by its stated local measurement procedures.",
+      "boundary": "The proofs use commuting projections and the joint stabilizer sign basis. Gate-level graph preparation and instrument realization remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the local measurement settings and the polynomial copy and measurement counts.",
+      "boundary": "The formalized fidelity bound uses two projection expectations. The number of copies, the graph-wide measurement cost and the comparison in the conclusion remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

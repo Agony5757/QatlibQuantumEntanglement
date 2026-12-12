@@ -1,0 +1,136 @@
+{
+  "authors": [
+    "Marek Mozrzymas",
+    "Adam Rutkowski",
+    "Michał Studziński"
+  ],
+  "year": "2015",
+  "cite_key": "MozrzymasEtAl2015InverseMap",
+  "doi": "10.1088/1751-8113/48/39/395302",
+  "summary": "Restricted adjoint-map conditions for entanglement witness construction.",
+  "id": "InverseMap15",
+  "title": "Using non-positive maps to characterize entanglement witnesses",
+  "arxiv_id": "1503.00528",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1503.00528v4",
+    "version": "v4",
+    "sha256": "fc3b57dec6ec460dd7b24edeed8250748dbd9a0f11e4b26993df519ddbf2c01f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Eqs. (3)–(6)",
+      "statement": "Positivity after the local map and restricted adjoint surjectivity imply product nonnegativity of the original operator.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1, Eqs. (7)–(11)",
+      "statement": "The inverse reduction formula inverts the reduction map and pairs the stated orthogonal projection ranks.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Remark 4 and §IV",
+      "statement": "The inverse reduction map is globally nonpositive in higher dimensions and gives the reported Choi witness examples.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.trace_refMap_product_adjoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "A trace adjoint on the local factor gives the exact bipartite pairing with any product tester."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.product_nonneg_of_positive_refMap",
+      "claims": [
+        "c001"
+      ],
+      "note": "For each normalized local vector the positive projection preimage produces actual nonnegativity on the product tester."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_reduction",
+      "claims": [
+        "c002"
+      ],
+      "note": "Composing inverse reduction after reduction is identity in dimensions at least two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_projector",
+      "claims": [
+        "c002"
+      ],
+      "note": "An input with trace d−1 is mapped to its identity complement."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_rankOne_surjective",
+      "claims": [
+        "c002"
+      ],
+      "note": "Each trace-one Hermitian idempotent has an orthogonal complement preimage of trace d−1."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the product-positivity theorem, inverse reduction and worked Choi examples.",
+      "boundary": "Trace adjunction extends to product testers and the restricted positive preimage condition implies product nonnegativity. The inverse reduction formula is a left inverse and gives exact rank-one surjectivity through orthogonal complements. Global nonpositivity, the reverse composition, and the source Choi examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_projector",
+          "coverage": "partial_support",
+          "note": "An input with trace d−1 is mapped to its identity complement."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_rankOne_surjective",
+          "coverage": "partial_support",
+          "note": "Each trace-one Hermitian idempotent has an orthogonal complement preimage of trace d−1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_reduction",
+          "coverage": "partial_support",
+          "note": "Composing inverse reduction after reduction is identity in dimensions at least two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.product_nonneg_of_positive_refMap",
+          "coverage": "full",
+          "note": "For each normalized local vector the positive projection preimage produces actual nonnegativity on the product tester."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InverseMap15.trace_refMap_product_adjoint",
+          "coverage": "full",
+          "note": "A trace adjoint on the local factor gives the exact bipartite pairing with any product tester."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}

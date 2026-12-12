@@ -1,0 +1,178 @@
+{
+  "authors": [
+    "Jing-Ling Chen",
+    "Ming-Guang Hu"
+  ],
+  "year": "2007",
+  "cite_key": "ChenHu2007PhBell",
+  "summary": "Quadratic probability criterion obtained from partial-transpose positivity.",
+  "id": "PhBell07",
+  "title": "Bell Inequality Based on Peres-Horodecki Criterion",
+  "arxiv_id": "0705.2271",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0705.2271v2",
+    "version": "v2",
+    "sha256": "abaaacab42a845ac76a0221944eff66153d6199cc9cef76e1747f856a4392b72"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4), (5), (7)–(8) and the quadratic step",
+      "statement": "The partial-transposed Schmidt projection gives the quadratic inequality in each chosen pair of local bases.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (9) and Example 1",
+      "statement": "The generalized Werner family satisfies the source partial-transpose threshold.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (2)–(4) and final paragraph, local POVM and higher-dimensional extension",
+      "statement": "The local POVM realizes the probability coefficients and the stated separability tests.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.quadratic_nonneg_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Universal real nonnegativity holds exactly when both diagonal coefficients are nonnegative and the discriminant is nonpositive."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.coefficient_quadratic_nonneg_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Converts this discriminant to the squared source coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.schmidtExpectation_quadratic",
+      "claims": [
+        "c001"
+      ],
+      "note": "The actual partial-transpose trace expectation equals the scaled quadratic in the fixed basis."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.schmidtExpectation_nonneg_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equates the real Schmidt chart to both diagonal bounds and the source squared inequality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.generalizedWerner_ppt_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "For physical weights and real Schmidt coefficients, the exact PPT condition is (1 + 4 |s c|) p ≤ 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.printedDiscriminant_counterexample",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The polynomial t²+1 is strictly positive and has a negative discriminant. The exact universal condition has discriminant at most zero, with nonnegative diagonal coefficients.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Proof following Eq. (8), p. 3",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "The proof prose reverses the sign of the discriminant condition.",
+      "source": {
+        "locator": "Proof following Eq. (8), p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0705.2271v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The polynomial t²+1 is strictly positive and has a negative discriminant. The exact universal condition has discriminant at most zero, with nonnegative diagonal coefficients."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.printedDiscriminant_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/PhBell07/QuadraticCriterion.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the quadratic criterion, the generalized Werner example and the local-POVM formulation.",
+      "boundary": "The real Schmidt chart and its exact quadratic criterion, including the degenerate leading coefficient, are proved. The generalized Werner PPT threshold follows from the transferred coherence. The tetrahedral POVM coordinates and full local-unitary and qubit–qutrit equivalences remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.coefficient_quadratic_nonneg_iff",
+          "coverage": "partial_support",
+          "note": "Converts this discriminant to the squared source coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.generalizedWerner_ppt_iff",
+          "coverage": "full",
+          "note": "For physical weights and real Schmidt coefficients, the exact PPT condition is (1 + 4 |s c|) p ≤ 1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.quadratic_nonneg_iff",
+          "coverage": "partial_support",
+          "note": "Universal real nonnegativity holds exactly when both diagonal coefficients are nonnegative and the discriminant is nonpositive."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.schmidtExpectation_nonneg_iff",
+          "coverage": "partial_support",
+          "note": "Equates the real Schmidt chart to both diagonal bounds and the source squared inequality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhBell07.schmidtExpectation_quadratic",
+          "coverage": "partial_support",
+          "note": "The actual partial-transpose trace expectation equals the scaled quadratic in the fixed basis."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify implementation by the fixed local POVM and its joint outcome probabilities.",
+      "boundary": "The matrix witness expectation is proved in computational bases. The four-outcome local realization and corresponding comparison of measurement settings remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "paper_id": "QuditStab25",
+  "source_sha256": "0c4b5ae184c80a52483f64dab7eff308e34a69aef67880abd926736589d38531",
+  "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0",
+  "dimensions": {
+    "math": {
+      "target": "Verify the generator and projector witnesses, the graph-state overlap bound and the subspace examples.",
+      "boundary": "The finite joint eigenbasis gives the exact nonzero phase gap, the generator's domination of the projector witness, and a negative score on the target. The proof of the graph overlap bound across all cuts and the subspace constructions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QuditStab25.phaseGap_pos": {
+              "coverage": "partial_support",
+              "note": "Proves a strictly positive first nonzero cosine gap for every dimension at least two."
+            },
+            "QatlibQuantumEntanglement.Papers.QuditStab25.cos_phase_le_first": {
+              "coverage": "partial_support",
+              "note": "Every nonzero phase has real part at most the cosine of the first phase."
+            },
+            "QatlibQuantumEntanglement.Papers.QuditStab25.generatorWitness_dominates": {
+              "coverage": "partial_support",
+              "note": "The finite joint-basis difference is positive semidefinite with the exact threshold."
+            },
+            "QatlibQuantumEntanglement.Papers.QuditStab25.generatorWitness_target_negative": {
+              "coverage": "partial_support",
+              "note": "The zero phase label gives the source negative expectation."
+            },
+            "QatlibQuantumEntanglement.Papers.QuditStab25.witness_nonnegative_of_domination": {
+              "coverage": "partial_support",
+              "note": "Positive trace pairing proves the witness comparison of Lemma 1."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify white-noise tolerance as the number of parties and the local dimension increase.",
+      "boundary": "The target score is computed for each size. The noise thresholds, limits and comparisons across families remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the minimal local measurement settings and noise tradeoffs of the graph and subspace witnesses.",
+      "boundary": "The witness dominance is proved in the joint diagonal model. Grouping into settings, minimality and comparative experimental costs remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

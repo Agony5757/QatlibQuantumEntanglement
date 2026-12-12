@@ -1,0 +1,116 @@
+{
+  "authors": [
+    "Nengkun Yu",
+    "Runyao Duan",
+    "Mingsheng Ying"
+  ],
+  "year": "2012",
+  "cite_key": "YuDuanYing2012PptPovm",
+  "doi": "10.1109/tit.2014.2307575",
+  "summary": "PPT distinguishability of finite bipartite state families and of grouped copies.",
+  "id": "PptPovm12",
+  "title": "Distinguishability of Quantum States by Positive Operator-Valued Measures with Positive Partial Transpose",
+  "arxiv_id": "1209.4222",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1209.4222v2",
+    "version": "v2",
+    "sha256": "bb0463a0c52f9af31c4db5b5c1fd631ee367c78688f49ac1376f7d341461813e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Theorem 9",
+      "statement": "No unambiguous PPT measurement distinguishes the maximally entangled state and its normalized orthogonal complement for any finite number of copies.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–III, Theorem 6 and catalytic distinguishing example",
+      "statement": "The source classifies PPT distinguishing bases in the indicated subspaces and supplies the example with a returned catalyst.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§V, Theorem 10",
+      "statement": "The reported auxiliary entangled state gives the optimal PPT cost for distinguishing three Bell states.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptPovm12.complementDensity_pptDefinite",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every local dimension at least two, the normalized complement is positive with trace one and strictly positive partial transpose."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptPovm12.no_unambiguous_ppt_effect",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every grouped copy count the effect for identifying the maximally entangled state has zero pairing whenever its PPT effect has zero pairing with the complement."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the PPT distinction results for the orthogonal complement, the many-copy pair and the Bell examples.",
+      "boundary": "Strict PPT definiteness of the maximally entangled complement and its unambiguous discrimination obstruction are exact. The classification of orthonormal bases, distinguishing constructions and catalytic example remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptPovm12.complementDensity_pptDefinite",
+          "coverage": "full",
+          "note": "For every local dimension at least two, the normalized complement is positive with trace one and strictly positive partial transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptPovm12.no_unambiguous_ppt_effect",
+          "coverage": "full",
+          "note": "For every grouped copy count the effect for identifying the maximally entangled state has zero pairing whenever its PPT effect has zero pairing with the complement."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "A",
+      "target": "Verify that the maximally entangled state and its orthogonal complement cannot be distinguished unambiguously by PPT POVMs at any copy count.",
+      "boundary": "The normalized complement has positive definite partial transpose, and arbitrary finite grouped powers force the outcome identifying the other state to vanish. This proves the stated all-copy obstruction.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptPovm12.complementDensity_pptDefinite",
+          "coverage": "full",
+          "note": "For every local dimension at least two, the normalized complement is positive with trace one and strictly positive partial transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptPovm12.no_unambiguous_ppt_effect",
+          "coverage": "full",
+          "note": "For every grouped copy count the effect for identifying the maximally entangled state has zero pairing whenever its PPT effect has zero pairing with the complement."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the entangled auxiliary-state cost for distinguishing three Bell states.",
+      "boundary": "The sufficient and necessary auxiliary Schmidt weights and the operational discrimination protocol remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}
