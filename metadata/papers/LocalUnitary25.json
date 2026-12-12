@@ -1,0 +1,110 @@
+{
+  "authors": [
+    "Yi Shen",
+    "Lin Chen"
+  ],
+  "year": "2025",
+  "cite_key": "ShenChen2025LocalUnitary",
+  "summary": "Finite local-unitary equivalence for bipartite entanglement witnesses and states.",
+  "id": "LocalUnitary25",
+  "title": "Decidabilities of local unitary equivalence for entanglement witnesses and states",
+  "arxiv_id": "2504.02212",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.02212v1",
+    "version": "v1",
+    "sha256": "a7fd25cde8a21ba2f3ae150e6bce5caabf79346fae71835cd6962fb944508873"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 7(i) and Theorem 6(i), partial-transpose step",
+      "statement": "Partial transpose preserves and reflects bipartite local-unitary equivalence.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 7(ii)–(iii) and Eq. (2), common identity shift",
+      "statement": "A common affine transformation of both operators with nonzero scale preserves and reflects local-unitary equivalence.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 4, worked classes, and Theorem 11",
+      "statement": "The spectral projection test and subsequent criteria decide the stated equivalence classes.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalUnitary25.partialTranspose_localCongr",
+      "claims": [
+        "c001"
+      ],
+      "note": "Covariance under product matrix conjugation, with entrywise conjugation on the transposed factor."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalUnitary25.locallyUnitaryEquivalent_partialTranspose_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses covariance and involution to prove both equivalence directions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalUnitary25.locallyUnitaryEquivalent_affineShift_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact equivalence for any common real shift and nonzero real scale."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the spectral, partial-transpose and affine local-unitary reductions.",
+      "boundary": "Covariance under partial transpose and equivalence under both operations are proved for finite matrices of arbitrary factor dimensions. The spectral decision criterion, concrete classifications and Theorem 11 remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalUnitary25.locallyUnitaryEquivalent_affineShift_iff",
+          "coverage": "full",
+          "note": "Exact equivalence for any common real shift and nonzero real scale."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalUnitary25.locallyUnitaryEquivalent_partialTranspose_iff",
+          "coverage": "full",
+          "note": "Uses covariance and involution to prove both equivalence directions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalUnitary25.partialTranspose_localCongr",
+          "coverage": "full",
+          "note": "Covariance under product matrix conjugation, with entrywise conjugation on the transposed factor."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}

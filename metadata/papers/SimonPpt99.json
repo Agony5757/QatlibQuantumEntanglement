@@ -1,0 +1,98 @@
+{
+  "authors": [
+    "R. Simon"
+  ],
+  "year": "1999",
+  "cite_key": "Simon1999GaussianPpt",
+  "doi": "10.1103/physrevlett.84.2726",
+  "summary": "Partial transpose as reflection and covariance constraints for two continuous-variable modes.",
+  "id": "SimonPpt99",
+  "title": "Peres-Horodecki separability criterion for continuous variable systems",
+  "arxiv_id": "quant-ph/9909044",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/9909044v1",
+    "version": "v1",
+    "sha256": "56a1f87dc405245784cc5f515bedba22227cbc0adc6931d3695b17ddc3c31c97"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(11), reflected covariance and symplectic form",
+      "statement": "Reflecting the covariance and reflecting the symplectic form give equivalent semidefinite uncertainty constraints.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (9)–(11) and covariance standard form",
+      "statement": "The mirror-modified uncertainty test specializes to a scalar inequality for symmetric two-mode covariances.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (5)–(6) and final Gaussian separability theorem",
+      "statement": "Wigner reflection realizes density-operator partial transpose and the resulting criterion is necessary and sufficient for Gaussian separability.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SimonPpt99.reflected_uncertainty_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact finite matrix congruence under the involutive mirror."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SimonPpt99.squeezedCovariance_ppt_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "For the symmetric covariance with real entries a and c, the reflected test holds exactly when 1/2 ≤ a − |c|."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the reflected uncertainty criterion and Gaussian separability characterization.",
+      "boundary": "The finite reflected covariance congruence is proved in the four phase-space coordinates. A symmetric two-mode covariance family admits an exact scalar criterion. The continuous Wigner realization and sufficiency for all two-mode Gaussian states remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SimonPpt99.reflected_uncertainty_iff",
+          "coverage": "full",
+          "note": "Exact finite matrix congruence under the involutive mirror."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SimonPpt99.squeezedCovariance_ppt_iff",
+          "coverage": "restricted",
+          "note": "For the symmetric covariance with real entries a and c, the reflected test holds exactly when 1/2 ≤ a − |c|."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}

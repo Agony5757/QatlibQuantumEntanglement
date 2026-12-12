@@ -1,0 +1,124 @@
+{
+  "authors": [
+    "Bang-Hai Wang",
+    "Hai-Ru Xu",
+    "Steve Campbell",
+    "Simone Severini"
+  ],
+  "year": "2014",
+  "cite_key": "WangEtAl2014WeakOptimal",
+  "summary": "Weakly optimal entanglement witnesses obtained from scalar shifts of positive operators.",
+  "id": "WeakOptimal14",
+  "title": "Characterization and properties of weakly optimal entanglement witnesses",
+  "arxiv_id": "1407.0870",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1407.0870v3",
+    "version": "v3",
+    "sha256": "9fa5e93d42607402525eca0e453f59a02f9d6ad012cb46e72f1d6b31f9612a38"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(10) and surrounding construction",
+      "statement": "The largest scalar shift that is nonnegative on product vectors attains zero on a normalized product and preserves all prior detections.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, lowest partially transposed spectral threshold",
+      "statement": "For the optimal decomposable case the maximal product shift is the lowest eigenvalue of the partially transposed operator.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 1 and remaining structural propositions and examples",
+      "statement": "Optimal decomposability implies the spectral hypotheses and the other stated weak-optimality properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.shift_productNonnegative_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equates block nonnegativity of the shift with the lower-bound property on all unit products."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.exists_weaklyOptimal_identityShift",
+      "claims": [
+        "c001"
+      ],
+      "note": "Attains a product zero at the maximal admissible shift for arbitrary finite nonempty local systems."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.tighten_identityShift_preserves_detection",
+      "claims": [
+        "c001"
+      ],
+      "note": "The tighter shift preserves a negative trace-one pairing at every previously admissible shift."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.partialTranspose_shift_posSemidef_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "A positive partially transposed shift with a unit kernel vector gives the exact positivity threshold."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the weakly optimal identity shift and characterize optimality via the partially transposed matrix.",
+      "boundary": "The minimum over unit product vectors is attained and gives the largest admissible shift, which preserves negative detections. The least partially transposed threshold is proved given positivity and a unit kernel vector at that shift. The derivation of the kernel from optimality remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.exists_weaklyOptimal_identityShift",
+          "coverage": "full",
+          "note": "Attains a product zero at the maximal admissible shift for arbitrary finite nonempty local systems."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.partialTranspose_shift_posSemidef_iff",
+          "coverage": "restricted",
+          "note": "A positive partially transposed shift with a unit kernel vector gives the exact positivity threshold."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.shift_productNonnegative_iff",
+          "coverage": "full",
+          "note": "Equates block nonnegativity of the shift with the lower-bound property on all unit products."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakOptimal14.tighten_identityShift_preserves_detection",
+          "coverage": "full",
+          "note": "The tighter shift preserves a negative trace-one pairing at every previously admissible shift."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "78fdd4a6a42505a4346146f50d29f4f75d7a5790"
+  }
+}
