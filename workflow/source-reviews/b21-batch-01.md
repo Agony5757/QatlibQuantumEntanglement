@@ -16,19 +16,23 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   Use Qatlib's `bipartiteMatrix`, `outerProduct`, and `PartialTranspose`.
   The leaf consumer evaluates the determinant formula for a normalized
   two-qubit vector. Keep the zero-concurrence and repeated-root cases.
-- Section 2 also treats arbitrary mixed two-qubit density operators. Its
-  strict sign conclusion in the entangled case uses a Lewenstein–Sanpera
-  decomposition and Weyl's inequality. The existing Qatlib implication
-  from separability to PPT provides one direction.
+- Section 2 also treats arbitrary mixed two-qubit density operators.
+  A negative partial-transpose determinant certifies entanglement via
+  Qatlib's implication from separability to PPT. The reverse direction
+  for general mixed states uses the Lewenstein–Sanpera argument and
+  remains open.
 - Section 3 and Appendix A, Eqs. (20), (24)–(46), (56)–(57). The
   spin-flipped matrix product, sorted nonnegative eigenvalues, and quartic
   coefficient identities enter the arbitrary mixed-state determinant
   criterion. Section 4, Eqs. (47)–(55), gives a rank-two mixture as a
-  separate target. The determinant in Eq. (55) follows for Eq. (49) with
-  arbitrary complex amplitudes, and strict negativity entails
-  nonseparability when the pure component has positive concurrence and
-  nonzero weight. The spin-flip eigenvalues and rotation from Eq. (47)
-  are separate obligations.
+  separate target. The local determinant-one rotations take any
+  normalized product ket in Eq. (47) to the first computational state.
+  They preserve pure-state concurrence and the partial-transpose
+  determinant. Equation (55) then holds for all such mixtures, and
+  the negative determinant is equivalent to entanglement within this
+  family. The ordinary consumer uses the product ket with both local
+  labels equal to one. The general spin-flip spectral calculation
+  remains open.
 
 ## TwoQubitPpt09 · 2510.24110v2
 
@@ -60,8 +64,16 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
 - Observation 2. A negative eigenvalue of the partial transpose yields
   a normalized Hermitian observable with a negative same-observable
   correlation. The proof uses the adjoint-invariant real subspace of
-  vectorized observables. The exact minimum-eigenvalue bound and
-  Observations 3 and 5 remain open.
+  vectorized observables. Each normalized Hermitian observable has
+  correlation at least the minimum eigenvalue of the partial transpose.
+  An observable constructed from a fixed vector in the minimum
+  eigenspace attains the bound. Observation 5 remains open.
+- Observation 3. The tensor square of the positive-Y qubit state is
+  positive, trace one, PPT, and supported on the symmetric subspace.
+  With the Pauli-Y observable, the first-observable-transposed
+  expectation is exactly minus one. This is a counterexample to the
+  claimed nonnegativity. The ordinary consumer checks both PPT and
+  the negative expectation.
 - Sections 3–4, Eqs. (13), (14), (22)–(23). For a supplied symmetric
   same-observable expansion, the correlations are weighted squares.
   Under trace orthogonality the expansion is PPT exactly when its

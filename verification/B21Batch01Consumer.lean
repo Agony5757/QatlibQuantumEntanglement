@@ -1,6 +1,6 @@
 module
 
-import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
+import QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
 import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.IdealMeasurement
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependence
@@ -9,6 +9,7 @@ import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
 import QatlibQuantumEntanglement.Papers.SymWit09.Covariance
 import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
+import QatlibQuantumEntanglement.Papers.SymWit09.TransposedObservable
 import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
 import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
@@ -50,6 +51,22 @@ example (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
     (SymWit09.observableCovariance ρ M).PosSemidef ↔
       (SymWit09.partialTransposeFirst ρ).PosSemidef :=
   SymWit09.observableCovariance_posSemidef_iff_ppt ρ hHerm hρ ht M hM hspan
+
+example (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (hHerm : ρ.IsHermitian) (hρ : ∀ p q, ρ p.swap q = ρ p q) :
+    let eigen := (SymWit09.partialTransposeFirst_hermitian ρ hHerm).eigenvalues
+    ∃ i : Fin 2 × Fin 2, (∀ j, eigen i ≤ eigen j) ∧
+      (∃ A : Matrix (Fin 2) (Fin 2) ℂ, A.IsHermitian ∧ (A * A).trace = 1 ∧
+        (ρ * (A ⊗ₖ A)).trace.re = eigen i) := by
+  obtain ⟨i, hmin, _, hopt⟩ := SymWit09.exists_least_eigenvalue_correlation ρ hHerm hρ
+  exact ⟨i, hmin, hopt⟩
+
+example :
+    (SymWit09.partialTransposeFirst SymWit09.phaseProductState).PosSemidef ∧
+      (SymWit09.phaseProductState * (SymWit09.imaginaryPauli.transpose ⊗ₖ
+        SymWit09.imaginaryPauli)).trace.re = -1 :=
+  ⟨SymWit09.phaseProductState_symmetric_ppt.2.2.2,
+    SymWit09.phaseProductState_transposed_observable_counterexample.2⟩
 
 example (c : Fin 2 → ℝ) (M : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ)
     (ρ : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ) (p : Fin 2 → ℝ)
@@ -118,6 +135,12 @@ example (ψ : QState (Fin 2 × Fin 2)) :
     (PartialTranspose (BlochSep25.zeroKetMixture 1 ψ)).det = 0 := by
   rw [BlochSep25.partialTranspose_zeroKetMixture_det]
   simp
+
+example (ψ : QState (Fin 2 × Fin 2)) (hψ : Normalized ψ) :
+    (¬ IsSeparableState (BlochSep25.productKetMixture (1 / 2) (Ket 1) (Ket 1) ψ)) ↔
+      (PartialTranspose (BlochSep25.productKetMixture (1 / 2) (Ket 1) (Ket 1) ψ)).det.re < 0 :=
+  BlochSep25.productKetMixture_entangled_iff_negative_det (1 / 2) (Ket 1) (Ket 1)
+    (normalized_ket 1) (normalized_ket 1) ψ hψ (by norm_num) (by norm_num)
 
 example (w : (Bool × Bool) → Bool → ℝ) :
     BoundWit24.ghzMixture w (false, false, false) (true, false, true) = 0 :=
