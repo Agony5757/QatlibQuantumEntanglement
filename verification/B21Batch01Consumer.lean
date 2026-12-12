@@ -1,0 +1,69 @@
+module
+
+import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
+import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
+import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
+import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
+import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
+import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
+import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
+import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
+
+open Matrix
+open Qatlib.Concepts.FiniteLocc.LOCCProgram
+open Qatlib.Foundations.PPTMatrix.OperatorCones
+open Qatlib.Foundations.PureStateMath
+open Qatlib.Foundations.PureStateMath.Reflection
+open QatlibQuantumEntanglement.Papers
+open scoped ComplexOrder Kronecker
+
+example (ψ : QState (Fin 2 × Fin 2)) (hψ : Normalized ψ) :
+    (PartialTranspose (outerProduct ψ)).det =
+      -((BlochSep25.pureConcurrence ψ / 2 : ℝ) : ℂ) ^ 4 :=
+  BlochSep25.partialTranspose_det_eq_neg_concurrence_pow ψ hψ
+
+example (ρ : Matrix (Fin 3 × Fin 3) (Fin 3 × Fin 3) ℂ)
+    (hρ : ∀ p q, ρ p.swap q = ρ p q) :
+    SymWit09.flip * SymWit09.realign ρ = SymWit09.matrixUnitCorrelations ρ := by
+  obtain ⟨hRealign, hCorrelations⟩ := SymWit09.realignment_of_symmetric ρ hρ
+  exact hRealign.trans hCorrelations
+
+example (W ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (hW : (W * ρ).trace.re < 0) :
+    let left : Matrix (Fin 1) (Fin 1) ℂ := 1
+    let right : Matrix (Fin 1) (Fin 1) ℂ := 1
+    (TensorWit14.extend left W right * TensorWit14.extend left ρ right).trace.re < 0 := by
+  dsimp
+  apply TensorWit14.extend_detects _ _ W ρ _ _ (a := 1) (b := 1) _ _ _ _ hW <;> simp
+
+example (M : Matrix (Fin 2) (Fin 2) ℂ) : RandWit24.signTwirled M 0 1 = 0 := by
+  rw [RandWit24.signTwirled_eq_diagonal]
+  simp
+
+example (w : (Bool × Bool) → Bool → ℝ) :
+    BoundWit24.ghzMixture w (false, false, false) (true, false, true) = 0 :=
+  BoundWit24.ghzMixture_apply_eq_zero w _ _ (by decide) (by decide)
+
+example (w : (Bool × Bool × Bool) → Bool → ℝ) :
+    MubWit15.fourQubitMixture w (false, false, false, false) (true, false, true, true) = 0 :=
+  MubWit15.fourQubitMixture_apply_eq_zero w _ _ (by decide) (by decide)
+
+example (p : Fin 2 → ℝ) (A : Fin 2 → Matrix (Fin 2) (Fin 2) ℂ)
+    (B : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ)
+    (hp : ∀ i, 0 ≤ p i) (hA : ∀ i, (A i).PosSemidef) (hB : ∀ i, (B i).PosSemidef)
+    (k : ℝ) (hk : 0 < k) (htrace : (MdiNonlin21.effective p A B).trace = ↑k) :
+    IsSeparable ((k : ℂ)⁻¹ • MdiNonlin21.effective p A B) :=
+  (MdiNonlin21.conditioned_separable p A B hp hA hB k hk htrace).1
+
+example (A : Matrix (Fin 2) (Fin 2) ℂ) (B : Matrix (Fin 3) (Fin 3) ℂ)
+    (hA : A.trace = 1) (hB : B.trace = 1)
+    (O : Fin 3 → Matrix (Fin 2) (Fin 2) ℂ) (P : Fin 8 → Matrix (Fin 3) (Fin 3) ℂ)
+    (u v α β : Fin 1 → ℂ) :
+    (TwoQubitPpt09.extended u v α β
+        (fun i => ((A ⊗ₖ B) * (O i ⊗ₖ (1 : Matrix (Fin 3) (Fin 3) ℂ))).trace)
+        (fun j => ((A ⊗ₖ B) * ((1 : Matrix (Fin 2) (Fin 2) ℂ) ⊗ₖ P j)).trace)
+        (Matrix.of fun i j => ((A ⊗ₖ B) * (O i ⊗ₖ P j)).trace)).rank ≤ 1 := by
+  have hf := TwoQubitPpt09.extended_product A B hA hB O P 1 1 u v α β
+  simp only [one_mul] at hf
+  rw [hf]
+  exact Matrix.rank_vecMulVec_le _ _

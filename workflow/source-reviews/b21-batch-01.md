@@ -1,0 +1,139 @@
+# B21 batch 1 source obligations
+
+The [batch roster](../batch-roster.json) fixes the eight original PDFs, work
+identifiers, versions, SHA-256 digests, and reading sequence. All eight PDFs
+reproduced those digests on this pass. References to appendices below are to
+appendices inside those PDFs. The upstream proof reference is Qatlib
+`5d52b36c7d971c91b333adb9fa74cdfd7024288c`.
+
+## BlochSep25 · 0910.3822v2
+
+- Section 2, Eqs. (4)–(8), pp. 4–5. For a normalized pure two-qubit vector,
+  use the computational-basis coefficient matrix $A$. The concurrence in
+  Eq. (7) is $2|\det A|$. The first marginal has eigenvalues
+  $(1\pm\sqrt{1-C^2})/2$, and the second-factor partial transpose of the
+  rank-one projector has these eigenvalues and $\pm C/2$, with multiplicity.
+  Use Qatlib's `bipartiteMatrix`, `outerProduct`, and `PartialTranspose`.
+  The leaf consumer evaluates the determinant formula for a normalized
+  two-qubit vector. Keep the zero-concurrence and repeated-root cases.
+- Section 2 also treats arbitrary mixed two-qubit density operators. Its
+  strict sign conclusion in the entangled case uses a Lewenstein–Sanpera
+  decomposition and Weyl's inequality. The existing Qatlib implication
+  from separability to PPT provides one direction.
+- Section 3 and Appendix A, Eqs. (20), (24)–(46), (56)–(57). The
+  spin-flipped matrix product, sorted nonnegative eigenvalues, and quartic
+  coefficient identities enter the arbitrary mixed-state determinant
+  criterion. Section 4, Eqs. (47)–(55), gives a rank-two mixture as a
+  separate target. These obligations need their own proofs and consumers.
+
+## TwoQubitPpt09 · 2510.24110v2
+
+- Section III A, Eqs. (1)–(6), and Appendix C.1. Use arbitrary finite
+  positive local dimensions, orthogonal local operator bases with the
+  identity as the first element, traceless remaining elements, and the
+  specified local Hilbert–Schmidt normalizations. Prove the product
+  factorization of the parameterized block correlation tensor for all
+  parameter vectors, the local Frobenius bound of Lemma 1, and the
+  trace-norm bound of Theorem 1 for a finite convex mixture of product
+  density operators. Target a consumer with two distinct local dimensions
+  using Qatlib's separable-mixture model.
+- Sections III B and IV and the corresponding appendices give relation
+  and multipartite claims. Distinguish the generalized matricizations,
+  full separability, and mixtures over distinct partitions for
+  biseparability. Leave these as separate proof obligations. The stable
+  Paper ID predates the current description and the source concerns
+  generalized Bloch-tensor criteria.
+
+## SymWit09 · 0908.3679v3
+
+- Section 2, Observation 1, Eqs. (1)–(7). For a bipartite matrix over two
+  copies of a finite basis whose range is in the symmetric subspace,
+  left multiplication of its realignment by the flip equals Alice's
+  partial transpose and equals the correlation matrix in the matrix-unit
+  basis. Use the row-swap identity in Eq. (6), finite matrix units, and
+  trace pairing. The leaf consumer composes both equalities on two
+  three-dimensional factors.
+- Observations 2–5 and §§3–4. Proceed from the equalities to spectral
+  and covariance criteria with the Hermitian and normalization
+  hypotheses of those results. Separately justify the symmetric-state
+  Schmidt decomposition and the product-state bounds for the witness
+  construction. Swap invariance by conjugation alone is weaker than
+  the symmetric-support assumption.
+
+## TensorWit14 · 1403.3711v3
+
+- Section 2, Definition 1, Eqs. (1)–(3), Theorem 1. Let $W$ be Hermitian
+  and nonnegative in trace pairing with every separable density
+  operator, with strictly negative pairing on some density operator.
+  For finite local dimensions, group the extension across
+  $(A'A)\mid(BB')$. The nonnegative part follows from spectral
+  decomposition of the PSD ancillary factors and contractions of the
+  local product vectors. A detecting consumer should use an actual
+  extended product of auxiliary densities with the detected state.
+- Eq. (3) gives the zero operator if either ancillary factor is zero.
+  Theorem 1 as written allows this case. Its strict detection conclusion
+  requires each ancillary factor to be nonzero, in addition to being
+  PSD. Norm and trace factors must use the same normalization as the
+  witness/state pairing.
+- Theorems 2–4 separately require a PPT detected state, the spanning
+  property for zero product vectors (and the corresponding transposed
+  variant), or the paper's stronger extension construction. Section 3
+  invokes preparation and measurement assumptions for its
+  measurement-device-independent interpretation.
+
+## MdiNonlin21 · 2106.05796v2
+
+- Sections II–III, Eqs. (1)–(5), including the zero-denominator branch.
+  Start from the partial transpose of a rank-one operator, its Hermitian
+  and anti-Hermitian components, and a finite trusted input ensemble.
+  For separable source states and arbitrary local positive effects,
+  derive the effective positive apparatus operators and the normalized
+  separable operator when the maximally mixed input event has positive
+  probability. Track the $d_A d_B$ factor and the largest squared
+  Schmidt coefficient in the quadratic correction.
+- Check the zero-probability case before division. An ordinary consumer
+  should instantiate two separate input systems and the joint outcome
+  $(1,1)$, call the nonnegative-sign result for a separable source,
+  then check the distinct ideal-measurement detection statement.
+  Section IV's positive-map examples require independent model and
+  outcome verification.
+
+## MubWit15 · 1507.06979v5
+
+- Section 2, Eqs. (3)–(14), and Appendix A. Construct the 16 orthogonal
+  four-qubit projectors and their diagonal mixture with nonnegative
+  normalized weights. For the subsystem transposes listed in the
+  paper, block-diagonalize the transposed matrix and connect positivity
+  to the explicit four-weight inequalities of Eq. (7). Test concrete
+  weights and an explicit bipartition in the consumer.
+- Sections 3–4 and Appendix B. Establish the product-state feasibility
+  and witness optimization separately. A nonlinear expression evaluated
+  on selected weights and positivity of several partial transposes
+  require separate evidence before concluding PPT entanglement.
+
+## RandWit24 · 2407.18463v2
+
+- Sections III–IV, the single-measurement twirl and the multipartite
+  witness expansion of Eqs. (13)–(18), and Appendix C. For specified
+  ideal projectors and actual local measurement effects, verify
+  which entries survive the average over diagonal phase conjugations.
+  For the finite implementation, the consumer should show the same
+  averaged effect for the discrete design of Appendix C.
+- Compare worst-case shifts over separable states under the paper's
+  infidelity metric at small $\varepsilon$. Preserve the tensor-local
+  dimensions, signs of the witness coefficients, and the stated
+  linear/quadratic error orders. Gate-dependent noise, gate-independent
+  noise, and sampling in Section V and Appendices D–F need their own
+  model and evidence.
+
+## BoundWit24 · 2408.07769v1
+
+- Sections II–III, Eqs. (1)–(2) and the linear and nonlinear witness
+  expressions. Use a normalized three-qubit GHZ-basis mixture, and
+  verify both the stated partial-transpose constraints and the sign of
+  each witness on the claimed analytical families. Use a fixed
+  parameter value with checked hypotheses in an ordinary consumer.
+- Track the state-preparation and measurement circuit using the
+  paper's ancillas and stated readout assumptions. The IBM-device
+  observations, sampling, and experimental estimates are distinct
+  evidence from the algebraic witness evaluations.
