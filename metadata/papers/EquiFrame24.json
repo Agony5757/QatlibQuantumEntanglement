@@ -1,0 +1,109 @@
+{
+  "authors": [
+    "Katarzyna Siudzińska"
+  ],
+  "year": "2024",
+  "cite_key": "Siudzinska2024EquiFrame",
+  "summary": "Conical measurement designs, coincidence indices and separability criteria.",
+  "id": "EquiFrame24",
+  "title": "Entanglement witnesses and separability criteria based on generalized equiangular tight frames",
+  "arxiv_id": "2411.07065",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2411.07065v4",
+    "version": "v4",
+    "sha256": "7c2df7cff085ebc6b01ab14386544700538dcc294d72a4ea030c02b574331fc0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (7), (9)–(11), Proposition 1",
+      "statement": "The conical design moment operator implies the displayed affine dependence of coincidence on purity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 2, Eqs. (13), (19)–(22)",
+      "statement": "Partial design coincidence is bounded by the corresponding offset plus all centered block energies.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§3 Proposition 3 and the correlation matrix criteria",
+      "statement": "The measurement design gives the reported positive maps and separability and entanglement criteria.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EquiFrame24.coincidence_eq_purity_of_conical_design",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pairs the moment operator with two copies and evaluates the trace of the flip exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EquiFrame24.block_variation_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "The squared-sum correction in each block is nonnegative by finite Cauchy–Schwarz."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EquiFrame24.partial_centered_coincidence_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sums the nonnegative centered energies on a selected subset under common scaling."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the coincidence formulas and positive-map and correlation-criterion applications.",
+      "boundary": "The conical moment implies the full coincidence identity. The nonnegative centered block variation and partial-sum step are proved. Frame construction, positive maps and applications remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EquiFrame24.block_variation_nonneg",
+          "coverage": "restricted",
+          "note": "The squared-sum correction in each block is nonnegative by finite Cauchy–Schwarz."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EquiFrame24.coincidence_eq_purity_of_conical_design",
+          "coverage": "full",
+          "note": "Pairs the moment operator with two copies and evaluates the trace of the flip exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EquiFrame24.partial_centered_coincidence_le",
+          "coverage": "restricted",
+          "note": "Sums the nonnegative centered energies on a selected subset under common scaling."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "authors": [
+    "Kateřina Jiráková",
+    "Antonín Černoch",
+    "Artur Barasiński",
+    "Karel Lemr"
+  ],
+  "year": "2023",
+  "cite_key": "JirakovaEtAl2023CollPurity",
+  "summary": "Purity as a feature for collective witness measurements under white noise.",
+  "id": "CollPurity23",
+  "title": "Enhancing collective entanglement witnesses through correlation with state purity",
+  "arxiv_id": "2312.04957",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2312.04957v1",
+    "version": "v1",
+    "sha256": "22c877f1d3a9346c63104657b80c242c64489d34dc8ea4a5ef9136a8ae877060"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eqs. (2)–(3)",
+      "statement": "Two independent local depolarizers yield the squared visibility and corresponding Bell white-noise mixture.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, the source's noisy Bell family and purity feature",
+      "statement": "The Bell white-noise model determines the associated purity used in the collective test.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–IV, Eqs. (4)–(8), and the appendix",
+      "statement": "The witness and purity classifiers attain the reported performance and costs.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollPurity23.depolarizing_bell_two_sides",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the two local partial-trace replacements and converts their result to the source noise parameter."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollPurity23.depolarizing_bell_two_sides_visibility",
+      "claims": [
+        "c001"
+      ],
+      "note": "Produces the source visibility and white-weight formula."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollPurity23.noisyBell_trace_square",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes the exact quadratic purity of Eq. (2)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the source's local noise and purity identities and its collective witness families.",
+      "boundary": "The actual Bell white-noise mixture, trace purity and independent local depolarizers are proved. Other measurement operators and witness comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollPurity23.depolarizing_bell_two_sides",
+          "coverage": "full",
+          "note": "Computes the two local partial-trace replacements and converts their result to the source noise parameter."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollPurity23.depolarizing_bell_two_sides_visibility",
+          "coverage": "full",
+          "note": "Produces the source visibility and white-weight formula."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollPurity23.noisyBell_trace_square",
+          "coverage": "full",
+          "note": "Computes the exact quadratic purity of Eq. (2)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the claimed measurement, sensitivity and selectivity gains.",
+      "boundary": "The exact ideal noise transform is proved. Classifier training, experimental costs and empirical detection gains remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}

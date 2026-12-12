@@ -1,0 +1,48 @@
+{
+  "paper_id": "NptSubspace13",
+  "source_sha256": "d952a3db960108eaef5e040dfb8e0954fd8f4a02bc568cb43a41846c6317ae15",
+  "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e",
+  "dimensions": {
+    "math": {
+      "target": "Verify Theorems 1–2, including the subspace size and the negative-eigenvalue construction.",
+      "boundary": "The entire finite anti-diagonal subspace construction and NPT property are proved. The imported dimension upper bound and Theorem 2's dual-cone negative-eigenvalue construction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NptSubspace13.not_ppt_of_range_le_antiDiagonalKernel": {
+              "coverage": "full",
+              "note": "The lowest occupied anti-diagonal has a nonzero coupling incompatible with zero diagonal positivity after transposition."
+            },
+            "QatlibQuantumEntanglement.Papers.NptSubspace13.finrank_antiDiagonalKernel": {
+              "coverage": "full",
+              "note": "Surjectivity of the anti-diagonal sum map gives the exact rank-nullity result."
+            },
+            "QatlibQuantumEntanglement.Papers.NptSubspace13.exists_npt_subspace": {
+              "coverage": "full",
+              "note": "Combines the dimension and NPT property for every trace-one positive state supported in the space."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

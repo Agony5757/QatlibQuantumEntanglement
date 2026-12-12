@@ -1,0 +1,69 @@
+{
+  "paper_id": "WernerSos10",
+  "source_sha256": "0126b8019635618f62296066be172d7ec705e64e490a69a82e4260057a905505",
+  "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e",
+  "dimensions": {
+    "math": {
+      "target": "Verify Werner partial transpose, single-copy thresholds and the polynomial claims.",
+      "boundary": "The exact numerator and one-copy expectation are proved. The maximally entangled ket detects the NPT threshold, and all normalized two-term Schmidt vectors meet the nonnegative bound through one half. The other threshold and polynomial obstruction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WernerSos10.partialTranspose_wernerNumerator": {
+              "coverage": "partial_support",
+              "note": "Exact entrywise formula for the numerator after partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.WernerSos10.partialWerner_expectation": {
+              "coverage": "partial_support",
+              "note": "The quadratic form on a normalized vector is one minus the coefficient times squared diagonal overlap."
+            },
+            "QatlibQuantumEntanglement.Papers.WernerSos10.partialWerner_not_posSemidef_of_one_lt": {
+              "coverage": "partial_support",
+              "note": "The unnormalized maximally entangled vector realizes a negative expectation when dα exceeds one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WernerSos10.twoTerm_overlap_sq_le_two": {
+              "coverage": "partial_support",
+              "note": "Finite Cauchy–Schwarz gives an overlap squared of at most two for the normalized two-term Schmidt data."
+            },
+            "QatlibQuantumEntanglement.Papers.WernerSos10.oneCopy_nonnegative": {
+              "coverage": "partial_support",
+              "note": "Combines the overlap bound and the actual Werner quadratic form."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the all-copy distillability argument and the limiting range of the proposed criteria.",
+      "boundary": "The source's finite one-copy interval is verified on the stated side. Larger copy counts and their limit remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

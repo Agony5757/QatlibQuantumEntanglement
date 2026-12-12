@@ -1,0 +1,102 @@
+{
+  "authors": [
+    "Nathaniel Johnston"
+  ],
+  "year": "2013",
+  "cite_key": "Johnston2013NptSubspace",
+  "doi": "10.1103/physreva.87.064302",
+  "summary": "Finite bipartite NPT subspaces cut out by anti-diagonal equations.",
+  "id": "NptSubspace13",
+  "title": "Non-Positive Partial Transpose Subspaces Can be as Large as Any Entangled Subspace",
+  "arxiv_id": "1305.0257",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1305.0257v2",
+    "version": "v2",
+    "sha256": "d952a3db960108eaef5e040dfb8e0954fd8f4a02bc568cb43a41846c6317ae15"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and its anti-diagonal proof",
+      "statement": "For any positive finite local dimensions there is an NPT subspace of dimension (m−1)(n−1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2",
+      "statement": "The maximum number of negative partial-transpose eigenvalues is attained by an explicit finite state.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NptSubspace13.not_ppt_of_range_le_antiDiagonalKernel",
+      "claims": [
+        "c001"
+      ],
+      "note": "The lowest occupied anti-diagonal has a nonzero coupling incompatible with zero diagonal positivity after transposition."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NptSubspace13.finrank_antiDiagonalKernel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Surjectivity of the anti-diagonal sum map gives the exact rank-nullity result."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NptSubspace13.exists_npt_subspace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines the dimension and NPT property for every trace-one positive state supported in the space."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Theorems 1–2, including the subspace size and the negative-eigenvalue construction.",
+      "boundary": "The entire finite anti-diagonal subspace construction and NPT property are proved. The imported dimension upper bound and Theorem 2's dual-cone negative-eigenvalue construction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NptSubspace13.exists_npt_subspace",
+          "coverage": "full",
+          "note": "Combines the dimension and NPT property for every trace-one positive state supported in the space."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NptSubspace13.finrank_antiDiagonalKernel",
+          "coverage": "full",
+          "note": "Surjectivity of the anti-diagonal sum map gives the exact rank-nullity result."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NptSubspace13.not_ppt_of_range_le_antiDiagonalKernel",
+          "coverage": "full",
+          "note": "The lowest occupied anti-diagonal has a nonzero coupling incompatible with zero diagonal positivity after transposition."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}

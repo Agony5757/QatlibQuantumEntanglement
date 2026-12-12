@@ -1,0 +1,100 @@
+{
+  "authors": [
+    "Yi Shen",
+    "Lin Chen",
+    "Li-Jun Zhao"
+  ],
+  "year": "2020",
+  "cite_key": "ShenEtAl2020WitnessInertia",
+  "doi": "10.1088/1751-8121/abbec1",
+  "summary": "Inertias of bipartite entanglement witnesses and partial transposes.",
+  "id": "WitnessInert20",
+  "title": "Inertias of entanglement witnesses",
+  "arxiv_id": "2007.13041",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2007.13041v2",
+    "version": "v2",
+    "sha256": "c2bfa1e6af586dafa090d562529c883a6ac33b4617610eade6da8cef159ab1e7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 4 and Theorem 6",
+      "statement": "The entangled pure two-qubit partial transpose has one negative, zero null and three positive eigenvalues.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 6, Corollary 11 and Theorem 12",
+      "statement": "The exact full inertia classification holds for the two-qubit and qubit–qudit witness sets.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Corollary 18 and later examples",
+      "statement": "The PPT rank criteria and the classified X-state and multipartite cases hold.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessInert20.partialSchmidt_charpoly",
+      "claims": [
+        "c001"
+      ],
+      "note": "An explicit invertible basis diagonalizes the partial transpose in Schmidt coordinates."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitnessInert20.partialSchmidt_roots",
+      "claims": [
+        "c001"
+      ],
+      "note": "The roots counted with multiplicity are the two squared coefficients and the two signs of their product."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the inertia of the partial transpose and its classification in qubit–qudit settings.",
+      "boundary": "The characteristic polynomial and roots for the pure two-qubit Schmidt model are exact. The classification for all two-qubit witnesses, mixed and higher-dimensional inputs, and the PPT rank criterion remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInert20.partialSchmidt_charpoly",
+          "coverage": "partial_support",
+          "note": "An explicit invertible basis diagonalizes the partial transpose in Schmidt coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitnessInert20.partialSchmidt_roots",
+          "coverage": "partial_support",
+          "note": "The roots counted with multiplicity are the two squared coefficients and the two signs of their product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1ca1abfab9c759363e086ba9af62cb7dc8395c8e"
+  }
+}
