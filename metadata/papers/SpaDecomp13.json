@@ -1,0 +1,147 @@
+{
+  "authors": [
+    "Dariusz Chruściński",
+    "Gniewomir Sarbicki"
+  ],
+  "year": "2013",
+  "cite_key": "ChruscinskiSarbicki2013SpaDecomp",
+  "doi": "10.1088/1751-8113/47/19/195301",
+  "summary": "A Bell-diagonal family of decomposable qutrit witnesses and its approximation.",
+  "id": "SpaDecomp13",
+  "title": "Disproving the conjecture on structural physical approximation to optimal decomposable entanglement witnesses",
+  "arxiv_id": "1309.2883",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1309.2883v2",
+    "version": "v2",
+    "sha256": "5e24a6570dbef5837a109522452a3e73fd9ce16b3f861ac0ef1fff09270e4c74"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(7) and the first part of the proof of Proposition 1",
+      "statement": "The displayed Bell mixture gives a block-positive decomposable witness with a strictly negative principal minor.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (1) and (4) and the approximation in the proof",
+      "statement": "The positive opposite slice of the approximated decomposable witness supplies the PPT condition at a positive approximation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Proposition 1, Eqs. (8)–(9), Appendix and the numerical realignment comparison",
+      "statement": "The witnesses are optimal and their structural approximations detect an entangled PPT output in the reported range.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.scaledBellOperator_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks positivity for the actual mixture of the three printed phase kets."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_principal_minor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the selected three-by-three matrix for the corresponding unit phase."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_principal_det",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the exact determinant from the source phase equalities."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_not_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The determinant excludes PSD throughout the open source interval."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_product_nonnegative",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers PSD through partial transpose and partial conjugation of product kets."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.structuralApproximation_partialTranspose_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "The opposite slice is positive on the whole convex-weight interval."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the witness, its optimality and the structural approximation counterexample.",
+      "boundary": "The actual scaled Bell mixture and principal minor certify block positivity and failure of PSD. The opposite PPT slice of the approximation is positive. The zero-product span, cutoff and entanglement after approximation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.scaledBellOperator_posSemidef",
+          "coverage": "partial_support",
+          "note": "Checks positivity for the actual mixture of the three printed phase kets."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.structuralApproximation_partialTranspose_posSemidef",
+          "coverage": "partial_support",
+          "note": "The opposite slice is positive on the whole convex-weight interval."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_not_posSemidef",
+          "coverage": "partial_support",
+          "note": "The determinant excludes PSD throughout the open source interval."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_principal_det",
+          "coverage": "partial_support",
+          "note": "Derives the exact determinant from the source phase equalities."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_principal_minor",
+          "coverage": "partial_support",
+          "note": "Computes the selected three-by-three matrix for the corresponding unit phase."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_product_nonnegative",
+          "coverage": "partial_support",
+          "note": "Transfers PSD through partial transpose and partial conjugation of product kets."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "authors": [
+    "Reinhard F. Werner",
+    "Michael M. Wolf"
+  ],
+  "year": "1999",
+  "cite_key": "WernerWolf1999PptBell",
+  "doi": "10.1103/physreva.61.062102",
+  "summary": "Positive partial transpose and finite Bell-correlation bounds.",
+  "id": "PptBell99",
+  "title": "Bell's inequalities for states with positive partial transpose",
+  "arxiv_id": "quant-ph/9910063",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/9910063v1",
+    "version": "v1",
+    "sha256": "392109de7ec4510b2cb1d842731523f74e01abafc9358574fb3b0f1a09e007c3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (13)–(15), bipartite case",
+      "statement": "A state with positive partial transpose satisfies the CHSH inequality under two binary finite measurements per party.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main theorem, general partitions and Mermin families",
+      "statement": "PPT across the stated partitions implies the complete family of Bell-correlation bounds.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.chsh_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the commutator correction in the CHSH square."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.partialTranspose_chsh",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transposes exactly the reference measurements."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.chsh_square_add_pt_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two squared operators cancel their commutator corrections."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.chsh_ppt_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two variance bounds imply the absolute CHSH bound two for involutions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the PPT implication for full-correlation Bell inequalities.",
+      "boundary": "The normalized bipartite CHSH bound is proved for arbitrary finite Hermitian involutions and PPT density matrices. Multi-party Mermin families, general partitions and the convex step for arbitrary observables remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.chsh_ppt_bound",
+          "coverage": "restricted",
+          "note": "The two variance bounds imply the absolute CHSH bound two for involutions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.chsh_square",
+          "coverage": "restricted",
+          "note": "Identifies the commutator correction in the CHSH square."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.chsh_square_add_pt_square",
+          "coverage": "restricted",
+          "note": "The two squared operators cancel their commutator corrections."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptBell99.partialTranspose_chsh",
+          "coverage": "restricted",
+          "note": "Transposes exactly the reference measurements."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe"
+  }
+}

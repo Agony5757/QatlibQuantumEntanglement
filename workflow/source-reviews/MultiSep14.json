@@ -1,0 +1,54 @@
+{
+  "paper_id": "MultiSep14",
+  "source_sha256": "e8ddf13b34b750a8ee0cea68827fcd7a110921347cec642bd243930c1fee1bff",
+  "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe",
+  "dimensions": {
+    "math": {
+      "target": "Verify operator norm bounds, local coefficient radii and multipartite unfoldings.",
+      "boundary": "Actual rectangular spectral norm bounds the finite product and mixture pairings. The multipartite product factorization holds for arbitrary finite sites. Applying all Bloch radius constants to the original state model remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MultiSep14.abs_pairing_rankOne_le": {
+              "coverage": "restricted",
+              "note": "The source bilinear pairing is controlled by the actual rectangular L2 operator norm."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiSep14.abs_pairing_mixture_le": {
+              "coverage": "restricted",
+              "note": "Finite product coefficient mixtures satisfy the operator norm bound at the given radii."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MultiSep14.sum_tensor_sq": {
+              "coverage": "restricted",
+              "note": "The exact squared coefficient length of a product array factors over all finite sites."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

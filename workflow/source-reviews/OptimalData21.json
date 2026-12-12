@@ -1,0 +1,70 @@
+{
+  "paper_id": "OptimalData21",
+  "source_sha256": "fad090208dcf8d16dc40ce6d9be026dc1aea85129bc6b5561909c72bc469d641",
+  "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the inference cost, derived observables and optimal witness conditions.",
+      "boundary": "The first and second finite line derivatives give the Gibbs mean and variance. The cost is convex in every chosen direction. Continuous phase-space inference and witness optimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.OptimalData21.hasDerivAt_rawMoment": {
+              "coverage": "restricted",
+              "note": "Finite differentiation adds one observable factor."
+            },
+            "QatlibQuantumEntanglement.Papers.OptimalData21.hasDerivAt_logPartition": {
+              "coverage": "restricted",
+              "note": "The directional gradient is the weighted mean."
+            },
+            "QatlibQuantumEntanglement.Papers.OptimalData21.hasDerivAt_logPartition_gradient": {
+              "coverage": "restricted",
+              "note": "The directional Hessian equals the actual finite Gibbs variance."
+            },
+            "QatlibQuantumEntanglement.Papers.OptimalData21.logPartition_second_deriv_nonneg": {
+              "coverage": "restricted",
+              "note": "Finite Cauchy–Schwarz yields nonnegative curvature."
+            },
+            "QatlibQuantumEntanglement.Papers.OptimalData21.finite_inference_cost_convex": {
+              "coverage": "restricted",
+              "note": "The resulting finite coupled inference cost is convex along the line."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the stated scalable computation along statistical inference iterations.",
+      "boundary": "The calculus holds for any finite nonempty support. Convergence rate, sampling complexity and many-site scaling remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the data, Monte Carlo and measurement cost of the method.",
+      "boundary": "The finite gradient and Hessian calculation is exact. The number of samples and experimental observables and optimization efficiency remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "authors": [
+    "Łukasz Grzelka",
+    "Łukasz Skowronek",
+    "Karol Życzkowski"
+  ],
+  "year": "2025",
+  "cite_key": "GrzelkaEtAl2025SmallWitness",
+  "doi": "10.1088/1751-8121/ae0c49",
+  "summary": "Product-vector projection and effective small-dimensional witness conditions.",
+  "id": "SmallWitness25",
+  "title": "Effective criteria for entanglement witnesses in small dimensions",
+  "arxiv_id": "2506.09298",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2506.09298v4",
+    "version": "v4",
+    "sha256": "f056d7cd9d377c9270f3888a6c69d45e5905df726e7701a63ca50bb617ff585a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4)–(5) and Proposition 3.1",
+      "statement": "Block positivity is the positivity of every projected operator, which on qubits is tested by trace and determinant.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (6)–(8) and Proposition 3.2",
+      "statement": "The projected trace is nonnegative everywhere exactly when the trace and the two-by-two determinant condition of the source hold.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Propositions 3.3–3.4, Appendix A and the higher-dimensional examples",
+      "statement": "The quartic feasibility criteria and complete witness classification apply to the reported instances.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite entries compute the contraction with the selected local ket."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_quadratic",
+      "claims": [
+        "c001"
+      ],
+      "note": "The contraction evaluates the original product quadratic form."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.block_positive_iff_projected",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positivity on every projected matrix is equivalent to all product inequalities."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.qubit_posSemidef_iff_trace_det",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two real eigenvalues are nonnegative exactly when their sum and product are nonnegative."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.qubit_block_positive_iff_trace_det",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies this characterization to every projected qubit matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_trace_eq_partialTrace_quadratic",
+      "claims": [
+        "c002"
+      ],
+      "note": "The projected trace contracts the first partial trace with the second-system vector."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_trace_nonnegative_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes the determinant directly in the two diagonal entries and the norm square of the off-diagonal entry."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the projected operator and pointwise trace and determinant criteria.",
+      "boundary": "The actual projection, block positivity equivalence and two-dimensional trace-and-determinant test are exact. The projected trace criterion uses the first partial trace and source scalar quantities. The quartic feasibility algorithm and higher-dimensional classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.block_positive_iff_projected",
+          "coverage": "full",
+          "note": "Positivity on every projected matrix is equivalent to all product inequalities."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_apply",
+          "coverage": "full",
+          "note": "The finite entries compute the contraction with the selected local ket."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_quadratic",
+          "coverage": "full",
+          "note": "The contraction evaluates the original product quadratic form."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_trace_eq_partialTrace_quadratic",
+          "coverage": "full",
+          "note": "The projected trace contracts the first partial trace with the second-system vector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.projected_trace_nonnegative_iff",
+          "coverage": "full",
+          "note": "Computes the determinant directly in the two diagonal entries and the norm square of the off-diagonal entry."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.qubit_block_positive_iff_trace_det",
+          "coverage": "full",
+          "note": "Applies this characterization to every projected qubit matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmallWitness25.qubit_posSemidef_iff_trace_det",
+          "coverage": "full",
+          "note": "The two real eigenvalues are nonnegative exactly when their sum and product are nonnegative."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe"
+  }
+}

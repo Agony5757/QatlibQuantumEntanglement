@@ -1,0 +1,66 @@
+{
+  "paper_id": "SpaDecomp13",
+  "source_sha256": "5e24a6570dbef5837a109522452a3e73fd9ce16b3f861ac0ef1fff09270e4c74",
+  "library_commit": "ac29648b871f49c60cce60003385549fd63ae0fe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the witness, its optimality and the structural approximation counterexample.",
+      "boundary": "The actual scaled Bell mixture and principal minor certify block positivity and failure of PSD. The opposite PPT slice of the approximation is positive. The zero-product span, cutoff and entanglement after approximation remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpaDecomp13.scaledBellOperator_posSemidef": {
+              "coverage": "partial_support",
+              "note": "Checks positivity for the actual mixture of the three printed phase kets."
+            },
+            "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_principal_minor": {
+              "coverage": "partial_support",
+              "note": "Computes the selected three-by-three matrix for the corresponding unit phase."
+            },
+            "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_principal_det": {
+              "coverage": "partial_support",
+              "note": "Derives the exact determinant from the source phase equalities."
+            },
+            "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_not_posSemidef": {
+              "coverage": "partial_support",
+              "note": "The determinant excludes PSD throughout the open source interval."
+            },
+            "QatlibQuantumEntanglement.Papers.SpaDecomp13.witness_product_nonnegative": {
+              "coverage": "partial_support",
+              "note": "Transfers PSD through partial transpose and partial conjugation of product kets."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpaDecomp13.structuralApproximation_partialTranspose_posSemidef": {
+              "coverage": "partial_support",
+              "note": "The opposite slice is positive on the whole convex-weight interval."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
