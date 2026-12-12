@@ -2,8 +2,10 @@ module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis
 public import QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt
+public import QatlibQuantumEntanglement.Concepts.Separability.Decomposable
 public import QatlibQuantumEntanglement.Concepts.Separability.GroupedPowers
 public import QatlibQuantumEntanglement.Concepts.Separability.PPT
+public import QatlibQuantumEntanglement.Concepts.Separability.PauliSinglet
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 public import QatlibQuantumEntanglement.Concepts.Separability.RectangularTraceNorm
 public import QatlibQuantumEntanglement.Papers.AffRealign23.AffinePositivity
@@ -19,6 +21,8 @@ public import QatlibQuantumEntanglement.Papers.ConvexAlgo09.PauliFacets
 public import QatlibQuantumEntanglement.Papers.ConvexWitness09.BallOptimization
 public import QatlibQuantumEntanglement.Papers.CycleIndex22.SmallCopyTests
 public import QatlibQuantumEntanglement.Papers.DensityShift11.ShiftedDensity
+public import QatlibQuantumEntanglement.Papers.EdgeWitness00.KernelWitness
+public import QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.IdealMeasurement
@@ -27,9 +31,11 @@ public import QatlibQuantumEntanglement.Papers.MdiNonlin21.MeasurementIndependen
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.WitnessSign
 public import QatlibQuantumEntanglement.Papers.MirrorWit25.QutritPair
+public import QatlibQuantumEntanglement.Papers.MubDiagonal08.PairProjection
 public import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt
+public import QatlibQuantumEntanglement.Papers.MultiUpb22.ComplementState
 public import QatlibQuantumEntanglement.Papers.OptimalWit11.RankOneSubtraction
 public import QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower
 public import QatlibQuantumEntanglement.Papers.PptChanCost26.RankFeasibility
@@ -42,6 +48,7 @@ public import QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds
 public import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
 public import QatlibQuantumEntanglement.Papers.RealWitness24.RealPart
 public import QatlibQuantumEntanglement.Papers.SkewProd12.CoefficientMinors
+public import QatlibQuantumEntanglement.Papers.StabilizerNpt22.LocalPhase
 public import QatlibQuantumEntanglement.Papers.SuperWitness16.FinerStates
 public import QatlibQuantumEntanglement.Papers.SymMeasure25.AugmentedCorrelations
 public import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
@@ -57,6 +64,9 @@ public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BipartiteCriterion
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
+public import QatlibQuantumEntanglement.Papers.WernerPopescu17.NoisyGhz
 public import QatlibQuantumEntanglement.Papers.WitEnvelope25.TransposeWitness
+public import QatlibQuantumEntanglement.Papers.WitSpectrum25.ZeroBlocks
 public import QatlibQuantumEntanglement.Papers.WitnessInfo23.CoarseGraining
 public import QatlibQuantumEntanglement.Papers.WitnessSpect07.NegativeSpectrum
+public import QatlibQuantumEntanglement.Papers.XYWitness22.NearestNeighbor
