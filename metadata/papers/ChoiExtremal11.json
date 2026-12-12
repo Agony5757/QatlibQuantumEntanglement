@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "R. Sengupta",
+    "Arvind"
+  ],
+  "year": "2011",
+  "cite_key": "SenguptaArvind2011ExtremalExtensions",
+  "doi": "10.1103/physreva.84.032328",
+  "summary": "Extremal extensions of positive-mapping witnesses via rescaling extremal biquadratic forms.",
+  "id": "ChoiExtremal11",
+  "title": "Extremal extensions of entanglement witnesses: Unearthing new bound entangled states",
+  "arxiv_id": "1106.4279",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1106.4279v1",
+    "version": "v1",
+    "sha256": "bb20d523cf2570bc4cff99a0f18e05420017847b536f42f9960e1e7fa86154eb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Eqs. (8)–(9), p. 4",
+      "statement": "Nonzero positive rescaling of one set of input variables preserves nonnegativity and extremality of biquadratic forms.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eq. (9), and PPT examples",
+      "statement": "The associated maps furnish extremal witnesses which detect specified PPT states not detected by Choi's map.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiExtremal11.biquadraticNonnegative_rescale",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves biquadratic degree and pointwise nonnegativity under coordinate rescaling."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChoiExtremal11.biquadraticExtremal_rescale_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "An invertible rescaling preserves and reflects the decomposition definition of extremality on real finite forms."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Certify the rescaling construction of extremal biquadratic forms and its positive-map applications.",
+      "boundary": "Coordinate rescaling preserves nonnegative biquadratic forms; invertible rescaling preserves and reflects extremality. The map-to-form extremality bridge, explicit maps and numerical PPT examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiExtremal11.biquadraticExtremal_rescale_iff",
+          "coverage": "generalization",
+          "note": "An invertible rescaling preserves and reflects the decomposition definition of extremality on real finite forms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChoiExtremal11.biquadraticNonnegative_rescale",
+          "coverage": "generalization",
+          "note": "Preserves biquadratic degree and pointwise nonnegativity under coordinate rescaling."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}

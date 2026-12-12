@@ -1,0 +1,140 @@
+{
+  "authors": [
+    "Zachary P. Bradshaw",
+    "Margarite L. LaBorde",
+    "Mark M. Wilde"
+  ],
+  "year": "2022",
+  "cite_key": "BradshawLaBordeWilde2022CycleIndex",
+  "doi": "10.1098/rspa.2022.0733",
+  "summary": "The cycle-index formula for pure-state separability tests and the costs of permutation-based implementations.",
+  "id": "CycleIndex22",
+  "title": "Cycle Index Polynomials and Generalized Quantum Separability Tests",
+  "arxiv_id": "2208.14596",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2208.14596v3",
+    "version": "v3",
+    "sha256": "aa58dd25156900238a0eb193796bb6f8d324c8b62b65f760fe545b2492495ce5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Theorem 2.2, Eq. (2.11), and §3",
+      "statement": "The acceptance probability is the cycle index evaluated at the reduced-state trace moments.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Proposition 3.2",
+      "statement": "The acceptance probability has the stated monotonicity and limit with increasing copy count.",
+      "aspects": [
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2, Fig. 1, and §§4–5",
+      "statement": "The specified controlled permutations implement generalized tests with the analyzed resource costs.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.twoCopyAcceptance_eq_trace_powers",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact two-copy cycle-index expansion."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.twoCopyAcceptance_of_trace_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-copy acceptance reduces to the normalized purity expression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.trace_three_cycle",
+      "claims": [
+        "c001"
+      ],
+      "note": "Forward three-cycle contributes the third trace moment."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.trace_inverse_three_cycle",
+      "claims": [
+        "c001"
+      ],
+      "note": "Inverse three-cycle contributes the third trace moment."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.threeCopyAcceptance_eq_trace_powers",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact three-copy cycle-index expansion."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Compute permutation-test acceptance by the cycle index for general copy counts and groups.",
+      "boundary": "The exact two- and three-copy formulas are proved directly. General permutation groups and the all-copy cycle expansion are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.threeCopyAcceptance_eq_trace_powers",
+          "coverage": "partial_support",
+          "note": "Exact three-copy cycle-index expansion."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.trace_inverse_three_cycle",
+          "coverage": "partial_support",
+          "note": "Inverse three-cycle contributes the third trace moment."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.trace_three_cycle",
+          "coverage": "partial_support",
+          "note": "Forward three-cycle contributes the third trace moment."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.twoCopyAcceptance_eq_trace_powers",
+          "coverage": "partial_support",
+          "note": "Exact two-copy cycle-index expansion."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CycleIndex22.twoCopyAcceptance_of_trace_one",
+          "coverage": "partial_support",
+          "note": "Two-copy acceptance reduces to the normalized purity expression."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Show the asserted monotonicity and limiting behavior as the copy count grows.",
+      "boundary": "Exact two- and three-copy identities do not establish the monotonicity or limit."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Realize the permutation symmetry tests in the controlled-unitary circuit model.",
+      "boundary": "The proof evaluates only the finite operator averages. No circuit realization is certified."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the gate and space costs of the proposed tests.",
+      "boundary": "The proposed circuit resources have not been certified."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}

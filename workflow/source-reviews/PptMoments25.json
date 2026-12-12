@@ -1,0 +1,70 @@
+{
+  "paper_id": "PptMoments25",
+  "source_sha256": "248f5557d597cc566885e4c10caac9730deb4053722cd550b0725d688255b2cf",
+  "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f",
+  "dimensions": {
+    "math": {
+      "target": "Prove the elementary symmetric characterization, recurrence, and closed form for the PPT tests.",
+      "boundary": "The finite spectral PSD and PPT equivalences, trace moment identities and Newton recurrence are proved. The partition closed form is open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptMoments25.posSemidef_iff_esymm_nonneg": {
+              "coverage": "equivalent",
+              "note": "Exact PSD equivalence for every finite Hermitian spectrum, including zeros."
+            },
+            "QatlibQuantumEntanglement.Papers.PptMoments25.trace_pow_re_eq_power_sum": {
+              "coverage": "equivalent",
+              "note": "The power sum is the real trace of the corresponding matrix power."
+            },
+            "QatlibQuantumEntanglement.Papers.PptMoments25.newton_trace_recurrence": {
+              "coverage": "equivalent",
+              "note": "Newton's exact trace-moment recurrence in antidiagonal notation."
+            },
+            "QatlibQuantumEntanglement.Papers.PptMoments25.partialTranspose_isHermitian": {
+              "coverage": "partial_support",
+              "note": "Single-factor partial transposition preserves Hermiticity."
+            },
+            "QatlibQuantumEntanglement.Papers.PptMoments25.ppt_iff_esymm_nonneg": {
+              "coverage": "equivalent",
+              "note": "Applying the finite PSD equivalence to the partial transpose gives the PPT test equivalence."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Certify the cyclic-permutation circuits used to acquire trace moments.",
+      "boundary": "Only the spectral trace identities are formalized; no circuit correctness theorem is supplied.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Certify the stated algorithmic extraction and statistical use of trace moments.",
+      "boundary": "The acquisition and estimation resource or performance guarantees have not been formalized.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Yu Lu",
+    "Wen Zhou",
+    "Meng Su",
+    "Hong-Xing Wu",
+    "Shao-Ming Fei",
+    "Zhi-Xi Wang"
+  ],
+  "year": "2025",
+  "cite_key": "LuEtAl2025SymmetricMeasurements",
+  "doi": "10.1103/v9gs-6jvz",
+  "summary": "Augmented probability correlations from local symmetric measurement families give bipartite separation criteria.",
+  "id": "SymMeasure25",
+  "title": "Quantum Separability Criteria Based on Symmetric Measurements",
+  "arxiv_id": "2512.10380",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.10380v1",
+    "version": "v1",
+    "sha256": "113cdabf23665512657a212b976253861aaef6d2c669474d87579b940fc43e23"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Theorem 1, Eqs. (16)–(19), pp. 4–5",
+      "statement": "The augmented probability matrix has trace norm bounded by the product of the two augmented local second-moment bounds on separable states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Examples after Theorem 1 and the multipartite extension",
+      "statement": "The examples improve detection against other criteria and the approach extends to multipartite configurations.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymMeasure25.augmentedProbabilityMatrix_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact rank-one factorization on any product input for the augmentation used in Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymMeasure25.traceNorm_of_augmentedProbabilityMatrix_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The full trace-norm estimate on a finite separable mixture when the local second-moment bounds are given as in Eq. (19)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the symmetric-measurement probability bound and its augmented trace-norm separability criterion.",
+      "boundary": "The augmented operator matrix factors on product inputs and satisfies the asserted trace-norm form on separable mixtures with supplied local second-moment bounds. The source-specific local estimate, numerical state examples and multipartite extension are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymMeasure25.augmentedProbabilityMatrix_product",
+          "coverage": "partial_support",
+          "note": "Exact rank-one factorization on any product input for the augmentation used in Eq. (16)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymMeasure25.traceNorm_of_augmentedProbabilityMatrix_le",
+          "coverage": "partial_support",
+          "note": "The full trace-norm estimate on a finite separable mixture when the local second-moment bounds are given as in Eq. (19)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e576301755c7da68b640c0951ecd90ddad446f3f"
+  }
+}
