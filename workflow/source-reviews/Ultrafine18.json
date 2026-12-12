@@ -1,0 +1,56 @@
+{
+  "paper_id": "Ultrafine18",
+  "source_sha256": "b747965a5f05137c3ffe7e9bbb355b2d906137988392afcb1ecf9d340328ae76",
+  "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef",
+  "dimensions": {
+    "math": {
+      "target": "Prove transfer of optima and monotonic detection under the rotated constraint.",
+      "boundary": "The finite trace-score optimizer transfer and detection monotonicity are proved with the stated boundary attainers. General existence of those attainers and the numerical comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Ultrafine18.rotated_maximum_at_boundary": {
+              "coverage": "full",
+              "note": "Exact optimizer transfer for arbitrary sets with the two stated boundary attainers."
+            },
+            "QatlibQuantumEntanglement.Papers.Ultrafine18.detection_mono": {
+              "coverage": "full",
+              "note": "Exact negative-score monotonicity for trace-one inputs on the constrained side."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Compute the negative-infinity limit of the scaled rotated witness.",
+      "boundary": "The scaled score converges at every fixed trace-one matrix to the stated limiting score. The operator-norm formulation has not been bound.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Ultrafine18.scaled_score_limit": {
+              "coverage": "restricted",
+              "note": "The scalar expectation limit holds at every fixed trace-one input."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

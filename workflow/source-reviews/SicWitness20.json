@@ -1,0 +1,58 @@
+{
+  "paper_id": "SicWitness20",
+  "source_sha256": "3ec2634b3c08fd8f5833928ed702eb0ff1adab0957b720b00cd7d41889d238e5",
+  "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef",
+  "dimensions": {
+    "math": {
+      "target": "Check the positive-map construction and the exact isotropic detection calculation.",
+      "boundary": "The qubit moment and centered bound hold in Bloch coordinates. The literal and transposed isotropic witnesses are distinguished under the SIC frame moment, with a direct tetrahedral realization of that moment. General rotated-map positivity and other examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SicWitness20.sic_second_moment": {
+              "coverage": "partial_support",
+              "note": "Exact Bloch second moment for the qubit tetrahedron."
+            },
+            "QatlibQuantumEntanglement.Papers.SicWitness20.sic_centered_second_moment_le": {
+              "coverage": "partial_support",
+              "note": "Exact unit-ball upper bound for the centered qubit probabilities."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SicWitness20.transposed_witness_detected_iff": {
+              "coverage": "restricted",
+              "note": "Exact isotropic threshold after transposing the first tensor factor, with the second moment supplied."
+            },
+            "QatlibQuantumEntanglement.Papers.SicWitness20.tetraEffect_second_moment": {
+              "coverage": "partial_support",
+              "note": "The concrete qubit tetrahedral entries satisfy the required tensor moment at the normalized Bloch scale."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

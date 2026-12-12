@@ -134,6 +134,114 @@
     "statement": "theorem trace_tensorPower : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] (X : Matrix (A × B) (A × B) ℂ) (n : ℕ),\n  (QatlibQuantumEntanglement.Concepts.Separability.GroupedPowers.tensorPower X n).trace = X.trace ^ n",
     "statement_sha256": "cef84df593c9a5c387ec9c3740283482e999d7ffe07a19fe8fcd9d5320c7a582"
   },
+  "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector_mul_self": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MaxEntPair.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair",
+    "note": "The normalized maximally entangled projector is idempotent.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem maximallyEntangledProjector_mul_self : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] [Nonempty I],\n  QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector *\n      QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector =\n    QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector",
+    "statement_sha256": "532859a330ace7c4e3c1cbd3a5170fe093a0dfdc359ee1bd356f1d80fe8c1177"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector_trace": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MaxEntPair.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair",
+    "note": "In a nonempty dimension the maximally entangled projector has trace one.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem maximallyEntangledProjector_trace : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] [Nonempty I],\n  QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector.trace = 1",
+    "statement_sha256": "1b56d48198767a997c29c543ae91e0db7e8d991713222213863e5497aa9c8c2c"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.one_sub_flip_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MaxEntPair.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair",
+    "note": "The complement of the flip is positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem one_sub_flip_posSemidef : ∀ {I : Type u_1} [Fintype I] [inst : DecidableEq I],\n  (1 - QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.flip).PosSemidef",
+    "statement_sha256": "c1a9f4c0cab04e08c740cb7cc809c7362160aca2a77f365ace96b13ae460e453"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.partialTranspose_maximallyEntangledProjector": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MaxEntPair.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair",
+    "note": "The flip formula from the maximally entangled example.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem partialTranspose_maximallyEntangledProjector : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n      QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector =\n    (↑(Fintype.card I))⁻¹ • QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.flip",
+    "statement_sha256": "746e08fb753d41ddc641af19de59374a3a661ab8a8784bbc09df556fd87baede"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.arbitraryOutcome_product_probability": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "For a separable decomposition, the effective product formula is\nthe classical average of the two local Born traces for arbitrary\noutcome operators. Local tensor factors put the trusted input first.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem arbitraryOutcome_product_probability : ∀ {D E : ℕ} {I : Type u_1} [inst : Fintype I] (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ)\n  (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ) (σ : I → Qatlib.Foundations.PureStateMath.Operator D)\n  (ω : I → Qatlib.Foundations.PureStateMath.Operator E) (τ : Qatlib.Foundations.PureStateMath.Operator D)\n  (ν : Qatlib.Foundations.PureStateMath.Operator E),\n  QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation\n      (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective p\n        (fun i => QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect M (σ i)) fun i =>\n        QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect N (ω i))\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose τ) (Matrix.transpose ν)) =\n    ∑ i,\n      p i *\n        ((M * Qatlib.Foundations.PureStateMath.TensorGate τ (σ i)).trace *\n            (N * Qatlib.Foundations.PureStateMath.TensorGate ν (ω i)).trace).re",
+    "statement_sha256": "f03fad22a27cd3dd7bc8f26d86ea76eee14185bd41042577d75a4b6ce41a82be"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome_normalized_projector": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "The ideal outcome is the projector onto the normalized vector\nwhose equal-index amplitudes are the inverse square root of dimension.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem bellOutcome_normalized_projector : ∀ (D : ℕ) [NeZero D],\n  ∃ ψ,\n    Qatlib.Foundations.PureStateMath.Normalized ψ ∧\n      QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome D =\n        Qatlib.Foundations.PureStateMath.Reflection.outerProduct ψ",
+    "statement_sha256": "0137ffeb0ce8b767596f00196edafae1129823edb06ed23bd2db76332b28c4c2"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective_product_expectation": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "The joint probability in the effective-effect formula for local outcomes,\nevaluated on the two transposed trusted input states.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem effective_product_expectation : ∀ {I : Type u_3} [inst : Fintype I] {ι : Type u_5} {κ : Type u_6} [inst_1 : Fintype ι] [inst_2 : Fintype κ] (p : I → ℝ)\n  (L : I → Matrix ι ι ℂ) (R : I → Matrix κ κ ℂ) (τ : Matrix ι ι ℂ) (ω : Matrix κ κ ℂ),\n  QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation\n      (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective p L R)\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) τ.transpose ω.transpose) =\n    ∑ i, p i * ((L i * τ.transpose).trace * (R i * ω.transpose).trace).re",
+    "statement_sha256": "7609748df632eba2b2536984853cb9940ba9ae9c74d5037450ae16b76ca7991e"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective_separable": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "Positive local outcome operators give a separable effective operator.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem effective_separable : ∀ {ι : Type u_1} {κ : Type u_2} {I : Type u_3} [inst : Fintype I] (p : I → ℝ) (A : I → Matrix ι ι ℂ)\n  (B : I → Matrix κ κ ℂ),\n  (∀ (i : I), 0 ≤ p i) →\n    (∀ (i : I), (A i).PosSemidef) →\n      (∀ (i : I), (B i).PosSemidef) →\n        Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n          (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective p A B)",
+    "statement_sha256": "49fcc841367174f0f3c5068b227a80a450d2972b71d2b8c567c2c99fa70475ec"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability_bell": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "For ideal maximally entangled outcome projections, the joint\nprobability is the corresponding trusted-input expectation divided by\nthe product of the two local dimensions. The shared matrix is arbitrary.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem jointOutcomeProbability_bell : ∀ {D E : ℕ} (τ : Qatlib.Foundations.PureStateMath.Operator D) (ν : Qatlib.Foundations.PureStateMath.Operator E)\n  (ρ : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ),\n  QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability\n      (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome D)\n      (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome E) τ ρ ν =\n    QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation ρ\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose τ) (Matrix.transpose ν)) /\n      (↑D * ↑E)",
+    "statement_sha256": "7041b25e30d2d79cd4877514f6fb2fdfb76ad7f3b0685949cec06adf02bbb430"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability_eq_effective": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "For a separable input decomposition, the physical joint Born trace\nis the effective product pairing.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem jointOutcomeProbability_eq_effective : ∀ {D E : ℕ} {I : Type u_1} [inst : Fintype I] (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ)\n  (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ) (σ : I → Qatlib.Foundations.PureStateMath.Operator D)\n  (ω : I → Qatlib.Foundations.PureStateMath.Operator E) (τ : Qatlib.Foundations.PureStateMath.Operator D)\n  (ν : Qatlib.Foundations.PureStateMath.Operator E),\n  QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability M N τ\n      (∑ i, ↑(p i) • Qatlib.Foundations.PureStateMath.TensorGate (σ i) (ω i)) ν =\n    QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation\n      (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.effective p\n        (fun i => QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect M (σ i)) fun i =>\n        QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect N (ω i))\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose τ) (Matrix.transpose ν))",
+    "statement_sha256": "807e21331c4f051393f67e327fe0e519090a75cc68777305610e9ec312af79f8"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "The effective operator for any positive local measurement outcome and\npositive share is positive.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem localOutcomeEffect_posSemidef : ∀ {D E : ℕ} (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (σ : Qatlib.Foundations.PureStateMath.Operator E),\n  M.PosSemidef →\n    Matrix.PosSemidef σ →\n      Matrix.PosSemidef (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect M σ)",
+    "statement_sha256": "4f5d95ad9f04ed6a185bed0c164e99b7fd3de39f855ff49a4d2475cd7c9ecd0a"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect_trace": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/MdiMeasurement.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement",
+    "note": "Taking a Born trace against a trusted input and the shared factor\nequals pairing that input's transpose with the effective operator.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem localOutcomeEffect_trace : ∀ {D E : ℕ} (M : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (σ : Qatlib.Foundations.PureStateMath.Operator E)\n  (τ : Qatlib.Foundations.PureStateMath.Operator D),\n  (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.localOutcomeEffect M σ * Matrix.transpose τ).trace =\n    (M * Qatlib.Foundations.PureStateMath.TensorGate τ σ).trace",
+    "statement_sha256": "54670e96a71f6468bce110692a5c9fec81fb82075678e33e9086de0db095047a"
+  },
   "QatlibQuantumEntanglement.Concepts.Separability.PauliSinglet.partialTranspose_singletProjector": {
     "file": "QatlibQuantumEntanglement/Concepts/Separability/PauliSinglet.lean",
     "module": "QatlibQuantumEntanglement.Concepts.Separability.PauliSinglet",
@@ -214,6 +322,49 @@
     "paper_links": [],
     "statement": "theorem traceNorm_vecMulVec : ∀ {m : Type u_1} {n : Type u_2} [inst : Fintype m] [inst_1 : Fintype n] (x : m → ℂ) (y : n → ℂ),\n  (Matrix.vecMulVec x y).traceNorm = √(∑ i, Complex.normSq (x i)) * √(∑ j, Complex.normSq (y j))",
     "statement_sha256": "dfd61756686c529d116d5d085594dd1c062f92ccdd318db634cd2fea499d5bbc"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.XBlocks.blockDiagonal_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/XBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.XBlocks",
+    "note": "Positivity is checked in each two-dimensional block.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem blockDiagonal_posSemidef_iff : ∀ {J : Type u_1} [Fintype J] [inst : DecidableEq J] (M : J → Matrix (Fin 2) (Fin 2) ℂ),\n  (Matrix.blockDiagonal M).PosSemidef ↔ ∀ (j : J), (M j).PosSemidef",
+    "statement_sha256": "7fc777f0ef747de2af3768e5ed91041b26e14132a1d763cc7b84d2902ec8de53"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.XBlocks.pairBlock_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/XBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.XBlocks",
+    "note": "The exact closed PSD criterion, including vanishing diagonal entries.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem pairBlock_posSemidef_iff : ∀ (a d : ℝ) (z : ℂ),\n  (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.pairBlock a d z).PosSemidef ↔\n    0 ≤ a ∧ 0 ≤ d ∧ Complex.normSq z ≤ a * d",
+    "statement_sha256": "660e8d155fdd714d64aeef4aa1fac32e200a048b7edb9c19075aa919fafedbda"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.XBlocks.partialTranspose_xState": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/XBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.XBlocks",
+    "note": "theorem partialTranspose_xState : ∀ {B : Type u_2} [inst : DecidableEq B] (e : B ≃ B),\n  Function.Involutive ⇑e →\n    ∀ (a d : B → ℝ) (z : B → ℂ),\n      Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n          (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d z) =\n        QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d fun b => star (z (e b))",
+    "note_source": "formal_statement",
+    "paper_links": [],
+    "statement": "theorem partialTranspose_xState : ∀ {B : Type u_2} [inst : DecidableEq B] (e : B ≃ B),\n  Function.Involutive ⇑e →\n    ∀ (a d : B → ℝ) (z : B → ℂ),\n      Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n          (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d z) =\n        QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d fun b => star (z (e b))",
+    "statement_sha256": "a90b8919fd8f2f4697c5896223a06bed116f3987d61b038d7d52677b4a8d3501"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/XBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.XBlocks",
+    "note": "The separate positivity tests on every antidiagonal pair.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XStateVol24"
+      }
+    ],
+    "statement": "theorem xState_posSemidef_iff : ∀ {B : Type u_2} [Fintype B] [inst : DecidableEq B] (e : B ≃ B) (a d : B → ℝ) (z : B → ℂ),\n  (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d z).PosSemidef ↔\n    ∀ (b : B), 0 ≤ a b ∧ 0 ≤ d b ∧ Complex.normSq (z b) ≤ a b * d b",
+    "statement_sha256": "c6c681bb6268064a084b6409f0d42bcf772de1500a45316cf3c345ba9ea844a4"
   },
   "QatlibQuantumEntanglement.Concepts.Separability.not_separable_of_not_ppt": {
     "file": "QatlibQuantumEntanglement/Concepts/Separability/PPT.lean",
@@ -670,6 +821,22 @@
     "statement": "theorem rotatedBell_two_minors_zero_not_ppt : have ρ :=\n  Qatlib.Foundations.PureStateMath.Reflection.outerProduct QatlibQuantumEntanglement.Papers.CausalSep20.rotatedBellKet;\nρ.PosSemidef ∧\n  ρ.trace = 1 ∧\n    (∀ (j : Fin 2), QatlibQuantumEntanglement.Papers.CausalSep20.pptMinor ρ j = 0) ∧\n      ¬(Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef ρ).PosSemidef",
     "statement_sha256": "d50491f7c6ddcd8554dabef1102783649b77ef5b0faeceeec3712ad04878fdc7"
   },
+  "QatlibQuantumEntanglement.Papers.Chessboard08.polygonal_product_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/Chessboard08/PolygonalBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.Chessboard08.PolygonalBound",
+    "note": "The Appendix A polygonal support bound for the plus sign in the\nsecond observable and the minus sign in the third.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Chessboard08"
+      }
+    ],
+    "statement": "theorem polygonal_product_bound : ∀ (ax ay az bx bY bz cx cy cz : ℝ),\n  ax ^ 2 + ay ^ 2 + az ^ 2 ≤ 1 →\n    bx ^ 2 + bY ^ 2 + bz ^ 2 ≤ 1 →\n      cx ^ 2 + cy ^ 2 + cz ^ 2 ≤ 1 → |az * bz * cz| + |ax * (bx * cx + bY * cy)| + |ay * (bx * cy - bY * cx)| ≤ 1",
+    "statement_sha256": "0f9b41117c08068361442616986c69564cf276e62ec8a6e145c686dbc95b7e9a"
+  },
   "QatlibQuantumEntanglement.Papers.ChoiExtremal11.biquadraticExtremal_rescale_iff": {
     "file": "QatlibQuantumEntanglement/Papers/ChoiExtremal11/BiquadraticRescaling.lean",
     "module": "QatlibQuantumEntanglement.Papers.ChoiExtremal11.BiquadraticRescaling",
@@ -990,6 +1157,22 @@
     "statement": "theorem exists_nondecomposable_identity_shift_witness : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] {δ P Q : Matrix (A × B) (A × B) ℂ},\n  δ.PosSemidef →\n    (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef δ).PosSemidef →\n      δ.trace = 1 →\n        P.PosSemidef →\n          Q.PosSemidef →\n            P * δ = 0 →\n              Q * Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef δ = 0 →\n                (∀ (a : EuclideanSpace ℂ A) (b : EuclideanSpace ℂ B),\n                    ‖a‖ = 1 →\n                      ‖b‖ = 1 →\n                        P.mulVec (Qatlib.Foundations.PPTMatrix.OperatorCones.prodVec a.ofLp b.ofLp) ≠ 0 ∨\n                          Q.mulVec (Qatlib.Foundations.PPTMatrix.OperatorCones.prodVec (star a.ofLp) b.ofLp) ≠ 0) →\n                  ∃ ε,\n                    0 < ε ∧\n                      have W := P + Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef Q - ↑ε • 1;\n                      (∀ (a : EuclideanSpace ℂ A) (b : EuclideanSpace ℂ B),\n                          ‖a‖ = 1 →\n                            ‖b‖ = 1 →\n                              0 ≤\n                                (W *\n                                      QatlibQuantumEntanglement.Papers.EdgeWitness00.localProductProjector a\n                                        b).trace.re) ∧\n                        (W * δ).trace.re < 0 ∧\n                          ¬∃ P' Q',\n                              P'.PosSemidef ∧\n                                Q'.PosSemidef ∧\n                                  W = P' + Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef Q'",
     "statement_sha256": "294d94e9a1cb5e74e38eb669189e347e9a483776fb032a07a0007988d8b9d39a"
   },
+  "QatlibQuantumEntanglement.Papers.GenuineXWit15.xState_decomposable_of_pair_budget": {
+    "file": "QatlibQuantumEntanglement/Papers/GenuineXWit15/CutDecomposition.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GenuineXWit15.CutDecomposition",
+    "note": "The pairwise condition of Theorem 3.3 gives a positive-plus-transposed\npositive representation at a cut with one qubit on the transposed side.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenuineXWit15"
+      }
+    ],
+    "statement": "theorem xState_decomposable_of_pair_budget : ∀ {B : Type u_1} [Fintype B] [inst : DecidableEq B] (e : B ≃ B),\n  Function.Involutive ⇑e →\n    ∀ (a d : B → ℝ) (z : B → ℂ),\n      (∀ (b : B), 0 ≤ a b) →\n        (∀ (b : B), 0 ≤ d b) →\n          (∀ (b : B), ‖z b‖ + ‖z (e b)‖ ≤ √(a b * d b) + √(a (e b) * d (e b))) →\n            ∃ P Q,\n              P.PosSemidef ∧\n                Q.PosSemidef ∧\n                  QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d z =\n                    P + Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef Q",
+    "statement_sha256": "7049251acbe148c771ca6f4fa84bd6e1eff3cf4e1b53386e1a6fc38d9e857705"
+  },
   "QatlibQuantumEntanglement.Papers.LimitedPauli19.even_family_partialTranspose": {
     "file": "QatlibQuantumEntanglement/Papers/LimitedPauli19/TwoQubit.lean",
     "module": "QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit",
@@ -1130,6 +1313,38 @@
     ],
     "statement": "theorem printedBellWitness_product_counterexample : have ρ :=\n  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.LocalOrder24.productProbeLocal\n    QatlibQuantumEntanglement.Papers.LocalOrder24.productProbeLocal;\nQatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable ρ ∧\n  ρ.trace = 1 ∧ (QatlibQuantumEntanglement.Papers.LocalOrder24.printedBellWitness * ρ).trace.re = -58195359 / 1677721600",
     "statement_sha256": "a90956069e9b4e75c6d12a224d52c0806d66387e8358d78f6fe0ba71512a8096"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiInputNoise20.adjoint_separable_of_product_positive": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiInputNoise20/UniformAdjoint.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiInputNoise20.UniformAdjoint",
+    "note": "The trace adjoint of uniform input noise preserves the separable cone\nprovided it sends each positive product effect into that cone.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiInputNoise20"
+      }
+    ],
+    "statement": "theorem adjoint_separable_of_product_positive : ∀ {A : Type u_1} {B : Type u_2} (Ψ : Matrix (A × B) (A × B) ℂ →ₗ[ℂ] Matrix (A × B) (A × B) ℂ),\n  (∀ (P : Matrix A A ℂ) (Q : Matrix B B ℂ),\n      P.PosSemidef →\n        Q.PosSemidef →\n          Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable (Ψ (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P Q))) →\n    ∀ {E : Matrix (A × B) (A × B) ℂ},\n      Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable E →\n        Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable (Ψ E)",
+    "statement_sha256": "b66c12c5361ea6014b5cf2986c27fe4f2ae28afcf3195dca2afb4b51f1807696"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiInputNoise20.noisy_score_nonnegative": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiInputNoise20/UniformAdjoint.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiInputNoise20.UniformAdjoint",
+    "note": "Theorem 1 for a finite input decomposition and a separable effective\nmeasurement effect. Uniformity permits the same adjoint for all inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiInputNoise20"
+      }
+    ],
+    "statement": "theorem noisy_score_nonnegative : ∀ {A : Type u_1} {B : Type u_2} {I : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : Fintype I]\n  (Λ Ψ : Matrix (A × B) (A × B) ℂ →ₗ[ℂ] Matrix (A × B) (A × B) ℂ),\n  (∀ (E X : Matrix (A × B) (A × B) ℂ), (E * Λ X).trace = (Ψ E * X).trace) →\n    (∀ (P : Matrix A A ℂ) (Q : Matrix B B ℂ),\n        P.PosSemidef →\n          Q.PosSemidef →\n            Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n              (Ψ (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P Q))) →\n      ∀ (β : I → ℝ) (τ : I → Matrix A A ℂ) (ω : I → Matrix B B ℂ) {W E : Matrix (A × B) (A × B) ℂ},\n        W = ∑ i, ↑(β i) • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (τ i) (ω i) →\n          (∀ (S : Matrix (A × B) (A × B) ℂ),\n              Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable S → 0 ≤ (W * S).trace.re) →\n            Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable E →\n              0 ≤ ∑ i, β i * (E * Λ (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (τ i) (ω i))).trace.re",
+    "statement_sha256": "dc23e609afe748c5f7b45ef98a3d7bf6130ffd5c5f426748aea16b9c089e0c68"
   },
   "QatlibQuantumEntanglement.Papers.MdiNonlin21.arbitraryOutcome_payoff_nonneg": {
     "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/MeasurementIndependence.lean",
@@ -1434,6 +1649,101 @@
     ],
     "statement": "theorem payoff_eq_scaled_of_expectations : ∀ {T : Type u_4} {S : Type u_5} [inst : Fintype T] [inst_1 : Fintype S] (ρ : Matrix T T ℂ) (D : S → Matrix T T ℂ)\n  (α β γ : S → ℝ) (s k : ℝ),\n  s ≠ 0 →\n    k ≠ 0 →\n      QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff s k\n          (fun j => k * QatlibQuantumEntanglement.Papers.MdiNonlin21.expectation ρ (D j)) α β γ =\n        k *\n          QatlibQuantumEntanglement.Papers.MdiNonlin21.functional s ρ (∑ j, ↑(α j) • D j) (∑ j, ↑(β j) • D j)\n            (∑ j, ↑(γ j) • D j)",
     "statement_sha256": "48fed706c6cb1abfcc9335a0cf8f1ebf3fa26d571dfc77470aefd070c1853968"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_eq_expectation": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiWitness12/LinearPayoff.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiWitness12.LinearPayoff",
+    "note": "Under the ideal local projections, Eq. (7) is the original witness\nexpectation divided by the product of the local dimensions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiWitness12"
+      }
+    ],
+    "statement": "theorem ideal_score_eq_expectation : ∀ {D E : ℕ} {S : Type u_1} [inst : Fintype S] (ρ : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ) (β : S → ℝ)\n  (τ : S → Qatlib.Foundations.PureStateMath.Operator D) (ν : S → Qatlib.Foundations.PureStateMath.Operator E)\n  (W : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ),\n  ∑ j, ↑(β j) • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j)) (Matrix.transpose (ν j)) = W →\n    (QatlibQuantumEntanglement.Papers.MdiWitness12.score β fun j =>\n        QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability\n          (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome D)\n          (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome E) (τ j) ρ (ν j)) =\n      QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation ρ W / (↑D * ↑E)",
+    "statement_sha256": "e07407bd47d7b50e76240e0daec2ab6ec9524130c214d66ef8ad1416145d2e4b"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_negative_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiWitness12/LinearPayoff.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiWitness12.LinearPayoff",
+    "note": "In nonempty local dimensions, an ideal linear score is negative\nexactly when the supplied witness detects the shared state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiWitness12"
+      }
+    ],
+    "statement": "theorem ideal_score_negative_iff : ∀ {D E : ℕ} {S : Type u_1} [inst : Fintype S] [NeZero D] [NeZero E] (ρ : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ)\n  (β : S → ℝ) (τ : S → Qatlib.Foundations.PureStateMath.Operator D)\n  (ν : S → Qatlib.Foundations.PureStateMath.Operator E) (W : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ),\n  ∑ j, ↑(β j) • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j)) (Matrix.transpose (ν j)) = W →\n    ((QatlibQuantumEntanglement.Papers.MdiWitness12.score β fun j =>\n          QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability\n            (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome D)\n            (QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.bellOutcome E) (τ j) ρ (ν j)) <\n        0 ↔\n      QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation ρ W < 0)",
+    "statement_sha256": "3a948eb22ab99ca266b21b5c37887d2bf89590a3954c461c89b5139c0926793a"
+  },
+  "QatlibQuantumEntanglement.Papers.MdiWitness12.score_nonnegative_of_separable_decomposition": {
+    "file": "QatlibQuantumEntanglement/Papers/MdiWitness12/LinearPayoff.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MdiWitness12.LinearPayoff",
+    "note": "The separable bound of Eq. (5) for arbitrary positive local\noutcome operators acting on trusted inputs and the local shares.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MdiWitness12"
+      }
+    ],
+    "statement": "theorem score_nonnegative_of_separable_decomposition : ∀ {D E : ℕ} {S : Type u_1} {I : Type u_2} [inst : Fintype S] [inst_1 : Fintype I]\n  (M : Matrix (Fin D × Fin D) (Fin D × Fin D) ℂ) (N : Matrix (Fin E × Fin E) (Fin E × Fin E) ℂ) (p : I → ℝ)\n  (σ : I → Qatlib.Foundations.PureStateMath.Operator D) (ω : I → Qatlib.Foundations.PureStateMath.Operator E)\n  (β : S → ℝ) (τ : S → Qatlib.Foundations.PureStateMath.Operator D)\n  (ν : S → Qatlib.Foundations.PureStateMath.Operator E) (W : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ),\n  M.PosSemidef →\n    N.PosSemidef →\n      (∀ (i : I), 0 ≤ p i) →\n        (∀ (i : I), Matrix.PosSemidef (σ i)) →\n          (∀ (i : I), Matrix.PosSemidef (ω i)) →\n            ∑ j, ↑(β j) • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.transpose (τ j)) (Matrix.transpose (ν j)) =\n                W →\n              (∀ (F : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ),\n                  Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable F →\n                    0 ≤ QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.expectation F W) →\n                0 ≤\n                  QatlibQuantumEntanglement.Papers.MdiWitness12.score β fun j =>\n                    QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement.jointOutcomeProbability M N (τ j)\n                      (∑ i, ↑(p i) • Qatlib.Foundations.PureStateMath.TensorGate (σ i) (ω i)) (ν j)",
+    "statement_sha256": "c0f50b429cf5ad4bbb4b39541e143e25a9aad976810bd16f534e3739353b9624"
+  },
+  "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_annihilates": {
+    "file": "QatlibQuantumEntanglement/Papers/MirrorOptimal22/FlipMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.FlipMirror",
+    "note": "The mirrored operator vanishes on each matching computational product\nket, so the advertised upper product expectation is attained.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MirrorOptimal22"
+      }
+    ],
+    "statement": "theorem maximallyEntangled_mirror_annihilates : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (i : I),\n  ((↑(Fintype.card I))⁻¹ • 1 -\n          Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n            QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector).mulVec\n      (Pi.single (i, i) 1) =\n    0",
+    "statement_sha256": "464bcbaa4dcc1caf940a00e01f161af6d5662213e0c318b0d532d4f750cc8bc6"
+  },
+  "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_not_posDef": {
+    "file": "QatlibQuantumEntanglement/Papers/MirrorOptimal22/FlipMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.FlipMirror",
+    "note": "In a nonempty dimension the mirror of Eq. (22) is singular, since it\nannihilates a computational product ket.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MirrorOptimal22",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem maximallyEntangled_mirror_not_posDef : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (i : I),\n  ¬((↑(Fintype.card I))⁻¹ • 1 -\n        Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n          QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector).PosDef",
+    "statement_sha256": "2899859416c86a6c77467dde2a27cd935919017682d60d135de3df76d28bb9aa"
+  },
+  "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/MirrorOptimal22/FlipMirror.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.FlipMirror",
+    "note": "Equation (22): mirroring the partial transpose of the maximally\nentangled projector at 1/d gives a positive operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MirrorOptimal22"
+      }
+    ],
+    "statement": "theorem maximallyEntangled_mirror_posSemidef : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  ((↑(Fintype.card I))⁻¹ • 1 -\n      Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n        QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector).PosSemidef",
+    "statement_sha256": "f12af63a0de97665fc1e42828b37f0891362742a4ea3a707b10d56e990548a76"
   },
   "QatlibQuantumEntanglement.Papers.MirrorWit25.firstState_ppt": {
     "file": "QatlibQuantumEntanglement/Papers/MirrorWit25/QutritPair.lean",
@@ -2313,6 +2623,85 @@
     "statement": "theorem trace_realPart_eq_one : ∀ {n : Type u_1} [inst : Fintype n] {X : Matrix n n ℂ},\n  X.IsHermitian → X.trace = 1 → (QatlibQuantumEntanglement.Papers.RealWitness24.realPart X).trace = 1",
     "statement_sha256": "99e89530dda6807b86410ce5050c6d93e1da977a7cadeae12d8b2a50ae79812e"
   },
+  "QatlibQuantumEntanglement.Papers.SicWitness20.sic_centered_second_moment_le": {
+    "file": "QatlibQuantumEntanglement/Papers/SicWitness20/QubitMoments.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments",
+    "note": "The centered qubit second moment is bounded by 1/12 for Bloch\nvectors in the unit ball, with equality on the unit sphere.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SicWitness20"
+      }
+    ],
+    "statement": "theorem sic_centered_second_moment_le : ∀ (r : Fin 3 → ℝ),\n  ∑ j, r j ^ 2 ≤ 1 → ∑ u, ∑ v, (QatlibQuantumEntanglement.Papers.SicWitness20.sicProbability r u v - 1 / 4) ^ 2 ≤ 1 / 12",
+    "statement_sha256": "37ab427a8cc52199ac3e086421529b6c837924511775c4f7532e044847cc977c"
+  },
+  "QatlibQuantumEntanglement.Papers.SicWitness20.sic_second_moment": {
+    "file": "QatlibQuantumEntanglement/Papers/SicWitness20/QubitMoments.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments",
+    "note": "The qubit second-moment formula used in Eq. (1), including the\nmixed-state purity dependence.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SicWitness20"
+      }
+    ],
+    "statement": "theorem sic_second_moment : ∀ (r : Fin 3 → ℝ),\n  ∑ u, ∑ v, QatlibQuantumEntanglement.Papers.SicWitness20.sicProbability r u v ^ 2 = 1 / 4 + (∑ j, r j ^ 2) / 12",
+    "statement_sha256": "77ef7c4e43995da6eb7a18a4a251b124e2c07f42b1c4e46a76cd9a0ac83184ae"
+  },
+  "QatlibQuantumEntanglement.Papers.SicWitness20.tetraEffect_second_moment": {
+    "file": "QatlibQuantumEntanglement/Papers/SicWitness20/IsotropicDetection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SicWitness20.IsotropicDetection",
+    "note": "The concrete tetrahedral family has the SIC second tensor moment when\nthe Bloch scale has square one third.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SicWitness20"
+      }
+    ],
+    "statement": "theorem tetraEffect_second_moment : ∀ (t : ℂ),\n  t ^ 2 = 1 / 3 →\n    ∑ uv,\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumEntanglement.Papers.SicWitness20.tetraEffect t uv)\n          (QatlibQuantumEntanglement.Papers.SicWitness20.tetraEffect t uv) =\n      QatlibQuantumEntanglement.Papers.SicWitness20.frameScale (Fin 2) •\n        (1 + QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.flip)",
+    "statement_sha256": "73ba78b469641174716702ba41fd485f4660892b4bbfb63f699405f32aced9da"
+  },
+  "QatlibQuantumEntanglement.Papers.SicWitness20.transposed_witness_detected_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/SicWitness20/IsotropicDetection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SicWitness20.IsotropicDetection",
+    "note": "With one transposed factor in the second moment, the isotropic\nexpectation is negative precisely above the stated threshold.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SicWitness20"
+      }
+    ],
+    "statement": "theorem transposed_witness_detected_iff : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype K] [Nonempty I],\n  1 < Fintype.card I →\n    ∀ (P : K → Matrix I I ℂ),\n      ∑ k, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (P k) (P k) =\n          QatlibQuantumEntanglement.Papers.SicWitness20.frameScale I •\n            (1 + QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.flip) →\n        ∀ (α : ℝ),\n          (((2 * QatlibQuantumEntanglement.Papers.SicWitness20.frameScale I) • 1 -\n                      ∑ k, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (P k).transpose (P k)) *\n                    QatlibQuantumEntanglement.Papers.SicWitness20.isotropicState α).trace.re <\n              0 ↔\n            1 / (↑(Fintype.card I) + 1) < α",
+    "statement_sha256": "01679bd4bf702eb781db3c0355f591b3efa9e90c0cbbe21039d07553a20928bd"
+  },
+  "QatlibQuantumEntanglement.Papers.SicWitness20.untransposed_witness_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/SicWitness20/IsotropicDetection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SicWitness20.IsotropicDetection",
+    "note": "With the standard untransposed second tensor moment of a SIC, the\nliteral operator in Eq. (5) is positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SicWitness20",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem untransposed_witness_posSemidef : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype K] (P : K → Matrix I I ℂ),\n  ∑ k, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (P k) (P k) =\n      QatlibQuantumEntanglement.Papers.SicWitness20.frameScale I •\n        (1 + QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.flip) →\n    ((2 * QatlibQuantumEntanglement.Papers.SicWitness20.frameScale I) • 1 -\n        ∑ k, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (P k) (P k)).PosSemidef",
+    "statement_sha256": "875c5c96d19d7c143a388e3ca19404585bc3903b49c5a9a35de4c7b02943fa79"
+  },
   "QatlibQuantumEntanglement.Papers.SkewProd12.isProductState_iff_skewPairing_eq_zero": {
     "file": "QatlibQuantumEntanglement/Papers/SkewProd12/CoefficientMinors.lean",
     "module": "QatlibQuantumEntanglement.Papers.SkewProd12.CoefficientMinors",
@@ -3093,6 +3482,54 @@
     "statement": "theorem local_coefficients_bound : ∀ {ι : Type u_1} {X : Type u_2} [inst : Fintype ι] [inst_1 : Fintype X] [DecidableEq ι] [Nonempty ι]\n  [inst_4 : DecidableEq X] (ρ : Matrix ι ι ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (G : X → Matrix ι ι ℂ) (k : ℝ),\n        0 < k →\n          (∀ (i : X), (G i).trace = 0) →\n            (∀ (i j : X), ((G i).conjTranspose * G j).trace = if i = j then ↑k else 0) →\n              have d := ↑(Fintype.card ι);\n              ∑ i, Complex.normSq (↑(d / k) * (ρ * G i).trace) ≤ (d ^ 2 - d) / k",
     "statement_sha256": "e73f1d465b0ef9a19a87440b292acd1fd7d4e1da1d6f1945191b428d0bf91f26"
   },
+  "QatlibQuantumEntanglement.Papers.Ultrafine18.detection_mono": {
+    "file": "QatlibQuantumEntanglement/Papers/Ultrafine18/RotatedTest.lean",
+    "module": "QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest",
+    "note": "The signed detection condition is monotone as the rotation decreases\nbelow one on the constrained half-space.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Ultrafine18"
+      }
+    ],
+    "statement": "theorem detection_mono : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (C L X : Matrix I I ℂ) (c p α₁ α₂ : ℝ),\n  X.trace = 1 →\n    QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C X ≤ c →\n      α₁ ≤ α₂ →\n        α₂ < 1 →\n          QatlibQuantumEntanglement.Papers.Ultrafine18.expectation\n                (QatlibQuantumEntanglement.Papers.Ultrafine18.rotatedWitness C L c p α₂) X <\n              0 →\n            QatlibQuantumEntanglement.Papers.Ultrafine18.expectation\n                (QatlibQuantumEntanglement.Papers.Ultrafine18.rotatedWitness C L c p α₁) X <\n              0",
+    "statement_sha256": "f2d6a62c8678e102bc35e29f4c2c4a1bbf8b58793e1c552d5cb22705ceb5dfd9"
+  },
+  "QatlibQuantumEntanglement.Papers.Ultrafine18.rotated_maximum_at_boundary": {
+    "file": "QatlibQuantumEntanglement/Papers/Ultrafine18/RotatedTest.lean",
+    "module": "QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest",
+    "note": "On the constrained side of the state set, an attaining boundary optimizer\nfor the original test is also optimal for the rotated test when the latter\nhas an attaining boundary optimizer.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Ultrafine18"
+      }
+    ],
+    "statement": "theorem rotated_maximum_at_boundary : ∀ {I : Type u_1} [inst : Fintype I] (C L : Matrix I I ℂ) (S : Set (Matrix I I ℂ)) (c α : ℝ),\n  α < 1 →\n    ∀ {σ η : Matrix I I ℂ},\n      σ ∈ S →\n        QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C σ = c →\n          η ∈ S →\n            QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C η = c →\n              IsMaxOn (QatlibQuantumEntanglement.Papers.Ultrafine18.expectation L)\n                  {X | X ∈ S ∧ QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C X ≤ c} σ →\n                IsMaxOn\n                    (QatlibQuantumEntanglement.Papers.Ultrafine18.expectation\n                      (QatlibQuantumEntanglement.Papers.Ultrafine18.rotatedTest C L α))\n                    {X | X ∈ S ∧ QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C X ≤ c} η →\n                  σ ∈ {X | X ∈ S ∧ QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C X ≤ c} ∧\n                    IsMaxOn\n                        (QatlibQuantumEntanglement.Papers.Ultrafine18.expectation\n                          (QatlibQuantumEntanglement.Papers.Ultrafine18.rotatedTest C L α))\n                        {X | X ∈ S ∧ QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C X ≤ c} σ ∧\n                      QatlibQuantumEntanglement.Papers.Ultrafine18.expectation\n                          (QatlibQuantumEntanglement.Papers.Ultrafine18.rotatedTest C L α) σ =\n                        α * c + (1 - α) * QatlibQuantumEntanglement.Papers.Ultrafine18.expectation L σ",
+    "statement_sha256": "12740ee782f14da32a2820e36223ce3a0a070763e59b39d0d08620ee188e4eb0"
+  },
+  "QatlibQuantumEntanglement.Papers.Ultrafine18.scaled_score_limit": {
+    "file": "QatlibQuantumEntanglement/Papers/Ultrafine18/RotatedTest.lean",
+    "module": "QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest",
+    "note": "The expectation of the scaled witness converges as the rotation goes to\nminus infinity. This is the scalar form of Eqs. (10)–(11).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "Ultrafine18"
+      }
+    ],
+    "statement": "theorem scaled_score_limit : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (C L X : Matrix I I ℂ) (c p : ℝ),\n  X.trace = 1 →\n    Filter.Tendsto\n      (fun α =>\n        (-α)⁻¹ *\n          QatlibQuantumEntanglement.Papers.Ultrafine18.expectation\n            (QatlibQuantumEntanglement.Papers.Ultrafine18.rotatedWitness C L c p α) X)\n      Filter.atBot\n      (nhds\n        (p - c -\n          (QatlibQuantumEntanglement.Papers.Ultrafine18.expectation L X -\n            QatlibQuantumEntanglement.Papers.Ultrafine18.expectation C X)))",
+    "statement_sha256": "668aaa11ce198df57fa327cc6328fbc2a6f66327a5694c88f3be16126c988248"
+  },
   "QatlibQuantumEntanglement.Papers.WernerPopescu17.right_marginal_apply": {
     "file": "QatlibQuantumEntanglement/Papers/WernerPopescu17/NoisyGhz.lean",
     "module": "QatlibQuantumEntanglement.Papers.WernerPopescu17.NoisyGhz",
@@ -3316,6 +3753,22 @@
     ],
     "statement": "theorem rank_gt_of_negative_eigenvector : ∀ {D E k : ℕ} {W : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ},\n  QatlibQuantumEntanglement.Papers.WitnessSpect07.SchmidtNonnegative k W →\n    ∀ {ψ : Qatlib.Foundations.PureStateMath.QState (Fin D × Fin E)},\n      ψ ≠ 0 → ∀ {lam : ℝ}, lam < 0 → W.mulVec ψ = ↑lam • ψ → k < Qatlib.Concepts.FiniteLocc.LOCCProgram.schmidtRank ψ",
     "statement_sha256": "d2e592954db4eff48b0c68e19bf1feeb087a14ce28777b51bf1016f81bf8d1ee"
+  },
+  "QatlibQuantumEntanglement.Papers.XStateVol24.xState_ppt_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/XStateVol24/PptRegion.lean",
+    "module": "QatlibQuantumEntanglement.Papers.XStateVol24.PptRegion",
+    "note": "Simultaneous positivity and PPT restrict each squared complex coherence\nto the minimum of its two allowed diagonal products.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XStateVol24"
+      }
+    ],
+    "statement": "theorem xState_ppt_iff : ∀ {B : Type u_1} [Fintype B] [inst : DecidableEq B] (e : B ≃ B),\n  Function.Involutive ⇑e →\n    ∀ (a d : B → ℝ) (z : B → ℂ),\n      (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d z).PosSemidef ∧\n          (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n              (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.xState e a d z)).PosSemidef ↔\n        ∀ (b : B), 0 ≤ a b ∧ 0 ≤ d b ∧ Complex.normSq (z b) ≤ min (a b * d b) (a (e b) * d (e b))",
+    "statement_sha256": "d047cb5aba518ac4046c0749d61e6079314ce1ed16156a67980b34b6cf793e9b"
   },
   "QatlibQuantumEntanglement.Papers.XYWitness22.even_coherence_from_correlations": {
     "file": "QatlibQuantumEntanglement/Papers/XYWitness22/NearestNeighbor.lean",

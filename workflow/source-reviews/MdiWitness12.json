@@ -1,0 +1,55 @@
+{
+  "paper_id": "MdiWitness12",
+  "source_sha256": "4efa3facb67d84b3995c89cfd492d63a7c2ce7f99c2497607dc10b70692094c9",
+  "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the separable bound and the ideal measurement score, then account for the scope of witness existence.",
+      "boundary": "The score with arbitrary positive outcome operators is nonnegative on separable mixtures. Ideal Bell projections reproduce the witness sign for a supplied finite input decomposition. Universal witness/decomposition existence and multipartite extension remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MdiWitness12.score_nonnegative_of_separable_decomposition": {
+              "coverage": "partial_support",
+              "note": "Uses the actual joint Born trace and positive effective local outcomes."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_eq_expectation": {
+              "coverage": "partial_support",
+              "note": "Exact Eq. (7) dimension scaling."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_negative_iff": {
+              "coverage": "partial_support",
+              "note": "The ideal score is negative exactly when the supplied witness detects."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Certify the detector-loss claims in the measurement-device-independent protocol.",
+      "boundary": "The loss-scaling and multipartite attenuation claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

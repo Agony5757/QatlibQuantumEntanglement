@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Cyril Branciard",
+    "Denis Rosset",
+    "Yeong-Cherng Liang",
+    "Nicolas Gisin"
+  ],
+  "year": "2012",
+  "cite_key": "BranciardEtAl2012MDIWitness",
+  "doi": "10.1103/physrevlett.110.060405",
+  "summary": "Measurement-device-independent witnesses realized by finite trusted-input score decompositions.",
+  "id": "MdiWitness12",
+  "title": "Measurement-Device-Independent Entanglement Witnesses for All Entangled Quantum States",
+  "arxiv_id": "1210.8037",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1210.8037v2",
+    "version": "v2",
+    "sha256": "4efa3facb67d84b3995c89cfd492d63a7c2ce7f99c2497607dc10b70692094c9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "pp. 1–2, Eqs. (1)–(7)",
+      "statement": "For a trusted-state witness decomposition, arbitrary local measurements give the separable bound and ideal Bell projections yield the original witness score up to dimension scaling.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "pp. 2–3, loss and multipartite discussion",
+      "statement": "The construction covers all entangled states and extends to loss-tolerant multipartite detection.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiWitness12.score_nonnegative_of_separable_decomposition",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the actual joint Born trace and positive effective local outcomes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_eq_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact Eq. (7) dimension scaling."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_negative_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The ideal score is negative exactly when the supplied witness detects."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the separable bound and the ideal measurement score, then account for the scope of witness existence.",
+      "boundary": "The score with arbitrary positive outcome operators is nonnegative on separable mixtures. Ideal Bell projections reproduce the witness sign for a supplied finite input decomposition. Universal witness/decomposition existence and multipartite extension remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_eq_expectation",
+          "coverage": "partial_support",
+          "note": "Exact Eq. (7) dimension scaling."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiWitness12.ideal_score_negative_iff",
+          "coverage": "partial_support",
+          "note": "The ideal score is negative exactly when the supplied witness detects."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MdiWitness12.score_nonnegative_of_separable_decomposition",
+          "coverage": "partial_support",
+          "note": "Uses the actual joint Born trace and positive effective local outcomes."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Certify the detector-loss claims in the measurement-device-independent protocol.",
+      "boundary": "The loss-scaling and multipartite attenuation claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}

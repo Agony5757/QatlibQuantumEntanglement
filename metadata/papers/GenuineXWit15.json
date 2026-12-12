@@ -1,0 +1,79 @@
+{
+  "authors": [
+    "Kyung Hoon Han",
+    "Seung-Hyeok Kye"
+  ],
+  "year": "2015",
+  "cite_key": "HanKye2015GenuineXWitness",
+  "doi": "10.1088/1751-8113/49/17/175303",
+  "summary": "Characterization and optimality of X-shaped genuine multipartite entanglement witnesses.",
+  "id": "GenuineXWit15",
+  "title": "Construction of multi-qubit optimal genuine entanglement witnesses",
+  "arxiv_id": "1510.03620",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1510.03620v2",
+    "version": "v2",
+    "sha256": "3e6a738c8812374fca79a882c30d27c8231a106401b363d71fce75a949777bd3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Theorem 3.3, (vi)⇒(iv), Eq. (3)",
+      "statement": "The pairwise X-shaped budget gives a positive-plus-partially-transposed-positive representation at every nontrivial cut.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, remaining directions of Theorem 3.3 and Theorem 4.1",
+      "statement": "The bipartition tests characterize genuine entanglement witnesses and their optimality subclasses.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineXWit15.xState_decomposable_of_pair_budget",
+      "claims": [
+        "c001"
+      ],
+      "note": "For one qubit versus any finite complementary label system, splits complex coherences and diagonal budgets between the two PSD terms."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the X-shaped bipartition characterization and the genuine-witness optimality conditions.",
+      "boundary": "The pair-budget implication to a decomposable representation is proved for a cut with a qubit on the transposed side, including zero diagonal radii. The other cuts, the full characterization and optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineXWit15.xState_decomposable_of_pair_budget",
+          "coverage": "partial_support",
+          "note": "For one qubit versus any finite complementary label system, splits complex coherences and diagonal budgets between the two PSD terms."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}

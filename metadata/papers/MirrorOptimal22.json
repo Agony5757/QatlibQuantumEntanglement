@@ -1,0 +1,135 @@
+{
+  "authors": [
+    "Anindita Bera",
+    "Joonwoo Bae",
+    "Beatrix C. Hiesmayr",
+    "Dariusz Chruściński"
+  ],
+  "year": "2022",
+  "cite_key": "BeraEtAl2022MirroredOptimal",
+  "doi": "10.1038/s41598-023-37771-0",
+  "summary": "Mirrored operators of optimal witnesses and their decomposability.",
+  "id": "MirrorOptimal22",
+  "title": "On the structure of mirrored operators obtained from optimal entanglement witnesses",
+  "arxiv_id": "2212.14820",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.14820v1",
+    "version": "v1",
+    "sha256": "4c94e5e05f29b840d20d83936f20f7d6452803e4c047f982e9f7759c0fc3d3f3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Proposition 3 and Eqs. (19)–(23)",
+      "statement": "The mirror of the partial transpose of a pure projector is positive semidefinite, including the maximally entangled flip example.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§V and final discussion",
+      "statement": "The reported mirrored witnesses from optimal nondecomposable families are decomposable or positive.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact normalized flip formula gives the PSD mirror in Eq. (22)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_annihilates",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every matching computational product ket is a zero direction at the stated shift."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_not_posDef",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "At the stated shift the matching computational ket is a zero direction in every nonempty equal-dimensional case, so the mirror is not positive definite.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§IV, wording after Eq. (21)",
+        "note": "Exact Lean evidence for the identified normalization."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "The maximally entangled mirror is positive semidefinite and has product kernel vectors.",
+      "source": {
+        "locator": "§IV, wording after Eq. (21)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2212.14820v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At the stated shift the matching computational ket is a zero direction in every nonempty equal-dimensional case, so the mirror is not positive definite."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_not_posDef",
+          "file": "QatlibQuantumEntanglement/Papers/MirrorOptimal22/FlipMirror.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Determine the structure of mirrored operators for optimal witness families.",
+      "boundary": "The equal-dimension maximally entangled example is checked in all finite dimensions. Its mirror is PSD and has product kernel vectors in nonempty dimensions. The arbitrary Schmidt case, remaining families and conjecture remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_annihilates",
+          "coverage": "partial_support",
+          "note": "Every matching computational product ket is a zero direction at the stated shift."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MirrorOptimal22.maximallyEntangled_mirror_posSemidef",
+          "coverage": "partial_support",
+          "note": "The exact normalized flip formula gives the PSD mirror in Eq. (22)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f00bfce70327bd8137a84bd2ad99594f37995aef"
+  }
+}
