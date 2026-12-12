@@ -1,0 +1,146 @@
+{
+  "authors": [
+    "B. Dierckx",
+    "M. Fannes",
+    "C. Vandenplas"
+  ],
+  "year": "2008",
+  "cite_key": "DierckxEtAl2008RenyiPpt",
+  "doi": "10.1103/physreva.77.060302",
+  "summary": "Finite replica purity and the use of exchangeable states for Rényi-2 output additivity.",
+  "id": "RenyiPpt08",
+  "title": "Additivity of the Renyi entropy of order 2 for positive-partial-transpose-inducing channels",
+  "arxiv_id": "0803.0479",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0803.0479v2",
+    "version": "v2",
+    "sha256": "98a140a8b8ce8e93d4377c71a21ea874e68c0581aae99d3aa2e33eaf7fce850c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and the two-copy flip pullback in Eq. (5)",
+      "statement": "The output purity of a finite Kraus map is the expectation of the pulled-back exchange operator.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (6) and Eq. (7)",
+      "statement": "Under a positive interaction the swap-regrouped functional is positive and can be normalized to a state.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 1 and Eqs. (3), (8)–(9)",
+      "statement": "The minimal Rényi-2 output entropy is additive when the first channel is PPT-inducing.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§II, Eq. (3) and exchangeable extension of Eq. (7)",
+      "statement": "The mean-field limit and exchangeability representation reduce the variational problem.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_replica_eq_output_pairing",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bilinear identity on two arbitrary finite inputs for the given Kraus array."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_replica_eq_output_purity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identical inputs recover the trace square in Eq. (1)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaFunctional_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Positivity follows from the positive Kronecker operator and actual regrouped vector."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaFunctional_normalized",
+      "claims": [
+        "c002"
+      ],
+      "note": "A nonzero denominator normalizes the functional while preserving positivity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_purity_kronecker",
+      "claims": [
+        "c003"
+      ],
+      "note": "Gives the product-output direction via multiplicative trace purity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the replica construction, exchangeability argument and minimal Rényi-2 additivity.",
+      "boundary": "The finite Kraus identity and normalization of the positive interaction functional are proved. The PPT-inducing hypothesis to interaction positivity, exchangeable extension and additivity upper bound remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaFunctional_nonneg",
+          "coverage": "full",
+          "note": "Positivity follows from the positive Kronecker operator and actual regrouped vector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaFunctional_normalized",
+          "coverage": "full",
+          "note": "A nonzero denominator normalizes the functional while preserving positivity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_purity_kronecker",
+          "coverage": "restricted",
+          "note": "Gives the product-output direction via multiplicative trace purity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_replica_eq_output_pairing",
+          "coverage": "partial_support",
+          "note": "Bilinear identity on two arbitrary finite inputs for the given Kraus array."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RenyiPpt08.trace_replica_eq_output_purity",
+          "coverage": "partial_support",
+          "note": "Identical inputs recover the trace square in Eq. (1)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the exchangeability extension and mean-field limit used in the proof.",
+      "boundary": "The two-copy functional is finite and exact. The infinite extension, mean-field Hamiltonian limit and associated representation remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}

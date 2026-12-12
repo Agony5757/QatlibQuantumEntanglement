@@ -1,0 +1,67 @@
+{
+  "paper_id": "RealignMom22",
+  "source_sha256": "0bc79df6a0c91e19299b7338cad776894e51a832f4a1b393d9940a5374b78cbc",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the moment, Hankel, centered and concrete detection claims.",
+      "boundary": "The exact singular-moment and both Hankel inequalities are proved, with an actual Gram matrix moment. A separable correlated mixture violates the centered printed bound, while the square-root coefficient follows from the preceding norm estimate. General centered examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RealignMom22.second_sq_le_first_mul_third": {
+              "coverage": "full",
+              "note": "Cauchy–Schwarz on finite nonnegative singular values."
+            },
+            "QatlibQuantumEntanglement.Papers.RealignMom22.second_sq_le_third_of_first_le_one": {
+              "coverage": "full",
+              "note": "Uses the first-moment premise from CCNR."
+            },
+            "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_one": {
+              "coverage": "full",
+              "note": "Identifies the first Gram square-root trace moment with the actual trace norm."
+            },
+            "QatlibQuantumEntanglement.Papers.RealignMom22.matrixMoment_second_sq_le_third_of_traceNorm_le_one": {
+              "coverage": "full",
+              "note": "Applies the inequality directly to rectangular realigned matrices."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RealignMom22.hankel_quadratic_nonneg": {
+              "coverage": "full",
+              "note": "Expands both positive families as weighted squared polynomials."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "authors": [
+    "Justyna P. Zwolak",
+    "Dariusz Chruściński"
+  ],
+  "year": "2013",
+  "cite_key": "ZwolakChruscinski2013RecurWit",
+  "doi": "10.1103/physreva.89.052314",
+  "summary": "A recursive family of positive maps on tensor products of qubit algebras.",
+  "id": "RecurWit13",
+  "title": "Recurrent construction of optimal entanglement witnesses for 2N qubit systems",
+  "arxiv_id": "1311.2638",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1311.2638v1",
+    "version": "v1",
+    "sha256": "3103131b06ba73ee3d945e15e634835e31c422e8e76f748e42ec0b47cdfa3bd7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eq. (3) and paragraph after the recursion",
+      "statement": "The recursive construction preserves trace and is unital.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, displayed first map and Theorem 1",
+      "statement": "The first nontrivial map is the positive two-dimensional reduction map.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorems 1–3 and Appendix A",
+      "statement": "All recursive maps are positive and have the stated indecomposability and optimality properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RecurWit13.recursionStep_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The dimension normalization cancels in the general step's diagonal-block trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RecurWit13.qubitReduction_entries",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes the four printed entries."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RecurWit13.qubitReduction_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "Positive inputs decompose into rank-one matrices with positive rank-one images."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify recursive normalization, positivity, indecomposability and optimality.",
+      "boundary": "The trace of the general step and positivity of the explicit qubit reduction are proved. Higher positivity, the remaining Choi representations and witness properties remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RecurWit13.qubitReduction_entries",
+          "coverage": "full",
+          "note": "Computes the four printed entries."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RecurWit13.qubitReduction_posSemidef",
+          "coverage": "full",
+          "note": "Positive inputs decompose into rank-one matrices with positive rank-one images."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RecurWit13.recursionStep_trace",
+          "coverage": "partial_support",
+          "note": "The dimension normalization cancels in the general step's diagonal-block trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}

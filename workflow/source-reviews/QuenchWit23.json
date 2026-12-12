@@ -1,0 +1,77 @@
+{
+  "paper_id": "QuenchWit23",
+  "source_sha256": "d7517f5092f590faa28a337aa601ab42d94f63f4cc6fbb62064d145082340b33",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the class-dependent connected correlator and finite local rotation.",
+      "boundary": "The mixture identity, fixed-expectation cancellation and the exact one-qubit-per-site rotation are proved. Higher-dimensional symmetry classes and many-body examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_productMixture": {
+              "coverage": "full",
+              "note": "Exact finite mixture expansion before cancellation."
+            },
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_productMixture_eq_zero": {
+              "coverage": "full",
+              "note": "A common local expectation cancels the two terms."
+            },
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_product_eq_zero": {
+              "coverage": "full",
+              "note": "The trace-one product calculation is exact."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.trace_mul_eq_zero_of_transpose_symmetry": {
+              "coverage": "restricted",
+              "note": "A symmetric local matrix pairs to zero with an antisymmetric observable."
+            },
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.quarterTurn_pullback_Z": {
+              "coverage": "restricted",
+              "note": "Calculates the printed rotation's pullback of the measured Z operator."
+            },
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.trace_quarterTurn_Z_eq_zero": {
+              "coverage": "restricted",
+              "note": "The one-site real class has exactly zero rotated Z expectation."
+            },
+            "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_quarterTurn_real_mixture_eq_zero": {
+              "coverage": "restricted",
+              "note": "The concrete two-site rotation and finite separable mixture have zero connected correlation."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the required measurements and reported quench times and efficiency comparisons.",
+      "boundary": "The finite single-observable qubit calculation is exact. Hamiltonian timing, measurement counts in the other setups and empirical comparisons remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

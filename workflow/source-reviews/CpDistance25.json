@@ -1,0 +1,71 @@
+{
+  "paper_id": "CpDistance25",
+  "source_sha256": "cef200c29815029109880bf27bc3b910d7c11fb84e9f806a5bb1b980bb117412",
+  "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3",
+  "dimensions": {
+    "math": {
+      "target": "Verify the uniform CP distance, directional variant, decomposition and higher positivity layers.",
+      "boundary": "The actual least nonnegative Choi shift and positive-map order hold in finite rectangular dimensions. Directional distance, higher positivity layers, decomposition and optimization examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CpDistance25.choi_traceIdentity": {
+              "coverage": "full",
+              "note": "The trace–identity map has the unnormalized identity Choi matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.CpDistance25.choi_uniformCorrection": {
+              "coverage": "full",
+              "note": "The Choi matrix of each uniform correction has the required scalar shift."
+            },
+            "QatlibQuantumEntanglement.Papers.CpDistance25.uniformCorrection_order": {
+              "coverage": "full",
+              "note": "Each nonnegative correction dominates the original map at every PSD input."
+            },
+            "QatlibQuantumEntanglement.Papers.CpDistance25.isCompletelyPositive_uniformCorrection_iff": {
+              "coverage": "full",
+              "note": "The exact CP threshold follows from the minimum Hermitian Choi eigenvalue."
+            },
+            "QatlibQuantumEntanglement.Papers.CpDistance25.exists_least_uniformCorrection": {
+              "coverage": "full",
+              "note": "Constructs the minimum and proves its least-element property."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CpDistance25.choi_transposeMap_eq_flip": {
+              "coverage": "full",
+              "note": "The Choi flip identity holds in every dimension."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

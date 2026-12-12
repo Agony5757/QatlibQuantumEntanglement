@@ -1,0 +1,160 @@
+{
+  "authors": [
+    "Roopayan Ghosh",
+    "Sougato Bose"
+  ],
+  "year": "2023",
+  "cite_key": "GhoshBose2023QuenchWit",
+  "summary": "Connected correlations after local rotations as a conditional entanglement test.",
+  "id": "QuenchWit23",
+  "title": "Separability criterion using one observable for special states: Entanglement detection via quantum quench",
+  "arxiv_id": "2307.03735",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2307.03735v2",
+    "version": "v2",
+    "sha256": "d7517f5092f590faa28a337aa601ab42d94f63f4cc6fbb62064d145082340b33"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4) and (9) and the discussion of Eq. (15)",
+      "statement": "The connected correlator of a product vanishes, and a mixture with fixed local expectation on one side has the same cancellation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (10)–(15), one-qubit rotation and real mixture",
+      "statement": "The local rotation makes the one-basis connected correlator vanish for the specified real separable class.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§IV–VI and appendices",
+      "statement": "The multiparticle, experimental timing and measurement comparisons hold for the stated dynamics.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_productMixture",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact finite mixture expansion before cancellation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_productMixture_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "A common local expectation cancels the two terms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_product_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace-one product calculation is exact."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.trace_mul_eq_zero_of_transpose_symmetry",
+      "claims": [
+        "c002"
+      ],
+      "note": "A symmetric local matrix pairs to zero with an antisymmetric observable."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.quarterTurn_pullback_Z",
+      "claims": [
+        "c002"
+      ],
+      "note": "Calculates the printed rotation's pullback of the measured Z operator."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.trace_quarterTurn_Z_eq_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "The one-site real class has exactly zero rotated Z expectation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_quarterTurn_real_mixture_eq_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "The concrete two-site rotation and finite separable mixture have zero connected correlation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the class-dependent connected correlator and finite local rotation.",
+      "boundary": "The mixture identity, fixed-expectation cancellation and the exact one-qubit-per-site rotation are proved. Higher-dimensional symmetry classes and many-body examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_productMixture",
+          "coverage": "full",
+          "note": "Exact finite mixture expansion before cancellation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_productMixture_eq_zero",
+          "coverage": "full",
+          "note": "A common local expectation cancels the two terms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_product_eq_zero",
+          "coverage": "full",
+          "note": "The trace-one product calculation is exact."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.connected_quarterTurn_real_mixture_eq_zero",
+          "coverage": "restricted",
+          "note": "The concrete two-site rotation and finite separable mixture have zero connected correlation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.quarterTurn_pullback_Z",
+          "coverage": "restricted",
+          "note": "Calculates the printed rotation's pullback of the measured Z operator."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.trace_mul_eq_zero_of_transpose_symmetry",
+          "coverage": "restricted",
+          "note": "A symmetric local matrix pairs to zero with an antisymmetric observable."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuenchWit23.trace_quarterTurn_Z_eq_zero",
+          "coverage": "restricted",
+          "note": "The one-site real class has exactly zero rotated Z expectation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the required measurements and reported quench times and efficiency comparisons.",
+      "boundary": "The finite single-observable qubit calculation is exact. Hamiltonian timing, measurement counts in the other setups and empirical comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}

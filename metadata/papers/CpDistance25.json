@@ -1,0 +1,195 @@
+{
+  "authors": [
+    "Mohsen Kian"
+  ],
+  "year": "2025",
+  "cite_key": "Kian2025CpDistance",
+  "summary": "The uniform CP distance of finite maps and higher positivity layers.",
+  "id": "CpDistance25",
+  "title": "A Hierarchy of Deviation from Complete Positivity and Optimal Entanglement Witnesses",
+  "arxiv_id": "2506.03773",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2506.03773v2",
+    "version": "v2",
+    "sha256": "cef200c29815029109880bf27bc3b910d7c11fb84e9f806a5bb1b980bb117412"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Theorem 2.1 and Eqs. (2.1)–(2.2)",
+      "statement": "The least nonnegative uniform trace-identity correction is the nonnegative part of the negative minimum Choi eigenvalue, and produces a larger map in the positive-map order.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Example 2.2",
+      "statement": "The Choi matrix of the qubit transposition map is the swap.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2, Example 2.2, displayed eigenvalues",
+      "statement": "The qubit transpose Choi matrix has unit eigenvalues with two positive and two negative signs.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Proposition 2.4 and §§3–4",
+      "statement": "The directional, decomposition, and higher positivity variants have the properties stated for them.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.choi_traceIdentity",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace–identity map has the unnormalized identity Choi matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.choi_uniformCorrection",
+      "claims": [
+        "c001"
+      ],
+      "note": "The Choi matrix of each uniform correction has the required scalar shift."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.uniformCorrection_order",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each nonnegative correction dominates the original map at every PSD input."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.isCompletelyPositive_uniformCorrection_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact CP threshold follows from the minimum Hermitian Choi eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.exists_least_uniformCorrection",
+      "claims": [
+        "c001"
+      ],
+      "note": "Constructs the minimum and proves its least-element property."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.choi_transposeMap_eq_flip",
+      "claims": [
+        "c002"
+      ],
+      "note": "The Choi flip identity holds in every dimension."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.qubit_transposeChoi_trace",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "In local dimension two the transpose Choi matrix has trace two.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§2, Example 2.2",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "The printed transpose eigenvalue multiplicities give the wrong trace.",
+      "source": {
+        "locator": "§2, Example 2.2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2506.03773v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The actual Choi matrix is the flip. Its trace is two, inconsistent with the printed spectrum, whose sum is zero."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.qubit_transposeChoi_trace",
+          "file": "QatlibQuantumEntanglement/Papers/CpDistance25/UniformCorrection.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the uniform CP distance, directional variant, decomposition and higher positivity layers.",
+      "boundary": "The actual least nonnegative Choi shift and positive-map order hold in finite rectangular dimensions. Directional distance, higher positivity layers, decomposition and optimization examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.choi_traceIdentity",
+          "coverage": "full",
+          "note": "The trace–identity map has the unnormalized identity Choi matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.choi_transposeMap_eq_flip",
+          "coverage": "full",
+          "note": "The Choi flip identity holds in every dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.choi_uniformCorrection",
+          "coverage": "full",
+          "note": "The Choi matrix of each uniform correction has the required scalar shift."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.exists_least_uniformCorrection",
+          "coverage": "full",
+          "note": "Constructs the minimum and proves its least-element property."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.isCompletelyPositive_uniformCorrection_iff",
+          "coverage": "full",
+          "note": "The exact CP threshold follows from the minimum Hermitian Choi eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CpDistance25.uniformCorrection_order",
+          "coverage": "full",
+          "note": "Each nonnegative correction dominates the original map at every PSD input."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8b711731ec47c205da1fd8ea6d1ac07f101b27a3"
+  }
+}
