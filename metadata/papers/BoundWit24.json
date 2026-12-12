@@ -28,7 +28,7 @@
     {
       "id": "c002",
       "locator": "§III, Eqs. (7)–(15)",
-      "statement": "The selected witness families yield the analytical signs claimed for the stated PPT entangled examples with their parameter ranges.",
+      "statement": "The listed three-qubit examples satisfy the stated PPT conditions, and the selected witness families yield the reported analytical signs in their parameter ranges.",
       "aspects": [
         "math"
       ]
@@ -57,6 +57,48 @@
         "c001"
       ],
       "note": "Eq. (1) computational-basis support for arbitrary weights on the eight GHZ vectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeA_posSemidef_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "A partial-transpose positivity criterion derived for the Eq. (1) projector mixture, on the first qubit."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeB_posSemidef_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The criterion for partial transpose on the second qubit."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeC_posSemidef_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The criterion for partial transpose on the third qubit with the two low computational labels exchanged."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_pair_entry",
+      "claims": [
+        "c002"
+      ],
+      "note": "The diagonal and antidiagonal values in Eq. (7); the Eq. (1) support result supplies the remaining entries."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_allCutsPositive_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "The stated Kay PPT threshold, with all three cuts and the normalization branch a greater than -1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_density",
+      "claims": [
+        "c002"
+      ],
+      "note": "The Kay family in Eq. (7) has unit trace and is positive semidefinite for a at least 2."
     }
   ],
   "supplemental_results": [],
@@ -66,12 +108,42 @@
     "math": {
       "rank": "C",
       "target": "Verify the GHZ-diagonal state representations, PPT constraints and witness expectations for the named three-qubit families.",
-      "boundary": "The eight-projector mixture of Eq. (1) has proved diagonal and antidiagonal support. PPT tests, witness evaluation and experimental circuit conclusions stay open.",
+      "boundary": "The GHZ mixture and the Kay matrix in Eqs. (1) and (7) have verified entries. The three partial-transpose tests for a GHZ-diagonal mixture and the Kay PPT threshold are proved. The Kay trace-one positive state is validated for a at least 2. The Pauli expansion, witness signs and further state families remain open.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_apply_eq_zero",
           "coverage": "partial_support",
           "note": "Eq. (1) computational-basis support for arbitrary weights on the eight GHZ vectors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeA_posSemidef_iff",
+          "coverage": "partial_support",
+          "note": "A partial-transpose positivity criterion derived for the Eq. (1) projector mixture, on the first qubit."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeB_posSemidef_iff",
+          "coverage": "partial_support",
+          "note": "The criterion for partial transpose on the second qubit."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeC_posSemidef_iff",
+          "coverage": "partial_support",
+          "note": "The criterion for partial transpose on the third qubit with the two low computational labels exchanged."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_allCutsPositive_iff",
+          "coverage": "partial_support",
+          "note": "The stated Kay PPT threshold, with all three cuts and the normalization branch a greater than -1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_density",
+          "coverage": "partial_support",
+          "note": "The Kay family in Eq. (7) has unit trace and is positive semidefinite for a at least 2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_pair_entry",
+          "coverage": "partial_support",
+          "note": "The diagonal and antidiagonal values in Eq. (7); the Eq. (1) support result supplies the remaining entries."
         }
       ]
     },
@@ -92,6 +164,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+    "library_commit": "c0be742a2f5ce1abefc7a253f780967ba67a3288"
   }
 }

@@ -8,6 +8,78 @@
     "statement": "theorem mixture_apply_eq_zero : ∀ {ι : Type u_1} [inst : DecidableEq ι] [inst_1 : Fintype ι] (e : ι ≃ ι) (w : ι → Bool → ℝ) (p q : Bool × ι),\n  p ≠ q →\n    q ≠ QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partner e p →\n      QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w p q = 0",
     "statement_sha256": "5f430a49a3831b2ccba7e2de7f3306577844c1126c036492bd9d0377e58e5192"
   },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture_pair_entry": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "The two diagonal entries of a complementary pair are the half-sum of\nits weights. Its two off-diagonal entries are the half-difference.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem mixture_pair_entry : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (e : ι ≃ ι) (w : ι → Bool → ℝ) (a : ι) (b c : Bool),\n  QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex e a b)\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex e a c) =\n    if b = c then ↑((w a false + w a true) / 2) else ↑((w a false - w a true) / 2)",
+    "statement_sha256": "ad8ecc26c03a7dc52b4d8ff3b3cb0316b2bbef6afd40aed71ffbeb008ca7c5da"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "The complementary-pair projector mixture is positive exactly when\nall of its weights are nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem mixture_posSemidef_iff : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (e : ι ≃ ι) (w : ι → Bool → ℝ),\n  (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w).PosSemidef ↔\n    ∀ (a : ι) (s : Bool), 0 ≤ w a s",
+    "statement_sha256": "bce00ebe3ffb62dc1104c1980e1478c72d1f4d041ef437fb06bfd57442f71993"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture_submatrix": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "Relabeling low computational basis indices transports the\ncomplementary-pair matrix and its weights together.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem mixture_submatrix : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {σ : Type u_2} [inst_2 : Fintype σ]\n  [inst_3 : DecidableEq σ] (e : ι ≃ ι) (f : σ ≃ σ) (r : σ ≃ ι),\n  (∀ (a : σ), r (f a) = e (r a)) →\n    ∀ (w : ι → Bool → ℝ),\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w).submatrix\n          ⇑((Equiv.refl Bool).prodCongr r) ⇑((Equiv.refl Bool).prodCongr r) =\n        QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture f fun a => w (r a)",
+    "statement_sha256": "a2900c96ce2fcc137ba17cb69ad81d974b070cb0b16c74dfdd69b7bd6f0249cc"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture_trace": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "The trace is the sum of the weights in the complementary-pair basis.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem mixture_trace : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (e : ι ≃ ι) (w : ι → Bool → ℝ),\n  (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w).trace = ↑(∑ a, ∑ s, w a s)",
+    "statement_sha256": "471b817234335556d1cfbd62b3c8340cd90d0b0fa888b7e26553dcbc4d03875c"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft_mixture_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "Transposing the first low factor exchanges off-diagonal weight\ndifferences under that factor's involution.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem partialTransposeLowLeft_mixture_posSemidef_iff : ∀ {κ : Type u_2} {τ : Type u_3} [inst : Fintype κ] [inst_1 : DecidableEq κ] [inst_2 : Fintype τ]\n  [inst_3 : DecidableEq τ] (f : κ ≃ κ),\n  Function.Involutive ⇑f →\n    ∀ (g : τ ≃ τ) (w : κ × τ → Bool → ℝ),\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft\n            (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture (f.prodCongr g) w)).PosSemidef ↔\n        ∀ (x : κ) (y : τ), |w (f x, y) false - w (f x, y) true| ≤ w (x, y) false + w (x, y) true",
+    "statement_sha256": "646613a539aa7cc23071d21eead261252cdd7690d1193562bdb889d1db210f80"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft_submatrix": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "The low-factor transpose is the library partial transpose after\nreordering the computational basis to put that factor first.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem partialTransposeLowLeft_submatrix : ∀ {κ : Type u_2} {τ : Type u_3} (X : Matrix (Bool × κ × τ) (Bool × κ × τ) ℂ),\n  have r :=\n    ((Equiv.prodAssoc κ Bool τ).symm.trans ((Equiv.prodComm κ Bool).prodCongr (Equiv.refl τ))).trans\n      (Equiv.prodAssoc Bool κ τ);\n  (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft X).submatrix ⇑r ⇑r =\n    Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef (X.submatrix ⇑r ⇑r)",
+    "statement_sha256": "5d4ffef9e4414872a04141b11906eac9bb5331b7d2d149418c1f3da0287ecf56"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTranspose_mixture_pair": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "Partial transposition of the distinguished bit preserves the\ntwo-by-two blocks. It replaces the off-diagonal weight difference of\npair `a` by the corresponding difference of pair `e a`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem partialTranspose_mixture_pair : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (e : ι ≃ ι),\n  Function.Involutive ⇑e →\n    ∀ (w : ι → Bool → ℝ) (a : ι) (b c : Bool),\n      Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n          (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w)\n          (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex e a b)\n          (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex e a c) =\n        if b = c then ↑((w a false + w a true) / 2) else ↑((w (e a) false - w (e a) true) / 2)",
+    "statement_sha256": "570a2d9c1ff6d4060e97c803d0cd676c893849eed3f61017e295f7dbcfd1e37b"
+  },
+  "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTranspose_mixture_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Concepts/Separability/ComplementaryBasisPpt.lean",
+    "module": "QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasisPpt",
+    "note": "Positivity after transposing the first factor is equivalent to the\ntwo bounds on the off-diagonal weight difference in each pair.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem partialTranspose_mixture_posSemidef_iff : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (e : ι ≃ ι),\n  Function.Involutive ⇑e →\n    ∀ (w : ι → Bool → ℝ),\n      (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n            (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.mixture e w)).PosSemidef ↔\n        ∀ (a : ι), |w (e a) false - w (e a) true| ≤ w a false + w a true",
+    "statement_sha256": "0fd27023897aa81e819862bd9270352b123d572a1aa62fed39503582ef0aeba5"
+  },
   "QatlibQuantumEntanglement.Concepts.Separability.not_separable_of_not_ppt": {
     "file": "QatlibQuantumEntanglement/Concepts/Separability/PPT.lean",
     "module": "QatlibQuantumEntanglement.Concepts.Separability.PPT",
@@ -160,6 +232,102 @@
     ],
     "statement": "theorem ghzMixture_apply_eq_zero : ∀ (w : Bool × Bool → Bool → ℝ) (p q : Bool × Bool × Bool),\n  p ≠ q → q ≠ (!p.1, !p.2.1, !p.2.2) → QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture w p q = 0",
     "statement_sha256": "ba26a2ef4d85cec9ebd38a2e7109398e7f8f2678e18dbb545af02f2421a1ca17"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeA_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/PartialTransposes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes",
+    "note": "Positivity under the first single-qubit transpose.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem ghzMixture_partialTransposeA_posSemidef_iff : ∀ (w : Bool × Bool → Bool → ℝ),\n  (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n        (QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture w)).PosSemidef ↔\n    ∀ (x y : Bool), |w (!x, !y) false - w (!x, !y) true| ≤ w (x, y) false + w (x, y) true",
+    "statement_sha256": "e042ce96e3bbe6748e442013946cd7be8babfa3a32ae74d4c59116a090bfe7e4"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeB_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/PartialTransposes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes",
+    "note": "Positivity under the second single-qubit transpose.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem ghzMixture_partialTransposeB_posSemidef_iff : ∀ (w : Bool × Bool → Bool → ℝ),\n  (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft\n        (QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture w)).PosSemidef ↔\n    ∀ (x y : Bool), |w (!x, y) false - w (!x, y) true| ≤ w (x, y) false + w (x, y) true",
+    "statement_sha256": "345d695aaab4eab22ef7990d21f5f75398308f319908fbb7828415263520a6d2"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture_partialTransposeC_posSemidef_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/PartialTransposes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes",
+    "note": "Positivity under the third single-qubit transpose, in the reordered\nbasis with the third qubit ahead of the second.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem ghzMixture_partialTransposeC_posSemidef_iff : ∀ (w : Bool × Bool → Bool → ℝ),\n  (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.partialTransposeLowLeft\n        ((QatlibQuantumEntanglement.Papers.BoundWit24.ghzMixture w).submatrix\n          ⇑QatlibQuantumEntanglement.Papers.BoundWit24.swapLowBits\n          ⇑QatlibQuantumEntanglement.Papers.BoundWit24.swapLowBits)).PosSemidef ↔\n    ∀ (x y : Bool), |w (x, !y) false - w (x, !y) true| ≤ w (x, y) false + w (x, y) true",
+    "statement_sha256": "958aa633b5ef00276308d186044122356a380a7da67483efaebd38467c8d7ecf"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_allCutsPositive_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/PartialTransposes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes",
+    "note": "On the physical normalization branch, the Kay matrix has positive\npartial transposes across all three bipartitions exactly for a ≥ 2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem kayMatrix_allCutsPositive_iff : ∀ (a : ℝ),\n  -1 < a →\n    (QatlibQuantumEntanglement.Papers.BoundWit24.AllCutsPositive\n        (QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a) ↔\n      2 ≤ a)",
+    "statement_sha256": "facc14944bc12be097c16286058692f84ab9d69f64289b62113ee0c0bec53d44"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_density": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/PartialTransposes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes",
+    "note": "At a ≥ 2 the Kay family consists of positive semidefinite trace-one matrices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem kayMatrix_density : ∀ (a : ℝ),\n  2 ≤ a →\n    (QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).PosSemidef ∧\n      (QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).trace = 1",
+    "statement_sha256": "adad03e170a87fdae267476fdc7be1198c7704c7a411ba93995e42c22d1c0ec2"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix_pair_entry": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundWit24/PartialTransposes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes",
+    "note": "The Kay matrix has the diagonal and antidiagonal entries of Eq. (7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundWit24"
+      }
+    ],
+    "statement": "theorem kayMatrix_pair_entry : ∀ (a : ℝ) (p : Bool × Bool) (b c : Bool),\n  QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex\n        QatlibQuantumEntanglement.Papers.BoundWit24.flipPair p b)\n      (QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis.pairIndex\n        QatlibQuantumEntanglement.Papers.BoundWit24.flipPair p c) =\n    if b = c then ↑(QatlibQuantumEntanglement.Papers.BoundWit24.kayDiagonal a p / (8 + 8 * a))\n    else ↑(QatlibQuantumEntanglement.Papers.BoundWit24.kayAntidiagonal p / (8 + 8 * a))",
+    "statement_sha256": "accbe21c5c9133671a1dfc14c0aa886251e1fd31b124e8178b2b65eeb3392114"
   },
   "QatlibQuantumEntanglement.Papers.MdiNonlin21.conditioned_separable": {
     "file": "QatlibQuantumEntanglement/Papers/MdiNonlin21/EffectiveOperator.lean",
