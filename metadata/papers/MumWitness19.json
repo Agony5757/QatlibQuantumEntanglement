@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Tao Li",
+    "Le-Min Lai",
+    "Shao-Ming Fei",
+    "Zhi-Xi Wang"
+  ],
+  "year": "2019",
+  "cite_key": "LiEtAl2019MumWitness",
+  "doi": "10.1007/s10773-019-04263-9",
+  "summary": "Positive maps and entanglement witnesses from mutually unbiased measurements.",
+  "id": "MumWitness19",
+  "title": "Mutually unbiased measurement based entanglement witnesses",
+  "arxiv_id": "1912.01807",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1912.01807v1",
+    "version": "v1",
+    "sha256": "a4d30fd416bdc6bdc89cfd7f17341e7669c65cd0a357ccc132a1a2f40c35cf55"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (2)–(4) and §III Theorem 1",
+      "statement": "Mutually unbiased measurement Gram data imply positivity and trace preservation of the efficiency-scaled map.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (5)–(6), §III and reported detection examples",
+      "statement": "The effect families and their Choi witnesses have the stated positivity and detection properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_gram",
+      "claims": [
+        "c001"
+      ],
+      "note": "Rescaling about the mixed state multiplies each centered Gram entry by the squared scale."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_trace_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "The affine change preserves both trace-one effects and completeness."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_mum_gram",
+      "claims": [
+        "c001"
+      ],
+      "note": "The efficiency factor transforms the source mutual unbiased measurement Gram matrix into the unit-projector Gram matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.mumImage_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source output is positive semidefinite and trace one for trace-one centered input with the source purity bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the efficiency-dependent measurement map, positivity and entanglement witness examples.",
+      "boundary": "Affine centering converts the efficiency-dependent Gram matrix to mutually unbiased Gram data. The actual normalized map is positive and trace preserving on the stated trace-one centered purity model. Effect construction, full cone extension and the Choi witness detection cases remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.mumImage_posSemidef",
+          "coverage": "partial_support",
+          "note": "The source output is positive semidefinite and trace one for trace-one centered input with the source purity bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_gram",
+          "coverage": "partial_support",
+          "note": "Rescaling about the mixed state multiplies each centered Gram entry by the squared scale."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_mum_gram",
+          "coverage": "partial_support",
+          "note": "The efficiency factor transforms the source mutual unbiased measurement Gram matrix into the unit-projector Gram matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_trace_complete",
+          "coverage": "partial_support",
+          "note": "The affine change preserves both trace-one effects and completeness."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

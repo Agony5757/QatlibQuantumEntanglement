@@ -1,0 +1,49 @@
+{
+  "paper_id": "BellDiag21",
+  "source_sha256": "5579fc4c7fb8f9bb7385e009e44a0a83254dd4f4a4fc9514b12546aabc7f3571",
+  "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the two angle families, the midpoint decomposition and the optimality and spanning arguments.",
+      "boundary": "The exact class-I midpoint decomposition and positive semidefinite summand are proved. The summand has a kernel containing every equal-index computational ket. The generic optimizations, spanning results and class-II family remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BellDiag21.midpoint_decomposition": {
+              "coverage": "full",
+              "note": "The exact 16-dimensional matrix identity realizes Eq. (36)."
+            },
+            "QatlibQuantumEntanglement.Papers.BellDiag21.antisymmetricSummand_posSemidef": {
+              "coverage": "full",
+              "note": "The weighted antisymmetric blocks form a diagonal congruence of the positive complement of the flip."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

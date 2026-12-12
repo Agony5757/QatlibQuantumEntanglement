@@ -1,0 +1,144 @@
+{
+  "authors": [
+    "Jiheon Seong",
+    "Anindita Bera",
+    "Beatrix C. Hiesmayr",
+    "Dariusz Chruscinski",
+    "Joonwoo Bae"
+  ],
+  "year": "2025",
+  "cite_key": "SeongEtAl2025MultiMirror",
+  "doi": "10.1088/2058-9565/ae30a3",
+  "summary": "Mirrored witnesses for multipartite X-shaped and high-dimensional systems.",
+  "id": "MultiMirror25",
+  "title": "Mirrored Entanglement Witnesses for Multipartite and High-Dimensional Quantum Systems",
+  "arxiv_id": "2510.06863",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.06863v2",
+    "version": "v2",
+    "sha256": "047dc3c029b4afa49056c7b0f2912d0efbcf76f186a1c8b14dd7e7cf67cbb220"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (57), canonical GHZ example and Eq. (12)",
+      "statement": "The canonical GHZ witness is normalized and its trace-normalized mirror is the positive GHZ projector.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1, Theorem 1 and §§III–V",
+      "statement": "The general mirrored witnesses have the reported detection, optimality and robustness properties.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector_density",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two endpoint computational amplitudes give trace one and positivity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source scale gives trace one for every register of size at least two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_upper",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the witness score by the source upper shift on all density matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_attains_upper",
+      "claims": [
+        "c001"
+      ],
+      "note": "A computational product ket attains that shift."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzMirror_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the unnormalized mirror before dividing by its trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzMirror_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact trace-normalized mirror is the original GHZ projector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the mirror construction, GHZ example, X-shaped optimal witness classification and other witness pairs.",
+      "boundary": "For every canonical GHZ register of at least two qubits the witness has trace one, and its attained upper threshold yields a positive, normalized projector mirror. The full X-shaped and high-dimensional classifications and the other pairs remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_attains_upper",
+          "coverage": "full",
+          "note": "A computational product ket attains that shift."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_trace",
+          "coverage": "full",
+          "note": "The source scale gives trace one for every register of size at least two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.canonicalGhzWitness_upper",
+          "coverage": "full",
+          "note": "Bounds the witness score by the source upper shift on all density matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzMirror_eq",
+          "coverage": "full",
+          "note": "Computes the unnormalized mirror before dividing by its trace."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzMirror_normalized",
+          "coverage": "full",
+          "note": "The exact trace-normalized mirror is the original GHZ projector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiMirror25.ghzProjector_density",
+          "coverage": "full",
+          "note": "The two endpoint computational amplitudes give trace one and positivity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the quoted noise and local unitary error tolerances of the proposed witness pairs.",
+      "boundary": "The canonical GHZ mirror and threshold are exact. The quantitative robustness and measurement comparisons for the different pairs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "paper_id": "RelativWit09",
+  "source_sha256": "760bf7bf6bef56ddfc9bf1990f362937ba6aab554924d9dd9941e3162396f221",
+  "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the spin–momentum basis, Wigner rotation model and correlation witness optimization.",
+      "boundary": "The four single-particle Bell columns and the normalized spin rotation are exact. The trace optimum is attained in the finite real diagonal correlation case. The two-particle state families, full relativistic transport and the remaining correlation optimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RelativWit09.bellColumns_orthonormal": {
+              "coverage": "partial_support",
+              "note": "Checks the printed four single-particle columns including their relative signs."
+            },
+            "QatlibQuantumEntanglement.Papers.RelativWit09.wignerSpin_mem_unitaryGroup": {
+              "coverage": "partial_support",
+              "note": "Verifies the exact Pauli spin matrix under the source real normalization condition."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RelativWit09.diagonalWitness_min": {
+              "coverage": "restricted",
+              "note": "In the real diagonal case the exact optimum is one minus the sum of absolute diagonal coefficients, attained by an orthogonal sign matrix."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

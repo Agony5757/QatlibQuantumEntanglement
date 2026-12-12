@@ -1,0 +1,52 @@
+{
+  "paper_id": "MumWitness19",
+  "source_sha256": "a4d30fd416bdc6bdc89cfd7f17341e7669c65cd0a357ccc132a1a2f40c35cf55",
+  "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the efficiency-dependent measurement map, positivity and entanglement witness examples.",
+      "boundary": "Affine centering converts the efficiency-dependent Gram matrix to mutually unbiased Gram data. The actual normalized map is positive and trace preserving on the stated trace-one centered purity model. Effect construction, full cone extension and the Choi witness detection cases remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_gram": {
+              "coverage": "partial_support",
+              "note": "Rescaling about the mixed state multiplies each centered Gram entry by the squared scale."
+            },
+            "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_trace_complete": {
+              "coverage": "partial_support",
+              "note": "The affine change preserves both trace-one effects and completeness."
+            },
+            "QatlibQuantumEntanglement.Papers.MumWitness19.recenter_mum_gram": {
+              "coverage": "partial_support",
+              "note": "The efficiency factor transforms the source mutual unbiased measurement Gram matrix into the unit-projector Gram matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.MumWitness19.mumImage_posSemidef": {
+              "coverage": "partial_support",
+              "note": "The source output is positive semidefinite and trace one for trace-one centered input with the source purity bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

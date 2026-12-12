@@ -16,7 +16,9 @@ public import QatlibQuantumEntanglement.Concepts.Separability.RectangularTraceNo
 public import QatlibQuantumEntanglement.Concepts.Separability.SeparableNormalization
 public import QatlibQuantumEntanglement.Concepts.Separability.XBlocks
 public import QatlibQuantumEntanglement.Papers.AffRealign23.AffinePositivity
+public import QatlibQuantumEntanglement.Papers.ApproxWit24.CapOrientation
 public import QatlibQuantumEntanglement.Papers.AugBloch23.AugmentedCorrelation
+public import QatlibQuantumEntanglement.Papers.BellDiag21.MidpointDecomposition
 public import QatlibQuantumEntanglement.Papers.BlindGraph23.ColorProjectors
 public import QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
 public import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
@@ -34,6 +36,7 @@ public import QatlibQuantumEntanglement.Papers.ConvexWitness09.BallOptimization
 public import QatlibQuantumEntanglement.Papers.CvqnnWitness25.KerrCutoff
 public import QatlibQuantumEntanglement.Papers.CycleIndex22.SmallCopyTests
 public import QatlibQuantumEntanglement.Papers.DensityShift11.ShiftedDensity
+public import QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation
 public import QatlibQuantumEntanglement.Papers.EdgeWitness00.KernelWitness
 public import QatlibQuantumEntanglement.Papers.EnhRealign20.CornerLimit
 public import QatlibQuantumEntanglement.Papers.EnhRealign20.CorrelationComparison
@@ -61,7 +64,9 @@ public import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt
 public import QatlibQuantumEntanglement.Papers.MultiBloch20.TripartiteBlock
+public import QatlibQuantumEntanglement.Papers.MultiMirror25.GhzMirror
 public import QatlibQuantumEntanglement.Papers.MultiUpb22.ComplementState
+public import QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement
 public import QatlibQuantumEntanglement.Papers.OptimalWit11.RankOneSubtraction
 public import QatlibQuantumEntanglement.Papers.OscWitness22.BalancedPrecession
 public import QatlibQuantumEntanglement.Papers.PhBell07.QuadraticCriterion
@@ -70,6 +75,7 @@ public import QatlibQuantumEntanglement.Papers.PhBell07.WernerExample
 public import QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower
 public import QatlibQuantumEntanglement.Papers.PptChanCost26.RankFeasibility
 public import QatlibQuantumEntanglement.Papers.PptCost24.ChiFeasibility
+public import QatlibQuantumEntanglement.Papers.PptHitRun16.PptBall
 public import QatlibQuantumEntanglement.Papers.PptIndist17.DefinitePairing
 public import QatlibQuantumEntanglement.Papers.PptMetrology17.PureFisher
 public import QatlibQuantumEntanglement.Papers.PptMoments25.NewtonTests
@@ -82,6 +88,8 @@ public import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 public import QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds
 public import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
 public import QatlibQuantumEntanglement.Papers.RealWitness24.RealPart
+public import QatlibQuantumEntanglement.Papers.RelativWit09.DiagonalOptimization
+public import QatlibQuantumEntanglement.Papers.RelativWit09.WignerSpin
 public import QatlibQuantumEntanglement.Papers.SicWitness20.IsotropicDetection
 public import QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments
 public import QatlibQuantumEntanglement.Papers.SimonPpt99.ReflectedCovariance
@@ -109,6 +117,7 @@ public import QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.IdentityShift
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.PartialTransposeShift
 public import QatlibQuantumEntanglement.Papers.WernerPopescu17.NoisyGhz
+public import QatlibQuantumEntanglement.Papers.WeylSep20.QubitWeyl
 public import QatlibQuantumEntanglement.Papers.WitEnvelope25.TransposeWitness
 public import QatlibQuantumEntanglement.Papers.WitSpectrum25.ZeroBlocks
 public import QatlibQuantumEntanglement.Papers.WitSurvey14.FlipWitness

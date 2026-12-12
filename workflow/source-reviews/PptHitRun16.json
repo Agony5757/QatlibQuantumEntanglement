@@ -1,0 +1,70 @@
+{
+  "paper_id": "PptHitRun16",
+  "source_sha256": "186311db187798e899836b46edd75eb2d94fa2a1aef4dcb1e52eaa0efdfd06aa",
+  "library_commit": "961c2308340abeddfdc0e0fd8e2b2f429217d10d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the geometry of the PPT body and the model for hit-and-run sampling.",
+      "boundary": "The centered trace-square identity, partial-transpose invariance and the inscribed PPT ball are proved in finite dimensions. Computational pure states and coordinate-face centers give the stated radial values. The transition law and sample statistics remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_eq": {
+              "coverage": "partial_support",
+              "note": "The squared distance on the trace-one Hermitian slice is the purity minus 1/d."
+            },
+            "QatlibQuantumEntanglement.Papers.PptHitRun16.centeredTraceSquare_partialTranspose": {
+              "coverage": "partial_support",
+              "note": "Partial transpose preserves the squared distance from the mixed state."
+            },
+            "QatlibQuantumEntanglement.Papers.PptHitRun16.ppt_of_centeredTraceSquare": {
+              "coverage": "partial_support",
+              "note": "Every Hermitian trace-one matrix within the given squared radius is positive and has positive partial transpose."
+            },
+            "QatlibQuantumEntanglement.Papers.PptHitRun16.pure_centeredTraceSquare": {
+              "coverage": "partial_support",
+              "note": "A computational pure state has the printed exterior squared radius."
+            },
+            "QatlibQuantumEntanglement.Papers.PptHitRun16.faceCenter_centeredTraceSquare": {
+              "coverage": "partial_support",
+              "note": "A computational face center has the printed interior squared radius."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify convergence to the uniform distribution and the reported large-dimension spectral law.",
+      "boundary": "The finite geometric constants have exact formulas. Doeblin convergence, total variation rates and the spectral limit remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the cost comparison and required sampling budgets for the PPT body.",
+      "boundary": "Only the finite geometric conditions are proved. Runtime and statistical-efficiency comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
