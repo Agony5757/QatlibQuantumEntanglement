@@ -52,6 +52,41 @@
         "c001"
       ],
       "note": "The four blocks factor for trace-one product inputs with independently rescaled local trace functionals. No basis-dependent norm bound is used."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_mix",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalized convex combination commutes with the extended Bloch tensor of Eq. (5)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.augmented_sum_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared local augmented-vector lengths in the product-state calculation of Appendix C.1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_separable_traceNorm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace norm bound for the mixture once local squared coefficient bounds are supplied."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.local_coefficients_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 for trace-one positive operators and finite orthogonal traceless families, via Bessel's inequality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_traceNorm_le_of_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 1, Eq. (6), for the fixed normalized separable-state model in Qatlib, with independent local dimensions and parameter-vector lengths."
     }
   ],
   "supplemental_results": [],
@@ -61,12 +96,37 @@
     "math": {
       "rank": "C",
       "target": "Prove the normalized Bloch-coefficient and extended-correlation trace-norm bounds for bipartite and multipartite separability.",
-      "boundary": "The proof gives the product-state factorization from Appendix C.1, with the two local trace-one conditions and arbitrary parameter vectors. Orthogonal-basis coefficient bounds, the separable convex extension, and the multipartite criteria remain open.",
+      "boundary": "Lemma 1 and the bipartite criterion of Theorem 1 are proved for finite nonempty local systems and the stated Hilbert–Schmidt-orthogonal traceless families. The extension is affine on normalized mixtures and uses the rectangular trace norm. The numerical detection ranges and multipartite criteria remain open.",
       "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.augmented_sum_normSq",
+          "coverage": "partial_support",
+          "note": "The squared local augmented-vector lengths in the product-state calculation of Appendix C.1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_mix",
+          "coverage": "partial_support",
+          "note": "The normalized convex combination commutes with the extended Bloch tensor of Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_separable_traceNorm_le",
+          "coverage": "partial_support",
+          "note": "The trace norm bound for the mixture once local squared coefficient bounds are supplied."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extendedOf_traceNorm_le_of_separable",
+          "coverage": "equivalent",
+          "note": "Theorem 1, Eq. (6), for the fixed normalized separable-state model in Qatlib, with independent local dimensions and parameter-vector lengths."
+        },
         {
           "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.extended_product",
           "coverage": "partial_support",
           "note": "The four blocks factor for trace-one product inputs with independently rescaled local trace functionals. No basis-dependent norm bound is used."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitPpt09.local_coefficients_bound",
+          "coverage": "equivalent",
+          "note": "Lemma 1 for trace-one positive operators and finite orthogonal traceless families, via Bessel's inequality."
         }
       ]
     },
@@ -85,6 +145,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+    "library_commit": "a2f31881134fc76357db27f5663e087e42794013"
   }
 }
