@@ -1,11 +1,11 @@
 {
   "paper_id": "BlochSep25",
   "source_sha256": "86d60586c72a565397bd463b4aea8d02c4f76bcf36312db19808dde3f7c4e15f",
-  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768",
   "dimensions": {
     "math": {
       "target": "Relate the Hill–Wootters concurrence to the partial-transpose spectrum and obtain the determinant test for arbitrary mixed two-qubit states.",
-      "boundary": "The proofs give the pure-state spectra and determinant for arbitrary normalized two-qubit vectors. The mixed-state spectral count, rank-two mixture, and general concurrence criterion stay open.",
+      "boundary": "Equations (6) and (8) give the pure-state spectra. For the computational-basis mixture in Eq. (49), Eq. (55) is proved and its strictly negative determinant certifies nonseparability when the entangled component has nonzero weight. The reduction from Eq. (47), the spin-flip eigenvalues, and the general mixed-state result remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -49,8 +49,17 @@
         },
         "c004": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_zeroKetMixture_det": {
+              "coverage": "restricted",
+              "note": "Eq. (55) for the rotated family of Eq. (49), with Y defined by the expression in Eq. (53)."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochSep25.zeroKetMixture_not_separable": {
+              "coverage": "partial_support",
+              "note": "For 0 ≤ p < 1 and nonzero pure concurrence, the determinant is strictly negative and separability would contradict positive partial transpose."
+            }
+          }
         }
       }
     },

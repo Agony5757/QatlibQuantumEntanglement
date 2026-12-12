@@ -1,11 +1,11 @@
 {
   "paper_id": "TensorWit14",
   "source_sha256": "873e99e0661852071eb0613740e22326a161e193f728a7ae4c3743cb51435528",
-  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768",
   "dimensions": {
     "math": {
       "target": "Verify tensor extensions preserving witness properties across the enlarged bipartition.",
-      "boundary": "Trace pairing and strictly negative expectation on an extended product input are verified when the real ancillary pairings are positive. Positivity on every enlarged separable input, preservation of indecomposability and spanning, and the MDI construction stay open.",
+      "boundary": "In finite dimensions the tensor extension preserves Hermiticity, nonnegativity against every separable input, and detects an extended density with maximally mixed auxiliary factors. A zero auxiliary factor is a counterexample to the claim of strict detection as stated. With nonzero positive factors, indecomposability is preserved. Spanning and its partially transposed variant are proved. Theorem 4 and the measurement-device-independent interpretation remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -18,13 +18,54 @@
             "QatlibQuantumEntanglement.Papers.TensorWit14.extend_detects": {
               "coverage": "restricted",
               "note": "Strict negativity transfers when the two ancillary trace pairings are positive real numbers."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.trace_extend": {
+              "coverage": "partial_support",
+              "note": "The trace of the extension factors, furnishing the unit-trace extended detector input."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_isHermitian": {
+              "coverage": "partial_support",
+              "note": "The extended witness is Hermitian when all three input operators are Hermitian."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_posSemidef": {
+              "coverage": "partial_support",
+              "note": "The extended detecting density is positive for three positive input operators."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_nonneg_of_separable": {
+              "coverage": "partial_support",
+              "note": "The extension is nonnegative on the full separable cone across (A′A)|(BB′), including singular auxiliary factors."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_isWitness": {
+              "coverage": "restricted",
+              "note": "Theorem 1 on finite spaces with each positive ancillary factor assumed nonzero. The proof constructs the extended detecting density explicitly."
             }
           }
         },
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TensorWit14.decomposable_of_extend": {
+              "coverage": "partial_support",
+              "note": "Compression of a decomposition yields a decomposition of the input witness when both factors are nonzero PSD."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_indecomposable": {
+              "coverage": "restricted",
+              "note": "Theorem 2 for finite ancillary factors with the nonzero correction from Theorem 1."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_hasSpanningProperty": {
+              "coverage": "equivalent",
+              "note": "Theorem 3 for the witness itself, using zero trace pairing of rank-one product inputs."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.partialTransposeRef_extend": {
+              "coverage": "partial_support",
+              "note": "The first-factor transpose transposes the first ancillary matrix and the first factor of the original witness."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorWit14.extend_partialTranspose_hasSpanningProperty": {
+              "coverage": "equivalent",
+              "note": "Theorem 3 for the first-factor partially transposed witness in the enlarged bipartition."
+            }
+          }
         },
         "c003": {
           "core": true,

@@ -1,11 +1,11 @@
 {
   "paper_id": "MdiNonlin21",
   "source_sha256": "18d6c7c545101e1079e3e6bcf3b0934b77e64b2d47a223b4ca7ae5b00c4ab60a",
-  "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b",
+  "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768",
   "dimensions": {
     "math": {
       "target": "Derive the MDI nonlinear functional and certify its sign and detection properties under the stated measurement models.",
-      "boundary": "The finite effective positive product mixture is separable after trace normalization and is zero when the reference trace vanishes. Positivity of the operators derived from actual POVMs, the nonlinear sign inequality, and ideal-measurement equivalence remain open.",
+      "boundary": "The effective positive product mixture is separable after trace normalization and vanishes at zero trace. The Eq. (4) pairing and the Eq. (3) reduction to K times the functional in Eq. (2) are verified under the effective-effect model and trusted-input decompositions. The underlying arbitrary-POVM derivation, nonlinear sign inequality, and ideal-measurement detection remain open.",
       "claims": {
         "c001": {
           "core": true,
@@ -18,6 +18,14 @@
             "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_eq_zero_of_trace_eq_zero": {
               "coverage": "partial_support",
               "note": "Zero trace of the unnormalized effective PSD operator forces the operator to vanish."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.effective_product_expectation": {
+              "coverage": "partial_support",
+              "note": "Eq. (4) trace pairing expands into weighted products of local pairings on transposed trusted inputs."
+            },
+            "QatlibQuantumEntanglement.Papers.MdiNonlin21.payoff_eq_scaled_functional": {
+              "coverage": "partial_support",
+              "note": "Under the effective-effect model, the observed three-score payoff at nonzero reference trace K is K times Eq. (2) on the normalized effective operator."
             }
           }
         },

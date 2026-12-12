@@ -91,6 +91,20 @@
         "c001"
       ],
       "note": "The quadratic factors underlying Eq. (8)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_zeroKetMixture_det",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (55) for the rotated family of Eq. (49), with Y defined by the expression in Eq. (53)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.zeroKetMixture_not_separable",
+      "claims": [
+        "c004"
+      ],
+      "note": "For 0 ≤ p < 1 and nonzero pure concurrence, the determinant is strictly negative and separability would contradict positive partial transpose."
     }
   ],
   "supplemental_results": [],
@@ -100,7 +114,7 @@
     "math": {
       "rank": "C",
       "target": "Relate the Hill–Wootters concurrence to the partial-transpose spectrum and obtain the determinant test for arbitrary mixed two-qubit states.",
-      "boundary": "The proofs give the pure-state spectra and determinant for arbitrary normalized two-qubit vectors. The mixed-state spectral count, rank-two mixture, and general concurrence criterion stay open.",
+      "boundary": "Equations (6) and (8) give the pure-state spectra. For the computational-basis mixture in Eq. (49), Eq. (55) is proved and its strictly negative determinant certifies nonseparability when the entangled component has nonzero weight. The reduction from Eq. (47), the spin-flip eigenvalues, and the general mixed-state result remain open.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_eq_neg_concurrence_pow",
@@ -118,6 +132,11 @@
           "note": "Eq. (8) roots with multiplicity for the partial transpose of an arbitrary normalized pure two-qubit projector."
         },
         {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_zeroKetMixture_det",
+          "coverage": "restricted",
+          "note": "Eq. (55) for the rotated family of Eq. (49), with Y defined by the expression in Eq. (53)."
+        },
+        {
           "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.pureConcurrence_le_one",
           "coverage": "partial_support",
           "note": "The upper bound for normalized pure-state concurrence used in the roots of Eqs. (6) and (8)."
@@ -131,6 +150,11 @@
           "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.reduced_det_shift_roots",
           "coverage": "equivalent",
           "note": "Eq. (6) roots with multiplicity for the first marginal of an arbitrary normalized pure two-qubit vector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlochSep25.zeroKetMixture_not_separable",
+          "coverage": "partial_support",
+          "note": "For 0 ≤ p < 1 and nonzero pure concurrence, the determinant is strictly negative and separability would contradict positive partial transpose."
         }
       ]
     },
@@ -149,6 +173,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "ed03c743c20c1ea824992267cf088a8a4cd4691b"
+    "library_commit": "eccfbcad16b632dd79b3b1855049d3739361e768"
   }
 }
