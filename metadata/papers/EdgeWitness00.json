@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "M. Lewenstein",
+    "B. Kraus",
+    "P. Horodecki",
+    "J. I. Cirac"
+  ],
+  "year": "2000",
+  "cite_key": "LewensteinEtAl2000EdgeWitness",
+  "doi": "10.1103/physreva.63.044304",
+  "summary": "Kernel-based nondecomposable witnesses for PPT edge states and their relation to the separable cone.",
+  "id": "EdgeWitness00",
+  "title": "Characterization of separable states and entanglement witnesses",
+  "arxiv_id": "quant-ph/0005112",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0005112v1",
+    "version": "v1",
+    "sha256": "8e2ec93aba3d1cf7449afefe520fcc46b2abafbf4dc189f0c6f95c2f377376d4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 2, Lemma 1 and Eqs. (3)–(5)",
+      "statement": "The kernel witness shifted by an appropriate positive multiple of the positive subtraction operator detects the edge state.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "pp. 2–3, Propositions 1 and 3",
+      "statement": "PPT states and nondecomposable witnesses admit the stated separable-edge and canonical decompositions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EdgeWitness00.exists_identity_shift_witness",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives a positive minimum on unit local product vectors and the negative pairing for C equal to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EdgeWitness00.exists_nondecomposable_identity_shift_witness",
+      "claims": [
+        "c001"
+      ],
+      "note": "When the target is PPT the same witness has no decomposable representation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Construct and characterize witnesses for PPT edge states and establish the decompositions in the paper.",
+      "boundary": "The identity shift is constructed from the simultaneous kernel exclusion and normalized product compactness. Its expectation is negative on the given PPT target, proving nondecomposability. The general C shift and classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EdgeWitness00.exists_identity_shift_witness",
+          "coverage": "partial_support",
+          "note": "Derives a positive minimum on unit local product vectors and the negative pairing for C equal to the identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EdgeWitness00.exists_nondecomposable_identity_shift_witness",
+          "coverage": "partial_support",
+          "note": "When the target is PPT the same witness has no decomposable representation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}

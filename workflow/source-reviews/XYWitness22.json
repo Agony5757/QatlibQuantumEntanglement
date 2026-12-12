@@ -1,0 +1,69 @@
+{
+  "paper_id": "XYWitness22",
+  "source_sha256": "e53944f870914160bf13f07d7a495907678334e3d94c631c569314f646cce826",
+  "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695",
+  "dimensions": {
+    "math": {
+      "target": "Verify the nearest-neighbor partial-transpose spectrum and Pauli witness for the XY chain.",
+      "boundary": "The real X-shaped reduced state has the asserted partial transpose, odd eigenvector and witness expectation. The correlation normalization before Eq. (53) is corrected. The other eigenvalue, parameter regions and dynamical input remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.XYWitness22.partialTranspose_twoSiteMatrix": {
+              "coverage": "equivalent",
+              "note": "Exact Eq. (55) on arbitrary real entries of the symmetric two-site model."
+            },
+            "QatlibQuantumEntanglement.Papers.XYWitness22.odd_partialTranspose_eigenvector": {
+              "coverage": "partial_support",
+              "note": "Exact odd-block eigenvector and eigenvalue in Eq. (58)."
+            },
+            "QatlibQuantumEntanglement.Papers.XYWitness22.singletWitness_expectation": {
+              "coverage": "partial_support",
+              "note": "The Pauli expectation gives b−w in Eq. (66)."
+            },
+            "QatlibQuantumEntanglement.Papers.XYWitness22.not_ppt_of_even_coherence": {
+              "coverage": "partial_support",
+              "note": "A negative value excludes PPT."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.XYWitness22.pauli_difference_eq_four_mul_coherence": {
+              "coverage": "partial_support",
+              "note": "Checks Eq. (60) independently on the two-site matrix."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the thermodynamic limit and stationary postquench predictions.",
+      "boundary": "The thermodynamic-limit mode sums and large-system correlation analysis remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

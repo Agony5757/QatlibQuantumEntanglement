@@ -1,0 +1,99 @@
+{
+  "authors": [
+    "Zhiwei Song",
+    "Lin Chen"
+  ],
+  "year": "2025",
+  "cite_key": "SongChen2025WitnessSpectrum",
+  "doi": "10.1063/5.0302887",
+  "summary": "Block-positive matrix structure and spectral bounds for entanglement witnesses.",
+  "id": "WitSpectrum25",
+  "title": "Spectral characterizations of entanglement witnesses",
+  "arxiv_id": "2508.11308",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2508.11308v2",
+    "version": "v2",
+    "sha256": "45b315cd3b1395d231b31b1c9538f60cd5777069ed7d7904fdf3119183752f85"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.B, Lemma 3(i), p. 3",
+      "statement": "When a diagonal block of a block-positive matrix vanishes, its block row and column both vanish.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.B, decomposable witnesses, p. 3",
+      "statement": "A decomposable witness cannot have negative expectation on PPT states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§II.B, Lemma 3(ii), and §§III–IV, Lemma 8 and Theorems 10–15",
+      "statement": "The remaining block structure, spectral extrema and detection bounds have the stated values and attainment properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSpectrum25.row_column_blocks_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Arbitrary finite dimensions. Compress by a product factor and polarize the zero quadratic forms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSpectrum25.not_decomposable_of_detecting_ppt",
+      "claims": [
+        "c002"
+      ],
+      "note": "The contrapositive follows from the two nonnegative PSD trace pairings."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the structure of block-positive operators, normalized spectral bounds, and detection properties.",
+      "boundary": "The zero-block row and column theorem and the exclusion of decomposable witnesses for PPT detection are checked. Spectral endpoints, attainability, and optimized detection bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSpectrum25.not_decomposable_of_detecting_ppt",
+          "coverage": "full",
+          "note": "The contrapositive follows from the two nonnegative PSD trace pairings."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSpectrum25.row_column_blocks_eq_zero",
+          "coverage": "full",
+          "note": "Arbitrary finite dimensions. Compress by a product factor and polarize the zero quadratic forms."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}

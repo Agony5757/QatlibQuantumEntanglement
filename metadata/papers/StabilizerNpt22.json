@@ -1,0 +1,92 @@
+{
+  "authors": [
+    "Owidiusz Makuta",
+    "Błażej Kuzaka",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2022",
+  "cite_key": "MakutaKuzakaAugusiak2022StabilizerNPT",
+  "doi": "10.22331/q-2023-02-09-915",
+  "summary": "Genuine multipartite entanglement and full NPT for stabilizer subspaces.",
+  "id": "StabilizerNpt22",
+  "title": "Fully non-positive-partial-transpose genuinely entangled subspaces",
+  "arxiv_id": "2203.16902",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2203.16902v2",
+    "version": "v2",
+    "sha256": "0eec4e3ad98f77e193d33b9a07ecb812ccfd190cfd881b800982e09819757cd6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Theorem 5 and Eqs. (44)–(54), pp. 5–6",
+      "statement": "The nontrivial local phase of a product stabilizer pair excludes PPT for any state supported on the jointly fixed subspace.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Theorem 1; §3, constructions; §4, Corollary 2",
+      "statement": "The stabilizer tests characterize genuine entanglement and full NPT across all cuts, with examples of large dimensions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabilizerNpt22.mul_eq_self_of_trace_mul_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unit expectation for a unitary forces it to act identically on the range of a positive trace-one matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabilizerNpt22.not_ppt_of_locally_noncommuting_stabilizers",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the NPT step for every trace-one operator fixed by both generators, using their local phase and all three partial-transpose trace constraints."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the stabilizer cut criterion, mixed-state NPT conclusion and dimensional constructions.",
+      "boundary": "Theorem 5's forward mixed-state NPT step holds for each cut with a phase-noncommuting product stabilizer pair. The general stabilizer characterization, explicit high-dimensional constructions and conjectures remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabilizerNpt22.mul_eq_self_of_trace_mul_eq_one",
+          "coverage": "partial_support",
+          "note": "Unit expectation for a unitary forces it to act identically on the range of a positive trace-one matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabilizerNpt22.not_ppt_of_locally_noncommuting_stabilizers",
+          "coverage": "full",
+          "note": "Derives the NPT step for every trace-one operator fixed by both generators, using their local phase and all three partial-transpose trace constraints."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}

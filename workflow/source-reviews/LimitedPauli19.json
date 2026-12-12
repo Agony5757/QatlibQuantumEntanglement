@@ -1,0 +1,71 @@
+{
+  "paper_id": "LimitedPauli19",
+  "source_sha256": "853db6c08153448596fca91513a1598127d31e7b81b54231983a315ce6463bec",
+  "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695",
+  "dimensions": {
+    "math": {
+      "target": "Classify the rank-one families and calibrate the examples.",
+      "boundary": "The even Bell family fits the allowed space. The normalized isotropic example has the stated threshold. The printed mixture and its threshold are checked separately. The full classification and optimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LimitedPauli19.even_family_partialTranspose": {
+              "coverage": "partial_support",
+              "note": "Expands the even-parity family using only the three diagonal correlators and accessible local means."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LimitedPauli19.isotropic_trace": {
+              "coverage": "partial_support",
+              "note": "Establishes the trace-one normalization for the white-noise mixture."
+            },
+            "QatlibQuantumEntanglement.Papers.LimitedPauli19.isotropic_detected_iff": {
+              "coverage": "partial_support",
+              "note": "Proves the 1/3 threshold under the normalized mixture."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Determine the witnesses available from the fixed same-axis local Pauli measurement settings.",
+      "boundary": "The even family uses only the available equal-axis correlations and local Z expectations. The entire available witness space and the higher-dimensional measurement analysis remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LimitedPauli19.even_family_partialTranspose": {
+              "coverage": "partial_support",
+              "note": "Expands the even-parity family using only the three diagonal correlators and accessible local means."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
