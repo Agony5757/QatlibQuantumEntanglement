@@ -14,7 +14,7 @@ Consequently the very same feasible tester is available at larger ranks.
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.PptChannelCost26
+namespace QatlibQuantumEntanglement.Papers.PptChanCost26
 
 open Matrix
 open scoped ComplexOrder MatrixOrder Kronecker
@@ -91,4 +91,4 @@ theorem feasible_mono [Fintype A₁] [Fintype B₁] {k l : ℕ} (hk : 0 < k) (hk
   exact ⟨hρ, hσ, hr, hs, hw, hwr, hq, hqs, rankBounds_mono hk hkl hfirst,
     rankBounds_mono hk hkl hsecond, hscore⟩
 
-end QatlibQuantumEntanglement.Papers.PptChannelCost26
+end QatlibQuantumEntanglement.Papers.PptChanCost26

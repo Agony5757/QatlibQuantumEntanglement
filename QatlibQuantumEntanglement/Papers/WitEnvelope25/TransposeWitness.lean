@@ -13,7 +13,7 @@ every separable input.
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.WitnessEnvelope25
+namespace QatlibQuantumEntanglement.Papers.WitEnvelope25
 
 open Matrix
 open Qatlib.Foundations.PPTMatrix.OperatorCones
@@ -90,4 +90,4 @@ theorem transposeWitness_weighted_score [Fintype I] (a : I → A) (b : I → B)
   rw [← Finset.sum_add_distrib]
   exact Finset.sum_congr rfl fun j _ => by ring
 
-end QatlibQuantumEntanglement.Papers.WitnessEnvelope25
+end QatlibQuantumEntanglement.Papers.WitEnvelope25

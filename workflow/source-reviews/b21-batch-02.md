@@ -75,7 +75,7 @@ uses every Paper. Proof dependencies are pinned Qatlib
   and proposed causal criterion in higher dimension were outside this
   finite two-qubit result.
 
-## WitnessEnvelope25 · 2506.23262v3
+## WitEnvelope25 · 2506.23262v3
 
 - Section 3, Theorem 1, Eq. (2), p. 3. For arbitrary paired local basis
   labels, compress the first-factor partial transpose to their paired
@@ -104,7 +104,7 @@ uses every Paper. Proof dependencies are pinned Qatlib
   on a two-qubit system. The alternative remainder condition, necessity,
   the ratio argument, and support-based optimality results remain open.
 
-## PptChannelCost26 · 2603.12130v1
+## PptChanCost26 · 2603.12130v1
 
 - Section 4.1, Theorem 4.4 and the feasibility hierarchy, pp. 15–16.
   Group input and output registers and transpose both Bob registers.

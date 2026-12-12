@@ -20,7 +20,7 @@ public import QatlibQuantumEntanglement.Papers.MubWit15.Envelope
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitPpt
 public import QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower
-public import QatlibQuantumEntanglement.Papers.PptChannelCost26.RankFeasibility
+public import QatlibQuantumEntanglement.Papers.PptChanCost26.RankFeasibility
 public import QatlibQuantumEntanglement.Papers.PptMetrology17.PureFisher
 public import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 public import QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds
@@ -40,4 +40,4 @@ public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BipartiteCriterion
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
-public import QatlibQuantumEntanglement.Papers.WitnessEnvelope25.TransposeWitness
+public import QatlibQuantumEntanglement.Papers.WitEnvelope25.TransposeWitness

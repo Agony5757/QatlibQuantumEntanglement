@@ -3,11 +3,11 @@ module
 import QatlibQuantumEntanglement.Papers.CausalSep20.TwoQubitMinors
 import QatlibQuantumEntanglement.Papers.ConvexWitness09.BallOptimization
 import QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower
-import QatlibQuantumEntanglement.Papers.PptChannelCost26.RankFeasibility
+import QatlibQuantumEntanglement.Papers.PptChanCost26.RankFeasibility
 import QatlibQuantumEntanglement.Papers.PptMetrology17.PureFisher
 import QatlibQuantumEntanglement.Papers.RealWitness24.RealPart
 import QatlibQuantumEntanglement.Papers.SuperWitness16.FinerStates
-import QatlibQuantumEntanglement.Papers.WitnessEnvelope25.TransposeWitness
+import QatlibQuantumEntanglement.Papers.WitEnvelope25.TransposeWitness
 
 open Matrix
 open Qatlib.Foundations.PPTMatrix.OperatorCones
@@ -44,8 +44,8 @@ example :
   exact ⟨hminors 1, hnpt⟩
 
 example (ρ : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ) (hρ : IsSeparable ρ) :
-    (WitnessEnvelope25.transposeWitness id (Fin.castLE (by decide : 2 ≤ 3)) ρ).PosSemidef :=
-  WitnessEnvelope25.transposeWitness_posSemidef_of_separable _ _ hρ
+    (WitEnvelope25.transposeWitness id (Fin.castLE (by decide : 2 ≤ 3)) ρ).PosSemidef :=
+  WitEnvelope25.transposeWitness_posSemidef_of_separable _ _ hρ
 
 example (ρ σ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) (hσ : IsSeparable σ) :
     SuperWitness16.Finer ρ (((1 - (1 / 3 : ℝ) : ℝ) : ℂ) • ρ + ((1 / 3 : ℝ) : ℂ) • σ) :=
@@ -53,9 +53,9 @@ example (ρ σ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) (hσ : IsSeparabl
 
 example (ρ σ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
     (W Q D : Matrix ((Fin 2 × Fin 2) × (Fin 2 × Fin 3)) ((Fin 2 × Fin 2) × (Fin 2 × Fin 3)) ℂ)
-    (s : ℝ) (h : PptChannelCost26.Feasible 2 ρ σ W Q D s) :
-    PptChannelCost26.Feasible 3 ρ σ W Q D s :=
-  PptChannelCost26.feasible_mono (by decide) (by decide) h
+    (s : ℝ) (h : PptChanCost26.Feasible 2 ρ σ W Q D s) :
+    PptChanCost26.Feasible 3 ρ σ W Q D s :=
+  PptChanCost26.feasible_mono (by decide) (by decide) h
 
 example (T : EuclideanSpace ℝ (Fin 3) →L[ℝ] EuclideanSpace ℝ (Fin 2)) :
     ∃ (u : EuclideanSpace ℝ (Fin 2)) (v : EuclideanSpace ℝ (Fin 3)),
