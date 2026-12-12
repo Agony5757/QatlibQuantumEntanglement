@@ -1,0 +1,62 @@
+{
+  "paper_id": "InverseMap15",
+  "source_sha256": "fc3b57dec6ec460dd7b24edeed8250748dbd9a0f11e4b26993df519ddbf2c01f",
+  "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0",
+  "dimensions": {
+    "math": {
+      "target": "Verify the product-positivity theorem, inverse reduction and worked Choi examples.",
+      "boundary": "Trace adjunction extends to product testers and the restricted positive preimage condition implies product nonnegativity. The inverse reduction formula is a left inverse and gives exact rank-one surjectivity through orthogonal complements. Global nonpositivity, the reverse composition, and the source Choi examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.InverseMap15.trace_refMap_product_adjoint": {
+              "coverage": "full",
+              "note": "A trace adjoint on the local factor gives the exact bipartite pairing with any product tester."
+            },
+            "QatlibQuantumEntanglement.Papers.InverseMap15.product_nonneg_of_positive_refMap": {
+              "coverage": "full",
+              "note": "For each normalized local vector the positive projection preimage produces actual nonnegativity on the product tester."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_reduction": {
+              "coverage": "partial_support",
+              "note": "Composing inverse reduction after reduction is identity in dimensions at least two."
+            },
+            "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_projector": {
+              "coverage": "partial_support",
+              "note": "An input with trace d−1 is mapped to its identity complement."
+            },
+            "QatlibQuantumEntanglement.Papers.InverseMap15.inverseReduction_rankOne_surjective": {
+              "coverage": "partial_support",
+              "note": "Each trace-one Hermitian idempotent has an orthogonal complement preimage of trace d−1."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

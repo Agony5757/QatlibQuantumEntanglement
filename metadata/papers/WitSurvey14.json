@@ -1,0 +1,177 @@
+{
+  "authors": [
+    "Dariusz Chruściński",
+    "Gniewomir Sarbicki"
+  ],
+  "year": "2014",
+  "cite_key": "ChruscinskiSarbicki2014WitSurvey",
+  "doi": "10.1088/1751-8113/47/48/483001",
+  "summary": "Geometry and classification of entanglement witnesses and positive maps.",
+  "id": "WitSurvey14",
+  "title": "Entanglement witnesses: construction, analysis and classification",
+  "arxiv_id": "1402.2413",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1402.2413v1",
+    "version": "v1",
+    "sha256": "c41bfc595cf518de7d3e741466ed4bc4e63a437801f38c48d2a1f4edef000aa6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Example 3.1, Eqs. (3.4)–(3.7)",
+      "statement": "The swap is block-positive and has a negative direction as soon as the local dimension is at least two.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Example 3.2, Eqs. (3.8)–(3.9)",
+      "statement": "The Werner mixture has the stated flip sign and the threshold p = 1/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 3.1 and §§3–7",
+      "statement": "Cone separation characterizes detected entangled states and the witness families have the stated classifications and optimality properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_mulVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "The flip exchanges the two indices of computational vector entries."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_trace_kronecker",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace pairing with any product operator is the trace of the local product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_product_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "On a pure product the flip trace is the squared overlap."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_not_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "An antisymmetric difference of two computational vectors has a negative quadratic form."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.werner_trace_and_flip",
+      "claims": [
+        "c002"
+      ],
+      "note": "Under trace-one normalization, its flip score is 2p−1, which has the stated sign threshold."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.literalWerner_trace_and_flip",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The trace of the literal mixture is two and its flip score is 2(2p−1). Normalizing to trace one preserves the sign and gives score 2p−1.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Example 3.2, Eqs. (3.8)–(3.9), p. 9",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "The printed symmetric and antisymmetric Werner operators are scaled to trace two.",
+      "source": {
+        "locator": "Example 3.2, Eqs. (3.8)–(3.9), p. 9",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1402.2413v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The trace of the literal mixture is two and its flip score is 2(2p−1). Normalizing to trace one preserves the sign and gives score 2p−1."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.literalWerner_trace_and_flip",
+          "file": "QatlibQuantumEntanglement/Papers/WitSurvey14/FlipWitness.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the flip witness and Werner example, separable cone duality, and the source classification.",
+      "boundary": "The flip's action, product expectation and negative antisymmetric direction are exact. The Werner normalization and flip score are verified. General separation, cone classification and the remaining examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_mulVec",
+          "coverage": "full",
+          "note": "The flip exchanges the two indices of computational vector entries."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_not_posSemidef",
+          "coverage": "full",
+          "note": "An antisymmetric difference of two computational vectors has a negative quadratic form."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_product_expectation",
+          "coverage": "full",
+          "note": "On a pure product the flip trace is the squared overlap."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.flip_trace_kronecker",
+          "coverage": "full",
+          "note": "The trace pairing with any product operator is the trace of the local product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WitSurvey14.werner_trace_and_flip",
+          "coverage": "partial_support",
+          "note": "Under trace-one normalization, its flip score is 2p−1, which has the stated sign threshold."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}

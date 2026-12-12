@@ -1,0 +1,132 @@
+{
+  "authors": [
+    "Jakub Szczepaniak",
+    "Owidiusz Makuta",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2025",
+  "cite_key": "SzczepaniakEtAl2025QuditStab",
+  "doi": "10.1088/1361-6633/ae1b67",
+  "summary": "Generator and projector witnesses for generalized graph states and stabilizer subspaces.",
+  "id": "QuditStab25",
+  "title": "Entanglement witnesses for stabilizer states and subspaces beyond qubits",
+  "arxiv_id": "2508.13734",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2508.13734v2",
+    "version": "v2",
+    "sha256": "0c4b5ae184c80a52483f64dab7eff308e34a69aef67880abd926736589d38531"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, Theorem 2 and Eqs. (26)–(33)",
+      "statement": "The generator witness dominates the projector witness at the cosine gap and detects the graph target in the joint stabilizer basis.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and §§IV–V",
+      "statement": "The graph-state cut bounds, minimal measurement settings, stabilizer subspaces and noise limits have the stated values.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.phaseGap_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves a strictly positive first nonzero cosine gap for every dimension at least two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.cos_phase_le_first",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every nonzero phase has real part at most the cosine of the first phase."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.generatorWitness_dominates",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite joint-basis difference is positive semidefinite with the exact threshold."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.generatorWitness_target_negative",
+      "claims": [
+        "c001"
+      ],
+      "note": "The zero phase label gives the source negative expectation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.witness_nonnegative_of_domination",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positive trace pairing proves the witness comparison of Lemma 1."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the generator and projector witnesses, the graph-state overlap bound and the subspace examples.",
+      "boundary": "The finite joint eigenbasis gives the exact nonzero phase gap, the generator's domination of the projector witness, and a negative score on the target. The proof of the graph overlap bound across all cuts and the subspace constructions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.cos_phase_le_first",
+          "coverage": "partial_support",
+          "note": "Every nonzero phase has real part at most the cosine of the first phase."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.generatorWitness_dominates",
+          "coverage": "partial_support",
+          "note": "The finite joint-basis difference is positive semidefinite with the exact threshold."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.generatorWitness_target_negative",
+          "coverage": "partial_support",
+          "note": "The zero phase label gives the source negative expectation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.phaseGap_pos",
+          "coverage": "partial_support",
+          "note": "Proves a strictly positive first nonzero cosine gap for every dimension at least two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditStab25.witness_nonnegative_of_domination",
+          "coverage": "partial_support",
+          "note": "Positive trace pairing proves the witness comparison of Lemma 1."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify white-noise tolerance as the number of parties and the local dimension increase.",
+      "boundary": "The target score is computed for each size. The noise thresholds, limits and comparisons across families remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the minimal local measurement settings and noise tradeoffs of the graph and subspace witnesses.",
+      "boundary": "The witness dominance is proved in the joint diagonal model. Grouping into settings, minimality and comparative experimental costs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}

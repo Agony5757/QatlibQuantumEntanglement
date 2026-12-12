@@ -1,0 +1,78 @@
+{
+  "paper_id": "SpinMoments23",
+  "source_sha256": "26d51d0fcc5a14c22591a309cf37c211a6c235ccad5c354d9aab9cf195b69cf0",
+  "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0",
+  "dimensions": {
+    "math": {
+      "target": "Verify the moment determinants, squeezed input examples, and the implication to the optimized Duan criterion.",
+      "boundary": "The centered two-by-two determinant and the correct cross covariance are exact. The determinant bound implies the Duan inequality for positive variance defects. The squeezed-input determinant formula holds given the source moment values. Other families and the infinite-oscillator moment derivations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpinMoments23.momentMatrix_det": {
+              "coverage": "full",
+              "note": "Expands the actual Eq. (9) three-by-three determinant into the two-by-two centered determinant."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinMoments23.covariance_annihilation": {
+              "coverage": "full",
+              "note": "Linearity expands the cross term into the two cross-mode diagonal quadratures and the two mixed cross quadratures."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpinMoments23.duan_nonneg_of_centered_moment": {
+              "coverage": "partial_support",
+              "note": "The positive variance-defect case controls both signs of the Duan expression at every positive squared scale."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpinMoments23.squeezed_moment_det": {
+              "coverage": "restricted",
+              "note": "Evaluates the source finite matrix of moment entries and proves strict negativity."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify the passive optical beam-splitter networks and photon-number realization of the copy observables.",
+      "boundary": "The operator proofs concern the exact moment algebra. The networks in the source figures and their realization remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the fixed copy counts and sets of optical observables needed for each criterion.",
+      "boundary": "The scalar criteria are proved. Their estimators on the stated numbers of copies and measurement settings remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

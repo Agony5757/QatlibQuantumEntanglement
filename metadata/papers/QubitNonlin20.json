@@ -1,0 +1,168 @@
+{
+  "authors": [
+    "Shu-Qian Shen",
+    "Jin-Min Liang",
+    "Ming Li",
+    "Juan Yu",
+    "Shao-Ming Fei"
+  ],
+  "year": "2020",
+  "cite_key": "ShenEtAl2020QubitNonlin",
+  "doi": "10.1103/physreva.101.012312",
+  "summary": "Nonlinear improvement of qubit–qudit block-positive witnesses.",
+  "id": "QubitNonlin20",
+  "title": "Nonlinear Improvement of Qubit-qudit Entanglement Witnesses",
+  "arxiv_id": "2001.05269",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2001.05269v1",
+    "version": "v1",
+    "sha256": "9507632b9be99e651586e4640eab546317799ca74f7f89260ee68743a985d578"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Proposition 2, Corollary 1 and Eqs. (5)–(10)",
+      "statement": "The nonlinear product of diagonal block expectations bounds the square of half the Hermitian off-diagonal expectation on separable states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (1), (5) and the measurement discussion after Corollary 1",
+      "statement": "The block expectations determine the linear witness score and the additional local quantities used by the nonlinear test.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Proposition 3",
+      "statement": "Every state with negative linear witness score violates the nonlinear criterion.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Proposition 2 converse, Proposition 4 and §III",
+      "statement": "The converse block condition and the worked examples have the stated detection behavior and measurement tradeoffs.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact product-state moments are a diagonal congruence of the qudit compression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positivity from the universal block-positive trace test persists under nonnegative finite mixtures."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.nonlinear_nonneg_of_blockMoment",
+      "claims": [
+        "c001"
+      ],
+      "note": "The positive two-by-two block moment implies the real score inequality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.nonlinear_nonneg_on_mixture",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines the compression and determinant arguments on finite pure-product mixtures."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.trace_eq_sum_blockMoments",
+      "claims": [
+        "c002"
+      ],
+      "note": "The actual block moments sum to the original witness trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.nonlinear_detects_of_linear_negative",
+      "claims": [
+        "c003"
+      ],
+      "note": "Nonnegative diagonal scores and a negative total imply the strict nonlinear inequality."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify block positivity, nonnegative nonlinear score on separable states and preservation of linear detections.",
+      "boundary": "The actual two-by-two moments of a Hermitian block-positive operator are positive on finite pure-product mixtures. The determinant bound and preservation of linear detections given nonnegative diagonal scores are proved. The converse and explicit detection examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments_posSemidef",
+          "coverage": "partial_support",
+          "note": "Positivity from the universal block-positive trace test persists under nonnegative finite mixtures."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments_product",
+          "coverage": "partial_support",
+          "note": "The exact product-state moments are a diagonal congruence of the qudit compression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.nonlinear_detects_of_linear_negative",
+          "coverage": "partial_support",
+          "note": "Nonnegative diagonal scores and a negative total imply the strict nonlinear inequality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.nonlinear_nonneg_of_blockMoment",
+          "coverage": "partial_support",
+          "note": "The positive two-by-two block moment implies the real score inequality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.nonlinear_nonneg_on_mixture",
+          "coverage": "partial_support",
+          "note": "Combines the compression and determinant arguments on finite pure-product mixtures."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.trace_eq_sum_blockMoments",
+          "coverage": "restricted",
+          "note": "The actual block moments sum to the original witness trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the local expectations and extra measurements in the nonlinear method.",
+      "boundary": "The block decomposition identifies the linear score as the sum of block moments. The experimental realization and comparative measurement budgets remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitNonlin20.trace_eq_sum_blockMoments",
+          "coverage": "restricted",
+          "note": "The actual block moments sum to the original witness trace."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}

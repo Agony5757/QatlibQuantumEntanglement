@@ -1,0 +1,161 @@
+{
+  "authors": [
+    "Célia Griffet",
+    "Tobias Haas",
+    "Nicolas J. Cerf"
+  ],
+  "year": "2023",
+  "cite_key": "GriffetEtAl2023SpinMoments",
+  "doi": "10.1103/physreva.108.022421",
+  "summary": "Continuous-variable entanglement moments and passive optical measurements on copies.",
+  "id": "SpinMoments23",
+  "title": "Accessing continuous-variable entanglement witnesses with multimode spin observables",
+  "arxiv_id": "2305.02227",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2305.02227v2",
+    "version": "v2",
+    "sha256": "26d51d0fcc5a14c22591a309cf37c211a6c235ccad5c354d9aab9cf195b69cf0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A Eq. (9) and Appendix A Eqs. (A1)–(A4)",
+      "statement": "The moment determinant reduces to centered covariances and the cross term is obtained from the two-mode quadratures.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (10)–(11) and Appendix A Eqs. (A5)–(A8)",
+      "statement": "The moment determinant condition implies the optimized Duan condition.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Appendix B Eq. (B3)",
+      "statement": "For the stated squeezed-vacuum moments the determinant is negative at every nonzero squeezing in the unit interval.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§III, figures and Appendix B",
+      "statement": "The multicopy protocols and optical circuits realize the other determinant witnesses and their stated examples.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.momentMatrix_det",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the actual Eq. (9) three-by-three determinant into the two-by-two centered determinant."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.covariance_annihilation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Linearity expands the cross term into the two cross-mode diagonal quadratures and the two mixed cross quadratures."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.duan_nonneg_of_centered_moment",
+      "claims": [
+        "c002"
+      ],
+      "note": "The positive variance-defect case controls both signs of the Duan expression at every positive squared scale."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.squeezed_moment_det",
+      "claims": [
+        "c003"
+      ],
+      "note": "Evaluates the source finite matrix of moment entries and proves strict negativity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "The covariance formulas repeat local indices in the real cross-mode terms.",
+      "source": {
+        "locator": "Appendix A, Eqs. (A3)–(A4) and (A8), p. 12",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2305.02227v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Bilinearity of the source covariance gives cross-mode x1,x2 and p1,p2 entries in cov(a,b). The two modes also occur in the mixed covariances."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.covariance_annihilation",
+          "file": "QatlibQuantumEntanglement/Papers/SpinMoments23/CenteredMoments.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the moment determinants, squeezed input examples, and the implication to the optimized Duan criterion.",
+      "boundary": "The centered two-by-two determinant and the correct cross covariance are exact. The determinant bound implies the Duan inequality for positive variance defects. The squeezed-input determinant formula holds given the source moment values. Other families and the infinite-oscillator moment derivations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.covariance_annihilation",
+          "coverage": "full",
+          "note": "Linearity expands the cross term into the two cross-mode diagonal quadratures and the two mixed cross quadratures."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.duan_nonneg_of_centered_moment",
+          "coverage": "partial_support",
+          "note": "The positive variance-defect case controls both signs of the Duan expression at every positive squared scale."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.momentMatrix_det",
+          "coverage": "full",
+          "note": "Expands the actual Eq. (9) three-by-three determinant into the two-by-two centered determinant."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinMoments23.squeezed_moment_det",
+          "coverage": "restricted",
+          "note": "Evaluates the source finite matrix of moment entries and proves strict negativity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify the passive optical beam-splitter networks and photon-number realization of the copy observables.",
+      "boundary": "The operator proofs concern the exact moment algebra. The networks in the source figures and their realization remain open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the fixed copy counts and sets of optical observables needed for each criterion.",
+      "boundary": "The scalar criteria are proved. Their estimators on the stated numbers of copies and measurement settings remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}

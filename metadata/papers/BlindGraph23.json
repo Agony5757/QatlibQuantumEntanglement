@@ -1,0 +1,149 @@
+{
+  "authors": [
+    "Wen-Jie Liu",
+    "Zi-Xian Li",
+    "Wen-Bo Li",
+    "Qi Yang"
+  ],
+  "year": "2023",
+  "cite_key": "LiuEtAl2023BlindGraph",
+  "doi": "10.1007/s11128-023-03859-9",
+  "summary": "Two-color graph-state witness verification in measurement-only blind quantum computation.",
+  "id": "BlindGraph23",
+  "title": "Public verifiable measurement-only blind quantum computation based on entanglement witnesses",
+  "arxiv_id": "2310.02922",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2310.02922v1",
+    "version": "v1",
+    "sha256": "f9f889ea4d6a198cb4cb531218934f4ef38c02f1088cb99c35fb7fe0c4953512"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2, Eq. (1) and §4.2 Eq. (4)",
+      "statement": "The two-color all-pass graph witness gives the stated lower bound on target fidelity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Algorithm 1, step 3 and §4.1 Eq. (2)",
+      "statement": "The parity outcome in the verification algorithm has the all-pass projection expectation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 1, Appendix A, Fig. 2 and §6",
+      "statement": "The proposed preparation, local verification and sampling procedures give the stated confidence, completeness and resource bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlindGraph23.colorIntersection_lowerBound",
+      "claims": [
+        "c001"
+      ],
+      "note": "For commuting orthogonal projections the joint projection dominates their sum minus identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlindGraph23.colorFidelity_lowerBound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace pairing with a positive trace-one state gives the exact Eq. (4) constants."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlindGraph23.pathParity_false_accept",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "On a three-vertex path the graph-basis state with negative endpoint signs and positive middle sign passes both parity tests and has zero target fidelity. Its all-pass expectation for the endpoint color is zero.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Algorithm 1 step 3 and §4.1 Eq. (2)",
+        "note": "Exact Lean evidence for the assessed source finding."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "Color parity acceptance can differ from the all-pass projection.",
+      "source": {
+        "locator": "Algorithm 1 step 3 and §4.1 Eq. (2)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.02922v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "On a three-vertex path the graph-basis state with negative endpoint signs and positive middle sign passes both parity tests and has zero target fidelity. Its all-pass expectation for the endpoint color is zero."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlindGraph23.pathParity_false_accept",
+          "file": "QatlibQuantumEntanglement/Papers/BlindGraph23/ColorProjectors.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the graph witness fidelity bound and the implications of passing the source verification test.",
+      "boundary": "The all-pass commuting-projection bound is exact. A three-vertex path label refutes the replacement of all-pass scoring by parity scoring. The required sampling theorem and protocol soundness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlindGraph23.colorFidelity_lowerBound",
+          "coverage": "full",
+          "note": "Trace pairing with a positive trace-one state gives the exact Eq. (4) constants."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlindGraph23.colorIntersection_lowerBound",
+          "coverage": "full",
+          "note": "For commuting orthogonal projections the joint projection dominates their sum minus identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the fidelity and confidence bounds as the number of qubits and registers grows.",
+      "boundary": "The result is a finite operator inequality. The sampling and scaling statements in Theorem 1 and Appendix A remain open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify preparation and verification of the source two-color graph state by its stated local measurement procedures.",
+      "boundary": "The proofs use commuting projections and the joint stabilizer sign basis. Gate-level graph preparation and instrument realization remain open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the local measurement settings and the polynomial copy and measurement counts.",
+      "boundary": "The formalized fidelity bound uses two projection expectations. The number of copies, the graph-wide measurement cost and the comparison in the conclusion remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3142b994c4ab5b602dd31cedd2a4ea21a2bacbe0"
+  }
+}
