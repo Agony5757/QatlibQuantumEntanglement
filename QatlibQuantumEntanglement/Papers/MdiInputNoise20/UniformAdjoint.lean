@@ -1,6 +1,7 @@
 module
 
 public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+public import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 
 /-!
@@ -16,6 +17,7 @@ namespace QatlibQuantumEntanglement.Papers.MdiInputNoise20
 
 open Matrix
 open Qatlib.Foundations.PPTMatrix.OperatorCones
+open QatlibQuantumEntanglement.Concepts.Separability
 open scoped Kronecker ComplexOrder
 
 variable {A B I : Type*} [Fintype A] [Fintype B] [Fintype I]
@@ -28,10 +30,8 @@ theorem adjoint_separable_of_product_positive
     (hΨ : ∀ P : Matrix A A ℂ, ∀ Q : Matrix B B ℂ,
       P.PosSemidef → Q.PosSemidef → IsSeparable (Ψ (P ⊗ₖ Q)))
     {E : Matrix (A × B) (A × B) ℂ} (hE : IsSeparable E) :
-    IsSeparable (Ψ E) := by
-  obtain ⟨n, P, Q, hP, hQ, rfl⟩ := hE
-  rw [map_sum]
-  exact IsSeparable.sum _ fun i _ => hΨ (P i) (Q i) (hP i) (hQ i)
+    IsSeparable (Ψ E) :=
+  MdiMeasurement.adjoint_separable_of_product_positive Ψ hΨ hE
 
 /-- Theorem 1 for a finite input decomposition and a separable effective
 measurement effect. Uniformity permits the same adjoint for all inputs. -/
