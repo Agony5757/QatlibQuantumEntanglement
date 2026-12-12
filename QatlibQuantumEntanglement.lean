@@ -8,6 +8,8 @@ public import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 public import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 public import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
+public import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
+public import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 public import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability

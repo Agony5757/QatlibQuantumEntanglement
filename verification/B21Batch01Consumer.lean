@@ -6,6 +6,8 @@ import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
+import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
+import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
@@ -31,6 +33,22 @@ example (ρ : Matrix (Fin 3 × Fin 3) (Fin 3 × Fin 3) ℂ)
     SymWit09.flip * SymWit09.realign ρ = SymWit09.matrixUnitCorrelations ρ := by
   obtain ⟨hRealign, hCorrelations⟩ := SymWit09.realignment_of_symmetric ρ hρ
   exact hRealign.trans hCorrelations
+
+example (ρ : Matrix (Fin 3 × Fin 3) (Fin 3 × Fin 3) ℂ)
+    (hHerm : ρ.IsHermitian) (hρ : ∀ p q, ρ p.swap q = ρ p q)
+    (h : ¬ (SymWit09.partialTransposeFirst ρ).PosSemidef) :
+    ∃ A : Matrix (Fin 3) (Fin 3) ℂ,
+      A.IsHermitian ∧ (A * A).trace = 1 ∧ (ρ * (A ⊗ₖ A)).trace.re < 0 :=
+  SymWit09.exists_normalized_negative_correlation ρ hHerm hρ h
+
+example (c : Fin 2 → ℝ) (M : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ)
+    (ρ : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ) (p : Fin 2 → ℝ)
+    (hc : ∀ k, 0 ≤ c k) (hM : ∀ k, (M k).IsHermitian)
+    (hρ : ∀ j, (ρ j).IsHermitian) (hp : ∀ j, 0 ≤ p j) (hsum : ∑ j, p j = 1) :
+    let avg := ∑ j, (p j : ℂ) • ρ j
+    ∃ j, (SymWit09.sameObservableExpansion c M * (avg ⊗ₖ avg)).trace.re ≤
+      (SymWit09.sameObservableExpansion c M * (ρ j ⊗ₖ ρ j)).trace.re :=
+  SymWit09.exists_component_correlation_ge c M ρ p hc hM hρ hp hsum
 
 example (W ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
     (hW : (W * ρ).trace.re < 0) :

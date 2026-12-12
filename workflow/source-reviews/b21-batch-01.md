@@ -57,12 +57,19 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   basis. Use the row-swap identity in Eq. (6), finite matrix units, and
   trace pairing. The leaf consumer composes both equalities on two
   three-dimensional factors.
-- Observations 2–5 and §§3–4. Proceed from the equalities to spectral
-  and covariance criteria with the Hermitian and normalization
-  hypotheses of those results. Separately justify the symmetric-state
-  Schmidt decomposition and the product-state bounds for the witness
-  construction. Swap invariance by conjugation alone is weaker than
-  the symmetric-support assumption.
+- Observation 2. A negative eigenvalue of the partial transpose yields
+  a normalized Hermitian observable with a negative same-observable
+  correlation. The proof uses the adjoint-invariant real subspace of
+  vectorized observables. The exact minimum-eigenvalue bound and
+  Observations 3–5 remain open.
+- Sections 3–4, Eqs. (13), (14), (22)–(23). For a supplied symmetric
+  same-observable expansion, the correlations are weighted squares.
+  Under trace orthogonality the expansion is PPT exactly when its
+  coefficients are nonnegative. For nonnegative coefficients the score
+  of an identical local mixture is bounded by some component's score.
+  Existence of the decomposition in the source's full scope and the
+  specific numerical witness remain open. Swap invariance by conjugation
+  alone is weaker than symmetric support.
 
 ## TensorWit14 · 1403.3711v3
 
