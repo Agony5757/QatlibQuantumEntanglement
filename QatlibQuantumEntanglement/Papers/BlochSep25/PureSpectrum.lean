@@ -7,6 +7,8 @@ public import Qatlib.Concepts.FiniteLocc.LOCCProgram.Entanglement
 
 Equations (6)–(8) of [AzumaBan2009] relate the spectra of the reduced density
 matrix and the partially transposed projector to the pure-state concurrence.
+Equations (49), (53), and (55) relate the determinant for a two-projector
+mixture to the same concurrence.
 -/
 
 @[expose] public section
@@ -18,7 +20,7 @@ open Qatlib.Concepts.FiniteLocc.LOCCProgram
 open Qatlib.Foundations.PureStateMath
 open Qatlib.Foundations.PureStateMath.BornBridge
 open Qatlib.Foundations.PureStateMath.Reflection
-open scoped ComplexConjugate
+open scoped ComplexConjugate ComplexOrder
 
 /-- Pure two-qubit concurrence in the computational basis, Eq. (7). -/
 noncomputable def pureConcurrence (ψ : QState (Fin 2 × Fin 2)) : ℝ :=
@@ -184,5 +186,63 @@ theorem partialTranspose_det_eq_neg_concurrence_pow
     (PartialTranspose (outerProduct ψ)).det = -((pureConcurrence ψ / 2 : ℝ) : ℂ) ^ 4 := by
   simpa [Matrix.det_neg, pow_succ, mul_assoc] using
     partialTranspose_det_shift_concurrence ψ hψ 0
+
+/-- The mixture from Eq. (49) after the product ket has been rotated to
+the computational basis vector `|00⟩`. -/
+noncomputable def zeroKetMixture (p : ℝ) (ψ : QState (Fin 2 × Fin 2)) :
+    Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ :=
+  (p : ℂ) • outerProduct (Ket (0, 0)) + (((1 - p : ℝ) : ℂ)) • outerProduct ψ
+
+/-- The determinant of the partial transpose of the mixture in Eq. (49)
+equals `-Y/16` for the discriminant expression `Y` in Eq. (53). This
+polynomial identity also holds at the two endpoints of the mixture. -/
+theorem partialTranspose_zeroKetMixture_det (p : ℝ) (ψ : QState (Fin 2 × Fin 2)) :
+    let C := pureConcurrence ψ
+    let Y := (1 - p) ^ 3 * C ^ 2 * ((1 - p) * C ^ 2 + 4 * p * ‖ψ (1, 1)‖ ^ 2)
+    (PartialTranspose (zeroKetMixture p ψ)).det = ((-Y / 16 : ℝ) : ℂ) := by
+  dsimp only
+  let e : Fin 4 ≃ Fin 2 × Fin 2 := (finProdFinEquiv (m := 2) (n := 2)).symm
+  let a := ψ (0, 0)
+  let b := ψ (0, 1)
+  let c := ψ (1, 0)
+  let d := ψ (1, 1)
+  let w : ℂ := 1 - (p : ℂ)
+  have hmatrix : (PartialTranspose (zeroKetMixture p ψ)).submatrix e e =
+      !![(p : ℂ) + w * (a * conj a), w * (b * conj a), w * (a * conj c), w * (b * conj c);
+        w * (a * conj b), w * (b * conj b), w * (a * conj d), w * (b * conj d);
+        w * (c * conj a), w * (d * conj a), w * (c * conj c), w * (d * conj c);
+        w * (c * conj b), w * (d * conj b), w * (c * conj d), w * (d * conj d)] := by
+    ext i j
+    fin_cases i <;> fin_cases j <;>
+      simp [e, a, b, c, d, w, zeroKetMixture, finProdFinEquiv, partialTranspose_apply,
+        outerProduct_apply, ket_apply, Fin.divNat, Fin.modNat]
+  have hk : ((pureConcurrence ψ : ℝ) : ℂ) ^ 2 =
+      4 * ((bipartiteMatrix ψ).det * conj ((bipartiteMatrix ψ).det)) := by
+    rw [concurrence_half_sq, Complex.ofReal_div, Complex.ofReal_ofNat]
+    ring
+  have hd : ((‖ψ (1, 1)‖ : ℝ) : ℂ) ^ 2 = d * conj d := by
+    rw [← Complex.ofReal_pow, ← Complex.normSq_eq_norm_sq, Complex.mul_conj]
+  rw [← Matrix.det_submatrix_equiv_self e, hmatrix]
+  simp only [Complex.ofReal_div, Complex.ofReal_neg, Complex.ofReal_add, Complex.ofReal_mul, Complex.ofReal_pow,
+    Complex.ofReal_sub, Complex.ofReal_one, Complex.ofReal_ofNat, hk, hd]
+  simp [det_fin_four, Matrix.det_fin_three, Matrix.det_fin_two, bipartiteMatrix,
+    w, a, b, c, d]
+  ring
+
+/-- Every Eq. (49) mixture with positive pure-state concurrence and
+nonzero pure-state weight is entangled, including the pure endpoint. -/
+theorem zeroKetMixture_not_separable (p : ℝ) (ψ : QState (Fin 2 × Fin 2))
+    (hp : 0 ≤ p) (hp1 : p < 1) (hC : 0 < pureConcurrence ψ) :
+    ¬ IsSeparableState (zeroKetMixture p ψ) := by
+  intro hsep
+  have hdet := (partialTranspose_posSemidef_of_isSeparableState _ hsep).det_nonneg
+  have hweight : 0 < 1 - p := sub_pos.mpr hp1
+  have hY : 0 < (1 - p) ^ 3 * pureConcurrence ψ ^ 2 *
+      ((1 - p) * pureConcurrence ψ ^ 2 + 4 * p * ‖ψ (1, 1)‖ ^ 2) :=
+    mul_pos (mul_pos (pow_pos hweight _) (pow_pos hC _))
+      (add_pos_of_pos_of_nonneg (mul_pos hweight (pow_pos hC _))
+        (mul_nonneg (mul_nonneg (by norm_num) hp) (sq_nonneg _)))
+  rw [partialTranspose_zeroKetMixture_det, Complex.zero_le_real] at hdet
+  linarith
 
 end QatlibQuantumEntanglement.Papers.BlochSep25

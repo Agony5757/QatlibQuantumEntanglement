@@ -24,7 +24,11 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   spin-flipped matrix product, sorted nonnegative eigenvalues, and quartic
   coefficient identities enter the arbitrary mixed-state determinant
   criterion. Section 4, Eqs. (47)–(55), gives a rank-two mixture as a
-  separate target. These obligations need their own proofs and consumers.
+  separate target. The determinant in Eq. (55) follows for Eq. (49) with
+  arbitrary complex amplitudes, and strict negativity entails
+  nonseparability when the pure component has positive concurrence and
+  nonzero weight. The spin-flip eigenvalues and rotation from Eq. (47)
+  are separate obligations.
 
 ## TwoQubitPpt09 · 2510.24110v2
 
@@ -66,20 +70,22 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   and nonnegative in trace pairing with every separable density
   operator, with strictly negative pairing on some density operator.
   For finite local dimensions, group the extension across
-  $(A'A)\mid(BB')$. The nonnegative part follows from spectral
-  decomposition of the PSD ancillary factors and contractions of the
-  local product vectors. A detecting consumer should use an actual
-  extended product of auxiliary densities with the detected state.
+  $(A'A)\mid(BB')$. Gram factorizations of the PSD auxiliary factors
+  reduce the nonnegative part to contractions of local positive
+  operators. For strict detection, the proof constructs an extended
+  density using maximally mixed auxiliary states.
 - Eq. (3) gives the zero operator if either ancillary factor is zero.
   Theorem 1 as written allows this case. Its strict detection conclusion
   requires each ancillary factor to be nonzero, in addition to being
   PSD. Norm and trace factors must use the same normalization as the
   witness/state pairing.
-- Theorems 2–4 separately require a PPT detected state, the spanning
-  property for zero product vectors (and the corresponding transposed
-  variant), or the paper's stronger extension construction. Section 3
-  invokes preparation and measurement assumptions for its
-  measurement-device-independent interpretation.
+- Theorem 2 follows by compressing a proposed decomposition to fixed
+  ancillary basis vectors with positive diagonal entries. For Theorem 3,
+  lifting the zero-expectation product vectors along each ancillary
+  basis pair preserves their zero trace pairing and spans the expanded
+  space. First-subsystem partial transposition also gives the transposed
+  variant. Theorem 4 and the measurement-device-independent
+  interpretation in Section 3 remain open.
 
 ## MdiNonlin21 · 2106.05796v2
 
@@ -89,8 +95,11 @@ appendices inside those PDFs. The upstream proof reference is Qatlib
   For separable source states and arbitrary local positive effects,
   derive the effective positive apparatus operators and the normalized
   separable operator when the maximally mixed input event has positive
-  probability. Track the $d_A d_B$ factor and the largest squared
-  Schmidt coefficient in the quadratic correction.
+  probability. The effective-operator model gives the product input
+  probability and the exact factorization of Eq. (3) as $K$ times
+  Eq. (2) on the conditioned operator. Here $K$ is the reference outcome
+  probability times $d_A d_B$. The full POVM derivation and nonnegative
+  sign still require the largest squared Schmidt coefficient bound.
 - Check the zero-probability case before division. An ordinary consumer
   should instantiate two separate input systems and the joint outcome
   $(1,1)$, call the nonnegative-sign result for a separable source,

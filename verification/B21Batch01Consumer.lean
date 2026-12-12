@@ -3,10 +3,14 @@ module
 import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
 import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
 import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
+import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 import QatlibQuantumEntanglement.Papers.MubWit15.FourQubitMixture
 import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
+import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
+import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
+import QatlibQuantumEntanglement.Papers.TensorWit14.Spanning
 import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
 
 open Matrix
@@ -40,6 +44,26 @@ example (M : Matrix (Fin 2) (Fin 2) ℂ) : RandWit24.signTwirled M 0 1 = 0 := by
   rw [RandWit24.signTwirled_eq_diagonal]
   simp
 
+example (W : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ)
+    (P : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix (Fin 4) (Fin 4) ℂ)
+    (hP : P.PosSemidef) (hQ : Q.PosSemidef) (hP0 : P ≠ 0) (hQ0 : Q ≠ 0)
+    (hW : TensorWit14.IsWitness W) (hd : ¬ TensorWit14.IsDecomposable W) :
+    TensorWit14.IsWitness (TensorWit14.extend P W Q) ∧
+      ¬ TensorWit14.IsDecomposable (TensorWit14.extend P W Q) :=
+  ⟨TensorWit14.extend_isWitness P W Q hP hQ hP0 hQ0 hW,
+    TensorWit14.extend_indecomposable hP hQ hP0 hQ0 hd⟩
+
+example (W : Matrix (Fin 2 × Fin 3) (Fin 2 × Fin 3) ℂ)
+    (P : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix (Fin 4) (Fin 4) ℂ)
+    (hW : TensorWit14.HasSpanningProperty (partialTransposeRef W)) :
+    TensorWit14.HasSpanningProperty (partialTransposeRef (TensorWit14.extend P W Q)) :=
+  TensorWit14.extend_partialTranspose_hasSpanningProperty P W Q hW
+
+example (ψ : QState (Fin 2 × Fin 2)) :
+    (PartialTranspose (BlochSep25.zeroKetMixture 1 ψ)).det = 0 := by
+  rw [BlochSep25.partialTranspose_zeroKetMixture_det]
+  simp
+
 example (w : (Bool × Bool) → Bool → ℝ) :
     BoundWit24.ghzMixture w (false, false, false) (true, false, true) = 0 :=
   BoundWit24.ghzMixture_apply_eq_zero w _ _ (by decide) (by decide)
@@ -54,6 +78,13 @@ example (p : Fin 2 → ℝ) (A : Fin 2 → Matrix (Fin 2) (Fin 2) ℂ)
     (k : ℝ) (hk : 0 < k) (htrace : (MdiNonlin21.effective p A B).trace = ↑k) :
     IsSeparable ((k : ℂ)⁻¹ • MdiNonlin21.effective p A B) :=
   (MdiNonlin21.conditioned_separable p A B hp hA hB k hk htrace).1
+
+example (p : Fin 2 → ℝ) (A : Fin 2 → Matrix (Fin 2) (Fin 2) ℂ)
+    (B : Fin 2 → Matrix (Fin 3) (Fin 3) ℂ)
+    (τ : Matrix (Fin 2) (Fin 2) ℂ) (ω : Matrix (Fin 3) (Fin 3) ℂ) :
+    MdiNonlin21.expectation (MdiNonlin21.effective p A B) (τ.transpose ⊗ₖ ω.transpose) =
+      ∑ i, p i * ((A i * τ.transpose).trace * (B i * ω.transpose).trace).re :=
+  MdiNonlin21.effective_product_expectation p A B τ ω
 
 example (A : Matrix (Fin 2) (Fin 2) ℂ) (B : Matrix (Fin 3) (Fin 3) ℂ)
     (hA : A.trace = 1) (hB : B.trace = 1)

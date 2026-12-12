@@ -1,7 +1,8 @@
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
-public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Analysis.Matrix.Order
 
 /-!
 # Detection after tensor extension of an entanglement witness
@@ -17,7 +18,7 @@ trace pairings.
 namespace QatlibQuantumEntanglement.Papers.TensorWit14
 
 open Matrix
-open scoped Kronecker
+open scoped Kronecker ComplexOrder
 
 variable {α ι κ β : Type*}
 
@@ -37,17 +38,43 @@ private theorem extend_eq_submatrix (P : Matrix α α ℂ) (W : Matrix (ι × κ
     extend P W Q = ((P ⊗ₖ W) ⊗ₖ Q).submatrix regroup regroup :=
   rfl
 
+private theorem trace_regroup [Fintype α] [Fintype ι] [Fintype κ] [Fintype β]
+    (M : Matrix ((α × (ι × κ)) × β) ((α × (ι × κ)) × β) ℂ) :
+    (M.submatrix regroup regroup).trace = M.trace :=
+  Fintype.sum_equiv (regroup (α := α) (ι := ι) (κ := κ) (β := β)) _ _ (fun _ => rfl)
+
+/-- The trace of the extension is the product of the three input traces. -/
+theorem trace_extend [Fintype α] [Fintype ι] [Fintype κ] [Fintype β]
+    (P : Matrix α α ℂ) (W : Matrix (ι × κ) (ι × κ) ℂ) (Q : Matrix β β ℂ) :
+    (extend P W Q).trace = P.trace * W.trace * Q.trace := by
+  rw [extend_eq_submatrix, trace_regroup, Matrix.trace_kronecker, Matrix.trace_kronecker]
+
+/-- Tensor extension preserves Hermitian operators. -/
+theorem extend_isHermitian
+    (P : Matrix α α ℂ) (W : Matrix (ι × κ) (ι × κ) ℂ) (Q : Matrix β β ℂ)
+    (hP : P.IsHermitian) (hW : W.IsHermitian) (hQ : Q.IsHermitian) :
+    (extend P W Q).IsHermitian := by
+  change (extend P W Q).conjTranspose = extend P W Q
+  rw [extend_eq_submatrix, Matrix.conjTranspose_submatrix, Matrix.conjTranspose_kronecker,
+    Matrix.conjTranspose_kronecker, hP.eq, hW.eq, hQ.eq]
+
+/-- Tensor extension of a positive operator by positive ancillary operators
+is positive in the enlarged bipartition. -/
+theorem extend_posSemidef [Fintype α] [Fintype ι] [Fintype κ] [Fintype β]
+    (P : Matrix α α ℂ) (ρ : Matrix (ι × κ) (ι × κ) ℂ) (Q : Matrix β β ℂ)
+    (hP : P.PosSemidef) (hρ : ρ.PosSemidef) (hQ : Q.PosSemidef) :
+    (extend P ρ Q).PosSemidef := by
+  rw [extend_eq_submatrix]
+  exact ((hP.kronecker hρ).kronecker hQ).submatrix regroup
+
 /-- The trace pairing between extended operators factors into the two ancillary
 pairings and the original bipartite pairing. -/
 theorem trace_extend_mul_extend [Fintype α] [Fintype ι] [Fintype κ] [Fintype β]
     (P S : Matrix α α ℂ) (W ρ : Matrix (ι × κ) (ι × κ) ℂ) (Q T : Matrix β β ℂ) :
     (extend P W Q * extend S ρ T).trace =
       (P * S).trace * (W * ρ).trace * (Q * T).trace := by
-  have htrace (M : Matrix ((α × (ι × κ)) × β) ((α × (ι × κ)) × β) ℂ) :
-      (M.submatrix regroup regroup).trace = M.trace := by
-    exact Fintype.sum_equiv (regroup (α := α) (ι := ι) (κ := κ) (β := β)) _ _
-      (fun _ => rfl)
-  rw [extend_eq_submatrix, extend_eq_submatrix, Matrix.submatrix_mul_equiv, htrace, ← Matrix.mul_kronecker_mul,
+  rw [extend_eq_submatrix, extend_eq_submatrix, Matrix.submatrix_mul_equiv, trace_regroup,
+    ← Matrix.mul_kronecker_mul,
     ← Matrix.mul_kronecker_mul, Matrix.trace_kronecker, Matrix.trace_kronecker]
 
 /-- The tensor extension has negative expectation on the extended input
