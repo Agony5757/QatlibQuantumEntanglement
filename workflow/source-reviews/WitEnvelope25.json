@@ -1,0 +1,57 @@
+{
+  "paper_id": "WitEnvelope25",
+  "source_sha256": "df708e7638028c33df2491ad5a2302b7d2a0e1571f1be03e8e901095d31a4b99",
+  "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e",
+  "dimensions": {
+    "math": {
+      "target": "Prove the transpose witness, the envelope characterization, and the positive-map extensions.",
+      "boundary": "Theorem 1 and its negative-direction test are verified, also for arbitrary PPT inputs and paired labels in unequal local dimensions. The quadratic identity behind the envelope holds. Stationary envelopes, optimized examples and Theorem 2 remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_posSemidef_of_separable": {
+              "coverage": "generalization",
+              "note": "Theorem 1 with separate local label maps, allowing unequal local dimensions."
+            },
+            "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_posSemidef_of_ppt": {
+              "coverage": "partial_support",
+              "note": "The same matrix is positive on every PPT operator."
+            },
+            "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_eq_compression": {
+              "coverage": "partial_support",
+              "note": "Equation (2) is the transpose average of the paired-basis compression."
+            },
+            "QatlibQuantumEntanglement.Papers.WitEnvelope25.not_separable_of_not_posSemidef_transposeWitness": {
+              "coverage": "partial_support",
+              "note": "Failure of positivity of the symmetrized matrix certifies nonseparability."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WitEnvelope25.transposeWitness_weighted_score": {
+              "coverage": "partial_support",
+              "note": "The symmetrized score in Eqs. (7)–(9) equals the unsymmetrized trace sum for real weights."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

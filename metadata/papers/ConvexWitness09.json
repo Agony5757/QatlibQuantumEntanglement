@@ -1,0 +1,111 @@
+{
+  "authors": [
+    "M. A. Jafarizadeh",
+    "A. Heshmati",
+    "K. Aghayara"
+  ],
+  "year": "2009",
+  "cite_key": "JafarizadehHeshmatiAghayara2009",
+  "summary": "Unit-ball feasible regions and convex optimization of linear and nonlinear bipartite witnesses.",
+  "id": "ConvexWitness09",
+  "title": "Nonlinear and linear entanglement witnesses for bipartite systems via exact convex optimization",
+  "arxiv_id": "0910.5413",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0910.5413v1",
+    "version": "v1",
+    "sha256": "851a72e20ce48aef1133bf3814cfd31932b99c74654ebfad9020a72d04a255e4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (2.4)–(2.7), and Appendix A",
+      "statement": "The source bounds the squared Euclidean length of the local expectation vector for each of its two operator families.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.1, Eqs. (3.8)–(3.11), pp. 7–8",
+      "statement": "The Euclidean ball witness objective depends on the extreme singular values of its coefficient matrix, and the bound by one on all singular values ensures nonnegativity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§3.2 and examples in subsequent sections, pp. 8–21",
+      "statement": "The source optimizes the detector over feasible coefficient matrices for a given state and evaluates resulting witness families.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvexWitness09.exists_objective_eq_sub_opNorm",
+      "claims": [
+        "c002"
+      ],
+      "note": "The exact relaxed minimum is one minus the operator norm, attained by a pair of feasible vectors, with the zero-map case included."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvexWitness09.objective_nonneg_on_unit_balls_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "The operator norm bound is both necessary and sufficient for the relaxed nonnegativity constraint."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvexWitness09.sub_opNorm_le_objective",
+      "claims": [
+        "c002"
+      ],
+      "note": "The global unit-ball lower bound follows from Cauchy–Schwarz."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Prove the local feasible-region estimates and the exact bipartite optimizations used for witness construction.",
+      "boundary": "The complete Euclidean-ball relaxation in §3.1 is proved with a minimizing pair and the correct negative sign. Identifying local quantum feasible regions and solving the second optimization or the examples remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvexWitness09.exists_objective_eq_sub_opNorm",
+          "coverage": "equivalent",
+          "note": "The exact relaxed minimum is one minus the operator norm, attained by a pair of feasible vectors, with the zero-map case included."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvexWitness09.objective_nonneg_on_unit_balls_iff",
+          "coverage": "generalization",
+          "note": "The operator norm bound is both necessary and sufficient for the relaxed nonnegativity constraint."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvexWitness09.sub_opNorm_le_objective",
+          "coverage": "partial_support",
+          "note": "The global unit-ball lower bound follows from Cauchy–Schwarz."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e"
+  }
+}

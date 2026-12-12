@@ -1,0 +1,55 @@
+{
+  "paper_id": "PptMetrology17",
+  "source_sha256": "4eabb18d4713d7a340ddac237438c82fec3131350914ad8d17258d936266d8de",
+  "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e",
+  "dimensions": {
+    "math": {
+      "target": "Relate the spectral quantum Fisher information and the separable baseline, and verify PPT probe examples.",
+      "boundary": "The arbitrary finite rank-one spectral reduction, additive pure-product case, and an exact two-qubit product spin benchmark are verified. The mixed-state separable bound and PPT examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptMetrology17.spectralFisher_pure": {
+              "coverage": "partial_support",
+              "note": "Eq. (2) at every finite rank-one probe spectrum."
+            },
+            "QatlibQuantumEntanglement.Papers.PptMetrology17.spectralFisher_pure_product": {
+              "coverage": "partial_support",
+              "note": "Additivity for a pure product probe and local sum generator in the product probe eigenbasis."
+            },
+            "QatlibQuantumEntanglement.Papers.PptMetrology17.two_qubit_product_spin_fisher": {
+              "coverage": "partial_support",
+              "note": "A two-qubit product state achieves Fisher information two for local spin generators of scale one half."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Certify larger Fisher information for PPT probes than for separable probes and the corresponding tolerance to noise.",
+      "boundary": "The benchmark is evaluated for a pure product spin probe. No PPT advantage value or robustness bound is certified.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

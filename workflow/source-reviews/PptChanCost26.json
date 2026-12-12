@@ -1,0 +1,73 @@
+{
+  "paper_id": "PptChanCost26",
+  "source_sha256": "03fa491944b7db9ff424e9bea3e3dff746b7c5cee258ba5a6a53b763e2eea916",
+  "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e",
+  "dimensions": {
+    "math": {
+      "target": "Derive the rank-indexed tester feasibility problem and characterize optimal success probability.",
+      "boundary": "The two outcome windows force positivity of both transposed auxiliary effects and yield exact nesting with the other optimization constraints unchanged. The operational equivalence with PPT testers, the diamond norm equality, and concrete optimal values are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptChanCost26.posSemidef_of_rankBounds": {
+              "coverage": "partial_support",
+              "note": "A single outcome window forces its transposed auxiliary operator to be positive for positive rank."
+            },
+            "QatlibQuantumEntanglement.Papers.PptChanCost26.rankBounds_mono": {
+              "coverage": "partial_support",
+              "note": "The two inequalities remain true at a larger rank, with the same operators."
+            },
+            "QatlibQuantumEntanglement.Papers.PptChanCost26.feasible_mono": {
+              "coverage": "partial_support",
+              "note": "Both outcome windows, normalizations, base constraints and objective equality hold at the larger rank."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Find or bound the smallest Schmidt rank attaining the global score under PPT operations.",
+      "boundary": "Nesting of the actual algebraic rank-feasibility constraints is verified. Minimum rank, explicit upper bounds and channel-family costs remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PptChanCost26.posSemidef_of_rankBounds": {
+              "coverage": "partial_support",
+              "note": "A single outcome window forces its transposed auxiliary operator to be positive for positive rank."
+            },
+            "QatlibQuantumEntanglement.Papers.PptChanCost26.rankBounds_mono": {
+              "coverage": "partial_support",
+              "note": "The two inequalities remain true at a larger rank, with the same operators."
+            },
+            "QatlibQuantumEntanglement.Papers.PptChanCost26.feasible_mono": {
+              "coverage": "partial_support",
+              "note": "Both outcome windows, normalizations, base constraints and objective equality hold at the larger rank."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "paper_id": "ConvexWitness09",
+  "source_sha256": "851a72e20ce48aef1133bf3814cfd31932b99c74654ebfad9020a72d04a255e4",
+  "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e",
+  "dimensions": {
+    "math": {
+      "target": "Prove the local feasible-region estimates and the exact bipartite optimizations used for witness construction.",
+      "boundary": "The complete Euclidean-ball relaxation in §3.1 is proved with a minimizing pair and the correct negative sign. Identifying local quantum feasible regions and solving the second optimization or the examples remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConvexWitness09.exists_objective_eq_sub_opNorm": {
+              "coverage": "equivalent",
+              "note": "The exact relaxed minimum is one minus the operator norm, attained by a pair of feasible vectors, with the zero-map case included."
+            },
+            "QatlibQuantumEntanglement.Papers.ConvexWitness09.objective_nonneg_on_unit_balls_iff": {
+              "coverage": "generalization",
+              "note": "The operator norm bound is both necessary and sufficient for the relaxed nonnegativity constraint."
+            },
+            "QatlibQuantumEntanglement.Papers.ConvexWitness09.sub_opNorm_le_objective": {
+              "coverage": "partial_support",
+              "note": "The global unit-ball lower bound follows from Cauchy–Schwarz."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

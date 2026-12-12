@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Géza Tóth",
+    "Tamás Vértesi"
+  ],
+  "year": "2017",
+  "cite_key": "TothVertesi2017",
+  "doi": "10.1103/PhysRevLett.120.020506",
+  "summary": "Quantum Fisher information benchmarks and metrologically useful positive-partial-transpose probes.",
+  "id": "PptMetrology17",
+  "title": "Quantum states with a positive partial transpose are useful for metrology",
+  "arxiv_id": "1709.03995",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1709.03995v4",
+    "version": "v4",
+    "sha256": "4eabb18d4713d7a340ddac237438c82fec3131350914ad8d17258d936266d8de"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Quantum Fisher information, Eqs. (2)–(3), p. 2",
+      "statement": "The spectral formula defines Fisher information, and the separable spin benchmark is the number of qubits with the stated generator convention.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main results, Tables I–II, pp. 2–3; Supplemental Material, pp. 6–9",
+      "statement": "The stated PPT examples beat the separable metrological limit and have the reported noise tolerances.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMetrology17.spectralFisher_pure",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (2) at every finite rank-one probe spectrum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMetrology17.spectralFisher_pure_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "Additivity for a pure product probe and local sum generator in the product probe eigenbasis."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PptMetrology17.two_qubit_product_spin_fisher",
+      "claims": [
+        "c001"
+      ],
+      "note": "A two-qubit product state achieves Fisher information two for local spin generators of scale one half."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Relate the spectral quantum Fisher information and the separable baseline, and verify PPT probe examples.",
+      "boundary": "The arbitrary finite rank-one spectral reduction, additive pure-product case, and an exact two-qubit product spin benchmark are verified. The mixed-state separable bound and PPT examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMetrology17.spectralFisher_pure",
+          "coverage": "partial_support",
+          "note": "Eq. (2) at every finite rank-one probe spectrum."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMetrology17.spectralFisher_pure_product",
+          "coverage": "partial_support",
+          "note": "Additivity for a pure product probe and local sum generator in the product probe eigenbasis."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PptMetrology17.two_qubit_product_spin_fisher",
+          "coverage": "partial_support",
+          "note": "A two-qubit product state achieves Fisher information two for local spin generators of scale one half."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Certify larger Fisher information for PPT probes than for separable probes and the corresponding tolerance to noise.",
+      "boundary": "The benchmark is evaluated for a pure product spin probe. No PPT advantage value or robustness bound is certified."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "585335c912c4d2a81fbc04258f57ca59673ed88e"
+  }
+}
