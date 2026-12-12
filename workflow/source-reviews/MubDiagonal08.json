@@ -1,0 +1,44 @@
+{
+  "paper_id": "MubDiagonal08",
+  "source_sha256": "da65803e1d0fec5a44501d395e6e092f012d3476188f8513222c452333fb0788",
+  "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695",
+  "dimensions": {
+    "math": {
+      "target": "Derive the three partial-transpose tests, project the feasible set and verify nonlinear witness detection.",
+      "boundary": "The complete all-cut PPT inequalities and the exact same-pair probability projection are proved. The mixed-pair projection and nonlinear detection and optimality remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MubDiagonal08.allPartialTransposesPositive_iff": {
+              "coverage": "equivalent",
+              "note": "Equivalent three-cut positivity conditions at arbitrary real GHZ-diagonal weights."
+            },
+            "QatlibQuantumEntanglement.Papers.MubDiagonal08.exists_ppt_completion_iff": {
+              "coverage": "equivalent",
+              "note": "The projection is exact and the other six weights can all be chosen equal."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

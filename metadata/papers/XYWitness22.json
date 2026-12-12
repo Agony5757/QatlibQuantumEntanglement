@@ -1,0 +1,179 @@
+{
+  "authors": [
+    "Ferenc Iglói",
+    "Géza Tóth"
+  ],
+  "year": "2022",
+  "cite_key": "IgloiToth2022XYWitness",
+  "doi": "10.1103/physrevresearch.5.013158",
+  "summary": "Energy and partial-transpose witnesses for the XY chain in thermal and postquench states.",
+  "id": "XYWitness22",
+  "title": "Entanglement witnesses in the XY chain: Thermal equilibrium and postquench nonequilibrium states",
+  "arxiv_id": "2207.04842",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2207.04842v4",
+    "version": "v4",
+    "sha256": "e53944f870914160bf13f07d7a495907678334e3d94c631c569314f646cce826"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.B, Eqs. (51)–(66), pp. 5–7",
+      "statement": "The partial transpose interchanges the coherences, and the specified Pauli witness evaluates its odd-block eigenvalue.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.C, Eq. (15), and §III.B preceding Eq. (53) and Eq. (60)",
+      "statement": "The even coherence is expressed in terms of the difference of the XX and YY correlations and the mode coefficient gs.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§II.C–D and IV–V",
+      "statement": "The thermal and postquench mode analysis gives detection thresholds and large-system behavior.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.partialTranspose_twoSiteMatrix",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact Eq. (55) on arbitrary real entries of the symmetric two-site model."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.odd_partialTranspose_eigenvector",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact odd-block eigenvector and eigenvalue in Eq. (58)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.singletWitness_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "The Pauli expectation gives b−w in Eq. (66)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.not_ppt_of_even_coherence",
+      "claims": [
+        "c001"
+      ],
+      "note": "A negative value excludes PPT."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.pauli_difference_eq_four_mul_coherence",
+      "claims": [
+        "c002"
+      ],
+      "note": "Checks Eq. (60) independently on the two-site matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.even_coherence_from_correlations",
+      "claims": [],
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The Pauli difference is four times the even coherence, while Eq. (15) gives the difference as −2gs. The corrected factor is −gs/2.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§III.B, text before Eq. (53), p. 6",
+        "note": "Exact Lean evidence for the identified normalization."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "Equations (15) and (60) force the even coherence to be −gs/2 under the printed Pauli convention.",
+      "source": {
+        "locator": "§III.B, text before Eq. (53), p. 6",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2207.04842v4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The Pauli difference is four times the even coherence, while Eq. (15) gives the difference as −2gs. The corrected factor is −gs/2."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.even_coherence_from_correlations",
+          "file": "QatlibQuantumEntanglement/Papers/XYWitness22/NearestNeighbor.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the nearest-neighbor partial-transpose spectrum and Pauli witness for the XY chain.",
+      "boundary": "The real X-shaped reduced state has the asserted partial transpose, odd eigenvector and witness expectation. The correlation normalization before Eq. (53) is corrected. The other eigenvalue, parameter regions and dynamical input remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.not_ppt_of_even_coherence",
+          "coverage": "partial_support",
+          "note": "A negative value excludes PPT."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.odd_partialTranspose_eigenvector",
+          "coverage": "partial_support",
+          "note": "Exact odd-block eigenvector and eigenvalue in Eq. (58)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.partialTranspose_twoSiteMatrix",
+          "coverage": "equivalent",
+          "note": "Exact Eq. (55) on arbitrary real entries of the symmetric two-site model."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.pauli_difference_eq_four_mul_coherence",
+          "coverage": "partial_support",
+          "note": "Checks Eq. (60) independently on the two-site matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYWitness22.singletWitness_expectation",
+          "coverage": "partial_support",
+          "note": "The Pauli expectation gives b−w in Eq. (66)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the thermodynamic limit and stationary postquench predictions.",
+      "boundary": "The thermodynamic-limit mode sums and large-system correlation analysis remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}

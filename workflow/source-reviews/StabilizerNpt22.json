@@ -1,0 +1,44 @@
+{
+  "paper_id": "StabilizerNpt22",
+  "source_sha256": "0eec4e3ad98f77e193d33b9a07ecb812ccfd190cfd881b800982e09819757cd6",
+  "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695",
+  "dimensions": {
+    "math": {
+      "target": "Verify the stabilizer cut criterion, mixed-state NPT conclusion and dimensional constructions.",
+      "boundary": "Theorem 5's forward mixed-state NPT step holds for each cut with a phase-noncommuting product stabilizer pair. The general stabilizer characterization, explicit high-dimensional constructions and conjectures remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.StabilizerNpt22.mul_eq_self_of_trace_mul_eq_one": {
+              "coverage": "partial_support",
+              "note": "Unit expectation for a unitary forces it to act identically on the range of a positive trace-one matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.StabilizerNpt22.not_ppt_of_locally_noncommuting_stabilizers": {
+              "coverage": "full",
+              "note": "Derives the NPT step for every trace-one operator fixed by both generators, using their local phase and all three partial-transpose trace constraints."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "Yize Sun",
+    "Baoshan Wang",
+    "Shiru Li"
+  ],
+  "year": "2022",
+  "cite_key": "SunWangLi2022MultipartiteUPB",
+  "summary": "Multipartite unextendible product bases and PPT states from their complementary spaces.",
+  "id": "MultiUpb22",
+  "title": "Construction of multipartite unextendible product bases and geometric measure of entanglement of positive-partial-transpose entangled states",
+  "arxiv_id": "2212.02446",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.02446v1",
+    "version": "v1",
+    "sha256": "443ad1dab108c8a170716f42ac4e984498054e48a0618304fc2f80a3596c91f0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Eq. (17), p. 9",
+      "statement": "The normalized complement of an orthogonal product basis yields a PPT entangled state under the appropriate unextendibility conditions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Lemmas 1–2 and Theorems 3–4; §IV, Eq. (18) and the geometric analysis",
+      "statement": "The explicit product bases yield particular merge classifications and a PPT state with a computed geometric entanglement.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiUpb22.complementState_ppt_density",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace one and positivity before and after partial transpose for every supplied cut."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiUpb22.complementState_not_separable",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves nonseparability in the pinned separable cone when the orthogonal complement has no nonzero product vector at that cut."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Establish the complementary-state construction, the claimed merged product bases and their entanglement analysis.",
+      "boundary": "Finite orthogonal product families give normalized PPT complements at arbitrary supplied cuts. Unextendibility at a cut gives entanglement there. The listed vectors, merge classification, rank formula and geometric optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiUpb22.complementState_not_separable",
+          "coverage": "partial_support",
+          "note": "Proves nonseparability in the pinned separable cone when the orthogonal complement has no nonzero product vector at that cut."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiUpb22.complementState_ppt_density",
+          "coverage": "partial_support",
+          "note": "Trace one and positivity before and after partial transpose for every supplied cut."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Determine the geometric entanglement of the explicit bound-entangled state.",
+      "boundary": "The numerical overlap optimization and geometric entanglement value remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "M. A. Jafarizadeh",
+    "M. Mahdian",
+    "A. Heshmati",
+    "K. Aghayari"
+  ],
+  "year": "2008",
+  "cite_key": "JafarizadehEtAl2008MUBDiagonal",
+  "doi": "10.1140/epjd/e2008-00200-6",
+  "summary": "PPT geometry and nonlinear witnesses for three-qubit MUB-diagonal states.",
+  "id": "MubDiagonal08",
+  "title": "Detecting three-qubit bound MUB diagonal entangled states via Nonlinear optimal entanglement witnesses",
+  "arxiv_id": "0801.3100",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0801.3100v1",
+    "version": "v1",
+    "sha256": "da65803e1d0fec5a44501d395e6e092f012d3476188f8513222c452333fb0788"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eq. (2.4) and Eqs. (2.7)–(2.13), pp. 5–9",
+      "statement": "The three PPT tests give the pair inequalities and the stated feasible projection of one complementary pair.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Eq. (2.14) and §§3–5",
+      "statement": "Mixed-pair projections and nonlinear optimal witnesses describe and detect further portions of the PPT region.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubDiagonal08.allPartialTransposesPositive_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equivalent three-cut positivity conditions at arbitrary real GHZ-diagonal weights."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubDiagonal08.exists_ppt_completion_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The projection is exact and the other six weights can all be chosen equal."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive the three partial-transpose tests, project the feasible set and verify nonlinear witness detection.",
+      "boundary": "The complete all-cut PPT inequalities and the exact same-pair probability projection are proved. The mixed-pair projection and nonlinear detection and optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubDiagonal08.allPartialTransposesPositive_iff",
+          "coverage": "equivalent",
+          "note": "Equivalent three-cut positivity conditions at arbitrary real GHZ-diagonal weights."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubDiagonal08.exists_ppt_completion_iff",
+          "coverage": "equivalent",
+          "note": "The projection is exact and the other six weights can all be chosen equal."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}

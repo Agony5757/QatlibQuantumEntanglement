@@ -1,0 +1,50 @@
+{
+  "paper_id": "WitSpectrum25",
+  "source_sha256": "45b315cd3b1395d231b31b1c9538f60cd5777069ed7d7904fdf3119183752f85",
+  "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695",
+  "dimensions": {
+    "math": {
+      "target": "Verify the structure of block-positive operators, normalized spectral bounds, and detection properties.",
+      "boundary": "The zero-block row and column theorem and the exclusion of decomposable witnesses for PPT detection are checked. Spectral endpoints, attainability, and optimized detection bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WitSpectrum25.row_column_blocks_eq_zero": {
+              "coverage": "full",
+              "note": "Arbitrary finite dimensions. Compress by a product factor and polarize the zero quadratic forms."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WitSpectrum25.not_decomposable_of_detecting_ppt": {
+              "coverage": "full",
+              "note": "The contrapositive follows from the two nonnegative PSD trace pairings."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

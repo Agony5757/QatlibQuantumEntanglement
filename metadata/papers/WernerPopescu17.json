@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Anantha S. Nayak",
+    "Sudha",
+    "A. R. Usha Devi",
+    "A. K. Rajagopal"
+  ],
+  "year": "2017",
+  "cite_key": "NayakEtAl2017WernerPopescu",
+  "doi": "10.4236/jqis.2018.81002.",
+  "summary": "Bipartite thresholds of noisy N-qudit GHZ states in conditional Tsallis criteria.",
+  "id": "WernerPopescu17",
+  "title": "One Parameter family of N-qudit Werner-Popescu states: Bipartite separability using conditional quantum relative Tsallis entropy",
+  "arxiv_id": "1712.00746",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1712.00746v1",
+    "version": "v1",
+    "sha256": "01fa69dd60d0bc650be0f1bb9d798c2749d7a64fc398c5eb1c9bd8059786daf1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (9)–(10); §III, Eqs. (11)–(12) and §III.A–C",
+      "statement": "The reduced state has two specified eigenvalues, and the 1:(N−1) separable range is bounded by 1/(1+d^(N−1)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eq. (13), Table I and the q→∞ comparison",
+      "statement": "The two conditional entropy criteria realize the algebraic threshold in the reported limit with the stated convergence comparison.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerPopescu17.right_marginal_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact entrywise diagonal right marginal for a repeated-label embedding."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerPopescu17.weight_le_of_ppt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every PPT input in the noisy GHZ family with two distinct labels satisfies the threshold, including the one-versus-rest dimension substitution."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Determine the bipartite separability threshold and exact structures behind the two entropy criteria.",
+      "boundary": "The right marginal has the two claimed values, and PPT implies the claimed threshold by an explicit antisymmetric direction. The converse and the complete sandwiched spectrum remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerPopescu17.right_marginal_apply",
+          "coverage": "partial_support",
+          "note": "Exact entrywise diagonal right marginal for a repeated-label embedding."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerPopescu17.weight_le_of_ppt",
+          "coverage": "partial_support",
+          "note": "Every PPT input in the noisy GHZ family with two distinct labels satisfies the threshold, including the one-versus-rest dimension substitution."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Evaluate the q→∞ limits and compare approach to the threshold.",
+      "boundary": "The q-dependent eigenvalue expressions and convergence comparison remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "291e890a59a2dde8d9011c503e76684cb1adb695"
+  }
+}
