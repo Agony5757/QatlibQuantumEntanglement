@@ -1,0 +1,80 @@
+{
+  "paper_id": "InfEmbezzle25",
+  "source_sha256": "8d8f6edf12e9e68bddabe2cf201bd9674968810fbe5028fe748cd6aa4473f2b4",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify exact catalytic embezzlement and the characterization of infinite state containment.",
+      "boundary": "A finite local unitary with an exactly returned independent catalyst preserves the target reduction's purity. The C*-algebraic and infinite containment claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.InfEmbezzle25.tensor_purity": {
+              "coverage": "restricted",
+              "note": "Computes the exact purity invariant of the local product reduction."
+            },
+            "QatlibQuantumEntanglement.Papers.InfEmbezzle25.target_purity_preserved": {
+              "coverage": "restricted",
+              "note": "Combines isometric trace invariance with cancellation of the catalyst purity."
+            },
+            "QatlibQuantumEntanglement.Papers.InfEmbezzle25.exact_return_impossible": {
+              "coverage": "restricted",
+              "note": "Excludes a target whose reduced purity differs from the input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the claims about infinitely many copies and infinite resources.",
+      "boundary": "Only finite-dimensional trace identities and the resulting obstruction are proved. The infinite constructions and implications remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the catalyst resources and size requirements.",
+      "boundary": "Exact return with a target purity change is excluded in the finite product model. Catalytic resource sufficiency and general necessity remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.InfEmbezzle25.tensor_purity": {
+              "coverage": "restricted",
+              "note": "Computes the exact purity invariant of the local product reduction."
+            },
+            "QatlibQuantumEntanglement.Papers.InfEmbezzle25.target_purity_preserved": {
+              "coverage": "restricted",
+              "note": "Combines isometric trace invariance with cancellation of the catalyst purity."
+            },
+            "QatlibQuantumEntanglement.Papers.InfEmbezzle25.exact_return_impossible": {
+              "coverage": "restricted",
+              "note": "Excludes a target whose reduced purity differs from the input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

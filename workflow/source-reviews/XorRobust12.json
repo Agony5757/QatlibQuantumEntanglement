@@ -1,0 +1,55 @@
+{
+  "paper_id": "XorRobust12",
+  "source_sha256": "a7db43d13ed631e3b47a0e90734d5a4bb0f0d9cfe897989eab7a92e53e36cb9e",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the XOR score representation and robust self-testing criterion.",
+      "boundary": "The polynomial phase identity and sharp one-variable phase maximum are proved for arbitrary finite coefficient tables. Optimization over strategies and the Hessian criterion remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.XorRobust12.score_eq_real_part": {
+              "coverage": "restricted",
+              "note": "Expands the products of the actual exponential phases for every binary question string."
+            },
+            "QatlibQuantumEntanglement.Papers.XorRobust12.score_le_modulus": {
+              "coverage": "restricted",
+              "note": "Bounds each arbitrary global phase by the polynomial modulus."
+            },
+            "QatlibQuantumEntanglement.Papers.XorRobust12.global_phase_attains": {
+              "coverage": "restricted",
+              "note": "Chooses minus the complex argument in the full stated phase interval."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the quantitative robustness rates near the optimum.",
+      "boundary": "The phase maximum is exact. Stability transverse to the maximizing phases and the error exponent remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

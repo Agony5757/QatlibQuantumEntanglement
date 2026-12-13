@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "Carl A. Miller",
+    "Yaoyun Shi"
+  ],
+  "year": "2012",
+  "cite_key": "MillerShi2012XorRobust",
+  "summary": "Exact finite phase-polynomial representation and the global phase optimum.",
+  "id": "XorRobust12",
+  "title": "Optimal robust quantum self-testing by binary nonlocal XOR games",
+  "arxiv_id": "1207.1819",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1207.1819v4",
+    "version": "v4",
+    "sha256": "a7db43d13ed631e3b47a0e90734d5a4bb0f0d9cfe897989eab7a92e53e36cb9e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1), (3), (5)–(6), finite phase representation",
+      "statement": "The real trigonometric score is the real part of the phase-shifted polynomial, and optimizing the global phase gives its modulus.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1 and §§2–4, strategies and robust extraction",
+      "statement": "The full optimal binary XOR strategies obey the stated second-order robustness condition and error rates.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XorRobust12.score_eq_real_part",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the products of the actual exponential phases for every binary question string."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XorRobust12.score_le_modulus",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds each arbitrary global phase by the polynomial modulus."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XorRobust12.global_phase_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "Chooses minus the complex argument in the full stated phase interval."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the XOR score representation and robust self-testing criterion.",
+      "boundary": "The polynomial phase identity and sharp one-variable phase maximum are proved for arbitrary finite coefficient tables. Optimization over strategies and the Hessian criterion remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XorRobust12.global_phase_attains",
+          "coverage": "restricted",
+          "note": "Chooses minus the complex argument in the full stated phase interval."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XorRobust12.score_eq_real_part",
+          "coverage": "restricted",
+          "note": "Expands the products of the actual exponential phases for every binary question string."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XorRobust12.score_le_modulus",
+          "coverage": "restricted",
+          "note": "Bounds each arbitrary global phase by the polynomial modulus."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the quantitative robustness rates near the optimum.",
+      "boundary": "The phase maximum is exact. Stability transverse to the maximizing phases and the error exponent remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc"
+  }
+}

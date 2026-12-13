@@ -1,0 +1,55 @@
+{
+  "paper_id": "ContextRobust18",
+  "source_sha256": "f57e4bd6d4c6c2b460e4300072b29717ea5a3dbc90bde4fb19a424e4141865f8",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the contextuality SDP, optimum, uniqueness and robust extraction.",
+      "boundary": "The actual pentagon event vectors are normalized and cyclically orthogonal, attaining the stated primal value square root of five. Dual optimality, general odd cycles and robust extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ContextRobust18.event_unit": {
+              "coverage": "restricted",
+              "note": "Checks the norm of every reference event."
+            },
+            "QatlibQuantumEntanglement.Papers.ContextRobust18.adjacent_orthogonal": {
+              "coverage": "restricted",
+              "note": "Verifies all cyclic edges including the last-to-first edge."
+            },
+            "QatlibQuantumEntanglement.Papers.ContextRobust18.reference_value": {
+              "coverage": "restricted",
+              "note": "Computes the exact sum of the five squared overlaps with the state handle."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify odd-cycle robustness and its error scaling.",
+      "boundary": "The primal five-cycle point is exact. The general odd-cycle extension and robustness exponent remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "authors": [
+    "Jędrzej Kaniewski",
+    "Ivan Šupić",
+    "Jordi Tura",
+    "Flavio Baccari",
+    "Alexia Salavrakos",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2018",
+  "cite_key": "KaniewskiEtAl2018MaxEntMub",
+  "doi": "10.22331/q-2019-10-24-198",
+  "summary": "The exact operator-valued Gram sum for the Fourier mixing in the modified Buhrman–Massar functional.",
+  "id": "MaxEntMub18",
+  "title": "Maximal nonlocality from maximal entanglement and mutually unbiased bases, and self-testing of two-qutrit quantum systems",
+  "arxiv_id": "1807.03332",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1807.03332v3",
+    "version": "v3",
+    "sha256": "8d9d0b5d44909abab5c43a43060c22c304a7513d38a9e34e8592a468522d379b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Eqs. (14) and (16), Fourier orthogonality step",
+      "statement": "The Fourier coefficient mixing of Bob's operators preserves their total Gram sum.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, quantum upper bound and qutrit realization",
+      "statement": "The specified operator bound is achieved by the displayed reference strategy and certifies the two-qutrit realization.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxEntMub18.gram_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the operator-valued Gram product under a rectangular isometry of the coefficient space."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxEntMub18.fourier_gram_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Specializes to the actual normalized additive character for every positive modulus and unit phase."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the modified Bell upper bound, saturation and qutrit self-testing.",
+      "boundary": "The actual Fourier coefficients preserve Bob's full operator Gram sum for every unit phase. Establishing the operator bound, saturation and extraction remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxEntMub18.fourier_gram_sum",
+          "coverage": "restricted",
+          "note": "Specializes to the actual normalized additive character for every positive modulus and unit phase."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxEntMub18.gram_sum",
+          "coverage": "generalization",
+          "note": "Expands the operator-valued Gram product under a rectangular isometry of the coefficient space."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify dimension-uniform quantum bounds for the modified Bell family.",
+      "boundary": "The Fourier cancellation holds in all positive finite setting dimensions. The dimension-dependent Bell optimum remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc"
+  }
+}

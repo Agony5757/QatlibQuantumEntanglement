@@ -1,0 +1,62 @@
+{
+  "paper_id": "ToricQudit25",
+  "source_sha256": "363f4c31781f32e5f013e8225691dd0a67e1bc94d83e1d40e0cf7fcf7f5301b7",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the toric stabilizers, Bell optima and entire reference subspace self-test.",
+      "boundary": "The finite Weyl phase is exactly the signed intersection pairing, including the two opposing shared-edge cancellation. Bell optimality and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ToricQudit25.intersection_phase": {
+              "coverage": "restricted",
+              "note": "Uses the Weyl shift law with the character composed with the signed pairing."
+            },
+            "QatlibQuantumEntanglement.Papers.ToricQudit25.commute_of_balanced_intersection": {
+              "coverage": "restricted",
+              "note": "Proves exact commutation for any finite zero signed intersection."
+            },
+            "QatlibQuantumEntanglement.Papers.ToricQudit25.two_edge_cancellation": {
+              "coverage": "restricted",
+              "note": "Computes the modular cancellation of two shared edges with opposite orientation products."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the family as the toric lattice and local dimension vary.",
+      "boundary": "The signed pairing theorem is uniform over finite edge sets and moduli. The scalable Bell and self-testing theorems remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the published local site and measurement resources.",
+      "boundary": "The finite operator support and phases are compiled. The test-resource comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

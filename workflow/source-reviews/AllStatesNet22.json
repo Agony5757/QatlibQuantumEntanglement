@@ -1,0 +1,58 @@
+{
+  "paper_id": "AllStatesNet22",
+  "source_sha256": "de16e9778f984193d142f239a7f250beeb8bcce92bb57b7184d1994f917a3438",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the network-assisted certification of arbitrary pure entangled targets.",
+      "boundary": "Simultaneous transposition of finite bipartite states and effects preserves their Born statistics. An unobserved coordinated conjugation flag preserves the same statistics. Network rigidity remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AllStatesNet22.conjugated_born_pair": {
+              "coverage": "restricted",
+              "note": "Uses transpose on the global state and both effects, equal to conjugation for physical Hermitian matrices."
+            },
+            "QatlibQuantumEntanglement.Papers.AllStatesNet22.forgotten_flag_born_pair": {
+              "coverage": "restricted",
+              "note": "Combines the two identical real Born values with the exact complementary weights."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the network construction uniformly for all party numbers and dimensions.",
+      "boundary": "The bipartite matrix identity is dimension-uniform. The growing network construction remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the auxiliary parties, maximally entangled sources and measurements.",
+      "boundary": "The finite conjugation ambiguity is compiled. The advertised network test resource guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
