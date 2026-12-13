@@ -18,13 +18,13 @@ output and Bob's output. False represents the positive sign. -/
 abbrev Table := Bool → Bool → Bool → Bool → ℝ
 
 /-- Normalization and the two setting-independent positive-output marginals. -/
-structure NoSignaling (p : Table) : Prop where
-  norm : ∀ x y, p x y false false + p x y false true + p x y true false +
-    p x y true true = 1
-  alice : ∀ x, p x false false false + p x false false true =
-    p x true false false + p x true false true
-  bob : ∀ y, p false y false false + p false y true false =
-    p true y false false + p true y true false
+def NoSignaling (p : Table) : Prop :=
+  (∀ x y, p x y false false + p x y false true + p x y true false +
+    p x y true true = 1) ∧
+  (∀ x, p x false false false + p x false false true =
+    p x true false false + p x true false true) ∧
+  (∀ y, p false y false false + p false y true false =
+    p true y false false + p true y true false)
 
 /-- Mean product of two signed binary outputs. -/
 def correlation (p : Table) (x y : Bool) : ℝ :=
@@ -39,9 +39,10 @@ def bell (p : Table) : ℝ :=
 theorem bell_eq_event_gap (p : Table) (hp : NoSignaling p) :
     bell p = 2 + 4 * (p true true true true - p false false false false -
       p true false true true - p false true true true) := by
+  obtain ⟨normalized, alice, bob⟩ := hp
   unfold bell correlation
-  linarith [hp.norm false false, hp.norm false true, hp.norm true false, hp.norm true true,
-    hp.alice false, hp.alice true, hp.bob false, hp.bob true]
+  linarith [normalized false false, normalized false true, normalized true false, normalized true true,
+    alice false, alice true, bob false, bob true]
 
 /-- At the two forbidden-event zeros the CHSH value is determined exactly
 by the Cabello gap, including the Hardy case in which the baseline vanishes. -/
