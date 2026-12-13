@@ -1,0 +1,62 @@
+{
+  "paper_id": "TropicalBell24",
+  "source_sha256": "d62c157ae7b590062bf33c12e1e1e31ddbb1aa2daf0cdfcf43d7d326e419d47f",
+  "library_commit": "26c829402c8cad3b521f2969080366835d93ca46",
+  "dimensions": {
+    "math": {
+      "target": "Verify the tropical closed-path cost and complete polytope and critical-graph results.",
+      "boundary": "The vertex potential cancels from the closed walk, nonnegative reduced weights certify the lower bound, and zero reduced weights give attainment. The full graph map, critical graph and polytope classification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TropicalBell24.reduced_cost_eq": {
+              "coverage": "restricted",
+              "note": "The successor permutation cancels exactly the sums of potentials."
+            },
+            "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_le_of_potential": {
+              "coverage": "restricted",
+              "note": "Nonnegative reduced cost gives the mean lower bound."
+            },
+            "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_attained_of_zero": {
+              "coverage": "restricted",
+              "note": "A zero-reduced-weight cycle attains the bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify stabilization and scaling of the polytope descriptions.",
+      "boundary": "The telescoping certificate holds for every finite length. The large-size stabilization and asymptotic combinatorial results remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the algorithmic cost and vertex-enumeration improvements.",
+      "boundary": "A reduced-cost certificate can be applied to finite closed walks. Relative running times and full enumeration guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "authors": [
+    "Mengyao Hu",
+    "Eloïc Vallée",
+    "Tim Seynnaeve",
+    "Patrick Emonts",
+    "Fatemeh Mohammadi",
+    "Jordi Tura"
+  ],
+  "year": "2024",
+  "cite_key": "HuEtAl2024TropicalBell",
+  "doi": "10.1103/mgm4-dz2x",
+  "summary": "Finite closed-walk reweighting and exact certificates of a minimum mean cost.",
+  "id": "TropicalBell24",
+  "title": "Characterizing Translation-Invariant Bell Inequalities using Tropical Algebra and Graph Polytopes",
+  "arxiv_id": "2407.08783",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.08783v2",
+    "version": "v2",
+    "sha256": "d62c157ae7b590062bf33c12e1e1e31ddbb1aa2daf0cdfcf43d7d326e419d47f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§III–IV, tropical potential shift and minimum mean closed walk",
+      "statement": "A vertex potential changes each closed-walk cost only by the constant per-edge shift, giving a finite cut certificate.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, graph polytope and computation",
+      "statement": "The critical graph and full classification have the asserted finite, asymptotic and algorithmic properties.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TropicalBell24.reduced_cost_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The successor permutation cancels exactly the sums of potentials."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_le_of_potential",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegative reduced cost gives the mean lower bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_attained_of_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "A zero-reduced-weight cycle attains the bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the tropical closed-path cost and complete polytope and critical-graph results.",
+      "boundary": "The vertex potential cancels from the closed walk, nonnegative reduced weights certify the lower bound, and zero reduced weights give attainment. The full graph map, critical graph and polytope classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_attained_of_zero",
+          "coverage": "restricted",
+          "note": "A zero-reduced-weight cycle attains the bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_le_of_potential",
+          "coverage": "restricted",
+          "note": "Nonnegative reduced cost gives the mean lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TropicalBell24.reduced_cost_eq",
+          "coverage": "restricted",
+          "note": "The successor permutation cancels exactly the sums of potentials."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify stabilization and scaling of the polytope descriptions.",
+      "boundary": "The telescoping certificate holds for every finite length. The large-size stabilization and asymptotic combinatorial results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the algorithmic cost and vertex-enumeration improvements.",
+      "boundary": "A reduced-cost certificate can be applied to finite closed walks. Relative running times and full enumeration guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "26c829402c8cad3b521f2969080366835d93ca46"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "paper_id": "SpinOneChsh25",
+  "source_sha256": "36ad57fa550689398470a8ef8abeaa19c271dfdd7c5bdf514a701e0fa4acf1dc",
+  "library_commit": "26c829402c8cad3b521f2969080366835d93ca46",
+  "dimensions": {
+    "math": {
+      "target": "Verify the spin-one CHSH theorem, state examples and conjecture.",
+      "boundary": "The explicit Cartesian observable is Hermitian and satisfies its characteristic cubic for each unit direction. Positivity gives bounded means and a finite product-state mixture obeys CHSH. The nonseparable states and general conjecture remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpinOneChsh25.observable_hermitian": {
+              "coverage": "restricted",
+              "note": "Verifies adjoint equality for the three-dimensional Cartesian matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinOneChsh25.observable_cube": {
+              "coverage": "restricted",
+              "note": "Computes its exact cubic relation at unit direction norm."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinOneChsh25.expectation_abs_le": {
+              "coverage": "restricted",
+              "note": "Proves positivity of identity minus and plus the observable by sums of matrix squares."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinOneChsh25.mixture_chsh_le": {
+              "coverage": "restricted",
+              "note": "The bounded actual local means imply the separable finite CHSH bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

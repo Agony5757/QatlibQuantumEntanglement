@@ -1,0 +1,103 @@
+{
+  "authors": [
+    "Tinggui Zhang",
+    "Qiming Luo",
+    "Xiaofen Huang"
+  ],
+  "year": "2022",
+  "cite_key": "ZhangLuoHuang2022BilateralBell",
+  "summary": "Exact bilateral XX and ZZ contractions in the stated Pauli-mixture channels.",
+  "id": "Bilateral22",
+  "title": "Quantum Bell nonlocality cannot be shared under a special kind of bilateral measurements for high-dimensional quantum states",
+  "arxiv_id": "2210.14447",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.14447v1",
+    "version": "v1",
+    "sha256": "97ee9a7f543786077260af9cb2bb8a4334bd5cd6641eb69f4fc4950343455756"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, explicit channels after Alice and Bob",
+      "statement": "The stated two-qubit Pauli mixtures give exact multiplicative XX and ZZ updates.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and Lemma 2",
+      "statement": "The actual measurements and sequential choices preclude simultaneous violations in the stated scenarios.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Bilateral22.trace_channel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each Pauli residual contributes the scalar sign of its conjugation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Bilateral22.bilateral_xx",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the two factors and combines them on XX."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.Bilateral22.bilateral_zz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the sharpness-independent product on ZZ."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the sequential-state attenuation and the non-sharing theorems.",
+      "boundary": "Both correlation updates of Lemma 1 follow exactly from the actual bilateral Pauli-mixture matrices and cyclic trace, for any input matrix and attenuation. The measurement-to-channel derivation, score optimization and high-dimensional cases remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Bilateral22.bilateral_xx",
+          "coverage": "restricted",
+          "note": "Computes the two factors and combines them on XX."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Bilateral22.bilateral_zz",
+          "coverage": "restricted",
+          "note": "Computes the sharpness-independent product on ZZ."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.Bilateral22.trace_channel",
+          "coverage": "restricted",
+          "note": "Each Pauli residual contributes the scalar sign of its conjugation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "26c829402c8cad3b521f2969080366835d93ca46"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "VerticalBell07",
+  "source_sha256": "a11adde2d85553794dfe0824a657aae1b90abe5dd3084ac0e8e445b77429cae3",
+  "library_commit": "26c829402c8cad3b521f2969080366835d93ca46",
+  "dimensions": {
+    "math": {
+      "target": "Verify the orthogonal-measurement pure-state optimum and mixed-state bounds.",
+      "boundary": "The displayed directions are unit and the two local pairs orthogonal. The chosen opposite-z Schmidt phase gives the exact source CHSH curve by complex trace and crosses two at the stated threshold. Global pure-state optimality and mixed-state cases remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.VerticalBell07.vertical_axes": {
+              "coverage": "restricted",
+              "note": "Checks all norm and orthogonality conditions of the directions."
+            },
+            "QatlibQuantumEntanglement.Papers.VerticalBell07.score_eq": {
+              "coverage": "restricted",
+              "note": "Computes the four actual normalized state pairings and simplifies the trigonometric expression."
+            },
+            "QatlibQuantumEntanglement.Papers.VerticalBell07.score_violation_iff": {
+              "coverage": "restricted",
+              "note": "Algebraically isolates the exact threshold for this strategy."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "HomogBell11",
+  "source_sha256": "d244a16d60c29e6bda2873183c45e592951b43da5842d4cd5be29e300ec07082",
+  "library_commit": "26c829402c8cad3b521f2969080366835d93ca46",
+  "dimensions": {
+    "math": {
+      "target": "Verify homogenization, deterministic bounds, tightness and quantum comparisons.",
+      "boundary": "The rephased polynomial equals the homogeneous expression, the two-sided deterministic width is preserved, and a source endpoint gives equality. Facet tightness and quantum violation comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_eq": {
+              "coverage": "full",
+              "note": "Expands all linear and bilinear terms under the two anchor signs."
+            },
+            "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_abs_le": {
+              "coverage": "full",
+              "note": "Applies the original centered interval to the rephased signs."
+            },
+            "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_attained": {
+              "coverage": "full",
+              "note": "An original endpoint attains the positive homogeneous half-width."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "authors": [
+    "Yu-Chun Wu",
+    "Marek Żukowski"
+  ],
+  "year": "2011",
+  "cite_key": "WuZukowski2011HomogBell",
+  "doi": "10.1103/physreva.85.022119",
+  "summary": "Exact affine Bell homogenization for deterministic local sign assignments.",
+  "id": "HomogBell11",
+  "title": "Homogenization of Bell inequalities",
+  "arxiv_id": "1112.2827",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1112.2827v1",
+    "version": "v1",
+    "sha256": "d244a16d60c29e6bda2873183c45e592951b43da5842d4cd5be29e300ec07082"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (7)–(10), affine two-party formula",
+      "statement": "Rephasing and centering gives the homogeneous Bell inequality with absolute bound M/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV and Appendix A",
+      "statement": "Facetness and the comparative quantum values behave as reported under homogenization.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands all linear and bilinear terms under the two anchor signs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the original centered interval to the rephased signs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "An original endpoint attains the positive homogeneous half-width."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify homogenization, deterministic bounds, tightness and quantum comparisons.",
+      "boundary": "The rephased polynomial equals the homogeneous expression, the two-sided deterministic width is preserved, and a source endpoint gives equality. Facet tightness and quantum violation comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_abs_le",
+          "coverage": "full",
+          "note": "Applies the original centered interval to the rephased signs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_attained",
+          "coverage": "full",
+          "note": "An original endpoint attains the positive homogeneous half-width."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_eq",
+          "coverage": "full",
+          "note": "Expands all linear and bilinear terms under the two anchor signs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "26c829402c8cad3b521f2969080366835d93ca46"
+  }
+}

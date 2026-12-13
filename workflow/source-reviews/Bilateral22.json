@@ -1,0 +1,48 @@
+{
+  "paper_id": "Bilateral22",
+  "source_sha256": "97ee9a7f543786077260af9cb2bb8a4334bd5cd6641eb69f4fc4950343455756",
+  "library_commit": "26c829402c8cad3b521f2969080366835d93ca46",
+  "dimensions": {
+    "math": {
+      "target": "Verify the sequential-state attenuation and the non-sharing theorems.",
+      "boundary": "Both correlation updates of Lemma 1 follow exactly from the actual bilateral Pauli-mixture matrices and cyclic trace, for any input matrix and attenuation. The measurement-to-channel derivation, score optimization and high-dimensional cases remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Bilateral22.trace_channel": {
+              "coverage": "restricted",
+              "note": "Each Pauli residual contributes the scalar sign of its conjugation."
+            },
+            "QatlibQuantumEntanglement.Papers.Bilateral22.bilateral_xx": {
+              "coverage": "restricted",
+              "note": "Computes the two factors and combines them on XX."
+            },
+            "QatlibQuantumEntanglement.Papers.Bilateral22.bilateral_zz": {
+              "coverage": "restricted",
+              "note": "Computes the sharpness-independent product on ZZ."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
