@@ -1,0 +1,66 @@
+{
+  "paper_id": "TopoBell24",
+  "source_sha256": "7109bc414434d026d7bbac05af01c903f0f2a2dde9b3d10944917be7af08d871",
+  "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16",
+  "dimensions": {
+    "math": {
+      "target": "Verify the dimer Hamiltonian boundaries and topology-dependent Bell scores.",
+      "boundary": "Balanced strong and weak link arrays have the exact deterministic absolute bound, achieved by one common assignment. The full-strength reduction is exact. The topology-dependent quantum values remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TopoBell24.link_abs": {
+              "coverage": "restricted",
+              "note": "Enumerates all deterministic outcome quadruples on one edge."
+            },
+            "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_abs_le": {
+              "coverage": "restricted",
+              "note": "Sums the deterministic bounds under nonnegative weights."
+            },
+            "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_attained": {
+              "coverage": "restricted",
+              "note": "Uses a common response which saturates every link including shared vertices."
+            },
+            "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_complete": {
+              "coverage": "restricted",
+              "note": "The weak-edge contribution vanishes exactly."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reported large-lattice distinctions and scaling.",
+      "boundary": "The balanced deterministic identity holds at every finite edge count. Large-lattice spectral and boundary comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the computational and experimental comparisons across lattices.",
+      "boundary": "A closed local bound is verified for balanced edges. The optimization and implementation costs remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Libby Heaney",
+    "Seung-Woo Lee",
+    "Dieter Jaksch"
+  ],
+  "year": "2010",
+  "cite_key": "HeaneyLeeJaksch2010NumberSsr",
+  "doi": "10.1103/physreva.82.042116",
+  "summary": "The exact single-particle two-copy sector weights and Bell benchmark.",
+  "id": "NumberSsr10",
+  "title": "Bell inequality for pairs of particle-number-superselection-rule restricted states",
+  "arxiv_id": "1006.2759",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1006.2759v2",
+    "version": "v2",
+    "sha256": "68646b0e266bb62e49387340f126f91fb48d6990886819da66e9dca7445b427c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.A and §V, normalized two-copy single-particle example",
+      "statement": "For balanced copies and the stated sector targets the weighted Bell benchmark is 1+√2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, optical and many-particle states",
+      "statement": "The permitted optical operations realize the claimed bounds and reported advantages for the full source states.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_weights",
+      "claims": [
+        "c001"
+      ],
+      "note": "Counts the four balanced occupations into their three particle-number sectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_score_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Averages the two edge-sector classical bounds and the middle Tsirelson bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_score_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact sector saturation gives the stated value."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the superselection-compatible Bell measurements and their values.",
+      "boundary": "The balanced two-copy occupation weights and resulting sector-weighted bound and equality are exact. The local optical number-preserving operations and higher-particle examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_score_attained",
+          "coverage": "restricted",
+          "note": "Exact sector saturation gives the stated value."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_score_le",
+          "coverage": "restricted",
+          "note": "Averages the two edge-sector classical bounds and the middle Tsirelson bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_weights",
+          "coverage": "restricted",
+          "note": "Counts the four balanced occupations into their three particle-number sectors."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the physical measurement resources and the benefit of two copies.",
+      "boundary": "The two-copy sector decomposition is explicit. The measurement model and its resource and detection comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}

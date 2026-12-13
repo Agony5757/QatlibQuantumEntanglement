@@ -1,0 +1,121 @@
+{
+  "authors": [
+    "Patrick Emonts",
+    "Mengyao Hu",
+    "Albert Aloy",
+    "Jordi Tura"
+  ],
+  "year": "2024",
+  "cite_key": "EmontsEtAl2024TopoBell",
+  "doi": "10.1103/physreva.110.032201",
+  "summary": "The exact finite local CHSH-link bound for balanced dimer arrays.",
+  "id": "TopoBell24",
+  "title": "Effects of Topological Boundary Conditions on Bell Nonlocality",
+  "arxiv_id": "2405.14587",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.14587v1",
+    "version": "v1",
+    "sha256": "7109bc414434d026d7bbac05af01c903f0f2a2dde9b3d10944917be7af08d871"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (10), (12), balanced finite dimer links",
+      "statement": "The weighted finite CHSH link expression has the exact deterministic bound from the coupling sum and reduces to the strong-edge family at unit coupling.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VI, topology-dependent quantum and algorithmic comparisons",
+      "statement": "The optimized states and finite and limiting lattices display the stated Bell violation and efficiency.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.link_abs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Enumerates all deterministic outcome quadruples on one edge."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums the deterministic bounds under nonnegative weights."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses a common response which saturates every link including shared vertices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "The weak-edge contribution vanishes exactly."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the dimer Hamiltonian boundaries and topology-dependent Bell scores.",
+      "boundary": "Balanced strong and weak link arrays have the exact deterministic absolute bound, achieved by one common assignment. The full-strength reduction is exact. The topology-dependent quantum values remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_abs_le",
+          "coverage": "restricted",
+          "note": "Sums the deterministic bounds under nonnegative weights."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_attained",
+          "coverage": "restricted",
+          "note": "Uses a common response which saturates every link including shared vertices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_complete",
+          "coverage": "restricted",
+          "note": "The weak-edge contribution vanishes exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TopoBell24.link_abs",
+          "coverage": "restricted",
+          "note": "Enumerates all deterministic outcome quadruples on one edge."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the reported large-lattice distinctions and scaling.",
+      "boundary": "The balanced deterministic identity holds at every finite edge count. Large-lattice spectral and boundary comparisons remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the computational and experimental comparisons across lattices.",
+      "boundary": "A closed local bound is verified for balanced edges. The optimization and implementation costs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}

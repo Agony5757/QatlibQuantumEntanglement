@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Kenta Ando",
+    "Vincent Vennin"
+  ],
+  "year": "2020",
+  "cite_key": "AndoVennin2020TemporalSqueez",
+  "doi": "10.1103/physreva.102.052213",
+  "summary": "The finite Lüders temporal correlator as an anticommutator expectation.",
+  "id": "TemporalSq20",
+  "title": "Bipartite temporal Bell inequalities for two-mode squeezed states",
+  "arxiv_id": "2007.00458",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2007.00458v2",
+    "version": "v2",
+    "sha256": "67a8540df7c231a24167374026ca64a8a3dc388e563cad5228dfe301cfd80659"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2.3)–(2.6)",
+      "statement": "The signed two-time outcome correlation is the anticommutator expectation and is independent of measurement order.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2.2–4",
+      "statement": "The continuous two-mode squeezed-state correlators and their temporal Bell scores and limits follow.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the four signed projector events and cancels the odd terms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_swap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The anticommutator is symmetric in the two observables."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_im_eq_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Hermitian matrices and cyclic trace force the imaginary part to vanish."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the temporal Bell formula and its two-mode squeezed values.",
+      "boundary": "The actual ordered matrix events give the exact symmetric anticommutator. Hermitian input gives a real correlator. The continuous squeezed-state realization and Bell optimizations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_eq",
+          "coverage": "restricted",
+          "note": "Expands the four signed projector events and cancels the odd terms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_im_eq_zero",
+          "coverage": "restricted",
+          "note": "Hermitian matrices and cyclic trace force the imaginary part to vanish."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_swap",
+          "coverage": "restricted",
+          "note": "The anticommutator is symmetric in the two observables."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the reported time and squeezing parameter limits.",
+      "boundary": "The finite correlator identity holds for all matrices. The continuous dynamical limits remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}

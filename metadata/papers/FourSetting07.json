@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "Nicolas Brunner",
+    "Nicolas Gisin"
+  ],
+  "year": "2007",
+  "cite_key": "BrunnerGisin2007FourSetting",
+  "doi": "10.1016/j.physleta.2008.01.052",
+  "summary": "The exact deterministic local bound of the first four-setting Bell table.",
+  "id": "FourSetting07",
+  "title": "Partial list of bipartite Bell inequalities with four binary settings",
+  "arxiv_id": "0711.3362",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0711.3362v3",
+    "version": "v3",
+    "sha256": "035e9849c8f8d1ad092d834e75d80baff7dba58e743e27dd21486fe4b6eac708"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (5) and Appendix A, I4422¹",
+      "statement": "The first displayed 4422 table has deterministic local maximum zero.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Appendix A and §§II–III, facet and quantum comparisons",
+      "statement": "The facet dimensions, relative strengths and efficiency results follow for the listed inequalities.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FourSetting07.score_le_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact two marginal coefficient rows and joint matrix give all sixteen Bob response upper values after optimizing Alice's rows."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FourSetting07.score_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "The all-zero event choice gives precisely zero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the integer Bell table bounds, facetness and quantum values.",
+      "boundary": "For the exact first 4422 table all 256 deterministic choices have score at most zero, and equality is exhibited. Facet rank, remaining tables and quantum values remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FourSetting07.score_attained",
+          "coverage": "full",
+          "note": "The all-zero event choice gives precisely zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FourSetting07.score_le_zero",
+          "coverage": "full",
+          "note": "The exact two marginal coefficient rows and joint matrix give all sixteen Bob response upper values after optimizing Alice's rows."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify efficiency and measurement comparisons across the listed tables.",
+      "boundary": "The first table's local bound is checked exactly. Numerical efficiency, noise and optimization comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}

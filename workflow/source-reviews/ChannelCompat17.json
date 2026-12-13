@@ -1,0 +1,44 @@
+{
+  "paper_id": "ChannelCompat17",
+  "source_sha256": "d52bbfb1701e1e7480f4719febbaa9d05bc6749ddc1f13468454281d8efd2494",
+  "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16",
+  "dimensions": {
+    "math": {
+      "target": "Verify the channel compatibility conditions and Bell or steering implications.",
+      "boundary": "Selecting a binary marginal from the common finite joint output yields the correct marginal probabilities, bounded hidden response means and a CHSH-local correlation. The general probabilistic cone conditions and channel tests remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ChannelCompat17.selected_bob_marginal": {
+              "coverage": "restricted",
+              "note": "Summing Alice's outcomes gives a selected marginal of the common joint weight."
+            },
+            "QatlibQuantumEntanglement.Papers.ChannelCompat17.joint_output_chsh": {
+              "coverage": "restricted",
+              "note": "Factors the actual readout with a common hidden label and handles zero marginal weights."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

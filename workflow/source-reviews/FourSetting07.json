@@ -1,0 +1,51 @@
+{
+  "paper_id": "FourSetting07",
+  "source_sha256": "035e9849c8f8d1ad092d834e75d80baff7dba58e743e27dd21486fe4b6eac708",
+  "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16",
+  "dimensions": {
+    "math": {
+      "target": "Verify the integer Bell table bounds, facetness and quantum values.",
+      "boundary": "For the exact first 4422 table all 256 deterministic choices have score at most zero, and equality is exhibited. Facet rank, remaining tables and quantum values remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FourSetting07.score_le_zero": {
+              "coverage": "full",
+              "note": "The exact two marginal coefficient rows and joint matrix give all sixteen Bob response upper values after optimizing Alice's rows."
+            },
+            "QatlibQuantumEntanglement.Papers.FourSetting07.score_attained": {
+              "coverage": "full",
+              "note": "The all-zero event choice gives precisely zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify efficiency and measurement comparisons across the listed tables.",
+      "boundary": "The first table's local bound is checked exactly. Numerical efficiency, noise and optimization comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
