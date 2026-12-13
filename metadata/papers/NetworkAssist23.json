@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "Ranendu Adhikary",
+    "Abhishek Mishra",
+    "Ramij Rahaman"
+  ],
+  "year": "2023",
+  "cite_key": "AdhikaryEtAl2023NetworkAssist",
+  "summary": "The cyclic finite local obstruction to the multipartite Hardy success event.",
+  "id": "NetworkAssist23",
+  "title": "Network-assist free self-testing of genuine multipartite entangled states",
+  "arxiv_id": "2311.07266",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2311.07266v2",
+    "version": "v2",
+    "sha256": "ff5eeca52863a1f86733441a1232fafee185ac440d51c90a8f0da853c0a3c724"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (2), finite local hidden labels",
+      "statement": "Vanishing cyclic forbidden events and the comparison event force the success event to vanish for local responses.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, maximum quantum and robust certification",
+      "statement": "The pure maximizers and robust test satisfy the stated device-independent conclusions.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NetworkAssist23.local_success_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the single-label comparison under the cyclic zero constraints."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NetworkAssist23.mixture_success_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers vanishing through arbitrary nonnegative finite hidden weights."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the cyclic Hardy self-test and optimum.",
+      "boundary": "The finite product-response and hidden-label mixture obstruction is exact. The quantum maximum, uniqueness and isometries remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkAssist23.local_success_le",
+          "coverage": "restricted",
+          "note": "Derives the single-label comparison under the cyclic zero constraints."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkAssist23.mixture_success_zero",
+          "coverage": "restricted",
+          "note": "Transfers vanishing through arbitrary nonnegative finite hidden weights."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the comparative noise and experimental requirements.",
+      "boundary": "The cyclic local zero constraints are exact. Realistic noise and certification costs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "paper_id": "MagicRect21",
+  "source_sha256": "9f159d83c0c985ee9aec8b78d6136f585bb7e7abf9dc899d08e00acbc9841605",
+  "library_commit": "ed12c23008cc82899b81ee236353c2387d437090",
+  "dimensions": {
+    "math": {
+      "target": "Verify magic-rectangle strategies and parallel self-testing.",
+      "boundary": "The deterministic parity obstruction holds for arbitrary finite rectangles. Quantum strategies and the device reconstruction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MagicRect21.rectangle_disagrees": {
+              "coverage": "restricted",
+              "note": "Exhibits a mismatching cell under opposite global requirements."
+            },
+            "QatlibQuantumEntanglement.Papers.MagicRect21.no_perfect_rectangle": {
+              "coverage": "restricted",
+              "note": "Rules out a common deterministic table."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the robustness dependence on the number of certified Bell pairs.",
+      "boundary": "The deterministic obstruction is uniform in sizes. Quantitative scaling remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify test complexity and the large-size experimental comparison.",
+      "boundary": "The success obstruction holds for any full-support question set. Efficiency comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

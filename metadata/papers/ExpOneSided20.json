@@ -1,0 +1,112 @@
+{
+  "authors": [
+    "Zhihao Bian",
+    "A. S. Majumdar",
+    "C. Jebaratnam",
+    "Kunkun Wang",
+    "Lei Xiao",
+    "Xiang Zhan",
+    "Yongsheng Zhang",
+    "Peng Xue"
+  ],
+  "year": "2020",
+  "cite_key": "BianEtAl2020ExpOneSided",
+  "doi": "10.1103/physreva.101.020301",
+  "summary": "Ideal fine-grained steering conditional probabilities and squared concurrence.",
+  "id": "ExpOneSided20",
+  "title": "Experimental demonstration of one-sided device-independent self-testing of any pure two-qubit entangled state",
+  "arxiv_id": "2001.10207",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2001.10207v1",
+    "version": "v1",
+    "sha256": "02511633b444e557692a5db0f21d69295d2d080faaa698c066f1a303e6102656"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(4), ideal even Schmidt target",
+      "statement": "Both fine-grained conditionals equal one and the two-basis mutual predictability yields the squared concurrence.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, experimental implementation and robustness",
+      "statement": "The experimental and noisy data certify the stated states and measurement angles.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpOneSided20.fgsi_conditionals",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the two normalized Born probabilities at the indicated angles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpOneSided20.predictability_concurrence",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes both diagonal agreement scores and their minimum."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the fine-grained witness and one-sided certification.",
+      "boundary": "The specified ideal real target gives certain conditional outcomes and exact mutual predictability. Inverse state certification remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpOneSided20.fgsi_conditionals",
+          "coverage": "restricted",
+          "note": "Computes the two normalized Born probabilities at the indicated angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpOneSided20.predictability_concurrence",
+          "coverage": "restricted",
+          "note": "Computes both diagonal agreement scores and their minimum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the reported concurrence and experimental robustness comparisons.",
+      "boundary": "The ideal squared concurrence is exactly recovered. Data uncertainty and noisy certification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpOneSided20.fgsi_conditionals",
+          "coverage": "restricted",
+          "note": "Computes the two normalized Born probabilities at the indicated angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpOneSided20.predictability_concurrence",
+          "coverage": "restricted",
+          "note": "Computes both diagonal agreement scores and their minimum."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}

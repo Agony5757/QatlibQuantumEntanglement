@@ -1,0 +1,55 @@
+{
+  "paper_id": "OneSidedPure18",
+  "source_sha256": "690cfb0a680a98743981992cbb1cf6e4f545454475e9397e30b30d14060f6b96",
+  "library_commit": "ed12c23008cc82899b81ee236353c2387d437090",
+  "dimensions": {
+    "math": {
+      "target": "Verify one-sided self-testing for pure two-qubit states.",
+      "boundary": "The real ideal assemblage, its marginals and joint probabilities are exact. The one-sided quantum inference and robustness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.OneSidedPure18.complementary_marginal": {
+              "coverage": "restricted",
+              "note": "Sums the two actual conditional real matrices."
+            },
+            "QatlibQuantumEntanglement.Papers.OneSidedPure18.joint_probability": {
+              "coverage": "restricted",
+              "note": "Computes the trace with an arbitrary real rank-one test."
+            },
+            "QatlibQuantumEntanglement.Papers.OneSidedPure18.outcome_mass": {
+              "coverage": "restricted",
+              "note": "Evaluates the subnormalized trace."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported steering and certification thresholds.",
+      "boundary": "The ideal conditional and joint mass are exact. The data thresholds and extractability targets remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

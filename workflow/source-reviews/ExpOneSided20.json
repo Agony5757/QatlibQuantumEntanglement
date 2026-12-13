@@ -1,0 +1,65 @@
+{
+  "paper_id": "ExpOneSided20",
+  "source_sha256": "02511633b444e557692a5db0f21d69295d2d080faaa698c066f1a303e6102656",
+  "library_commit": "ed12c23008cc82899b81ee236353c2387d437090",
+  "dimensions": {
+    "math": {
+      "target": "Verify the fine-grained witness and one-sided certification.",
+      "boundary": "The specified ideal real target gives certain conditional outcomes and exact mutual predictability. Inverse state certification remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpOneSided20.fgsi_conditionals": {
+              "coverage": "restricted",
+              "note": "Computes the two normalized Born probabilities at the indicated angles."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpOneSided20.predictability_concurrence": {
+              "coverage": "restricted",
+              "note": "Computes both diagonal agreement scores and their minimum."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported concurrence and experimental robustness comparisons.",
+      "boundary": "The ideal squared concurrence is exactly recovered. Data uncertainty and noisy certification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpOneSided20.fgsi_conditionals": {
+              "coverage": "restricted",
+              "note": "Computes the two normalized Born probabilities at the indicated angles."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpOneSided20.predictability_concurrence": {
+              "coverage": "restricted",
+              "note": "Computes both diagonal agreement scores and their minimum."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

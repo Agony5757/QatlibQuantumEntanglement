@@ -1,0 +1,145 @@
+{
+  "authors": [
+    "Frederic Magniez",
+    "Dominic Mayers",
+    "Michele Mosca",
+    "Harold Ollivier"
+  ],
+  "year": "2005",
+  "cite_key": "MagniezEtAl2005CircuitSelf",
+  "summary": "Finite real-gate transitions, composition, and normalization in the ideal quantum circuit.",
+  "id": "CircuitSelf05",
+  "title": "Self-Testing of Quantum Circuits",
+  "arxiv_id": "quant-ph/0512111",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0512111v1",
+    "version": "v1",
+    "sha256": "ae9998e98cc90051a34df571a2f414f291ac55fbba1e86d2a50a8267ad7c64a9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, ideal real circuit and transition probabilities",
+      "statement": "Ideal real gates map basis projectors by conjugation, producing squared transition entries and composing by ordinary matrix multiplication.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, gate testing and robustness",
+      "statement": "The observed circuit passes the stated equivalent and robust self-testing guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.transition_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the actual projector diagonal on any basis input and output."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.conjugate_compose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the product to combine the two conjugation maps."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.orthogonal_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "An orthogonal gate preserves the trace by cyclicity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.circuit_orthogonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Inducts through an arbitrary finite orthogonal gate list."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify correctness and robustness of circuit self-testing.",
+      "boundary": "The actual finite real gate transitions and matrix normalizations are exact. Reference-to-apparatus equivalence remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.circuit_orthogonal",
+          "coverage": "restricted",
+          "note": "Inducts through an arbitrary finite orthogonal gate list."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.conjugate_compose",
+          "coverage": "restricted",
+          "note": "Uses the product to combine the two conjugation maps."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.orthogonal_trace",
+          "coverage": "restricted",
+          "note": "An orthogonal gate preserves the trace by cyclicity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.transition_square",
+          "coverage": "restricted",
+          "note": "Computes the actual projector diagonal on any basis input and output."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the stated robustness scaling for growing circuits.",
+      "boundary": "Exact normalization holds uniformly for finite lists. The growth of robustness error is open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify ideal unitary circuit action and certification.",
+      "boundary": "Explicit basis transitions and finite gate composition hold exactly. The physical gate-test and converse remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.circuit_orthogonal",
+          "coverage": "restricted",
+          "note": "Inducts through an arbitrary finite orthogonal gate list."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.conjugate_compose",
+          "coverage": "restricted",
+          "note": "Uses the product to combine the two conjugation maps."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.orthogonal_trace",
+          "coverage": "restricted",
+          "note": "An orthogonal gate preserves the trace by cyclicity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CircuitSelf05.transition_square",
+          "coverage": "restricted",
+          "note": "Computes the actual projector diagonal on any basis input and output."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated test resource requirements.",
+      "boundary": "Finite gate probabilities are exact. Test complexity and tolerance guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "CircuitSelf05",
+  "source_sha256": "ae9998e98cc90051a34df571a2f414f291ac55fbba1e86d2a50a8267ad7c64a9",
+  "library_commit": "ed12c23008cc82899b81ee236353c2387d437090",
+  "dimensions": {
+    "math": {
+      "target": "Verify correctness and robustness of circuit self-testing.",
+      "boundary": "The actual finite real gate transitions and matrix normalizations are exact. Reference-to-apparatus equivalence remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.transition_square": {
+              "coverage": "restricted",
+              "note": "Computes the actual projector diagonal on any basis input and output."
+            },
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.conjugate_compose": {
+              "coverage": "restricted",
+              "note": "Uses the product to combine the two conjugation maps."
+            },
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.orthogonal_trace": {
+              "coverage": "restricted",
+              "note": "An orthogonal gate preserves the trace by cyclicity."
+            },
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.circuit_orthogonal": {
+              "coverage": "restricted",
+              "note": "Inducts through an arbitrary finite orthogonal gate list."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the stated robustness scaling for growing circuits.",
+      "boundary": "Exact normalization holds uniformly for finite lists. The growth of robustness error is open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify ideal unitary circuit action and certification.",
+      "boundary": "Explicit basis transitions and finite gate composition hold exactly. The physical gate-test and converse remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.transition_square": {
+              "coverage": "restricted",
+              "note": "Computes the actual projector diagonal on any basis input and output."
+            },
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.conjugate_compose": {
+              "coverage": "restricted",
+              "note": "Uses the product to combine the two conjugation maps."
+            },
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.orthogonal_trace": {
+              "coverage": "restricted",
+              "note": "An orthogonal gate preserves the trace by cyclicity."
+            },
+            "QatlibQuantumEntanglement.Papers.CircuitSelf05.circuit_orthogonal": {
+              "coverage": "restricted",
+              "note": "Inducts through an arbitrary finite orthogonal gate list."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the stated test resource requirements.",
+      "boundary": "Finite gate probabilities are exact. Test complexity and tolerance guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

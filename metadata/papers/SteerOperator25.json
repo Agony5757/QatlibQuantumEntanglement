@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "Beata Zjawin"
+  ],
+  "year": "2025",
+  "cite_key": "Zjawin2025SteerOperator",
+  "summary": "The exact finite CHSH trace score of the reference steering assemblage.",
+  "id": "SteerOperator25",
+  "title": "Robust self-testing of quantum steering assemblages via operator inequalities",
+  "arxiv_id": "2509.15699",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.15699v1",
+    "version": "v1",
+    "sha256": "c451aaeb8618476433e5fc9dfd1c54d0ae3bb3aaefb59013ab764ffa52cf64db"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (10) and its ideal realization",
+      "statement": "The two Pauli settings on the even Bell reference give the stated steering CHSH trace value.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, extraction inequality and robust assessment",
+      "statement": "The operator inequalities yield the published robust fidelity estimates.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteerOperator25.ideal_reference_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the conditioned matrix differences and resulting score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteerOperator25.ideal_reference_optimum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the equal-weight reference angles."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the steering operator inequality and robust extraction.",
+      "boundary": "The actual pure assemblage gives the precise ideal finite score. Unknown-state operator inequalities and channel extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteerOperator25.ideal_reference_optimum",
+          "coverage": "restricted",
+          "note": "Evaluates the equal-weight reference angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteerOperator25.ideal_reference_score",
+          "coverage": "restricted",
+          "note": "Computes the conditioned matrix differences and resulting score."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify robustness of finite CHSH-steering certification.",
+      "boundary": "The normalized ideal reference score is exact. Noise thresholds and extraction fidelity bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}

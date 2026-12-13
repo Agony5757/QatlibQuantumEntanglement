@@ -1,0 +1,109 @@
+{
+  "authors": [
+    "Suchetana Goswami",
+    "Bihalan Bhattacharya",
+    "Debarshi Das",
+    "Souradeep Sasmal",
+    "C. Jebaratnam",
+    "A. S. Majumdar"
+  ],
+  "year": "2018",
+  "cite_key": "GoswamiEtAl2018OneSidedPure",
+  "doi": "10.1103/physreva.98.022311",
+  "summary": "The exact real Schmidt assemblage, complementary marginals and conditional Born law.",
+  "id": "OneSidedPure18",
+  "title": "One-sided Device-independent Self-testing of any Pure Two-qubit Entangled State",
+  "arxiv_id": "1803.03213",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1803.03213v2",
+    "version": "v2",
+    "sha256": "690cfb0a680a98743981992cbb1cf6e4f545454475e9397e30b30d14060f6b96"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and §III, ideal real pure assemblages",
+      "statement": "The subnormalized two-qubit conditional states produce the common reduced marginal and the Born joint probabilities.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, device-independent inference and noise bounds",
+      "statement": "The steering statistics certify the stated pure-state family and quantitative thresholds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneSidedPure18.complementary_marginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums the two actual conditional real matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneSidedPure18.joint_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the trace with an arbitrary real rank-one test."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneSidedPure18.outcome_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the subnormalized trace."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify one-sided self-testing for pure two-qubit states.",
+      "boundary": "The real ideal assemblage, its marginals and joint probabilities are exact. The one-sided quantum inference and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneSidedPure18.complementary_marginal",
+          "coverage": "restricted",
+          "note": "Sums the two actual conditional real matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneSidedPure18.joint_probability",
+          "coverage": "restricted",
+          "note": "Computes the trace with an arbitrary real rank-one test."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneSidedPure18.outcome_mass",
+          "coverage": "restricted",
+          "note": "Evaluates the subnormalized trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported steering and certification thresholds.",
+      "boundary": "The ideal conditional and joint mass are exact. The data thresholds and extractability targets remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}
