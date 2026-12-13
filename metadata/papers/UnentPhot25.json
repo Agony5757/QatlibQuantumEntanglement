@@ -1,0 +1,112 @@
+{
+  "authors": [
+    "Kai Wang",
+    "Zhaohua Hou",
+    "Kaiyi Qian",
+    "Leizhen Chen",
+    "Mario Krenn",
+    "Markus Aspelmeyer",
+    "Anton Zeilinger",
+    "Shining Zhu",
+    "Xiao-Song Ma"
+  ],
+  "year": "2025",
+  "cite_key": "WangEtAl2025UnentPhot",
+  "doi": "10.1126/sciadv.adr1794",
+  "summary": "Exact conditional four-photon count normalization and a cosine CHSH strategy.",
+  "id": "UnentPhot25",
+  "title": "Violation of Bell Inequality with Unentangled Photons",
+  "arxiv_id": "2507.07756",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2507.07756v1",
+    "version": "v1",
+    "sha256": "2d9884114696246584b9e23a55375091ecc6883baf08b023a13aa643bd603923"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(6) and CHSH settings",
+      "statement": "The normalized four-way conditional correlation and marginal take the stated forms and achieve the visibility-scaled CHSH score.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Explanations of the optical realization and experimental sections",
+      "statement": "The underlying sources and detectors give the stated count law and its observed behavior.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnentPhot25.correlation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The π flips and common scale yield the sum-phase cosine."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnentPhot25.marginal_eq_half",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two selected outcomes have a phase-independent sum of one half."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnentPhot25.chsh_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the four explicit phases in the conditional model."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the interference count law, conditional correlations and their interpretation.",
+      "boundary": "The stated phase-count law gives the exact normalized cosine and uniform selected marginal. Four settings attain the corresponding CHSH expression. The derivation of the optical state and the physical interpretation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnentPhot25.chsh_attained",
+          "coverage": "restricted",
+          "note": "Evaluates the four explicit phases in the conditional model."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnentPhot25.correlation_eq",
+          "coverage": "restricted",
+          "note": "The π flips and common scale yield the sum-phase cosine."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnentPhot25.marginal_eq_half",
+          "coverage": "restricted",
+          "note": "The two selected outcomes have a phase-independent sum of one half."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify count rates, visibility and resources for the optical experiment.",
+      "boundary": "The common acquisition factor cancels exactly. The observed rates, device resources and their experimental comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375"
+  }
+}

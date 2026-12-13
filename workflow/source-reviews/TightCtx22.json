@@ -1,0 +1,59 @@
+{
+  "paper_id": "TightCtx22",
+  "source_sha256": "14f5c747d6e80c0b4a9ec5079dd4c21ba8ba023e2762a68a63f8e68db0a298ab",
+  "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375",
+  "dimensions": {
+    "math": {
+      "target": "Verify the state-independent contextual Bell constructions, their local bounds and facets.",
+      "boundary": "The actual normalized maximally entangled trace pairing gives orthogonal zeros, matching projector values and exact context completeness. The source's explicit optimal Bell tables and facet proofs remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TightCtx22.probability_born": {
+              "coverage": "restricted",
+              "note": "Uses the actual Bell projector, local transpose and flip trace."
+            },
+            "QatlibQuantumEntanglement.Papers.TightCtx22.orthogonal_probability": {
+              "coverage": "restricted",
+              "note": "An orthogonal product gives a zero joint outcome."
+            },
+            "QatlibQuantumEntanglement.Papers.TightCtx22.projector_same_probability": {
+              "coverage": "restricted",
+              "note": "Idempotence fixes the matching event trace."
+            },
+            "QatlibQuantumEntanglement.Papers.TightCtx22.complete_probability": {
+              "coverage": "restricted",
+              "note": "Summing a complete family returns its exact marginal."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify visibility and detection efficiency of the stated tables.",
+      "boundary": "The ideal projector-event probabilities are exact. Noise and efficiency optimization remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

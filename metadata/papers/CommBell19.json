@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Armin Tavakoli",
+    "Marek Żukowski",
+    "Časlav Brukner"
+  ],
+  "year": "2019",
+  "cite_key": "TavakoliZukowskiBrukner2019CommBell",
+  "doi": "10.22331/q-2020-09-07-316",
+  "summary": "Finite score equivalence for the additive communication restriction.",
+  "id": "CommBell19",
+  "title": "Does violation of a Bell inequality always imply quantum advantage in a communication complexity problem?",
+  "arxiv_id": "1907.01322",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1907.01322v3",
+    "version": "v3",
+    "sha256": "e1767da17c436e3b331ad428f2085004a7a9aa264e3cc40e3951f189a30c6499"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(8), additive communication",
+      "statement": "The additive message and guess yield the same finite score as the corresponding Bell events.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–V, unrestricted communication and counterexamples",
+      "statement": "The reported communication constraints and quantum-advantage comparisons hold.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CommBell19.guess_matches",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cancels the offset exactly for any additive group."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CommBell19.score_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers both the rewarded and penalized events under normalization weights."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the mapping from Bell score to additive communication score and the unrestricted counterexamples.",
+      "boundary": "The exact additive-offset cancellation gives the event equivalence and the signed score identity in the finite restriction. The unrestricted strategies and no-advantage families remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CommBell19.guess_matches",
+          "coverage": "restricted",
+          "note": "Cancels the offset exactly for any additive group."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CommBell19.score_eq",
+          "coverage": "restricted",
+          "note": "Transfers both the rewarded and penalized events under normalization weights."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the communication costs and strategy comparisons.",
+      "boundary": "The additive-offset strategy uses a message in the prescribed outcome group. The general communication resource comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375"
+  }
+}
