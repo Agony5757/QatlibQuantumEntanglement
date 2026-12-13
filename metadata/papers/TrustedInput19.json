@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Ivan Šupić",
+    "Matty J. Hoban",
+    "Laia Domingo Colomer",
+    "Antonio Acín"
+  ],
+  "year": "2019",
+  "cite_key": "SupicEtAl2019TrustedInput",
+  "doi": "10.1088/1367-2630/ab90d1",
+  "summary": "Exact injectivity of the standard four finite trusted-qubit trace probes.",
+  "id": "TrustedInput19",
+  "title": "Self-testing and certification using trusted quantum inputs",
+  "arxiv_id": "1911.09395",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1911.09395v1",
+    "version": "v1",
+    "sha256": "7c7a078a0183229c811df5ecc338fc158b83009d7947f2e26700b31bd36ba3d6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§II–III and Appendix B, tomographically complete inputs",
+      "statement": "A finite computational and Pauli-superposition qubit input family distinguishes the underlying effect through the joint trace formulas.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and subsequent applications",
+      "statement": "The complete trusted-input experiment yields the stated extraction and robustness conclusions.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TrustedInput19.input_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies unit trace of all four explicit input states."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TrustedInput19.probe_injective",
+      "claims": [
+        "c001"
+      ],
+      "note": "Solves for both diagonal and both complex off-diagonal coordinates."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify self-testing with tomographically complete trusted inputs.",
+      "boundary": "The four normalized qubit probe matrices distinguish every complex qubit effect. The effective channel and the complete multi-party self-test remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TrustedInput19.input_trace",
+          "coverage": "restricted",
+          "note": "Verifies unit trace of all four explicit input states."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TrustedInput19.probe_injective",
+          "coverage": "restricted",
+          "note": "Solves for both diagonal and both complex off-diagonal coordinates."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported robustness and witness performance.",
+      "boundary": "Trusted qubit tomography is exact. Numerical robustness and certification witnesses remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

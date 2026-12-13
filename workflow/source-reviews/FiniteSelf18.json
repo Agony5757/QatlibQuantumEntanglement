@@ -1,0 +1,72 @@
+{
+  "paper_id": "FiniteSelf18",
+  "source_sha256": "e2fe3bab44c6bc6b2fbe1ec1626d30d40bc3a0064f107071e7b9d2e86280f707",
+  "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac",
+  "dimensions": {
+    "math": {
+      "target": "Verify the self-test and finite-statistics fidelity guarantee.",
+      "boundary": "The affine score conversion and Jensen step for the displayed bound are exact. Operator certification, confidence and experimental assumptions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FiniteSelf18.average_chsh": {
+              "coverage": "restricted",
+              "note": "Verifies the affine score conversion under normalized averaging."
+            },
+            "QatlibQuantumEntanglement.Papers.FiniteSelf18.fidelityBound_average": {
+              "coverage": "restricted",
+              "note": "Proves Jensen for the precise maximum of an affine function and a constant."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the statistical convergence and finite confidence bounds.",
+      "boundary": "The algebraic average works at every finite size. Confidence and limit analysis remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify fidelity confidence and the reported experimental performance.",
+      "boundary": "The finite fidelity certificate is averaged exactly. The experimental confidence calculation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FiniteSelf18.average_chsh": {
+              "coverage": "restricted",
+              "note": "Verifies the affine score conversion under normalized averaging."
+            },
+            "QatlibQuantumEntanglement.Papers.FiniteSelf18.fidelityBound_average": {
+              "coverage": "restricted",
+              "note": "Proves Jensen for the precise maximum of an affine function and a constant."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

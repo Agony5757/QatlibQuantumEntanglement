@@ -1,0 +1,120 @@
+{
+  "authors": [
+    "Jaskaran Singh",
+    "Cameron Foreman",
+    "Kishor Bharti",
+    "Adán Cabello"
+  ],
+  "year": "2024",
+  "cite_key": "SinghEtAl2024CtxSelfRand",
+  "summary": "The ideal finite decoupled classical and environment outcome matrix.",
+  "id": "CtxSelfRand24",
+  "title": "Local contextuality-based self-tests are sufficient for randomness expansion secure against quantum adversaries",
+  "arxiv_id": "2409.20082",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2409.20082v1",
+    "version": "v1",
+    "sha256": "cd44e0c2336a80ddb5e23f255609b630eb85ee77ad1dc1e678c3820b3af09bc5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(4), fixed environment and finite ideal outcomes",
+      "statement": "The reported ideal cq matrix consists of identical environment blocks weighted by the outcome law, and discarding the outcome recovers the environment.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, robust self-test and quantum randomness",
+      "statement": "The contextuality experiments yield the robust and secure randomness protocol results.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the outcome blocks directly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves positivity of the finite cq matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.environment_marginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the environment matrix after ignoring the outcome."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the normalized trace identity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify contextuality self-testing and the ideal outcome state.",
+      "boundary": "The finite cq state with common environment blocks is positive and has the claimed trace and environment marginal. Contextuality saturation and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_apply",
+          "coverage": "restricted",
+          "note": "Computes the outcome blocks directly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_pos",
+          "coverage": "restricted",
+          "note": "Preserves positivity of the finite cq matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_trace",
+          "coverage": "restricted",
+          "note": "Checks the normalized trace identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CtxSelfRand24.environment_marginal",
+          "coverage": "restricted",
+          "note": "Derives the environment matrix after ignoring the outcome."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the multi-round behavior and randomness expansion.",
+      "boundary": "The ideal one-round state is exact. The many-round and asymptotic analysis remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the secure randomness and protocol resource guarantees.",
+      "boundary": "The normalized fixed-environment factorization is exact. The adversarial security and randomness consumption bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

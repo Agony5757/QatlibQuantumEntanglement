@@ -1,0 +1,51 @@
+{
+  "paper_id": "CompiledTilt24",
+  "source_sha256": "d256774afc67c250584e1223a4e40245bc23800c18bf0429dacb9f18d6ce69e6",
+  "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac",
+  "dimensions": {
+    "math": {
+      "target": "Verify the compiled tilted-CHSH bounds and extraction.",
+      "boundary": "Both squared extractor identities and exact anticommutation hold for involutive Bob observables. Compiled pseudo-expectation and soundness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CompiledTilt24.extractor_squares": {
+              "coverage": "restricted",
+              "note": "Applies the finite involution expansion after rescaling."
+            },
+            "QatlibQuantumEntanglement.Papers.CompiledTilt24.extractor_anticommutator": {
+              "coverage": "restricted",
+              "note": "Expands the sum-difference products and cancels using the involution equations."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the security parameter bounds and robust scaling.",
+      "boundary": "The extractor identities are parameter exact. Computational soundness and security-parameter behavior remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
