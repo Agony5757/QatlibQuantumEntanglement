@@ -1,0 +1,118 @@
+{
+  "authors": [
+    "Brian R. La Cour"
+  ],
+  "year": "2021",
+  "cite_key": "LaCour2021GhzLocal",
+  "doi": "10.1007/s40509-016-0073-y",
+  "summary": "The finite Mermin score and detection-rate constraint for perfectly postselected GHZ signs.",
+  "id": "GhzLocal21",
+  "title": "A local hidden-variable model for experimental tests of the GHZ puzzle",
+  "arxiv_id": "2104.14503",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2104.14503v1",
+    "version": "v1",
+    "sha256": "a786e9e2cb8112dc7d35b4c8c52eeb1013e6f71377ca03c14c3c4698214d1178"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (10)–(11), deterministic parities and coincidence conditioning",
+      "statement": "The deterministic score is bounded by two, and perfect detected parities require a finite detection deficit on the four contexts.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, threshold simulations and efficiencies",
+      "statement": "The specific continuous hidden-variable and detector model reproduces the reported efficiencies, values and asymptotic behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.score_abs_eq_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks all local signs before conditioning."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.some_failed_setting",
+      "claims": [
+        "c001"
+      ],
+      "note": "The ideal sign pattern contradicts the deterministic score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_sum_le_three",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each hidden label misses at least one detected setting under perfect agreement."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_some_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "At least one of four unconditional setting rates is at most 3/4."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the finite parity, local score and threshold-dependent hidden-variable predictions.",
+      "boundary": "The Mermin expression has absolute value two for each deterministic table. Under perfect parity agreement on detected labels, the four unconditional setting-specific detection rates sum to at most three. The stochastic threshold model and distributional claims remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_some_le",
+          "coverage": "restricted",
+          "note": "At least one of four unconditional setting rates is at most 3/4."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_sum_le_three",
+          "coverage": "restricted",
+          "note": "Each hidden label misses at least one detected setting under perfect agreement."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.score_abs_eq_two",
+          "coverage": "restricted",
+          "note": "Checks all local signs before conditioning."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzLocal21.some_failed_setting",
+          "coverage": "restricted",
+          "note": "The ideal sign pattern contradicts the deterministic score."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the reported detection and score behavior for increasing thresholds.",
+      "boundary": "The finite conditional constraint holds at any fixed detection sets. The stated stochastic large-threshold behavior remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the experimental efficiency and coincidence comparisons.",
+      "boundary": "At least one setting has unconditional detection probability at most three quarters in the finite perfect-parity restriction. The experiment-specific conditional efficiencies and simulations remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4"
+  }
+}

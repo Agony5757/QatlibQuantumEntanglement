@@ -1,0 +1,59 @@
+{
+  "paper_id": "CustomSos23",
+  "source_sha256": "1ccd36884dee15c03b152b08bc67ed03fde6ad8098416bf6b1a8e4351e408391",
+  "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4",
+  "dimensions": {
+    "math": {
+      "target": "Verify the custom Bell certificate method and the paper's self-testing examples.",
+      "boundary": "A finite evaluated sum of adjoint squares is positive. Every normalized positive state obeys its certified upper Bell value and an annihilating state attains it. Constructing the specific tailored certificates and self-tests remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CustomSos23.squares_posSemidef": {
+              "coverage": "restricted",
+              "note": "Every square is the positive Gram matrix of a residual."
+            },
+            "QatlibQuantumEntanglement.Papers.CustomSos23.squares_trace": {
+              "coverage": "restricted",
+              "note": "Linearity gives the sum of all square expectations."
+            },
+            "QatlibQuantumEntanglement.Papers.CustomSos23.bound_of_certificate": {
+              "coverage": "restricted",
+              "note": "Trace positivity on the density gives the exact scalar bound."
+            },
+            "QatlibQuantumEntanglement.Papers.CustomSos23.equality_of_annihilation": {
+              "coverage": "restricted",
+              "note": "Cyclic trace and residual annihilation make every square expectation vanish."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the stated completeness of the hierarchy as the word length grows.",
+      "boundary": "The certificate bound holds for each finite evaluation. Asymptotic hierarchy completeness remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

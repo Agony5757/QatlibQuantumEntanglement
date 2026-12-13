@@ -1,0 +1,182 @@
+{
+  "authors": [
+    "Dan-Dan Hu",
+    "Meng-Yan Li",
+    "Fen-Zhuo Guo",
+    "Yu-Kun Wang",
+    "Hai-Feng Dong",
+    "Fei Gao"
+  ],
+  "year": "2024",
+  "cite_key": "HuEtAl2024ElegantBound",
+  "doi": "10.1140/epjqt/s40507-025-00325-6",
+  "summary": "The elegant Bell grouped direction energy and a rank-one boundary on the printed coefficient assignment.",
+  "id": "ElegantBound24",
+  "title": "Tight upper bound of the maximal quantum violation of Gisin's elegant Bell inequality and its application in randomness certification",
+  "arxiv_id": "2412.06345",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.06345v2",
+    "version": "v2",
+    "sha256": "d6708d2d9bcd3e542430947b05e2baf230de2c73ba4e9964c2071f23bfc00724"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(11), grouped directions and Cauchy–Schwarz step",
+      "statement": "The grouped direction norms obey the sixteen-energy cap and imply the quadratic estimate under individual pairing bounds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "First inequality of Eq. (9)",
+      "statement": "Ordered singular values can bound the individual grouped pairings in their printed order for unrestricted settings.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem Eq. (6), §IV and randomness certification",
+      "statement": "The global spectral bound is attained under the identified conditions and gives the stated randomness certification.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.group_energy",
+      "claims": [
+        "c001"
+      ],
+      "note": "The four sign combinations preserve four times the sum of the input squared norms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.group_energy_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The omitted all-positive energy is nonnegative and the directions are unit."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.score_le_of_pairing_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cauchy–Schwarz uses the specified coefficients under explicit pairing bounds."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.ordered_coefficient_counterexample",
+      "claims": [
+        "c002"
+      ],
+      "note": "The entire directional score can occur in the second group while its assigned coefficient is zero."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state",
+      "claims": [
+        "c002"
+      ],
+      "note": "The rank-one Cartesian matrix is realized by a positive trace-one two-qubit state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state_ordered_coefficient_failure",
+      "claims": [
+        "c002"
+      ],
+      "note": "The original Bell score is four and the displayed intermediate upper expression is zero for the unit directions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The first inequality of Eq. (9) assigns ordered singular values to unrestricted measurement groups.",
+      "source": {
+        "locator": "p. 4, first inequality of Eq. (9)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.06345v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "A positive trace-one two-qubit state gives correlation matrix diag(1,0,0). The four Bob directions e,-e,e,-e put the whole score in the second group. The score is four and the displayed intermediate bound is zero. The final spectral theorem in Eq. (6) is a separate claim."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state",
+          "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state_ordered_coefficient_failure",
+          "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the singular-value upper bound and its application to the elegant Bell expression.",
+      "boundary": "The grouped direction energy is bounded by sixteen, and verified per-group coefficients imply the conditional quadratic bound. A normalized rank-one two-qubit state contradicts the printed termwise inequality for unrestricted settings. The intended global bound and saturation proof remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.group_energy",
+          "coverage": "restricted",
+          "note": "The four sign combinations preserve four times the sum of the input squared norms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.group_energy_le",
+          "coverage": "restricted",
+          "note": "The omitted all-positive energy is nonnegative and the directions are unit."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.ordered_coefficient_counterexample",
+          "coverage": "partial_support",
+          "note": "The entire directional score can occur in the second group while its assigned coefficient is zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state",
+          "coverage": "partial_support",
+          "note": "The rank-one Cartesian matrix is realized by a positive trace-one two-qubit state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state_ordered_coefficient_failure",
+          "coverage": "partial_support",
+          "note": "The original Bell score is four and the displayed intermediate upper expression is zero for the unit directions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBound24.score_le_of_pairing_bounds",
+          "coverage": "restricted",
+          "note": "Cauchy–Schwarz uses the specified coefficients under explicit pairing bounds."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the randomness certification and reported entropy bounds.",
+      "boundary": "The grouped directional estimates and rank-one example are exact. The optimization for the randomness certification remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Yeong-Cherng Liang"
+  ],
+  "year": "2008",
+  "cite_key": "Liang2008CorrelationsBell",
+  "summary": "Exact moment coordinates for one normalized binary joint probability table.",
+  "id": "LiangBell08",
+  "title": "Correlations, Bell Inequality Violation & Quantum Entanglement",
+  "arxiv_id": "0810.5400",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0810.5400v1",
+    "version": "v1",
+    "sha256": "1e628cdc66f8b6cb5f5531be60df96ef403368acece67a204780d4676efbaeb7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.2.1, normalized binary correlation space",
+      "statement": "Each normalized binary joint table is determined by the two signed marginals and one correlation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Chapters 4–7 and Appendix C",
+      "statement": "The more general Bell optimization, asymptotic and operational conclusions hold.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments_roundtrip",
+      "claims": [
+        "c001"
+      ],
+      "note": "The inverse reconstructs all four values from arbitrary normalized data."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LiangBell08.moments_roundtrip",
+      "claims": [
+        "c001"
+      ],
+      "note": "The affine inverse has normalized sum and returns all three input coordinates."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LiangBell08.recovered_marginals",
+      "claims": [
+        "c001"
+      ],
+      "note": "The opposite-side setting coordinate cancels in each marginal expression."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the correlation representation and the thesis's main Bell and entanglement results.",
+      "boundary": "The signed marginal and product coordinates give a two-way inverse for a normalized binary table. The setting-independent marginals are recovered exactly. The thesis's broader state, multi-copy and Bell optimization results remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments_roundtrip",
+          "coverage": "full",
+          "note": "The inverse reconstructs all four values from arbitrary normalized data."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LiangBell08.moments_roundtrip",
+          "coverage": "full",
+          "note": "The affine inverse has normalized sum and returns all three input coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LiangBell08.recovered_marginals",
+          "coverage": "full",
+          "note": "The opposite-side setting coordinate cancels in each marginal expression."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the reported high-dimensional and multi-copy behavior.",
+      "boundary": "The exact result is the binary coordinate identity. High-dimensional, asymptotic and multi-copy bounds remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the operational comparisons of states and measurements.",
+      "boundary": "The moment table uses three real coordinates per normalized binary setting pair. Operational hidden-nonlocality and measurement comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4"
+  }
+}

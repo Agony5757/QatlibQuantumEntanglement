@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "Elena R. Loubenets"
+  ],
+  "year": "2016",
+  "cite_key": "Loubenets2016MultiUpper",
+  "doi": "10.1063/1.4982961",
+  "summary": "Exact finite local Bell-interval averaging and signed-weight variation bounds.",
+  "id": "MultiUpper16",
+  "title": "New concise upper bounds on quantum violation of general multipartite Bell inequalities",
+  "arxiv_id": "1612.01499",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1612.01499v4",
+    "version": "v4",
+    "sha256": "4b7c3b6b762d17005832e7ba26db843e2ca122cfb3414118f7cc4161bb66d49f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(12), (15), finite LHV and signed LqHV restriction",
+      "statement": "Deterministic interval limits persist under normalized local averaging and bound a signed representation via its variation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV Proposition 1 and Theorem 1",
+      "statement": "The asserted source-operator construction gives the reported multipartite dimension bounds and scaling.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiUpper16.local_interval",
+      "claims": [
+        "c001"
+      ],
+      "note": "A normalized convex combination preserves the two original bounds."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiUpper16.signed_value_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The triangle inequality gives the signed total-variation multiplier."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiUpper16.totalVariation_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positive normalized weights have exactly unit variation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the general Bell functional bounds and the multipartite quantum dimension estimates.",
+      "boundary": "Finite normalized local averaging preserves both deterministic interval endpoints, and signed weights give the total-variation bound. Construction of source operators for all measurement choices and the dimension estimates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiUpper16.local_interval",
+          "coverage": "restricted",
+          "note": "A normalized convex combination preserves the two original bounds."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiUpper16.signed_value_abs_le",
+          "coverage": "restricted",
+          "note": "The triangle inequality gives the signed total-variation multiplier."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiUpper16.totalVariation_eq_one",
+          "coverage": "restricted",
+          "note": "Positive normalized weights have exactly unit variation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the growth restrictions in dimension and number of parties.",
+      "boundary": "The finite averaging lemmas are uniform in the label and setting types. The source's dimension exponents and asymptotic comparison results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4"
+  }
+}
