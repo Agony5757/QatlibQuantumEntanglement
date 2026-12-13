@@ -1,0 +1,58 @@
+{
+  "paper_id": "SelfReview19",
+  "source_sha256": "0ef661e94910d1c0ebf329af5852f8e8d1e6fc6860f956f351f178764c965a4a",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the operational equivalences and representative self-testing statements in the review.",
+      "boundary": "The local-isometry invariance of Born statistics is exact. The surveyed device extraction and quantitative robustness results remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SelfReview19.trace_isometric_embedding": {
+              "coverage": "restricted",
+              "note": "Preserves a finite trace pairing under a rectangular isometry."
+            },
+            "QatlibQuantumEntanglement.Papers.SelfReview19.local_born_invariance": {
+              "coverage": "restricted",
+              "note": "Applies both local rectangular isometries to an arbitrary bipartite operator and tensor product of effects."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify finite-to-growing families and robustness discussed in the review.",
+      "boundary": "The isometric trace pairing is uniform in finite dimensions. The reviewed scaling theorems remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated experiment and test-resource comparisons.",
+      "boundary": "The exact trace identity provides the equivalence step. The reviewed resource bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

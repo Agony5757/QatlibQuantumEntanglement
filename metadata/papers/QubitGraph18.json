@@ -1,0 +1,98 @@
+{
+  "authors": [
+    "F. Baccari",
+    "R. Augusiak",
+    "I. Šupić",
+    "J. Tura",
+    "A. Acín"
+  ],
+  "year": "2018",
+  "cite_key": "BaccariEtAl2018QubitGraph",
+  "doi": "10.1103/physrevlett.124.020402",
+  "summary": "Exact finite graph-state phases and coefficient-wise stabilizer action.",
+  "id": "QubitGraph18",
+  "title": "Scalable Bell inequalities for qubit graph states and robust self-testing",
+  "arxiv_id": "1812.10428",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1812.10428v1",
+    "version": "v1",
+    "sha256": "b697ad9eeca676ae463379c886d484fb6253d0341e6af88d21f7255254406f72"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, Eq. (4), graph-state stabilizers",
+      "statement": "The controlled-Z phase on a finite graph is fixed by the action of X on a vertex and Z on its neighbors.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II B–III, Bell bounds, scalability and extraction",
+      "statement": "The stated graph Bell correlations attain the bounds and robustly certify their reference states with the reported resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitGraph18.phase_flip",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the phase ratio from flipping one vertex as the product of the incident signs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitGraph18.stabilizer_fixes_amplitudes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies every graph state coefficient with any common complex normalization."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify graph-state stabilizers, Bell optima and robust extraction.",
+      "boundary": "All graph state computational coefficients are fixed by the declared Pauli action. Uniqueness, Bell optimality and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitGraph18.phase_flip",
+          "coverage": "restricted",
+          "note": "Identifies the phase ratio from flipping one vertex as the product of the incident signs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitGraph18.stabilizer_fixes_amplitudes",
+          "coverage": "restricted",
+          "note": "Verifies every graph state coefficient with any common complex normalization."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify scalability of the graph-state Bell family.",
+      "boundary": "The stabilizer action is uniform over finite edge sets. The Bell-family scaling statements remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported numbers of settings and correlators.",
+      "boundary": "The explicit edge-phase circuit supports the stabilizer step. The Bell test resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

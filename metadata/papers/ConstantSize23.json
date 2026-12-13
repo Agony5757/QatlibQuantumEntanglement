@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Jurij Volčič"
+  ],
+  "year": "2023",
+  "cite_key": "Volcic2023ConstantSize",
+  "doi": "10.22331/q-2024-03-21-1292",
+  "summary": "The normalized trace Born formula and coincident-measurement specialization.",
+  "id": "ConstantSize23",
+  "title": "Constant-sized self-tests for maximally entangled states and single projective measurements",
+  "arxiv_id": "2306.13498",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2306.13498v2",
+    "version": "v2",
+    "sha256": "45525407a9766212a89573b755a3c13f04521322fcf89811543cd3be14956f19"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2 and §3, canonical maximally entangled state and projection traces",
+      "statement": "The canonical state pairs an operator and a transposed operator by normalized trace. Matched transpose-paired PVMs yield each projection's normalized trace on the diagonal and zero off diagonal.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 4.2 and §5, constant-sized self-tests",
+      "statement": "The stated finite scenario self-tests maximally entangled states and individual projective measurements at the specified constant size.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstantSize23.born_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the finite Born trace by collapsing the two equal-index conditions of the canonical state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstantSize23.matching_pvm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses idempotence and pairwise orthogonality for the equal and unequal outcomes."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the arbitrary-dimensional maximally entangled and projective measurement self-tests.",
+      "boundary": "The normalized trace formula holds exactly for finite operators and eliminates mismatched outcomes for identical transpose-paired PVMs. The representation rigidity and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantSize23.born_trace",
+          "coverage": "restricted",
+          "note": "Computes the finite Born trace by collapsing the two equal-index conditions of the canonical state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantSize23.matching_pvm",
+          "coverage": "restricted",
+          "note": "Uses idempotence and pairwise orthogonality for the equal and unequal outcomes."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify uniform verification as the target dimension grows.",
+      "boundary": "The ideal trace identity is dimension-uniform. The fixed-size self-testing construction across all dimensions remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated constant number of settings and outcomes.",
+      "boundary": "The reference Born pairing is compiled. The advertised fixed experimental alphabets remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

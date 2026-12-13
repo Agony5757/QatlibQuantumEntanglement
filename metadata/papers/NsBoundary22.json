@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Kai-Siang Chen",
+    "Gelo Noel M. Tabia",
+    "Chellasamy Jebarathinam",
+    "Shiladitya Mal",
+    "Jun-Yi Wu",
+    "Yeong-Cherng Liang"
+  ],
+  "year": "2022",
+  "cite_key": "ChenEtAl2022NsBoundary",
+  "doi": "10.22331/q-2023-07-11-1054",
+  "summary": "The exact finite binary PR probability tables and local support obstruction.",
+  "id": "NsBoundary22",
+  "title": "Quantum correlations on the no-signaling boundary: self-testing and more",
+  "arxiv_id": "2207.13850",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2207.13850v3",
+    "version": "v3",
+    "sha256": "2b38cda3437a8a3e88fb63b1d035f9e0b04b2481989da176db0c0bf21f192a0c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, Eqs. (2)–(4), and §2.5, Eq. (16)",
+      "statement": "The eight PR tables have uniform marginals and their permitted support cannot contain a deterministic local behavior.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, quantum intersection and self-testing",
+      "statement": "The enumerated boundary classes have the stated quantum realizations and device certification properties.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NsBoundary22.uniform_margins",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums over both parties' outcomes for every input and parity label."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NsBoundary22.table_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks nonnegativity and total mass one at each input pair."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NsBoundary22.support_not_local",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows no deterministic local table meets all four input parity requirements."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify classification of quantum correlations on the nonsignaling boundary and corresponding self-tests.",
+      "boundary": "The eight PR tables are positive, normalized and nonsignaling with no supported deterministic local strategy. The quantum boundary classification and device extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NsBoundary22.support_not_local",
+          "coverage": "restricted",
+          "note": "Shows no deterministic local table meets all four input parity requirements."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NsBoundary22.table_normalized",
+          "coverage": "restricted",
+          "note": "Checks nonnegativity and total mass one at each input pair."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NsBoundary22.uniform_margins",
+          "coverage": "restricted",
+          "note": "Sums over both parties' outcomes for every input and parity label."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

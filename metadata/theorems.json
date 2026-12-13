@@ -3173,6 +3173,38 @@
     "statement": "theorem trace_event_eq : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] (ρ : Matrix (A × B) (A × B) ℂ) (E : Matrix A A ℂ) (F : Matrix B B ℂ),\n  (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) E F).trace =\n    (ρ * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) E 1 * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 F)).trace",
     "statement_sha256": "f4d705d75235be769bff93ca860648d8de7f125c6f4680281dc3b24681828c57"
   },
+  "QatlibQuantumEntanglement.Papers.ConstantSize23.born_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/ConstantSize23/MaxEntTraceReference.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConstantSize23.MaxEntTraceReference",
+    "note": "A transpose-paired Born expectation on the finite canonical\nmaximally entangled state is the normalized matrix trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ConstantSize23"
+      }
+    ],
+    "statement": "theorem born_trace : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ),\n  (QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B.transpose).trace =\n    (↑(Fintype.card I))⁻¹ * (A * B).trace",
+    "statement_sha256": "2c9a2e5be898bfd6a5c27207a2986eaddbd9ec3a230b02f18d0b33bcbc8e430b"
+  },
+  "QatlibQuantumEntanglement.Papers.ConstantSize23.matching_pvm": {
+    "file": "QatlibQuantumEntanglement/Papers/ConstantSize23/MaxEntTraceReference.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConstantSize23.MaxEntTraceReference",
+    "note": "Identical transpose-paired projective measurements have no unequal\noutcomes. Each equal outcome has probability equal to its normalized trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ConstantSize23"
+      }
+    ],
+    "statement": "theorem matching_pvm : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {O : Type u_2} [inst_2 : DecidableEq O]\n  (P : O → Matrix I I ℂ),\n  (∀ (a : O), P a * P a = P a) →\n    (∀ (a b : O), a ≠ b → P a * P b = 0) →\n      ∀ (a b : O),\n        (QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector *\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (P a) (P b).transpose).trace =\n          if a = b then (↑(Fintype.card I))⁻¹ * (P a).trace else 0",
+    "statement_sha256": "e8915552fa580aa7867876f6c819027c868a8ac590e8f504d788167242268533"
+  },
   "QatlibQuantumEntanglement.Papers.ConstrainedPM25.affine_parity_oblivious": {
     "file": "QatlibQuantumEntanglement/Papers/ConstrainedPM25/ParityObliviousAffine.lean",
     "module": "QatlibQuantumEntanglement.Papers.ConstrainedPM25.ParityObliviousAffine",
@@ -7424,6 +7456,54 @@
     "statement": "theorem rectangle_disagrees : ∀ {R : Type u_1} {C : Type u_2} [inst : Fintype R] [inst_1 : Fintype C] (A B : R → C → ℝ) (α : R → ℝ) (β : C → ℝ),\n  (∀ (i : R), α i * α i = 1) →\n    (∀ (i : R), ∏ j, A i j = α i) → (∀ (j : C), ∏ i, B i j = β j) → (∏ i, α i) * ∏ j, β j = -1 → ∃ i j, A i j ≠ B i j",
     "statement_sha256": "42231e2462e8d84cd6d22d969d2dfc8128453b78e6a0ca58fe2e21028c211910"
   },
+  "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_anticommutation": {
+    "file": "QatlibQuantumEntanglement/Papers/MajoranaBell25/JordanWignerStep.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MajoranaBell25.JordanWignerStep",
+    "note": "Prefixing two prior generators by Pauli Y preserves their\nanticommutation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MajoranaBell25"
+      }
+    ],
+    "statement": "theorem extend_anticommutation : ∀ {I : Type u_1} [inst : Fintype I] (A B : Matrix I I ℂ),\n  A * B = -(B * A) →\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliY A *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliY B =\n      -(Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliY B *\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliY A)",
+    "statement_sha256": "eae72345c69d6e2d2df4c0d411b19f44007847e2b9a6e2c3fec8da1c55f88b9b"
+  },
+  "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_generator": {
+    "file": "QatlibQuantumEntanglement/Papers/MajoranaBell25/JordanWignerStep.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MajoranaBell25.JordanWignerStep",
+    "note": "Prefixing a prior Hermitian involution by Pauli Y preserves both\nproperties and makes it anticommute with the two new generators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MajoranaBell25"
+      }
+    ],
+    "statement": "theorem extend_generator : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (A : Matrix I I ℂ),\n  A.conjTranspose = A →\n    A * A = 1 →\n      have X := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliX 1;\n      have Z := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliZ 1;\n      have B := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliY A;\n      B.conjTranspose = B ∧ B * B = 1 ∧ X * B = -(B * X) ∧ Z * B = -(B * Z)",
+    "statement_sha256": "e9fa59b7ddc0c5f8e4af06bded0397236c4579628a0b08e687bcf73564afb439"
+  },
+  "QatlibQuantumEntanglement.Papers.MajoranaBell25.new_generators": {
+    "file": "QatlibQuantumEntanglement/Papers/MajoranaBell25/JordanWignerStep.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MajoranaBell25.JordanWignerStep",
+    "note": "The two new generators are Hermitian involutions and anticommute.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MajoranaBell25"
+      }
+    ],
+    "statement": "theorem new_generators : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  have X := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliX 1;\n  have Z := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliZ 1;\n  X.conjTranspose = X ∧ Z.conjTranspose = Z ∧ X * X = 1 ∧ Z * Z = 1 ∧ X * Z = -(Z * X)",
+    "statement_sha256": "1e0e651d6030c6aa6aa3f23143b8a3da76227c02f3a8b4a5048768c2ec25f12c"
+  },
   "QatlibQuantumEntanglement.Papers.MdiClose22.localNoiseAdjoint_separable": {
     "file": "QatlibQuantumEntanglement/Papers/MdiClose22/UniformNonlinear.lean",
     "module": "QatlibQuantumEntanglement.Papers.MdiClose22.UniformNonlinear",
@@ -9054,6 +9134,54 @@
     "statement": "theorem not_ppt_of_range_le_antiDiagonalKernel : ∀ {m n : ℕ} {ρ : Matrix (Fin m × Fin n) (Fin m × Fin n) ℂ},\n  ρ.PosSemidef →\n    ρ ≠ 0 →\n      (∀ (v : Fin m × Fin n → ℂ), ρ.mulVec v ∈ QatlibQuantumEntanglement.Papers.NptSubspace13.antiDiagonalKernel m n) →\n        ¬(Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef ρ).PosSemidef",
     "statement_sha256": "a7d21732c77167acd8f9c5ea7e62e53509f5517f8fec7dc57745c9f6b2b5533f"
   },
+  "QatlibQuantumEntanglement.Papers.NsBoundary22.support_not_local": {
+    "file": "QatlibQuantumEntanglement/Papers/NsBoundary22/FinitePrBoxes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NsBoundary22.FinitePrBoxes",
+    "note": "No deterministic local response pair can have support only on the\npermitted outcomes of any of the eight PR tables.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NsBoundary22"
+      }
+    ],
+    "statement": "theorem support_not_local : ∀ (α β γ : Bool) (A B : Bool → Bool),\n  ¬∀ (x y : Bool), (A x ^^ B y) = QatlibQuantumEntanglement.Papers.NsBoundary22.target α β γ x y",
+    "statement_sha256": "153dbe3719f54080444856698c7a495111a14aba0e224a0058282ca8807badb2"
+  },
+  "QatlibQuantumEntanglement.Papers.NsBoundary22.table_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/NsBoundary22/FinitePrBoxes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NsBoundary22.FinitePrBoxes",
+    "note": "Each probability table is nonnegative and normalized for every\ninput pair. The preceding uniform marginals certify nonsignaling.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NsBoundary22"
+      }
+    ],
+    "statement": "theorem table_normalized : ∀ (α β γ x y : Bool),\n  (∀ (a b : Bool), 0 ≤ QatlibQuantumEntanglement.Papers.NsBoundary22.probability α β γ x y a b) ∧\n    ∑ a, ∑ b, QatlibQuantumEntanglement.Papers.NsBoundary22.probability α β γ x y a b = 1",
+    "statement_sha256": "b396275559358d8de5e33554da326cd34e2259b4cb9e8ca78dbe89dbd72ca217"
+  },
+  "QatlibQuantumEntanglement.Papers.NsBoundary22.uniform_margins": {
+    "file": "QatlibQuantumEntanglement/Papers/NsBoundary22/FinitePrBoxes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NsBoundary22.FinitePrBoxes",
+    "note": "All eight PR tables have uniform Alice and Bob marginal probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NsBoundary22"
+      }
+    ],
+    "statement": "theorem uniform_margins : ∀ (α β γ x y a b : Bool),\n  ∑ b', QatlibQuantumEntanglement.Papers.NsBoundary22.probability α β γ x y a b' = 1 / 2 ∧\n    ∑ a', QatlibQuantumEntanglement.Papers.NsBoundary22.probability α β γ x y a' b = 1 / 2",
+    "statement_sha256": "919acae2c3f605a94ef1cab1ad08c4d7b6d7d3d4028e5094607d091610461d6f"
+  },
   "QatlibQuantumEntanglement.Papers.NumberSsr10.sector_score_attained": {
     "file": "QatlibQuantumEntanglement/Papers/NumberSsr10/TwoCopySectorWeights.lean",
     "module": "QatlibQuantumEntanglement.Papers.NumberSsr10.TwoCopySectorWeights",
@@ -10092,6 +10220,54 @@
     "statement": "theorem mass_eq : ∀ (x y : Bool), QatlibQuantumEntanglement.Papers.PostSpace17.mass x y = 1 / 2",
     "statement_sha256": "723819d472cda8c3c9484d0809e6ae47da2f06dac924184eba19f1119913311e"
   },
+  "QatlibQuantumEntanglement.Papers.PovmSelf18.positive_effect": {
+    "file": "QatlibQuantumEntanglement/Papers/PovmSelf18/TetrahedralQubitPovm.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PovmSelf18.TetrahedralQubitPovm",
+    "note": "Each ideal effect is positive semidefinite and its square is\none half of the effect.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PovmSelf18"
+      }
+    ],
+    "statement": "theorem positive_effect : ∀ (i : Fin 4),\n  Matrix.PosSemidef (QatlibQuantumEntanglement.Papers.PovmSelf18.effect i) ∧\n    QatlibQuantumEntanglement.Papers.PovmSelf18.effect i * QatlibQuantumEntanglement.Papers.PovmSelf18.effect i =\n      (1 / 2) • QatlibQuantumEntanglement.Papers.PovmSelf18.effect i",
+    "statement_sha256": "5a77c5bfa1ff609b2aaabb616c3096fb65934a38ee1758b4c8f9a3e19d564664"
+  },
+  "QatlibQuantumEntanglement.Papers.PovmSelf18.resolution_identity": {
+    "file": "QatlibQuantumEntanglement/Papers/PovmSelf18/TetrahedralQubitPovm.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PovmSelf18.TetrahedralQubitPovm",
+    "note": "The four tetrahedral effects resolve the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PovmSelf18"
+      }
+    ],
+    "statement": "theorem resolution_identity : ∑ i, QatlibQuantumEntanglement.Papers.PovmSelf18.effect i = 1",
+    "statement_sha256": "7f43fbdc5c650dc9766163afad896f41ad9c89a9092ff4245a1f29ca4d320480"
+  },
+  "QatlibQuantumEntanglement.Papers.PovmSelf18.tetrahedral_overlap": {
+    "file": "QatlibQuantumEntanglement/Papers/PovmSelf18/TetrahedralQubitPovm.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PovmSelf18.TetrahedralQubitPovm",
+    "note": "The effects have the tetrahedral Bloch overlap specified in Eq. (14).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PovmSelf18"
+      }
+    ],
+    "statement": "theorem tetrahedral_overlap : ∀ (i j : Fin 4),\n  i ≠ j →\n    ∑ k,\n        QatlibQuantumEntanglement.Papers.PovmSelf18.direction i k *\n          QatlibQuantumEntanglement.Papers.PovmSelf18.direction j k =\n      -1 / 3",
+    "statement_sha256": "14d47e9f5734550072696bf632473a8544ea278eaac564e3d1030b824b628d68"
+  },
   "QatlibQuantumEntanglement.Papers.PptApprox09.partialTranspose_tensorPower": {
     "file": "QatlibQuantumEntanglement/Papers/PptApprox09/TensorPower.lean",
     "module": "QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower",
@@ -11115,6 +11291,38 @@
     ],
     "statement": "theorem four_cycle_certificate : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] (u v x y : V),\n  ‖u‖ = 1 →\n    ‖v‖ = 1 →\n      ‖x‖ = 1 →\n        ‖y‖ = 1 →\n          Real.cos (InnerProductGeometry.angle u x) = inner ℝ u x ∧\n            Real.cos (InnerProductGeometry.angle u y) = inner ℝ u y ∧\n              Real.cos (InnerProductGeometry.angle v x) = inner ℝ v x ∧\n                Real.cos (InnerProductGeometry.angle v y) = inner ℝ v y ∧\n                  0 ≤\n                      InnerProductGeometry.angle u y + InnerProductGeometry.angle v x + InnerProductGeometry.angle v y -\n                        InnerProductGeometry.angle u x ∧\n                    InnerProductGeometry.angle u y + InnerProductGeometry.angle v x + InnerProductGeometry.angle v y -\n                        InnerProductGeometry.angle u x ≤\n                      2 * Real.pi",
     "statement_sha256": "f571e574d2528376f07b9d053346677b328d00c20c9c80e244a506d8b3d4744f"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitGraph18.phase_flip": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitGraph18/GraphPhaseStabilizer.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitGraph18.GraphPhaseStabilizer",
+    "note": "A phase change under a single bit flip equals the adjacent Z signs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitGraph18"
+      }
+    ],
+    "statement": "theorem phase_flip : ∀ {V : Type u_1} {E : Type u_2} [inst : DecidableEq V] (edges : Finset E) (source target : E → V),\n  (∀ e ∈ edges, source e ≠ target e) →\n    ∀ (v : V) (b : V → Bool),\n      QatlibQuantumEntanglement.Papers.QubitGraph18.phase edges source target\n          (QatlibQuantumEntanglement.Papers.QubitGraph18.flip v b) =\n        QatlibQuantumEntanglement.Papers.QubitGraph18.incidentPhase edges source target v b *\n          QatlibQuantumEntanglement.Papers.QubitGraph18.phase edges source target b",
+    "statement_sha256": "2e59ae746fc35e90f9ad22066b615a05d61b06168ba63181d8215f1db1f968e5"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitGraph18.stabilizer_fixes_amplitudes": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitGraph18/GraphPhaseStabilizer.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitGraph18.GraphPhaseStabilizer",
+    "note": "The coefficient action of X at a vertex and Z at its neighbors\nfixes every amplitude of the graph state, with an arbitrary common scale.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitGraph18"
+      }
+    ],
+    "statement": "theorem stabilizer_fixes_amplitudes : ∀ {V : Type u_1} {E : Type u_2} [inst : DecidableEq V] (edges : Finset E) (source target : E → V),\n  (∀ e ∈ edges, source e ≠ target e) →\n    ∀ (v : V) (b : V → Bool) (a : ℂ),\n      ↑(QatlibQuantumEntanglement.Papers.QubitGraph18.incidentPhase edges source target v b) *\n          (a *\n            ↑(QatlibQuantumEntanglement.Papers.QubitGraph18.phase edges source target\n                (QatlibQuantumEntanglement.Papers.QubitGraph18.flip v b))) =\n        a * ↑(QatlibQuantumEntanglement.Papers.QubitGraph18.phase edges source target b)",
+    "statement_sha256": "eaf8ed0b50168ec71f507c78bb94b1849a1342c6b2534eeaae8083095db4565b"
   },
   "QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments_posSemidef": {
     "file": "QatlibQuantumEntanglement/Papers/QubitNonlin20/QubitBlockWitness.lean",
@@ -12311,6 +12519,22 @@
     "statement": "theorem trace_replica_eq_output_purity : ∀ {I : Type u_1} {J : Type u_2} {K : Type u_3} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : Fintype K]\n  [inst_3 : DecidableEq J] [DecidableEq I] (V : K → Matrix J I ℂ) (X : Matrix I I ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X X *\n        QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaOperator V).trace =\n    (QatlibQuantumEntanglement.Papers.RenyiPpt08.krausOutput V X ^ 2).trace",
     "statement_sha256": "ea74b6a957ca8104a8c4797a40d23532fd565e82d6408f8ac2578d7729e0dd42"
   },
+  "QatlibQuantumEntanglement.Papers.RgBell25.born_connector": {
+    "file": "QatlibQuantumEntanglement/Papers/RgBell25/BornConnector.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RgBell25.BornConnector",
+    "note": "Evaluating the contracted operator row in the Born pairing gives\nthe same finite linear combination as applying the connector to the\ninput probabilities. The spectator effect is kept in either evaluation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RgBell25"
+      }
+    ],
+    "statement": "theorem born_connector : ∀ {S : Type u_1} {I : Type u_2} {J : Type u_3} [inst : Fintype S] [inst_1 : Fintype I] [inst_2 : Fintype J] (c : S → ℂ)\n  (M : S → Matrix I I ℂ) (N : Matrix J J ℂ) (ρ : Matrix (I × J) (I × J) ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumEntanglement.Papers.RgBell25.connectorRow c M) N *\n        ρ).trace =\n    ∑ s, c s * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (M s) N * ρ).trace",
+    "statement_sha256": "c56da88c37f2462e77ad7e1539a2aa068872072651b08c03db9a39b88b7a1687"
+  },
   "QatlibQuantumEntanglement.Papers.RobustGame24.perfect_iff_zero_losing": {
     "file": "QatlibQuantumEntanglement/Papers/RobustGame24/PerfectGameSupport.lean",
     "module": "QatlibQuantumEntanglement.Papers.RobustGame24.PerfectGameSupport",
@@ -12470,6 +12694,38 @@
     ],
     "statement": "theorem printed_radicals_at_zero : have t := 0;\n2 * (√(1 - t) + √(1 + t)) ≠ 4 * √2",
     "statement_sha256": "69a8da17d3356e8b0282d9d71e1e38fac09ae337271d3d163365a686b643ef0b"
+  },
+  "QatlibQuantumEntanglement.Papers.SelfReview19.local_born_invariance": {
+    "file": "QatlibQuantumEntanglement/Papers/SelfReview19/IsometricBornInvariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SelfReview19.IsometricBornInvariance",
+    "note": "Independent local rectangular isometries preserve the full bipartite\nBorn pairing, including unequal input and output dimensions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelfReview19"
+      }
+    ],
+    "statement": "theorem local_born_invariance : ∀ {I : Type u_1} {J : Type u_2} {K : Type u_3} {L : Type u_4} [inst : Fintype I] [inst_1 : Fintype J]\n  [inst_2 : Fintype K] [inst_3 : Fintype L] [inst_4 : DecidableEq I] [inst_5 : DecidableEq K] (U : Matrix J I ℂ)\n  (V : Matrix L K ℂ) (ρ : Matrix (I × K) (I × K) ℂ) (A : Matrix I I ℂ) (B : Matrix K K ℂ),\n  U.conjTranspose * U = 1 →\n    V.conjTranspose * V = 1 →\n      have W := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V;\n      (W * ρ * W.conjTranspose *\n            Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (U * A * U.conjTranspose) (V * B * V.conjTranspose)).trace =\n        (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B).trace",
+    "statement_sha256": "874e39bc53d20f1132fe0a2dc2198612dc81e8351364b481c2f9cf1fc042c9a7"
+  },
+  "QatlibQuantumEntanglement.Papers.SelfReview19.trace_isometric_embedding": {
+    "file": "QatlibQuantumEntanglement/Papers/SelfReview19/IsometricBornInvariance.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SelfReview19.IsometricBornInvariance",
+    "note": "A rectangular isometry preserves the Born pairing when both operators\nare embedded by the same isometry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelfReview19"
+      }
+    ],
+    "statement": "theorem trace_isometric_embedding : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : DecidableEq I] (U : Matrix J I ℂ)\n  (ρ E : Matrix I I ℂ),\n  U.conjTranspose * U = 1 → (U * ρ * U.conjTranspose * (U * E * U.conjTranspose)).trace = (ρ * E).trace",
+    "statement_sha256": "f32061122f3763732dbc4e294ec739ae6e4e221a7e42438cd369efacf90d5f14"
   },
   "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le": {
     "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean",
@@ -12709,6 +12965,38 @@
     ],
     "statement": "theorem squeezedCovariance_ppt_iff : ∀ (a c : ℝ),\n  (QatlibQuantumEntanglement.Papers.SimonPpt99.uncertainty\n        (QatlibQuantumEntanglement.Papers.SimonPpt99.reflection *\n            QatlibQuantumEntanglement.Papers.SimonPpt99.squeezedCovariance a c *\n          QatlibQuantumEntanglement.Papers.SimonPpt99.reflection)).PosSemidef ↔\n    1 / 2 ≤ a - |c|",
     "statement_sha256": "951d7393865ec3e73cd37006ef2bcbea831d6699c003065a71d95058d2838763"
+  },
+  "QatlibQuantumEntanglement.Papers.SimpleQudit26.bell_sos": {
+    "file": "QatlibQuantumEntanglement/Papers/SimpleQudit26/QuditBellSos.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SimpleQudit26.QuditBellSos",
+    "note": "The Bell operator equals the scalar envelope minus the four\nnullifier squares for arbitrary finite unitary matrices of the two parties.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SimpleQudit26"
+      }
+    ],
+    "statement": "theorem bell_sos : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype J]\n  [inst_3 : DecidableEq J] (a b c d : ℂ) (A₀ A₁ : QatlibQuantumEntanglement.Papers.SimpleQudit26.Op I)\n  (B₀ B₁ : QatlibQuantumEntanglement.Papers.SimpleQudit26.Op J),\n  Matrix.conjTranspose A₀ * A₀ = 1 ∧ A₀ * Matrix.conjTranspose A₀ = 1 →\n    Matrix.conjTranspose A₁ * A₁ = 1 ∧ A₁ * Matrix.conjTranspose A₁ = 1 →\n      Matrix.conjTranspose B₀ * B₀ = 1 ∧ B₀ * Matrix.conjTranspose B₀ = 1 →\n        Matrix.conjTranspose B₁ * B₁ = 1 ∧ B₁ * Matrix.conjTranspose B₁ = 1 →\n          a * star b + c * star d = 0 →\n            have T₀ :=\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A₀\n                (QatlibQuantumEntanglement.Papers.SimpleQudit26.mixed a b B₀ B₁);\n            have T₁ :=\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A₁\n                (QatlibQuantumEntanglement.Papers.SimpleQudit26.mixed c d B₀ B₁);\n            have L₀ := 1 - T₀;\n            have L₁ := 1 - T₁;\n            T₀ + T₀.conjTranspose + (T₁ + T₁.conjTranspose) =\n              (2 + (star a * a + star b * b + star c * c + star d * d)) • 1 -\n                (1 / 2) •\n                  (L₀.conjTranspose * L₀ + L₀ * L₀.conjTranspose + (L₁.conjTranspose * L₁ + L₁ * L₁.conjTranspose))",
+    "statement_sha256": "228370b37e8674b47db9e457520ecf1cffaad007b25ac67fc819bccc700b1ef1"
+  },
+  "QatlibQuantumEntanglement.Papers.SimpleQudit26.printed_cross_terms_counterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/SimpleQudit26/QuditBellSos.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SimpleQudit26.QuditBellSos",
+    "note": "With α = δ = 1 and β = γ = 0, each of the identically\nprinted Eqs. (17) and (18) gives twice the identity, so Eq. (19)\nfails even for three-dimensional unitary settings.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SimpleQudit26"
+      }
+    ],
+    "statement": "theorem printed_cross_terms_counterexample : ∀ (B₀ B₁ : QatlibQuantumEntanglement.Papers.SimpleQudit26.Op (Fin 3)),\n  Matrix.conjTranspose B₀ * B₀ = 1 →\n    Matrix.conjTranspose B₁ * B₁ = 1 →\n      have X :=\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1\n          (Matrix.conjTranspose (QatlibQuantumEntanglement.Papers.SimpleQudit26.mixed 1 0 B₀ B₁) *\n              QatlibQuantumEntanglement.Papers.SimpleQudit26.mixed 1 0 B₀ B₁ +\n            Matrix.conjTranspose (QatlibQuantumEntanglement.Papers.SimpleQudit26.mixed 0 1 B₀ B₁) *\n              QatlibQuantumEntanglement.Papers.SimpleQudit26.mixed 0 1 B₀ B₁);\n      X + X ≠ 2 • 1",
+    "statement_sha256": "a9783150f30d634aa2adbba9b80f5144c119ef6b2f109a973cfa0104c9fb3fde"
   },
   "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_const": {
     "file": "QatlibQuantumEntanglement/Papers/SingleShot20/IndependentWinningRounds.lean",

@@ -1,0 +1,136 @@
+{
+  "authors": [
+    "Palash Pandya",
+    "Shubhayan Sarkar",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2026",
+  "cite_key": "PandyaEtAl2026SimpleQudit",
+  "summary": "The finite two-setting qudit Bell nullifier decomposition and a counterexample to the printed intermediate Gram sum.",
+  "id": "SimpleQudit26",
+  "title": "Classifying the simplest Bell inequalities beyond qubits and their applications towards self-testing",
+  "arxiv_id": "2602.08469",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2602.08469v1",
+    "version": "v1",
+    "sha256": "114c09403a36732f5450dc8d1422ace615421e1b46bb9ab026e44b7db65af068"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Theorem 1, Eqs. (11)–(15) and (20)",
+      "statement": "The Bell operator equals the stated scalar envelope minus one half of the four nullifier squares under the conjugate coefficient condition.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "p. 3, Eqs. (17)–(20), the intermediate Gram sum as printed",
+      "statement": "The sum of the two printed cross terms is the sum of the four squared coefficient magnitudes times the identity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "p. 3, Eqs. (17)–(20), evaluating the printed operators on the coefficient tuple (1, 0, 0, 1)",
+      "statement": "For this tuple the left side is four times the identity and the right side is twice the identity, so the printed equality fails for arbitrary qutrit unitaries.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Corollary 1.1 and §III, optimal value and extraction",
+      "statement": "The specified Bell families reach the sharp quantum value and certify the identified qutrit reference strategies.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SimpleQudit26.bell_sos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the exact operator identity for arbitrary finite bipartite unitary settings. Bounding the scalar value and extracting the strategy are separate obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SimpleQudit26.printed_cross_terms_counterexample",
+      "claims": [
+        "c003"
+      ],
+      "note": "The explicit coefficient tuple satisfies the stated conjugate relation, and both mismatched operators are computed exactly."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The two printed Gram expressions in Eqs. (17) and (18) sum to twice the scalar displayed in Eq. (19).",
+      "source": {
+        "locator": "p. 3, Eqs. (16)–(21)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2602.08469v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Taking coefficient tuple (1, 0, 0, 1) satisfies Eq. (20). For Bob's unitary measurements each printed Gram expression is twice the identity, so their sum is four times the identity and Eq. (19) gives twice the identity. Direct expansion of the actual four nullifier squares still establishes Theorem 1."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SimpleQudit26.printed_cross_terms_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/SimpleQudit26/QuditBellSos.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SimpleQudit26.bell_sos",
+          "file": "QatlibQuantumEntanglement/Papers/SimpleQudit26/QuditBellSos.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Theorem 1, the sharp value and the qutrit self-testing classification.",
+      "boundary": "The finite Theorem 1 identity is proved with the single stated complex coefficient condition. The printed intermediate Gram sum has an exact counterexample. Optimality and state and measurement extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SimpleQudit26.bell_sos",
+          "coverage": "equivalent",
+          "note": "Proves the exact operator identity for arbitrary finite bipartite unitary settings. Bounding the scalar value and extracting the strategy are separate obligations."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SimpleQudit26.printed_cross_terms_counterexample",
+          "coverage": "equivalent",
+          "note": "The explicit coefficient tuple satisfies the stated conjugate relation, and both mismatched operators are computed exactly."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

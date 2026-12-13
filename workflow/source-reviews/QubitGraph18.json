@@ -1,0 +1,58 @@
+{
+  "paper_id": "QubitGraph18",
+  "source_sha256": "b697ad9eeca676ae463379c886d484fb6253d0341e6af88d21f7255254406f72",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify graph-state stabilizers, Bell optima and robust extraction.",
+      "boundary": "All graph state computational coefficients are fixed by the declared Pauli action. Uniqueness, Bell optimality and robustness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QubitGraph18.phase_flip": {
+              "coverage": "restricted",
+              "note": "Identifies the phase ratio from flipping one vertex as the product of the incident signs."
+            },
+            "QatlibQuantumEntanglement.Papers.QubitGraph18.stabilizer_fixes_amplitudes": {
+              "coverage": "restricted",
+              "note": "Verifies every graph state coefficient with any common complex normalization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify scalability of the graph-state Bell family.",
+      "boundary": "The stabilizer action is uniform over finite edge sets. The Bell-family scaling statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported numbers of settings and correlators.",
+      "boundary": "The explicit edge-phase circuit supports the stabilizer step. The Bell test resource bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

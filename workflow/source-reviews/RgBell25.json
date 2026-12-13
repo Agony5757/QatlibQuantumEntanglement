@@ -1,0 +1,54 @@
+{
+  "paper_id": "RgBell25",
+  "source_sha256": "d0cc7fcd6fd4b8be8f832fd4e1ec2943716db0fd707591b4a8abbd1af05cdf92",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the finite connector construction, tightness and self-testing.",
+      "boundary": "The finite operator contraction agrees exactly with contraction of its Born probabilities. Connector positivity, network tightness and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RgBell25.born_connector": {
+              "coverage": "restricted",
+              "note": "Interchanges the finite coefficient sum, spectator tensor product, multiplication by the state and trace."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the asserted growth of quantum-to-classical quotients.",
+      "boundary": "The finite contraction is uniform in the index set. The claimed Bell-violation growth remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the generated tensor-network reference strategies and measurement resources.",
+      "boundary": "The finite Born evaluation is proved. Network realizations and resource statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

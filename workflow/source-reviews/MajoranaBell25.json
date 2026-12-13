@@ -1,0 +1,62 @@
+{
+  "paper_id": "MajoranaBell25",
+  "source_sha256": "526e322a4140e5b92d79475db22937bf0a2a8b8cfd3a8a26b918b93a41526b02",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Clifford realization, ROCN optimality and the new self-testing equivalence.",
+      "boundary": "The finite Jordan–Wigner Pauli-prefix step preserves all required anticommutation and involution identities. Representation uniqueness, ROCN criteria and device extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MajoranaBell25.new_generators": {
+              "coverage": "restricted",
+              "note": "Checks the two actual new Pauli tensors are Hermitian, involutory and anticommuting."
+            },
+            "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_generator": {
+              "coverage": "restricted",
+              "note": "Preserves each prior generator and checks anticommutation with the new pair."
+            },
+            "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_anticommutation": {
+              "coverage": "restricted",
+              "note": "Lifts anticommutation of any prior pair."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the arbitrary-generator Bell families and scaling results.",
+      "boundary": "The finite prefix step is dimension-uniform. The Bell-family scaling statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the specified reference qubits and measurement counts.",
+      "boundary": "One explicit extra qubit supplies two further Clifford generators. Resource optimality and Bell certification remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
