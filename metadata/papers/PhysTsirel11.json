@@ -1,0 +1,125 @@
+{
+  "authors": [
+    "Miguel Navascues",
+    "Tom Cooney",
+    "David Perez-Garcia",
+    "Ignacio Villanueva"
+  ],
+  "year": "2011",
+  "cite_key": "NavascuesEtAl2011PhysTsirel",
+  "doi": "10.1007/s10701-012-9641-0",
+  "summary": "Finite tensor embeddings and the inverse transport of quantum assemblage effects.",
+  "id": "PhysTsirel11",
+  "title": "A physical approach to Tsirelson's problem",
+  "arxiv_id": "1105.3373",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1105.3373v1",
+    "version": "v1",
+    "sha256": "7d6d87709b06ed97fcd8c85fc2565b1d366d2e2d69ca72414c2041b57752be90"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definitions 2–3, tensor-product embedding",
+      "statement": "Local tensor effects realize commuting effects with the same joint product.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 4, Eqs. (4)–(5) and the recovery step",
+      "statement": "Inverse-square-root transport of the assemblage gives complete positive Alice effects.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 4, Eqs. (6)–(7), and Theorems 5–6",
+      "statement": "The tensor and quansal representations and the stated commutative cases have the full claimed equivalences.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_effect_products",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both products of the local embeddings equal the actual bipartite Kronecker effect."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_left_measurement",
+      "claims": [
+        "c001"
+      ],
+      "note": "Left embedding preserves positivity, normalization and projection."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect_povm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Verifies positivity and completeness using the invertible root and actual transpose in the formula."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.recover_assemblage",
+      "claims": [
+        "c002"
+      ],
+      "note": "Conjugating the transposed effect back by the root recovers the exact operator."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify tensor, commuting and assemblage representations in the physical formulation.",
+      "boundary": "The finite local effects embed with equal commuting products and retain their POVM and projection requirements on the left. Invertible finite assemblage effects are positive, complete and transported back exactly. The purification traces and general theorem remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect_povm",
+          "coverage": "restricted",
+          "note": "Verifies positivity and completeness using the invertible root and actual transpose in the formula."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.recover_assemblage",
+          "coverage": "restricted",
+          "note": "Conjugating the transposed effect back by the root recovers the exact operator."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_effect_products",
+          "coverage": "restricted",
+          "note": "Both products of the local embeddings equal the actual bipartite Kronecker effect."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_left_measurement",
+          "coverage": "restricted",
+          "note": "Left embedding preserves positivity, normalization and projection."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe"
+  }
+}

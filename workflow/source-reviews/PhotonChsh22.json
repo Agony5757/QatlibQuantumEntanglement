@@ -1,0 +1,74 @@
+{
+  "paper_id": "PhotonChsh22",
+  "source_sha256": "a46c03ec9a77cf6fa80acd38d41f7f07cfa97ca08f89a1351f20fce1c67a0306",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the reversible and irreversible single-qubit strategies.",
+      "boundary": "The actual squared complex overlap gives the four phase-dependent Bob probabilities. The win fringe is maximized at π/4 in the stated A and B phase parametrization, with the reported optimum value. The broader reversible classification and the erase strategy remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PhotonChsh22.outcomeProbability_eq": {
+              "coverage": "restricted",
+              "note": "The complex overlap of the output with either X eigenket produces the phase fringe."
+            },
+            "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_eq": {
+              "coverage": "restricted",
+              "note": "All four input pairs give the exact mean for winning bit equal to their conjunction."
+            },
+            "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_at_optimum": {
+              "coverage": "restricted",
+              "note": "The phase π/4 attains the bound in the stated abstract phase parametrization."
+            },
+            "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_le": {
+              "coverage": "restricted",
+              "note": "The norm identity bounds all real phase choices in this family."
+            },
+            "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_optimum_cos_sq": {
+              "coverage": "restricted",
+              "note": "Identifies the attained value with the reported cos-squared value."
+            },
+            "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_at_pi_div_two": {
+              "coverage": "restricted",
+              "note": "Evaluates the phase singled out in the results passage under the stated abstract phase convention."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify the implemented photonic phase and erasure operations.",
+      "boundary": "The formal overlap reproduces the relative phase model. The wave-plate and path circuit implementation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the experimental success rates, counting statistics and optical resource claims.",
+      "boundary": "The theoretical optimum is exact. Experimental error and counting estimates remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

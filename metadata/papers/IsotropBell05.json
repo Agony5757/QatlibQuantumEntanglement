@@ -1,0 +1,130 @@
+{
+  "authors": [
+    "Tsuyoshi Ito",
+    "Hiroshi Imai",
+    "David Avis"
+  ],
+  "year": "2005",
+  "cite_key": "ItoEtAl2005IsotropicBell",
+  "doi": "10.1103/physreva.73.042109",
+  "summary": "Finite isotropic effect probabilities and qutrit white-noise CH contributions.",
+  "id": "IsotropBell05",
+  "title": "Bell inequalities stronger than the CHSH inequality for 3-level isotropic states",
+  "arxiv_id": "quant-ph/0508210",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0508210v2",
+    "version": "v2",
+    "sha256": "8926eb6044ebdc49d91c0df412145496021dee4ea1b102fe1fab9a0ce97b154d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.A–B, the isotropic definition and qutrit white-noise endpoints",
+      "statement": "Finite isotropic probabilities are affine in the mixture parameter and give the displayed distinct white-noise values.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV.B–C, Eqs. (5)–(6) and the comparisons",
+      "statement": "The optimized pure endpoints, CHSH threshold and stronger inequalities have the claimed values and numerical comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.maximallyEntangled_joint",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the maximally entangled projector and exact transpose-flip trace pairing."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.joint_isotropic",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the full finite effect statistics of the actual isotropic state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_whiteNoise",
+      "claims": [
+        "c001"
+      ],
+      "note": "The first probability table at the white-noise endpoint has value minus four ninths."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.relabelled_whiteNoise",
+      "claims": [
+        "c001"
+      ],
+      "note": "The relabelled table gives minus five ninths at the same endpoint."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_affine",
+      "claims": [
+        "c001"
+      ],
+      "note": "The ordinary CH score interpolates exactly at fixed measurement settings."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the qutrit isotropic comparisons and their exact local thresholds.",
+      "boundary": "The joint trace formula and the two white-noise endpoint values are exact. The ordinary CH score is affine for each fixed effect table. The optimized pure endpoint and stronger inequalities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_affine",
+          "coverage": "partial_support",
+          "note": "The ordinary CH score interpolates exactly at fixed measurement settings."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_whiteNoise",
+          "coverage": "partial_support",
+          "note": "The first probability table at the white-noise endpoint has value minus four ninths."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.joint_isotropic",
+          "coverage": "partial_support",
+          "note": "Computes the full finite effect statistics of the actual isotropic state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.maximallyEntangled_joint",
+          "coverage": "partial_support",
+          "note": "Uses the maximally entangled projector and exact transpose-flip trace pairing."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IsotropBell05.relabelled_whiteNoise",
+          "coverage": "partial_support",
+          "note": "The relabelled table gives minus five ninths at the same endpoint."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the search and numerical comparisons for the candidate inequalities.",
+      "boundary": "The fixed-table evaluation is symbolic. Numerical search and facet enumeration remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe"
+  }
+}

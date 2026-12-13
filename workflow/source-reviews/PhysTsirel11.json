@@ -1,0 +1,58 @@
+{
+  "paper_id": "PhysTsirel11",
+  "source_sha256": "7d6d87709b06ed97fcd8c85fc2565b1d366d2e2d69ca72414c2041b57752be90",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify tensor, commuting and assemblage representations in the physical formulation.",
+      "boundary": "The finite local effects embed with equal commuting products and retain their POVM and projection requirements on the left. Invertible finite assemblage effects are positive, complete and transported back exactly. The purification traces and general theorem remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_effect_products": {
+              "coverage": "restricted",
+              "note": "Both products of the local embeddings equal the actual bipartite Kronecker effect."
+            },
+            "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_left_measurement": {
+              "coverage": "restricted",
+              "note": "Left embedding preserves positivity, normalization and projection."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect_povm": {
+              "coverage": "restricted",
+              "note": "Verifies positivity and completeness using the invertible root and actual transpose in the formula."
+            },
+            "QatlibQuantumEntanglement.Papers.PhysTsirel11.recover_assemblage": {
+              "coverage": "restricted",
+              "note": "Conjugating the transposed effect back by the root recovers the exact operator."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "paper_id": "GraphBell21",
+  "source_sha256": "99c183a844f65551331e26307f6fb03c5f12b641df2a76196f103c60bdab6f90",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the graph stabilizer expression and quantum and classical bounds.",
+      "boundary": "Both types of star generator fix the actual signed computational amplitudes and give the exact star Bell eigenvalue. The classical graph bound and optimized vertex sets remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GraphBell21.center_fixes_starKet": {
+              "coverage": "restricted",
+              "note": "Exact center Pauli product fixes all signed amplitudes."
+            },
+            "QatlibQuantumEntanglement.Papers.GraphBell21.leaf_fixes_starKet": {
+              "coverage": "restricted",
+              "note": "Each leaf Pauli product fixes the same amplitude vector."
+            },
+            "QatlibQuantumEntanglement.Papers.GraphBell21.bellAction_starKet": {
+              "coverage": "restricted",
+              "note": "The weighted stabilizer sum acts with the exact star Bell eigenvalue."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the scaling of the star preparation circuit on the device graph.",
+      "boundary": "The finite path schedule gives two layers for every path. The subdivided device-graph star-depth asymptotic remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify the path and star graph preparation circuits.",
+      "boundary": "For arbitrary finite path length, the exact CZ amplitude phase splits into two layers with disjoint supports. Star hardware routing and native gate compilation remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GraphBell21.pathSupport_disjoint_parity": {
+              "coverage": "full",
+              "note": "Distinct edges of equal parity act on disjoint pairs."
+            },
+            "QatlibQuantumEntanglement.Papers.GraphBell21.pathPhase_two_layers": {
+              "coverage": "full",
+              "note": "The two-layer action equals the full computational-basis phase product."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify circuit depth, measurement grouping and device comparisons.",
+      "boundary": "The path-level gate partition verifies constant logical CZ depth for the diagonal part. The optimal grouping, preparation details and evidence from the device experiments remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

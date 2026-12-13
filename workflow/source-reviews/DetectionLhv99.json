@@ -1,0 +1,69 @@
+{
+  "paper_id": "DetectionLhv99",
+  "source_sha256": "b1caa43414a56288b0c3d0db82d8fa7901ecc224b266582a6ccef5ba83bca8cf",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the loss-conditioned correlation and the connection to CH inequalities.",
+      "boundary": "The normalized polar primitives, conditional correlation and symmetrized marginal efficiency are exact for the printed coordinate model. The general measure-theoretic sphere transport and CH derivation remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DetectionLhv99.integral_abs_latitude": {
+              "coverage": "full",
+              "note": "Exact integration over the positive and negative latitude halves."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectionLhv99.angularAverage_eq": {
+              "coverage": "full",
+              "note": "The transverse contribution has zero average over the full azimuth interval."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectionLhv99.conditioned_correlation": {
+              "coverage": "full",
+              "note": "The integrated normalized model has correlation minus the cosine of the setting angle."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the quantitative detector efficiencies and extensions.",
+      "boundary": "The lossy-arm half and symmetric three-quarters efficiency follow from the given model. Symmetric independent losses and full experimental efficiency comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DetectionLhv99.detection_probability": {
+              "coverage": "full",
+              "note": "The uniform latitude density yields detection probability one half."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectionLhv99.symmetric_detection_probability": {
+              "coverage": "full",
+              "note": "A fair role mixture of the lossy and loss-free arms gives three quarters."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

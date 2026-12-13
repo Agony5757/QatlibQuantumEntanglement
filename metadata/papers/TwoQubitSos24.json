@@ -1,0 +1,120 @@
+{
+  "authors": [
+    "Wen-Na Zhao",
+    "Youwang Xiao",
+    "Ming Li",
+    "Li Xu",
+    "Shao-Ming Fei"
+  ],
+  "year": "2024",
+  "cite_key": "ZhaoEtAl2024TwoQubitSos",
+  "doi": "10.1088/1402-4896/ad7536",
+  "summary": "The weighted state-vector sum of squares for finite Bell expressions.",
+  "id": "TwoQubitSos24",
+  "title": "SOS decomposition for general Bell inequalities in two qubits systems and its application to quantum randomness",
+  "arxiv_id": "2409.08467",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2409.08467v1",
+    "version": "v1",
+    "sha256": "8294cca181913164941f66a897f40f830cae5446da7913906963af3d8cc2045a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (3)–(6)",
+      "statement": "The score gap equals a sum weighted by the Bob action norms, and each residual vanishes at equality.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 1 and the optimization and randomness sections",
+      "statement": "The derived measurement choices and device-independent entropy and guessing bounds hold.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.weighted_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands every weighted square of the normalized Bob action and unit Alice action."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.gap_eq_weighted_squares",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums the pointwise identity for arbitrary finite sets of vectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Deducts the score bound from the nonnegative squares."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_eq_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses strict positivity of each weight to recover exactly the vanishing residuals."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the operator SOS derivation and the attaining measurements for the examples.",
+      "boundary": "The post-action real Hilbert formulation proves the exact weighted sum, upper bound and residual criterion. A separate complex operator construction and all optimized measurement examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_eq_iff",
+          "coverage": "restricted",
+          "note": "Uses strict positivity of each weight to recover exactly the vanishing residuals."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_le",
+          "coverage": "restricted",
+          "note": "Deducts the score bound from the nonnegative squares."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.gap_eq_weighted_squares",
+          "coverage": "restricted",
+          "note": "Sums the pointwise identity for arbitrary finite sets of vectors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.weighted_square",
+          "coverage": "restricted",
+          "note": "Expands every weighted square of the normalized Bob action and unit Alice action."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the device-independent guessing and entropy bounds.",
+      "boundary": "The finite vector identity gives its score gap. The device-independent randomness comparisons and entropy bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe"
+  }
+}

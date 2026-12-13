@@ -1,0 +1,51 @@
+{
+  "paper_id": "RandomChsh15",
+  "source_sha256": "f24af1443a1c9c0139395d5b5c1ea0e0005712777d446d3c7311cbf4ec17ec33",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the CHSH saturation in the random and freely independent models.",
+      "boundary": "The finite anticommuting case has exact norm 2√2 by the matrix square and the C-star norm identity. It supplies a concrete saturating regime. Moment limits and the free-product representation remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_fourth_eq": {
+              "coverage": "restricted",
+              "note": "Both finite anticommutators force the fourth power to be eight times the square."
+            },
+            "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_norm_eq_of_anticommute": {
+              "coverage": "restricted",
+              "note": "The trace excludes the zero square and the actual operator norm reaches 2√2."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify almost-sure random matrix and finite truncation convergence.",
+      "boundary": "The formal norm is exact for anticommuting finite pairs. Neither the Haar convergence nor the free truncation limit is proved.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
