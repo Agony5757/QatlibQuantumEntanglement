@@ -1,0 +1,47 @@
+{
+  "paper_id": "UnivRobust26",
+  "source_sha256": "8885ce6863e1eab1bbfc73593d50b907d7bdc39a81cde8fd9dc277e7efb096cb",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the optimized extraction objective, its dual and the robustness relaxations.",
+      "boundary": "A feasible Choi dual slack provides the asserted upper bound on each feasible primal objective. Strong duality and the complete device-independent SDP hierarchy remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.UnivRobust26.choi_objective_le_dual_trace": {
+              "coverage": "restricted",
+              "note": "Uses positivity of the trace pairing and the partial trace constraint to remove the dual slack."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the hierarchy and convergence as the relaxation grows.",
+      "boundary": "The finite weak duality step is exact. Hierarchy convergence and size-dependent statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

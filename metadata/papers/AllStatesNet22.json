@@ -1,0 +1,98 @@
+{
+  "authors": [
+    "Ivan Šupić",
+    "Joseph Bowles",
+    "Marc-Olivier Renou",
+    "Antonio Acín",
+    "Matty J. Hoban"
+  ],
+  "year": "2022",
+  "cite_key": "SupicEtAl2022AllStatesNet",
+  "doi": "10.1038/s41567-023-01945-4",
+  "summary": "Finite statistical invariance of the coordinated complex-conjugation branch.",
+  "id": "AllStatesNet22",
+  "title": "Quantum networks self-test all entangled states",
+  "arxiv_id": "2201.05032",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2201.05032v1",
+    "version": "v1",
+    "sha256": "de16e9778f984193d142f239a7f250beeb8bcce92bb57b7184d1994f917a3438"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2, Eq. (3), conjugate branch",
+      "statement": "Coordinated conjugation of reference states and local measurement effects yields identical finite Born statistics, including an unobserved mixture of the two branches.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2, arbitrary target network self-testing",
+      "statement": "The network correlations certify arbitrary pure entangled states with the stated auxiliary sources, measurements and equivalences.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllStatesNet22.conjugated_born_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses transpose on the global state and both effects, equal to conjugation for physical Hermitian matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllStatesNet22.forgotten_flag_born_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines the two identical real Born values with the exact complementary weights."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the network-assisted certification of arbitrary pure entangled targets.",
+      "boundary": "Simultaneous transposition of finite bipartite states and effects preserves their Born statistics. An unobserved coordinated conjugation flag preserves the same statistics. Network rigidity remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllStatesNet22.conjugated_born_pair",
+          "coverage": "restricted",
+          "note": "Uses transpose on the global state and both effects, equal to conjugation for physical Hermitian matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllStatesNet22.forgotten_flag_born_pair",
+          "coverage": "restricted",
+          "note": "Combines the two identical real Born values with the exact complementary weights."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the network construction uniformly for all party numbers and dimensions.",
+      "boundary": "The bipartite matrix identity is dimension-uniform. The growing network construction remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the auxiliary parties, maximally entangled sources and measurements.",
+      "boundary": "The finite conjugation ambiguity is compiled. The advertised network test resource guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc"
+  }
+}

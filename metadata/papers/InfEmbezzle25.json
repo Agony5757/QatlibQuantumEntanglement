@@ -1,0 +1,123 @@
+{
+  "authors": [
+    "Li Liu"
+  ],
+  "year": "2025",
+  "cite_key": "Liu2025InfiniteEmbezzle",
+  "summary": "The finite purity obstruction to exact catalytic return, with infinite containment left open.",
+  "id": "InfEmbezzle25",
+  "title": "Embezzlement as a \"Self-Test\" for Infinite Copies of Entangled States",
+  "arxiv_id": "2509.05036",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.05036v3",
+    "version": "v3",
+    "sha256": "8d8f6edf12e9e68bddabe2cf201bd9674968810fbe5028fe748cd6aa4473f2b4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2 and §3.1 Definition 2 with Remark 2, finite local obstruction",
+      "statement": "The stated finite local unitary model cannot exactly change the target reduced purity while returning a nonzero-purity catalyst independently.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, infinite containment and converse",
+      "statement": "The operator-algebraic catalytic models obey the stated criteria for containing infinitely many copies or all rational Schmidt spectra.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.tensor_purity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact purity invariant of the local product reduction."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.target_purity_preserved",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines isometric trace invariance with cancellation of the catalyst purity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.exact_return_impossible",
+      "claims": [
+        "c001"
+      ],
+      "note": "Excludes a target whose reduced purity differs from the input."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify exact catalytic embezzlement and the characterization of infinite state containment.",
+      "boundary": "A finite local unitary with an exactly returned independent catalyst preserves the target reduction's purity. The C*-algebraic and infinite containment claims remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.exact_return_impossible",
+          "coverage": "restricted",
+          "note": "Excludes a target whose reduced purity differs from the input."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.target_purity_preserved",
+          "coverage": "restricted",
+          "note": "Combines isometric trace invariance with cancellation of the catalyst purity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.tensor_purity",
+          "coverage": "restricted",
+          "note": "Computes the exact purity invariant of the local product reduction."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the claims about infinitely many copies and infinite resources.",
+      "boundary": "Only finite-dimensional trace identities and the resulting obstruction are proved. The infinite constructions and implications remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the catalyst resources and size requirements.",
+      "boundary": "Exact return with a target purity change is excluded in the finite product model. Catalytic resource sufficiency and general necessity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.exact_return_impossible",
+          "coverage": "restricted",
+          "note": "Excludes a target whose reduced purity differs from the input."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.target_purity_preserved",
+          "coverage": "restricted",
+          "note": "Combines isometric trace invariance with cancellation of the catalyst purity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.tensor_purity",
+          "coverage": "restricted",
+          "note": "Computes the exact purity invariant of the local product reduction."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc"
+  }
+}

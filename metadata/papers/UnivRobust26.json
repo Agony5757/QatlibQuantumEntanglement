@@ -1,0 +1,80 @@
+{
+  "authors": [
+    "Shin-Liang Chen",
+    "Nikolai Miklin"
+  ],
+  "year": "2026",
+  "cite_key": "ChenMiklin2026UniversalRobust",
+  "summary": "Weak duality of the finite Choi extraction problem under the proposed positive slack.",
+  "id": "UnivRobust26",
+  "title": "Universal method for optimized robustness in self-testing of quantum resources",
+  "arxiv_id": "2603.19612",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.19612v1",
+    "version": "v1",
+    "sha256": "8885ce6863e1eab1bbfc73593d50b907d7bdc39a81cde8fd9dc277e7efb096cb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "App. A, Eqs. (A2)–(A5), finite Choi extraction",
+      "statement": "The trace of a feasible dual variable bounds every feasible Choi objective with identity partial trace.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–III and Apps. A–D, optimized robustness and hierarchy",
+      "statement": "The formulation gives the asserted exact optimum and certified robustness for the stated quantum resources.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnivRobust26.choi_objective_le_dual_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses positivity of the trace pairing and the partial trace constraint to remove the dual slack."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the optimized extraction objective, its dual and the robustness relaxations.",
+      "boundary": "A feasible Choi dual slack provides the asserted upper bound on each feasible primal objective. Strong duality and the complete device-independent SDP hierarchy remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivRobust26.choi_objective_le_dual_trace",
+          "coverage": "restricted",
+          "note": "Uses positivity of the trace pairing and the partial trace constraint to remove the dual slack."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the hierarchy and convergence as the relaxation grows.",
+      "boundary": "The finite weak duality step is exact. Hierarchy convergence and size-dependent statements remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc"
+  }
+}

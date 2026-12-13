@@ -635,6 +635,38 @@
     "statement": "theorem score_smul : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (a a' b b' : E) (s t : ℝ),\n  QatlibQuantumEntanglement.Papers.AllIncompat23.score (s • a) (s • a') (t • b) (t • b') =\n    s * t * QatlibQuantumEntanglement.Papers.AllIncompat23.score a a' b b'",
     "statement_sha256": "8153e144027061e52141a1f9a51659c5c7ad6e7b7c78cd45735d9b71ad99bf89"
   },
+  "QatlibQuantumEntanglement.Papers.AllStatesNet22.conjugated_born_pair": {
+    "file": "QatlibQuantumEntanglement/Papers/AllStatesNet22/ConjugationFlag.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllStatesNet22.ConjugationFlag",
+    "note": "Simultaneous transposition of the global state and both local effects\npreserves all finite bipartite Born pairings. For Hermitian matrices the\ntranspose is the entrywise complex conjugate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllStatesNet22"
+      }
+    ],
+    "statement": "theorem conjugated_born_pair : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] (ρ : Matrix (I × J) (I × J) ℂ)\n  (A : Matrix I I ℂ) (B : Matrix J J ℂ),\n  (ρ.transpose * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A.transpose B.transpose).trace =\n    (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B).trace",
+    "statement_sha256": "2282cbd293e454aac6f31c53bc66b835a2052222017aeb9b06422c69e7900bf9"
+  },
+  "QatlibQuantumEntanglement.Papers.AllStatesNet22.forgotten_flag_born_pair": {
+    "file": "QatlibQuantumEntanglement/Papers/AllStatesNet22/ConjugationFlag.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllStatesNet22.ConjugationFlag",
+    "note": "When the coordinated conjugation flag is ignored, mixing the original\nand conjugated realizations keeps every Born statistic the same.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllStatesNet22"
+      }
+    ],
+    "statement": "theorem forgotten_flag_born_pair : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] (ρ : Matrix (I × J) (I × J) ℂ)\n  (A : Matrix I I ℂ) (B : Matrix J J ℂ) (α : ℝ),\n  α * (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B).trace.re +\n      (1 - α) * (ρ.transpose * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A.transpose B.transpose).trace.re =\n    (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B).trace.re",
+    "statement_sha256": "d47a16fba8fd44da72a5939fbd7b4c749c85c8f342915e463bcc1feb03f21141"
+  },
   "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_norm_sq": {
     "file": "QatlibQuantumEntanglement/Papers/AlmostFacet20/CliqueProbabilities.lean",
     "module": "QatlibQuantumEntanglement.Papers.AlmostFacet20.CliqueProbabilities",
@@ -3220,6 +3252,54 @@
     ],
     "statement": "theorem affine_parity_oblivious : ∀ {K : Type u_1} [inst : Fintype K] [inst_1 : DecidableEq K] (mask : Finset K) (i j : K),\n  i ∈ mask →\n    j ∈ mask →\n      i ≠ j →\n        ∀ (c : ℝ) (w : K → ℝ),\n          ∑ x,\n              QatlibQuantumEntanglement.Papers.ConstrainedPM25.parity mask x *\n                QatlibQuantumEntanglement.Papers.ConstrainedPM25.affine c w x =\n            0",
     "statement_sha256": "f5b2e1fb2a3c1c241becc6c32333fee0ad85d74d2d6130c18ee9905859238c66"
+  },
+  "QatlibQuantumEntanglement.Papers.ContextRobust18.adjacent_orthogonal": {
+    "file": "QatlibQuantumEntanglement/Papers/ContextRobust18/KcbsPentagon.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ContextRobust18.KcbsPentagon",
+    "note": "Cyclically adjacent reference vectors are orthogonal, including\nthe edge from the last event back to the first.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContextRobust18"
+      }
+    ],
+    "statement": "theorem adjacent_orthogonal : ∀ (i : Fin 5),\n  ∑ k,\n      QatlibQuantumEntanglement.Papers.ContextRobust18.event i k *\n        QatlibQuantumEntanglement.Papers.ContextRobust18.event (i + 1) k =\n    0",
+    "statement_sha256": "1787616826c90137c2d07e8b5a7da808a3c888f9fbfec8f4bf53e3615d97bb00"
+  },
+  "QatlibQuantumEntanglement.Papers.ContextRobust18.event_unit": {
+    "file": "QatlibQuantumEntanglement/Papers/ContextRobust18/KcbsPentagon.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ContextRobust18.KcbsPentagon",
+    "note": "Each reference event vector has norm one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContextRobust18"
+      }
+    ],
+    "statement": "theorem event_unit : ∀ (i : Fin 5),\n  ∑ k,\n      QatlibQuantumEntanglement.Papers.ContextRobust18.event i k *\n        QatlibQuantumEntanglement.Papers.ContextRobust18.event i k =\n    1",
+    "statement_sha256": "dfe0f8ddbe39121ecf53eb4e3ae00124fe8009cd202f517a04a577ec2a5e366d"
+  },
+  "QatlibQuantumEntanglement.Papers.ContextRobust18.reference_value": {
+    "file": "QatlibQuantumEntanglement/Papers/ContextRobust18/KcbsPentagon.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ContextRobust18.KcbsPentagon",
+    "note": "The five squared overlaps with the unit handle give the primal\nKCBS value square root of five.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContextRobust18"
+      }
+    ],
+    "statement": "theorem reference_value : ∑ i, QatlibQuantumEntanglement.Papers.ContextRobust18.event i 2 ^ 2 = √5",
+    "statement_sha256": "855b12c9c5797cba5456bf905ecc3b99082603067122e82aa1af863f4a2f8265"
   },
   "QatlibQuantumEntanglement.Papers.ConvexAlgo09.exists_signedPauliScore_eq_one": {
     "file": "QatlibQuantumEntanglement/Papers/ConvexAlgo09/PauliFacets.lean",
@@ -6499,6 +6579,54 @@
     "statement": "theorem local_of_parent : ∀ {A : Type u_1} {B : Type u_2} {L : Type u_3} {X : Type u_4} {Y : Type u_5} {U : Type u_6} {V : Type u_7}\n  [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : Fintype L] [inst_3 : Fintype V] [inst_4 : DecidableEq A]\n  [inst_5 : DecidableEq B] [inst_6 : DecidableEq U] [DecidableEq V] (fallback : V) (ρ : Matrix (A × B) (A × B) ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (G : L → Matrix A A ℂ),\n        (∀ (l : L), (G l).PosSemidef) →\n          ∑ l, G l = 1 →\n            ∀ (F : Y → V → Matrix B B ℂ),\n              (∀ (y : Y) (b : V), (F y b).PosSemidef) →\n                (∀ (y : Y), ∑ b, F y b = 1) →\n                  ∀ (readout : X → L → U),\n                    ∃ w response,\n                      (∀ (l : L), 0 ≤ w l) ∧\n                        ∑ l, w l = 1 ∧\n                          (∀ (l : L) (y : Y) (b : V), 0 ≤ response l y b) ∧\n                            (∀ (l : L) (y : Y), ∑ b, response l y b = 1) ∧\n                              ∀ (x : X) (y : Y) (a : U) (b : V),\n                                QatlibQuantumEntanglement.Papers.IncompatLhv15.born ρ\n                                    (QatlibQuantumEntanglement.Papers.IncompatLhv15.marginal G readout x a) (F y b) =\n                                  ∑ l, w l * ((if readout x l = a then 1 else 0) * response l y b)",
     "statement_sha256": "df56cb7ea0ee8fe2a22675f6bbb4db6347f2e300e0af73b89a22222fc8ac9195"
   },
+  "QatlibQuantumEntanglement.Papers.InfEmbezzle25.exact_return_impossible": {
+    "file": "QatlibQuantumEntanglement/Papers/InfEmbezzle25/FiniteCatalystPurity.lean",
+    "module": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.FiniteCatalystPurity",
+    "note": "A target with different reduced purity cannot be exactly\nembezzled while returning the finite catalyst as a product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InfEmbezzle25"
+      }
+    ],
+    "statement": "theorem exact_return_impossible : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : DecidableEq I]\n  [inst_3 : DecidableEq J] (U : Matrix (I × J) (I × J) ℂ) (C : Matrix I I ℂ) (A B : Matrix J J ℂ),\n  U.conjTranspose * U = 1 →\n    (C * C).trace ≠ 0 →\n      (A * A).trace ≠ (B * B).trace →\n        U * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) C A * U.conjTranspose ≠\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) C B",
+    "statement_sha256": "f132e9dbde6994e0f4fa382d2474e94bc6e7ea3484884debcaefd9de081fcf36"
+  },
+  "QatlibQuantumEntanglement.Papers.InfEmbezzle25.target_purity_preserved": {
+    "file": "QatlibQuantumEntanglement/Papers/InfEmbezzle25/FiniteCatalystPurity.lean",
+    "module": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.FiniteCatalystPurity",
+    "note": "Exact finite local unitary return of a nonzero-purity catalyst\nleaves the target reduction's purity unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InfEmbezzle25"
+      }
+    ],
+    "statement": "theorem target_purity_preserved : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : DecidableEq I]\n  [inst_3 : DecidableEq J] (U : Matrix (I × J) (I × J) ℂ) (C : Matrix I I ℂ) (A B : Matrix J J ℂ),\n  U.conjTranspose * U = 1 →\n    (C * C).trace ≠ 0 →\n      U * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) C A * U.conjTranspose =\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) C B →\n        (A * A).trace = (B * B).trace",
+    "statement_sha256": "90ff2a9fdefe0e836131c341aceac7a9dc7f8bc38d5516a01a6132ccddf1480b"
+  },
+  "QatlibQuantumEntanglement.Papers.InfEmbezzle25.tensor_purity": {
+    "file": "QatlibQuantumEntanglement/Papers/InfEmbezzle25/FiniteCatalystPurity.lean",
+    "module": "QatlibQuantumEntanglement.Papers.InfEmbezzle25.FiniteCatalystPurity",
+    "note": "The purity trace of a finite reduction factorizes on independent\ncatalyst and target systems.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InfEmbezzle25"
+      }
+    ],
+    "statement": "theorem tensor_purity : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] (C : Matrix I I ℂ) (A : Matrix J J ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) C A * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) C A).trace =\n    (C * C).trace * (A * A).trace",
+    "statement_sha256": "834e78e174db999e38947681f153648b5826634964a6fcfb85f7fb8c6b04cb62"
+  },
   "QatlibQuantumEntanglement.Papers.IntensityBell20.intensity_chsh_le": {
     "file": "QatlibQuantumEntanglement/Papers/IntensityBell20/IntensityMajority.lean",
     "module": "QatlibQuantumEntanglement.Papers.IntensityBell20.IntensityMajority",
@@ -7503,6 +7631,38 @@
     ],
     "statement": "theorem new_generators : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  have X := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliX 1;\n  have Z := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliZ 1;\n  X.conjTranspose = X ∧ Z.conjTranspose = Z ∧ X * X = 1 ∧ Z * Z = 1 ∧ X * Z = -(Z * X)",
     "statement_sha256": "1e0e651d6030c6aa6aa3f23143b8a3da76227c02f3a8b4a5048768c2ec25f12c"
+  },
+  "QatlibQuantumEntanglement.Papers.MaxEntMub18.fourier_gram_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/MaxEntMub18/FourierGramSum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MaxEntMub18.FourierGramSum",
+    "note": "The actual Fourier coefficients preserve the sum of Gram operators.\nThe phase can be any unit-modulus value allowed in Eq. (14).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MaxEntMub18"
+      }
+    ],
+    "statement": "theorem fourier_gram_sum : ∀ {I : Type u_1} [inst : Fintype I] (n : ℕ) [inst_1 : NeZero n] (phase : ℂ),\n  star phase * phase = 1 →\n    ∀ (B : ZMod n → Matrix I I ℂ),\n      ∑ j,\n          (QatlibQuantumEntanglement.Papers.MaxEntMub18.mixed\n                (QatlibQuantumEntanglement.Papers.MaxEntMub18.fourier n phase) B j).conjTranspose *\n            QatlibQuantumEntanglement.Papers.MaxEntMub18.mixed\n              (QatlibQuantumEntanglement.Papers.MaxEntMub18.fourier n phase) B j =\n        ∑ k, (B k).conjTranspose * B k",
+    "statement_sha256": "8ddf499e4e6cb403ca04a3d2cf58d7e70c8cf4cc222b1d4dab336f62d3469c84"
+  },
+  "QatlibQuantumEntanglement.Papers.MaxEntMub18.gram_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/MaxEntMub18/FourierGramSum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MaxEntMub18.FourierGramSum",
+    "note": "Orthogonal columns with norm one preserve the sum of Bob's\nGram operators, including operator-valued inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MaxEntMub18"
+      }
+    ],
+    "statement": "theorem gram_sum : ∀ {J : Type u_1} {K : Type u_2} {I : Type u_3} [inst : Fintype J] [inst_1 : Fintype K] [inst_2 : Fintype I]\n  [inst_3 : DecidableEq K] (F : Matrix J K ℂ) (B : K → Matrix I I ℂ),\n  F.conjTranspose * F = 1 →\n    ∑ j,\n        (QatlibQuantumEntanglement.Papers.MaxEntMub18.mixed F B j).conjTranspose *\n          QatlibQuantumEntanglement.Papers.MaxEntMub18.mixed F B j =\n      ∑ k, (B k).conjTranspose * B k",
+    "statement_sha256": "43c3d0099b75d21c6ec26dc11e737a7518f47788b0b08f0739ea2a1e6d84490b"
   },
   "QatlibQuantumEntanglement.Papers.MdiClose22.localNoiseAdjoint_separable": {
     "file": "QatlibQuantumEntanglement/Papers/MdiClose22/UniformNonlinear.lean",
@@ -15154,6 +15314,54 @@
     "statement": "theorem link_abs : ∀ (a b : Bool → Bool), |QatlibQuantumEntanglement.Papers.TopoBell24.link a b| = 2",
     "statement_sha256": "80dbf18d2aa357b7cb8a9601aded51baf1f26d97cd71432b2cbfed0c3f75f58d"
   },
+  "QatlibQuantumEntanglement.Papers.ToricQudit25.commute_of_balanced_intersection": {
+    "file": "QatlibQuantumEntanglement/Papers/ToricQudit25/OrientedToricCommute.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ToricQudit25.OrientedToricCommute",
+    "note": "A star and plaquette with zero signed intersection commute,\nin particular disjoint supports and the two-edge cancellation case.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ToricQudit25"
+      }
+    ],
+    "statement": "theorem commute_of_balanced_intersection : ∀ {E : Type u_1} {R : Type u_2} [inst : Fintype E] [inst_1 : CommRing R] (χ : R → ℂ),\n  (∀ (a b : R), χ (a + b) = χ a * χ b) →\n    χ 0 = 1 →\n      ∀ (z t : E → R),\n        QatlibQuantumEntanglement.Papers.ToricQudit25.pairing z t = 0 →\n          ∀ (v : (E → R) → ℂ) (x : E → R),\n            QatlibQuantumEntanglement.Papers.ToricQudit25.plaquette χ z\n                (QatlibQuantumEntanglement.Papers.QuditGraph22.shift t v) x =\n              QatlibQuantumEntanglement.Papers.QuditGraph22.shift t\n                (QatlibQuantumEntanglement.Papers.ToricQudit25.plaquette χ z v) x",
+    "statement_sha256": "b0c88b6db5c7dabe3062da88e14e15dbff32e414aa087500d0da97bc5b49b67a"
+  },
+  "QatlibQuantumEntanglement.Papers.ToricQudit25.intersection_phase": {
+    "file": "QatlibQuantumEntanglement/Papers/ToricQudit25/OrientedToricCommute.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ToricQudit25.OrientedToricCommute",
+    "note": "The oriented commutation factor is the character of the signed\nintersection pairing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ToricQudit25"
+      }
+    ],
+    "statement": "theorem intersection_phase : ∀ {E : Type u_1} {R : Type u_2} [inst : Fintype E] [inst_1 : CommRing R] (χ : R → ℂ),\n  (∀ (a b : R), χ (a + b) = χ a * χ b) →\n    ∀ (z t : E → R) (v : (E → R) → ℂ) (x : E → R),\n      QatlibQuantumEntanglement.Papers.ToricQudit25.plaquette χ z\n          (QatlibQuantumEntanglement.Papers.QuditGraph22.shift t v) x =\n        χ (QatlibQuantumEntanglement.Papers.ToricQudit25.pairing z t) *\n          QatlibQuantumEntanglement.Papers.QuditGraph22.shift t\n            (QatlibQuantumEntanglement.Papers.ToricQudit25.plaquette χ z v) x",
+    "statement_sha256": "c35a9ea6a0fd370929318179ff4e72f8c33ecbfce0a9cebfc762b4a5f3832cd5"
+  },
+  "QatlibQuantumEntanglement.Papers.ToricQudit25.two_edge_cancellation": {
+    "file": "QatlibQuantumEntanglement/Papers/ToricQudit25/OrientedToricCommute.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ToricQudit25.OrientedToricCommute",
+    "note": "With both common edges oriented oppositely in one of the two\noperators, the signed intersection vanishes over every local modulus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ToricQudit25"
+      }
+    ],
+    "statement": "theorem two_edge_cancellation : ∀ {R : Type u_1} [inst : CommRing R] (a b : R),\n  QatlibQuantumEntanglement.Papers.ToricQudit25.pairing ![a, a] ![b, -b] = 0",
+    "statement_sha256": "f2cc132014d56710ff894464cd0510af259d53ccb4319204e70c9e88fb34dccd"
+  },
   "QatlibQuantumEntanglement.Papers.TraceDyn22.correction_threshold": {
     "file": "QatlibQuantumEntanglement/Papers/TraceDyn22/EffectiveTracePart.lean",
     "module": "QatlibQuantumEntanglement.Papers.TraceDyn22.EffectiveTracePart",
@@ -15506,6 +15714,38 @@
     "statement": "theorem local_coefficients_bound : ∀ {ι : Type u_1} {X : Type u_2} [inst : Fintype ι] [inst_1 : Fintype X] [DecidableEq ι] [Nonempty ι]\n  [inst_4 : DecidableEq X] (ρ : Matrix ι ι ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (G : X → Matrix ι ι ℂ) (k : ℝ),\n        0 < k →\n          (∀ (i : X), (G i).trace = 0) →\n            (∀ (i j : X), ((G i).conjTranspose * G j).trace = if i = j then ↑k else 0) →\n              have d := ↑(Fintype.card ι);\n              ∑ i, Complex.normSq (↑(d / k) * (ρ * G i).trace) ≤ (d ^ 2 - d) / k",
     "statement_sha256": "e73f1d465b0ef9a19a87440b292acd1fd7d4e1da1d6f1945191b428d0bf91f26"
   },
+  "QatlibQuantumEntanglement.Papers.TwoQubitRob24.ideal_blocks": {
+    "file": "QatlibQuantumEntanglement/Papers/TwoQubitRob24/IdealBellBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TwoQubitRob24.IdealBellBlocks",
+    "note": "Substituting the actual Pauli settings gives the unnormalized\nidentity-channel Choi matrix, with Bell vector |00⟩ + |11⟩.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQubitRob24"
+      }
+    ],
+    "statement": "theorem ideal_blocks : QatlibQuantumEntanglement.Papers.TwoQubitRob24.blockOperator\n    (QatlibQuantumEntanglement.Papers.FullBloch25.observable ![0, 0, 1])\n    (QatlibQuantumEntanglement.Papers.FullBloch25.observable ![1, 0, 0]) =\n  2 • QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector",
+    "statement_sha256": "97e24ece8be9d425f17f5ad168fc00210a6c5648fadc3bd0d45d8791510bb0c3"
+  },
+  "QatlibQuantumEntanglement.Papers.TwoQubitRob24.ideal_blocks_partialTrace": {
+    "file": "QatlibQuantumEntanglement/Papers/TwoQubitRob24/IdealBellBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TwoQubitRob24.IdealBellBlocks",
+    "note": "Tracing the output of the identity-channel Choi matrix gives\nthe identity on its two-dimensional input, as required for trace preservation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQubitRob24"
+      }
+    ],
+    "statement": "theorem ideal_blocks_partialTrace : Qatlib.Foundations.PureStateMath.PartialTrace\n    (QatlibQuantumEntanglement.Papers.TwoQubitRob24.blockOperator\n      (QatlibQuantumEntanglement.Papers.FullBloch25.observable ![0, 0, 1])\n      (QatlibQuantumEntanglement.Papers.FullBloch25.observable ![1, 0, 0])) =\n  1",
+    "statement_sha256": "f2cd48524efcb0197a7a3b732d8085c16516ea9bd05665d8aa82e39c41b9f9e1"
+  },
   "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_eq_iff": {
     "file": "QatlibQuantumEntanglement/Papers/TwoQubitSos24/StateWeightedSquares.lean",
     "module": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares",
@@ -15665,6 +15905,22 @@
     ],
     "statement": "theorem marginal_eq_half : ∀ (k V a b : ℝ),\n  0 < k →\n    (QatlibQuantumEntanglement.Papers.UnentPhot25.count k V a b +\n          QatlibQuantumEntanglement.Papers.UnentPhot25.count k V a (b + Real.pi)) /\n        (QatlibQuantumEntanglement.Papers.UnentPhot25.count k V a b +\n              QatlibQuantumEntanglement.Papers.UnentPhot25.count k V a (b + Real.pi) +\n            QatlibQuantumEntanglement.Papers.UnentPhot25.count k V (a + Real.pi) b +\n          QatlibQuantumEntanglement.Papers.UnentPhot25.count k V (a + Real.pi) (b + Real.pi)) =\n      1 / 2",
     "statement_sha256": "d301084aacabc7da2f1b16988431b65525529885902986b8ba2c766b00b3e9f2"
+  },
+  "QatlibQuantumEntanglement.Papers.UnivRobust26.choi_objective_le_dual_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/UnivRobust26/FiniteChoiWeakDuality.lean",
+    "module": "QatlibQuantumEntanglement.Papers.UnivRobust26.FiniteChoiWeakDuality",
+    "note": "A feasible dual slack bounds every Choi objective with the\nprescribed identity partial trace. The objective kernel can be the\nweighted sum of the source and transpose-paired reference states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UnivRobust26"
+      }
+    ],
+    "statement": "theorem choi_objective_le_dual_trace : ∀ {D E : ℕ} (Y : Qatlib.Foundations.PureStateMath.Operator D) (Ω K : Matrix (Fin D × Fin E) (Fin D × Fin E) ℂ),\n  Ω.PosSemidef →\n    Qatlib.Foundations.PureStateMath.PartialTrace Ω = 1 →\n      (Qatlib.Foundations.PureStateMath.TensorGate Y 1 - K).PosSemidef → (K * Ω).trace.re ≤ (Matrix.trace Y).re",
+    "statement_sha256": "6f14973e34349a0a079cf95932b3f3acd586fe3efbc4eef3a95747bb7a973619"
   },
   "QatlibQuantumEntanglement.Papers.UnreliableNet25.acceptance_factorizes": {
     "file": "QatlibQuantumEntanglement/Papers/UnreliableNet25/ProductSourcePostselection.lean",
@@ -16687,5 +16943,53 @@
     ],
     "statement": "theorem singletWitness_expectation : ∀ (a b d w z : ℝ),\n  (QatlibQuantumEntanglement.Concepts.Separability.PauliSinglet.singletWitness *\n        QatlibQuantumEntanglement.Papers.XYWitness22.twoSiteMatrix a b d w z).trace =\n    ↑(b - w)",
     "statement_sha256": "bb6961dbb45e8ee66bc1d30311346eb360943678d166ffb39269c8ba1162a144"
+  },
+  "QatlibQuantumEntanglement.Papers.XorRobust12.global_phase_attains": {
+    "file": "QatlibQuantumEntanglement/Papers/XorRobust12/XorPhasePolynomial.lean",
+    "module": "QatlibQuantumEntanglement.Papers.XorRobust12.XorPhasePolynomial",
+    "note": "Varying the global phase reaches the modulus of the polynomial.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XorRobust12"
+      }
+    ],
+    "statement": "theorem global_phase_attains : ∀ {N : Type u_1} [inst : Fintype N] [inst_1 : DecidableEq N] (f : (N → Bool) → ℝ) (θ : N → ℝ),\n  ∃ t ∈ Set.Icc (-Real.pi) Real.pi,\n    QatlibQuantumEntanglement.Papers.XorRobust12.score f t θ =\n      ‖QatlibQuantumEntanglement.Papers.XorRobust12.polynomial f fun i => Complex.exp (↑(θ i) * Complex.I)‖",
+    "statement_sha256": "ff8751c7b27f29bd73ef4c2f27a7b726a98ee981bcd69bc91408a557df459453"
+  },
+  "QatlibQuantumEntanglement.Papers.XorRobust12.score_eq_real_part": {
+    "file": "QatlibQuantumEntanglement/Papers/XorRobust12/XorPhasePolynomial.lean",
+    "module": "QatlibQuantumEntanglement.Papers.XorRobust12.XorPhasePolynomial",
+    "note": "Equation (5) holds for any finite set of players and any real\ncoefficient table.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XorRobust12"
+      }
+    ],
+    "statement": "theorem score_eq_real_part : ∀ {N : Type u_1} [inst : Fintype N] [inst_1 : DecidableEq N] (f : (N → Bool) → ℝ) (t : ℝ) (θ : N → ℝ),\n  QatlibQuantumEntanglement.Papers.XorRobust12.score f t θ =\n    (Complex.exp (↑t * Complex.I) *\n        QatlibQuantumEntanglement.Papers.XorRobust12.polynomial f fun i => Complex.exp (↑(θ i) * Complex.I)).re",
+    "statement_sha256": "75a96cf2e7c6a8b4c4822872dc995cb224cdc4d970d92ea501dea6554082d39a"
+  },
+  "QatlibQuantumEntanglement.Papers.XorRobust12.score_le_modulus": {
+    "file": "QatlibQuantumEntanglement/Papers/XorRobust12/XorPhasePolynomial.lean",
+    "module": "QatlibQuantumEntanglement.Papers.XorRobust12.XorPhasePolynomial",
+    "note": "Every choice of global phase is bounded by the modulus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XorRobust12"
+      }
+    ],
+    "statement": "theorem score_le_modulus : ∀ {N : Type u_1} [inst : Fintype N] [inst_1 : DecidableEq N] (f : (N → Bool) → ℝ) (t : ℝ) (θ : N → ℝ),\n  QatlibQuantumEntanglement.Papers.XorRobust12.score f t θ ≤\n    ‖QatlibQuantumEntanglement.Papers.XorRobust12.polynomial f fun i => Complex.exp (↑(θ i) * Complex.I)‖",
+    "statement_sha256": "90e465cfe5fb92a4e817250bb777c25797297a4045bba424d97428a452071638"
   }
 }

@@ -1,0 +1,109 @@
+{
+  "authors": [
+    "Eloïc Vallée",
+    "Owidiusz Makuta",
+    "Patrick Emonts",
+    "Rhine Samajdar",
+    "Jordi Tura"
+  ],
+  "year": "2025",
+  "cite_key": "ValleeEtAl2025ToricQudit",
+  "summary": "Finite toric star–plaquette commutation from signed Weyl phase cancellation.",
+  "id": "ToricQudit25",
+  "title": "Tailoring Bell inequalities to the qudit toric code and self testing",
+  "arxiv_id": "2512.00146",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.00146v1",
+    "version": "v1",
+    "sha256": "363f4c31781f32e5f013e8225691dd0a67e1bc94d83e1d40e0cf7fcf7f5301b7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, Eqs. (3)–(4), oriented star and plaquette terms",
+      "statement": "The signed intersection controls the Weyl commutation phase and a zero signed pairing gives commuting toric operators.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and §III, optimal violation and code-space inference",
+      "statement": "The constructed inequalities have the stated optimal values and certify the toric subspace at the reported test sizes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ToricQudit25.intersection_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the Weyl shift law with the character composed with the signed pairing."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ToricQudit25.commute_of_balanced_intersection",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exact commutation for any finite zero signed intersection."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ToricQudit25.two_edge_cancellation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the modular cancellation of two shared edges with opposite orientation products."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the toric stabilizers, Bell optima and entire reference subspace self-test.",
+      "boundary": "The finite Weyl phase is exactly the signed intersection pairing, including the two opposing shared-edge cancellation. Bell optimality and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ToricQudit25.commute_of_balanced_intersection",
+          "coverage": "restricted",
+          "note": "Proves exact commutation for any finite zero signed intersection."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ToricQudit25.intersection_phase",
+          "coverage": "restricted",
+          "note": "Uses the Weyl shift law with the character composed with the signed pairing."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ToricQudit25.two_edge_cancellation",
+          "coverage": "restricted",
+          "note": "Computes the modular cancellation of two shared edges with opposite orientation products."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the family as the toric lattice and local dimension vary.",
+      "boundary": "The signed pairing theorem is uniform over finite edge sets and moduli. The scalable Bell and self-testing theorems remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the published local site and measurement resources.",
+      "boundary": "The finite operator support and phases are compiled. The test-resource comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc"
+  }
+}

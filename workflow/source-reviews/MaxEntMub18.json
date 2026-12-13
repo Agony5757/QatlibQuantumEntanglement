@@ -1,0 +1,51 @@
+{
+  "paper_id": "MaxEntMub18",
+  "source_sha256": "8d9d0b5d44909abab5c43a43060c22c304a7513d38a9e34e8592a468522d379b",
+  "library_commit": "b34e12480a9733cb3fc5f5a2a03e142275054cdc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the modified Bell upper bound, saturation and qutrit self-testing.",
+      "boundary": "The actual Fourier coefficients preserve Bob's full operator Gram sum for every unit phase. Establishing the operator bound, saturation and extraction remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxEntMub18.gram_sum": {
+              "coverage": "generalization",
+              "note": "Expands the operator-valued Gram product under a rectangular isometry of the coefficient space."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxEntMub18.fourier_gram_sum": {
+              "coverage": "restricted",
+              "note": "Specializes to the actual normalized additive character for every positive modulus and unit phase."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify dimension-uniform quantum bounds for the modified Bell family.",
+      "boundary": "The Fourier cancellation holds in all positive finite setting dimensions. The dimension-dependent Bell optimum remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
