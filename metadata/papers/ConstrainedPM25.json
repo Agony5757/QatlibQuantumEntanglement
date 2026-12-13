@@ -1,0 +1,80 @@
+{
+  "authors": [
+    "Ritesh K. Singh",
+    "Souradeep Sasmal",
+    "S. Nautiyal",
+    "A. K. Pan"
+  ],
+  "year": "2025",
+  "cite_key": "SinghEtAl2025ConstrainedPM",
+  "summary": "Exact finite parity blindness of affine preparation-response tables.",
+  "id": "ConstrainedPM25",
+  "title": "Self-testing in a constrained prepare-measure scenario sans assuming quantum dimension",
+  "arxiv_id": "2505.19581",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2505.19581v1",
+    "version": "v1",
+    "sha256": "7224a184af67a69eaa6359525d69c0fbc1f9f863cb1945bdb1e4611998238d2a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(4), finite affine response model",
+      "statement": "The two parity-class sums coincide for affine responses and every mask involving at least two distinct labels.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, quantum realization and scalable certification",
+      "statement": "The stated optimal preparation-measure experiments self-test the devices without a fixed dimension.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstrainedPM25.affine_parity_oblivious",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pairs strings by a coordinate flip for the constant and each single-bit term."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify constrained preparation statistics and device-independent inference.",
+      "boundary": "The affine finite parity sums vanish exactly for every mask containing two distinct indices. The dimension-free bound and isometric state conclusions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstrainedPM25.affine_parity_oblivious",
+          "coverage": "restricted",
+          "note": "Pairs strings by a coordinate flip for the constant and each single-bit term."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "authors": [
+    "Cédric Bamps",
+    "Stefano Pironio"
+  ],
+  "year": "2015",
+  "cite_key": "BampsPironio2015TiltedSos",
+  "doi": "10.1103/physreva.91.052111",
+  "summary": "The exact untilted two-square CHSH decomposition in an arbitrary finite representation.",
+  "id": "TiltedSos15",
+  "title": "Sum-of-squares decompositions for a family of CHSH-like inequalities and their application to self-testing",
+  "arxiv_id": "1504.06960",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1504.06960v1",
+    "version": "v1",
+    "sha256": "f7f52fe32b85abd8e99fc21da427929c57da65f3f6cac28ae4cf476e68d9d788"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2), zero tilt",
+      "statement": "The shifted CHSH operator for commuting bipartite dichotomic operators is the stated two-square expression.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, arbitrary tilt and robustness",
+      "statement": "The nonzero-tilt decompositions and reconstruction bounds satisfy the stated operator and self-testing claims.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TiltedSos15.chsh_sos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands both residuals at the real coefficient and uses only the involution and commutation relations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the tilted family sum-of-squares decompositions and robust extraction.",
+      "boundary": "The zero-tilt noncommutative two-square identity is exact for arbitrary finite involutions with bipartite commutation. The remaining tilted identities and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TiltedSos15.chsh_sos",
+          "coverage": "restricted",
+          "note": "Expands both residuals at the real coefficient and uses only the involution and commutation relations."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad"
+  }
+}

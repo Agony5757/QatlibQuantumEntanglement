@@ -1,0 +1,55 @@
+{
+  "paper_id": "SteerFrame16",
+  "source_sha256": "82830bcbaf2e9588fb4349f2c97b96b81229a7674659ff0150eee296018d2f28",
+  "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad",
+  "dimensions": {
+    "math": {
+      "target": "Verify the assemblage moment framework and device-independent steering bounds.",
+      "boundary": "The local-hidden-state reconstruction gives positive finite conditional matrices with common normalized marginal. Moment relaxations and SDP quantifiers remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SteerFrame16.assemblage_pos": {
+              "coverage": "restricted",
+              "note": "Forms a finite positive weighted sum of hidden states."
+            },
+            "QatlibQuantumEntanglement.Papers.SteerFrame16.common_marginal": {
+              "coverage": "restricted",
+              "note": "Sums out conditional responses to the same state at every input."
+            },
+            "QatlibQuantumEntanglement.Papers.SteerFrame16.marginal_trace": {
+              "coverage": "restricted",
+              "note": "Carries the hidden-state trace normalization to the assemblage."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify steering robustness and incompatibility quantification.",
+      "boundary": "The mathematical LHS baseline is exact. Quantitative robustness and incompatibility bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "authors": [
+    "Qing Zhou",
+    "Xin-Yu Xu",
+    "Shuai Zhao",
+    "Yi-Zheng Zhen",
+    "Li Li",
+    "Nai-Le Liu",
+    "Kai Chen"
+  ],
+  "year": "2021",
+  "cite_key": "ZhouEtAl2021GhzMeasure",
+  "summary": "Exact complementary overlaps and the four-party counterexample to the printed tilted GHZ measurement family.",
+  "id": "GhzMeasure21",
+  "title": "Robust self-testing of multipartite GHZ-state measurements in quantum networks",
+  "arxiv_id": "2112.13239",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2112.13239v1",
+    "version": "v1",
+    "sha256": "1d2900fbeb6ed87ae661e9c7ede6d5b79bc7959d6327a1d0e5c44f47c4bf3588"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 5, complementary outcomes and phase relation",
+      "statement": "Opposite phases on the complementary labels give orthogonal tilted reference vectors.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "p. 5, printed tilted GSM family",
+      "statement": "The printed all-bit parity phase gives an orthogonal measurement family at the ideal angle on four sites.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–IV, shared isometry and robustness",
+      "statement": "Observed conditional network correlations certify the claimed ideal measurement, including the quantitative robust bound.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.complement_overlap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the two-term inner product under exact finite support."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.complementary_orthogonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the overlap for an opposite phase choice."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_four_site_overlap",
+      "claims": [
+        "c002"
+      ],
+      "note": "Evaluates the two complementary four-site outcomes in the displayed convention."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_endpoint_overlap",
+      "claims": [
+        "c002"
+      ],
+      "note": "At the allowed balanced angle their inner product is one."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The printed parity phase fails to make two complementary four-party GHZ measurement vectors orthogonal.",
+      "source": {
+        "locator": "p. 5, tilted GHZ eigenstate formula preceding GSMθ",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2112.13239v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For four sites, both the all-zero and all-one labels have printed phase +1. Their two branch coefficients are interchanged, so the overlap is twice their product, and it is one at the balanced angle."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.complement_overlap",
+          "file": "QatlibQuantumEntanglement/Papers/GhzMeasure21/TiltedGhzBasisOverlap.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_four_site_overlap",
+          "file": "QatlibQuantumEntanglement/Papers/GhzMeasure21/TiltedGhzBasisOverlap.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_endpoint_overlap",
+          "file": "QatlibQuantumEntanglement/Papers/GhzMeasure21/TiltedGhzBasisOverlap.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the tilted GHZ measurement and its robust network certification.",
+      "boundary": "Complementary overlaps are exact, and the printed even-parity choice gives measured vectors with inner product one at four parties and the balanced angle. Corrected all-outcome certification remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.complement_overlap",
+          "coverage": "restricted",
+          "note": "Computes the two-term inner product under exact finite support."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.complementary_orthogonal",
+          "coverage": "restricted",
+          "note": "Evaluates the overlap for an opposite phase choice."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_endpoint_overlap",
+          "coverage": "partial_support",
+          "note": "At the allowed balanced angle their inner product is one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_four_site_overlap",
+          "coverage": "partial_support",
+          "note": "Evaluates the two complementary four-site outcomes in the displayed convention."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify experimental and noise-robust measurement certification.",
+      "boundary": "The printed ideal endpoint has an exact nonorthogonality witness. Quantum-network robustness and experimental performance remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad"
+  }
+}

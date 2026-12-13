@@ -1,0 +1,58 @@
+{
+  "paper_id": "TensorCert19",
+  "source_sha256": "c28025e80c74102052971cecfb3c11e1773cad22e235c418515a38ee551de2a3",
+  "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad",
+  "dimensions": {
+    "math": {
+      "target": "Verify conversion from single-copy certification to tensor-product certification.",
+      "boundary": "Average saturation and normalized independent-prefix conditioning are exact. Deriving independence and the full device state remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TensorCert19.supported_score_saturates": {
+              "coverage": "restricted",
+              "note": "A nonnegative weighted deficit sum forces each supported deficit to vanish."
+            },
+            "QatlibQuantumEntanglement.Papers.TensorCert19.independent_conditioning": {
+              "coverage": "restricted",
+              "note": "Normalizes an independent finite outcome by its prefix mass."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify parallel scaling using fixed input alphabets.",
+      "boundary": "The finite saturation step is size-uniform. The certification of growing products remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify reduced input and test complexity.",
+      "boundary": "Finite normalized score algebra is exact. The claimed protocol resource guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

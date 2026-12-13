@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Sadra Boreiri",
+    "Nicolas Brunner",
+    "Pavel Sekatski"
+  ],
+  "year": "2025",
+  "cite_key": "BoreiriEtAl2025UnreliableNet",
+  "doi": "10.1103/bqwm-ll5y",
+  "summary": "Exact finite diagonal postselection of independent sources under product acceptance.",
+  "id": "UnreliableNet25",
+  "title": "Bell nonlocality in quantum networks with unreliable sources: Loophole-free postelection via self-testing",
+  "arxiv_id": "2501.14027",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2501.14027v1",
+    "version": "v1",
+    "sha256": "f82eb55d8f9127ec9b84bf7852d0cb1d6fa7e0a22554e4afadf7b60660f0c807"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Propositions 1–2 and Eqs. (2)–(3), finite diagonal effects",
+      "statement": "Product acceptance in the independent-source model preserves independence under positive-mass conditioning.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, general quantum network postselection",
+      "statement": "The fair-sampling equivalence, quantum model and source-loss examples satisfy the stated guarantees.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnreliableNet25.acceptance_factorizes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Factors the success probability over all source labels."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnreliableNet25.posterior_factorizes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Moves normalization inside the finite product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnreliableNet25.posterior_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks normalization when accepted source masses are positive."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the fair-sampling and postselection statements.",
+      "boundary": "The independent finite diagonal weights have exact product acceptance and posterior factorization. The arbitrary quantum network filtering and converse remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnreliableNet25.acceptance_factorizes",
+          "coverage": "restricted",
+          "note": "Factors the success probability over all source labels."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnreliableNet25.posterior_factorizes",
+          "coverage": "restricted",
+          "note": "Moves normalization inside the finite product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnreliableNet25.posterior_normalized",
+          "coverage": "restricted",
+          "note": "Checks normalization when accepted source masses are positive."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the source-loss and robustness comparisons.",
+      "boundary": "The finite success mass is exactly the product of local successful masses. Quantum implementation and loss tolerance remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad"
+  }
+}

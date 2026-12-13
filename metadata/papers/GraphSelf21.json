@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Kishor Bharti",
+    "Maharshi Ray",
+    "Zhen-Peng Xu",
+    "Masahito Hayashi",
+    "Leong-Chuan Kwek",
+    "Adán Cabello"
+  ],
+  "year": "2021",
+  "cite_key": "BhartiEtAl2021GraphSelf",
+  "doi": "10.1103/prxquantum.3.030344",
+  "summary": "The finite real event-projector Gram feasibility constraints.",
+  "id": "GraphSelf21",
+  "title": "Graph-Theoretic Framework for Self-Testing in Bell Scenarios",
+  "arxiv_id": "2104.13035",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2104.13035v1",
+    "version": "v1",
+    "sha256": "1dff189367e8108cc91567de46ba9bf466fd24a260aa950b8e440af7ccf91ae1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2), orthogonal projector Gram model",
+      "statement": "The event vectors of a normalized state and orthogonal edge projectors give feasible Gram constraints.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VI, theta uniqueness and measurement reconstruction",
+      "statement": "The dual conditions imply the distinct reported self-tests and robustness results.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphSelf21.gram_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the positive actual Gram matrix of the event columns."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphSelf21.event_constraints",
+      "claims": [
+        "c001"
+      ],
+      "note": "Obtains the normalized state entry and the event diagonal constraints by idempotence."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphSelf21.edge_constraint",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses product orthogonality to compute the edge entry."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the graph-based self-test and the theta optimization.",
+      "boundary": "The real finite projector representation yields a positive Gram witness with normalized state entry, event diagonals and exclusivity edge zeros. Uniqueness, dual constraints and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphSelf21.edge_constraint",
+          "coverage": "restricted",
+          "note": "Uses product orthogonality to compute the edge entry."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphSelf21.event_constraints",
+          "coverage": "restricted",
+          "note": "Obtains the normalized state entry and the event diagonal constraints by idempotence."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphSelf21.gram_pos",
+          "coverage": "restricted",
+          "note": "Uses the positive actual Gram matrix of the event columns."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad"
+  }
+}

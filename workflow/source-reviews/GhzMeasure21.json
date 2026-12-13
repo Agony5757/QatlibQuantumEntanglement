@@ -1,0 +1,65 @@
+{
+  "paper_id": "GhzMeasure21",
+  "source_sha256": "1d2900fbeb6ed87ae661e9c7ede6d5b79bc7959d6327a1d0e5c44f47c4bf3588",
+  "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad",
+  "dimensions": {
+    "math": {
+      "target": "Verify the tilted GHZ measurement and its robust network certification.",
+      "boundary": "Complementary overlaps are exact, and the printed even-parity choice gives measured vectors with inner product one at four parties and the balanced angle. Corrected all-outcome certification remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzMeasure21.complement_overlap": {
+              "coverage": "restricted",
+              "note": "Computes the two-term inner product under exact finite support."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzMeasure21.complementary_orthogonal": {
+              "coverage": "restricted",
+              "note": "Evaluates the overlap for an opposite phase choice."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_four_site_overlap": {
+              "coverage": "partial_support",
+              "note": "Evaluates the two complementary four-site outcomes in the displayed convention."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzMeasure21.printed_endpoint_overlap": {
+              "coverage": "partial_support",
+              "note": "At the allowed balanced angle their inner product is one."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify experimental and noise-robust measurement certification.",
+      "boundary": "The printed ideal endpoint has an exact nonorthogonality witness. Quantum-network robustness and experimental performance remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

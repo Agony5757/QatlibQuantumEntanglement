@@ -1,0 +1,96 @@
+{
+  "authors": [
+    "Ivan Šupić",
+    "Daniel Cavalcanti",
+    "Joseph Bowles"
+  ],
+  "year": "2019",
+  "cite_key": "SupicEtAl2019TensorCert",
+  "doi": "10.22331/q-2021-03-23-418",
+  "summary": "Finite saturation and product-conditioning steps in the parallel certification argument.",
+  "id": "TensorCert19",
+  "title": "Device-independent certification of tensor products of quantum states using single-copy self-testing protocols",
+  "arxiv_id": "1909.12759",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.12759v6",
+    "version": "v6",
+    "sha256": "c28025e80c74102052971cecfb3c11e1773cad22e235c418515a38ee551de2a3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and its proof, conditional score averaging",
+      "statement": "Supported conditional tests attain the upper bound whenever their normalized average does, and independent next outcomes have their marginal probability after conditioning.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, parallel extraction and input resources",
+      "statement": "The conditional Bell tests certify the stated tensor product with the reported inputs and quantitative behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorCert19.supported_score_saturates",
+      "claims": [
+        "c001"
+      ],
+      "note": "A nonnegative weighted deficit sum forces each supported deficit to vanish."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TensorCert19.independent_conditioning",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalizes an independent finite outcome by its prefix mass."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify conversion from single-copy certification to tensor-product certification.",
+      "boundary": "Average saturation and normalized independent-prefix conditioning are exact. Deriving independence and the full device state remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorCert19.independent_conditioning",
+          "coverage": "restricted",
+          "note": "Normalizes an independent finite outcome by its prefix mass."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TensorCert19.supported_score_saturates",
+          "coverage": "restricted",
+          "note": "A nonnegative weighted deficit sum forces each supported deficit to vanish."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify parallel scaling using fixed input alphabets.",
+      "boundary": "The finite saturation step is size-uniform. The certification of growing products remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify reduced input and test complexity.",
+      "boundary": "Finite normalized score algebra is exact. The claimed protocol resource guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad"
+  }
+}
