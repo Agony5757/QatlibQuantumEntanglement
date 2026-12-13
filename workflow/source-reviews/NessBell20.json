@@ -1,0 +1,55 @@
+{
+  "paper_id": "NessBell20",
+  "source_sha256": "9c2d90dfb66040d17b00ea5c92659f1af3a95ffd64885590fc7dc9d3e6c32f8f",
+  "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4",
+  "dimensions": {
+    "math": {
+      "target": "Verify the nonequilibrium X-state correlations, Bell tests and thermodynamic comparisons.",
+      "boundary": "The actual finite density gives the diagonal Cartesian tensor. With nonnegative real coherences the maximum pair-square sum yields Eq. (10) exactly and the candidate score crosses two precisely above energy one. The dynamical preparation, general Horodecki optimum and I3322 comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NessBell20.correlation_eq": {
+              "coverage": "restricted",
+              "note": "Evaluates the actual complex matrix trace for every Cartesian pair."
+            },
+            "QatlibQuantumEntanglement.Papers.NessBell20.energy_eq_pair_max": {
+              "coverage": "restricted",
+              "note": "Nonnegative coherences identify the larger planar singular magnitude and reduce the three pair sums."
+            },
+            "QatlibQuantumEntanglement.Papers.NessBell20.visibility_iff": {
+              "coverage": "restricted",
+              "note": "The candidate value crosses two exactly at energy one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reservoirs, temperatures and operational trade-offs in the physical examples.",
+      "boundary": "The fixed-state tensor and Bell energy are exact. Thermodynamic steady-state, current and entropy-production comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "authors": [
+    "Le Phuc Thinh"
+  ],
+  "year": "2019",
+  "cite_key": "Thinh2019QuantumBell",
+  "summary": "Exact cosine coordinates and the necessary angular four-cycle inequalities for real quantum correlators.",
+  "id": "QuantumBell19",
+  "title": "Computing quantum Bell inequalities",
+  "arxiv_id": "1909.05472",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.05472v1",
+    "version": "v1",
+    "sha256": "4058e4d8c292737fedab1c34337eafc3a25729fef5ec9933217f1bcc0c776c3d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, angular four-cycle constraints",
+      "statement": "For unit vectors, each four-cycle gives a cosine coordinate and two angular inequalities.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, larger-cycle and SDP results",
+      "statement": "The remaining exact set descriptions and optimization procedures give the computed quantum Bell inequalities.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.cosine_coordinate",
+      "claims": [
+        "c001"
+      ],
+      "note": "The angle formula reduces to the normalized inner product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_lower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two triangle inequalities along the other three edges bound the fourth."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_upper",
+      "claims": [
+        "c001"
+      ],
+      "note": "Negating one direction converts the lower bound into the complementary upper bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.four_cycle_certificate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Packages the four actual pairings and the two constraints."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Cor(3,3) characterizations and resulting quantum Bell expressions.",
+      "boundary": "Unit-vector pairings give the actual cosine coordinates. Triangle inequalities and sign flips give both sharp angular constraints on each four-cycle orientation. The full Cor(3,3) characterization and SDP optimizations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_lower",
+          "coverage": "restricted",
+          "note": "Two triangle inequalities along the other three edges bound the fourth."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_upper",
+          "coverage": "restricted",
+          "note": "Negating one direction converts the lower bound into the complementary upper bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.cosine_coordinate",
+          "coverage": "restricted",
+          "note": "The angle formula reduces to the normalized inner product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantumBell19.four_cycle_certificate",
+          "coverage": "restricted",
+          "note": "Packages the four actual pairings and the two constraints."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4"
+  }
+}

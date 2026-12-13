@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Kun Zhang",
+    "Jin Wang"
+  ],
+  "year": "2020",
+  "cite_key": "ZhangWang2020NessBell",
+  "doi": "10.1007/s11128-021-03086-0",
+  "summary": "The full Cartesian correlation tensor and candidate CHSH energy of the real-coherence X-state.",
+  "id": "NessBell20",
+  "title": "Entanglement versus Bell nonlocality of quantum nonequilibrium steady states",
+  "arxiv_id": "2005.03835",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2005.03835v2",
+    "version": "v2",
+    "sha256": "9c2d90dfb66040d17b00ea5c92659f1af3a95ffd64885590fc7dc9d3e6c32f8f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2), (9), (10), X-state correlation and CHSH energy",
+      "statement": "The real-coherence X-state tensor and its two-largest-pair square sum give the displayed CHSH diagnostic.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V",
+      "statement": "The open-system dynamics and thermodynamic driving have the reported entanglement and Bell-score behavior.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NessBell20.correlation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the actual complex matrix trace for every Cartesian pair."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NessBell20.energy_eq_pair_max",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegative coherences identify the larger planar singular magnitude and reduce the three pair sums."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NessBell20.visibility_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The candidate value crosses two exactly at energy one."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the nonequilibrium X-state correlations, Bell tests and thermodynamic comparisons.",
+      "boundary": "The actual finite density gives the diagonal Cartesian tensor. With nonnegative real coherences the maximum pair-square sum yields Eq. (10) exactly and the candidate score crosses two precisely above energy one. The dynamical preparation, general Horodecki optimum and I3322 comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NessBell20.correlation_eq",
+          "coverage": "restricted",
+          "note": "Evaluates the actual complex matrix trace for every Cartesian pair."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NessBell20.energy_eq_pair_max",
+          "coverage": "restricted",
+          "note": "Nonnegative coherences identify the larger planar singular magnitude and reduce the three pair sums."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NessBell20.visibility_iff",
+          "coverage": "restricted",
+          "note": "The candidate value crosses two exactly at energy one."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reservoirs, temperatures and operational trade-offs in the physical examples.",
+      "boundary": "The fixed-state tensor and Bell energy are exact. Thermodynamic steady-state, current and entropy-production comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4"
+  }
+}

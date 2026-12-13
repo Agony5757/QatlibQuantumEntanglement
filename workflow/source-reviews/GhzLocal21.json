@@ -1,0 +1,66 @@
+{
+  "paper_id": "GhzLocal21",
+  "source_sha256": "a786e9e2cb8112dc7d35b4c8c52eeb1013e6f71377ca03c14c3c4698214d1178",
+  "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4",
+  "dimensions": {
+    "math": {
+      "target": "Verify the finite parity, local score and threshold-dependent hidden-variable predictions.",
+      "boundary": "The Mermin expression has absolute value two for each deterministic table. Under perfect parity agreement on detected labels, the four unconditional setting-specific detection rates sum to at most three. The stochastic threshold model and distributional claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzLocal21.score_abs_eq_two": {
+              "coverage": "restricted",
+              "note": "Checks all local signs before conditioning."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzLocal21.some_failed_setting": {
+              "coverage": "restricted",
+              "note": "The ideal sign pattern contradicts the deterministic score."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_sum_le_three": {
+              "coverage": "restricted",
+              "note": "Each hidden label misses at least one detected setting under perfect agreement."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_some_le": {
+              "coverage": "restricted",
+              "note": "At least one of four unconditional setting rates is at most 3/4."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reported detection and score behavior for increasing thresholds.",
+      "boundary": "The finite conditional constraint holds at any fixed detection sets. The stated stochastic large-threshold behavior remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the experimental efficiency and coincidence comparisons.",
+      "boundary": "At least one setting has unconditional detection probability at most three quarters in the finite perfect-parity restriction. The experiment-specific conditional efficiencies and simulations remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

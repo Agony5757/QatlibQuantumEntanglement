@@ -1,0 +1,63 @@
+{
+  "paper_id": "FreqBinBell16",
+  "source_sha256": "391e156ba80066baef183393caf6909d92d71ba1b757bebe6cb87147a277f6a1",
+  "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4",
+  "dimensions": {
+    "math": {
+      "target": "Verify coincidence normalization, phase scores and the optical Bell-violation model.",
+      "boundary": "The four-detector and shifted two-detector equations reduce to the same exact visibility. The chosen phase shifts give the displayed trigonometric CHSH score, its universal phase envelope and attainment. The input Glauber and detector models remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FreqBinBell16.twoDetector_eq": {
+              "coverage": "restricted",
+              "note": "The phase shift by π flips the interference term and cancels the common rate."
+            },
+            "QatlibQuantumEntanglement.Papers.FreqBinBell16.fourDetector_eq": {
+              "coverage": "restricted",
+              "note": "Signed coincidence counts cancel the background and expose the visibility factor."
+            },
+            "QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore_eq": {
+              "coverage": "restricted",
+              "note": "The two primed shifts reduce the four correlations to a cosine-minus-sine expression."
+            },
+            "QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore_attained": {
+              "coverage": "restricted",
+              "note": "The explicit phase gives the positive envelope."
+            },
+            "QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore_abs_le": {
+              "coverage": "restricted",
+              "note": "The exact squared trigonometric identity bounds all phases."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the detector, timing, sampling and count comparisons.",
+      "boundary": "The two-detector identity is verified in the stated visibility model. The acquisition-rate, uncertainty and measurement comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

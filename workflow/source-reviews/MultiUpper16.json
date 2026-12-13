@@ -1,0 +1,55 @@
+{
+  "paper_id": "MultiUpper16",
+  "source_sha256": "4b7c3b6b762d17005832e7ba26db843e2ca122cfb3414118f7cc4161bb66d49f",
+  "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4",
+  "dimensions": {
+    "math": {
+      "target": "Verify the general Bell functional bounds and the multipartite quantum dimension estimates.",
+      "boundary": "Finite normalized local averaging preserves both deterministic interval endpoints, and signed weights give the total-variation bound. Construction of source operators for all measurement choices and the dimension estimates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MultiUpper16.local_interval": {
+              "coverage": "restricted",
+              "note": "A normalized convex combination preserves the two original bounds."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiUpper16.signed_value_abs_le": {
+              "coverage": "restricted",
+              "note": "The triangle inequality gives the signed total-variation multiplier."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiUpper16.totalVariation_eq_one": {
+              "coverage": "restricted",
+              "note": "Positive normalized weights have exactly unit variation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the growth restrictions in dimension and number of parties.",
+      "boundary": "The finite averaging lemmas are uniform in the label and setting types. The source's dimension exponents and asymptotic comparison results remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

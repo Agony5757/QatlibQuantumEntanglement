@@ -1,0 +1,62 @@
+{
+  "paper_id": "LiangBell08",
+  "source_sha256": "1e628cdc66f8b6cb5f5531be60df96ef403368acece67a204780d4676efbaeb7",
+  "library_commit": "211b84fafedc5651dba728ee8fa2ae4f79f58be4",
+  "dimensions": {
+    "math": {
+      "target": "Verify the correlation representation and the thesis's main Bell and entanglement results.",
+      "boundary": "The signed marginal and product coordinates give a two-way inverse for a normalized binary table. The setting-independent marginals are recovered exactly. The thesis's broader state, multi-copy and Bell optimization results remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments_roundtrip": {
+              "coverage": "full",
+              "note": "The inverse reconstructs all four values from arbitrary normalized data."
+            },
+            "QatlibQuantumEntanglement.Papers.LiangBell08.moments_roundtrip": {
+              "coverage": "full",
+              "note": "The affine inverse has normalized sum and returns all three input coordinates."
+            },
+            "QatlibQuantumEntanglement.Papers.LiangBell08.recovered_marginals": {
+              "coverage": "full",
+              "note": "The opposite-side setting coordinate cancels in each marginal expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reported high-dimensional and multi-copy behavior.",
+      "boundary": "The exact result is the binary coordinate identity. High-dimensional, asymptotic and multi-copy bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the operational comparisons of states and measurements.",
+      "boundary": "The moment table uses three real coordinates per normalized binary setting pair. Operational hidden-nonlocality and measurement comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -2596,6 +2596,70 @@
     "statement": "theorem uniformCorrection_order : ∀ {m n : ℕ} (Φ : QatlibQuantumEntanglement.Papers.CpDistance25.FiniteMap m n) (k : ℝ),\n  0 ≤ k →\n    ∀ {X : Matrix (Fin m) (Fin m) ℂ},\n      X.PosSemidef → ((Φ + ↑k • QatlibQuantumEntanglement.Papers.CpDistance25.traceIdentity m n) X - Φ X).PosSemidef",
     "statement_sha256": "dd527b2cd273e0049cdbb3cfdb5fa26414feb41d68be99c419f3ca0072075df3"
   },
+  "QatlibQuantumEntanglement.Papers.CustomSos23.bound_of_certificate": {
+    "file": "QatlibQuantumEntanglement/Papers/CustomSos23/FiniteSosCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates",
+    "note": "In each finite representation, an evaluated certificate\n(C I-S=sum_k Q_k^*Q_k) proves the upper Bell value on any density.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CustomSos23"
+      }
+    ],
+    "statement": "theorem bound_of_certificate : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : Fintype K] [inst_2 : DecidableEq I] (ρ S : Matrix I I ℂ)\n  (M : ℝ) (Q : K → Matrix I I ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 → ↑M • 1 - S = QatlibQuantumEntanglement.Papers.CustomSos23.squares Q → (ρ * S).trace.re ≤ M",
+    "statement_sha256": "536674491f6e14a891554396a471a04cf1f4139d6f29bc1c2498c1d6d72597c9"
+  },
+  "QatlibQuantumEntanglement.Papers.CustomSos23.equality_of_annihilation": {
+    "file": "QatlibQuantumEntanglement/Papers/CustomSos23/FiniteSosCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates",
+    "note": "When each evaluated residual annihilates the density, the same\ncertificate gives exact attainment of the finite Bell bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CustomSos23"
+      }
+    ],
+    "statement": "theorem equality_of_annihilation : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : Fintype K] [inst_2 : DecidableEq I] (ρ S : Matrix I I ℂ)\n  (M : ℝ) (Q : K → Matrix I I ℂ),\n  ρ.trace = 1 →\n    ↑M • 1 - S = QatlibQuantumEntanglement.Papers.CustomSos23.squares Q →\n      (∀ (k : K), Q k * ρ = 0) → (ρ * S).trace.re = M",
+    "statement_sha256": "70679798a2c2f36514f99efccbf1e9b3461b05113e2229bc6b3ff4eefba435e4"
+  },
+  "QatlibQuantumEntanglement.Papers.CustomSos23.squares_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/CustomSos23/FiniteSosCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates",
+    "note": "Evaluation of the formal sum of squares gives a positive operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CustomSos23"
+      }
+    ],
+    "statement": "theorem squares_posSemidef : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : Fintype K] (Q : K → Matrix I I ℂ),\n  (QatlibQuantumEntanglement.Papers.CustomSos23.squares Q).PosSemidef",
+    "statement_sha256": "70f77d8dcb1a67306b2d020b2ebaa5b97cb9912e648514fdbcbf1b9e8931bcf0"
+  },
+  "QatlibQuantumEntanglement.Papers.CustomSos23.squares_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/CustomSos23/FiniteSosCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates",
+    "note": "Its expectation is the sum of the individual square expectations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CustomSos23"
+      }
+    ],
+    "statement": "theorem squares_trace : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : Fintype K] (ρ : Matrix I I ℂ) (Q : K → Matrix I I ℂ),\n  (ρ * QatlibQuantumEntanglement.Papers.CustomSos23.squares Q).trace.re =\n    ∑ k, (ρ * ((Q k).conjTranspose * Q k)).trace.re",
+    "statement_sha256": "ffb72c3e996905c00ceb2f2970edcf63ef032d51bd3d3dc839ee948a6234c825"
+  },
   "QatlibQuantumEntanglement.Papers.CvBellCtx26.feasible_coarsen": {
     "file": "QatlibQuantumEntanglement/Papers/CvBellCtx26/FiniteBinning.lean",
     "module": "QatlibQuantumEntanglement.Papers.CvBellCtx26.FiniteBinning",
@@ -3348,6 +3412,102 @@
     "statement": "theorem residual_gram : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] (D : Matrix A A ℂ) (Y : Matrix B B ℂ),\n  (QatlibQuantumEntanglement.Papers.ElegantBell24.residual D Y).conjTranspose *\n      QatlibQuantumEntanglement.Papers.ElegantBell24.residual D Y =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (D.conjTranspose * D) 1 +\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (Y * Y.conjTranspose) -\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D Y + (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D Y).conjTranspose)",
     "statement_sha256": "fcaaf732adceba117a0f3bbc79cd87f70fdb9e7f9c18e49c2e427e017eafd5e7"
   },
+  "QatlibQuantumEntanglement.Papers.ElegantBound24.group_energy": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantBound24.ElegantDirectionBound",
+    "note": "The fourth Hadamard row is the all-positive sum. The four\nrows preserve four times the total squared norm.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElegantBound24"
+      }
+    ],
+    "statement": "theorem group_energy : ∀ {E : Type u_1} [inst : SeminormedAddCommGroup E] [InnerProductSpace ℝ E] (b₁ b₂ b₃ b₄ : E),\n  ∑ i, ‖QatlibQuantumEntanglement.Papers.ElegantBound24.groups b₁ b₂ b₃ b₄ i‖ ^ 2 + ‖b₁ + b₂ + b₃ + b₄‖ ^ 2 =\n    4 * (‖b₁‖ ^ 2 + ‖b₂‖ ^ 2 + ‖b₃‖ ^ 2 + ‖b₄‖ ^ 2)",
+    "statement_sha256": "869c5ea82291d637ff483e5a0d7def84340b2f6f6d0337fef05100dc1636aace"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantBound24.group_energy_le": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantBound24.ElegantDirectionBound",
+    "note": "Four unit directions give grouped energy at most sixteen.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElegantBound24"
+      }
+    ],
+    "statement": "theorem group_energy_le : ∀ {E : Type u_1} [inst : SeminormedAddCommGroup E] [InnerProductSpace ℝ E] (b₁ b₂ b₃ b₄ : E),\n  ‖b₁‖ = 1 →\n    ‖b₂‖ = 1 →\n      ‖b₃‖ = 1 → ‖b₄‖ = 1 → ∑ i, ‖QatlibQuantumEntanglement.Papers.ElegantBound24.groups b₁ b₂ b₃ b₄ i‖ ^ 2 ≤ 16",
+    "statement_sha256": "e7d4532d85c405925fee9a3d76d830f94bf7f53f3fcce66a6591fa7be6da8490"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantBound24.ordered_coefficient_counterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantBound24.ElegantDirectionBound",
+    "note": "An anisotropic rank-one correlation can put all of its score into\nthe second group. Assigning the second singular value zero to that\ngroup fails for these allowed unit directions in the first inequality of Eq. (9).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ElegantBound24"
+      }
+    ],
+    "statement": "theorem ordered_coefficient_counterexample : have b₁ := 1;\nhave b₂ := -1;\nhave b₃ := 1;\nhave b₄ := -1;\nhave q := QatlibQuantumEntanglement.Papers.ElegantBound24.groups b₁ b₂ b₃ b₄;\nhave lam := ![1, 0, 0];\n∑ i, lam i * ‖q i‖ = 0 ∧ q 1 = 4",
+    "statement_sha256": "a4a30e6a97ea32dffec16cf8b45d7a405b2e00b440b5bcca5eb63cf76765c0be"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantBound24.ElegantDirectionBound",
+    "note": "A normalized rank-one Cartesian correlation is realized by an actual\ntwo-qubit density with all six real X-state parameters equal to 1/4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ElegantBound24"
+      }
+    ],
+    "statement": "theorem rank_one_state : have ρ := QatlibQuantumEntanglement.Papers.NessBell20.density (1 / 4) (1 / 4) (1 / 4) (1 / 4) (1 / 4) (1 / 4);\nρ.PosSemidef ∧\n  ρ.trace = 1 ∧\n    ∀ (x y : Fin 3 → ℝ),\n      QatlibQuantumEntanglement.Papers.NessBell20.correlation (1 / 4) (1 / 4) (1 / 4) (1 / 4) (1 / 4) (1 / 4) x y =\n        x 0 * y 0",
+    "statement_sha256": "5833d364d57a42a2c87c7d3b3d0d8d0417268d2221c488e4b80d8797f7f89616"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantBound24.rank_one_state_ordered_coefficient_failure": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantBound24.ElegantDirectionBound",
+    "note": "The score of the explicit rank-one state is four for the chosen\ndirections, although the first weighted expression in Eq. (9) is zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ElegantBound24"
+      }
+    ],
+    "statement": "theorem rank_one_state_ordered_coefficient_failure : have e := ![1, 0, 0];\nhave c := QatlibQuantumEntanglement.Papers.NessBell20.correlation (1 / 4) (1 / 4) (1 / 4) (1 / 4) (1 / 4) (1 / 4) e;\nhave z₁ := c e + c (-e) - c e - c (-e);\nhave z₂ := c e - c (-e) + c e - c (-e);\nhave z₃ := c e - c (-e) - c e + c (-e);\nhave g := QatlibQuantumEntanglement.Papers.ElegantBound24.groups 1 (-1) 1 (-1);\nhave lam := ![1, 0, 0];\nz₁ + z₂ + z₃ = 4 ∧ ∑ i, lam i * ‖g i‖ = 0",
+    "statement_sha256": "131341c193695f9015ac8df9865822386064f76bb5f31cb8493e4be0592df09f"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantBound24.score_le_of_pairing_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantBound24/ElegantDirectionBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantBound24.ElegantDirectionBound",
+    "note": "A verified bound on each individual pairing yields the stated\nquadratic Cauchy–Schwarz bound. The admissibility of the three pairing\ncoefficients is an explicit hypothesis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElegantBound24"
+      }
+    ],
+    "statement": "theorem score_le_of_pairing_bounds : ∀ {E : Type u_1} [inst : SeminormedAddCommGroup E] [InnerProductSpace ℝ E] (b₁ b₂ b₃ b₄ : E) (lam z : Fin 3 → ℝ),\n  ‖b₁‖ = 1 →\n    ‖b₂‖ = 1 →\n      ‖b₃‖ = 1 →\n        ‖b₄‖ = 1 →\n          (∀ (i : Fin 3), 0 ≤ lam i) →\n            (∀ (i : Fin 3), z i ≤ lam i * ‖QatlibQuantumEntanglement.Papers.ElegantBound24.groups b₁ b₂ b₃ b₄ i‖) →\n              ∑ i, z i ≤ 4 * √(∑ i, lam i ^ 2)",
+    "statement_sha256": "3429b2ded2719c3ae309d148da1c8af58030fa318f87543821f46a280cee8780"
+  },
   "QatlibQuantumEntanglement.Papers.EnhRealign20.limitingWitness_scalar_min": {
     "file": "QatlibQuantumEntanglement/Papers/EnhRealign20/CorrelationComparison.lean",
     "module": "QatlibQuantumEntanglement.Papers.EnhRealign20.CorrelationComparison",
@@ -3620,6 +3780,86 @@
     "statement": "theorem oneBall_certified_by_vertices : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] [Nonempty I] (S : Set (I → ℝ)),\n  Convex ℝ S →\n    (∀ (s : Bool) (i : I), QatlibQuantumEntanglement.Papers.FiniteBellAct23.signedAxis s i ∈ S) →\n      ∀ (x : I → ℝ), ∑ i, |x i| ≤ 1 → x ∈ S",
     "statement_sha256": "db675a92974dcb1003c3ed33dac2763203d35050a7d849dd39cd54626a408e33"
   },
+  "QatlibQuantumEntanglement.Papers.FreqBinBell16.fourDetector_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/FreqBinBell16/FrequencyBinVisibility.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FreqBinBell16.FrequencyBinVisibility",
+    "note": "The four rates in Eq. (6) give the phase fringe in Eq. (4)\nindependently of the common acquisition factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FreqBinBell16"
+      }
+    ],
+    "statement": "theorem fourDetector_eq : ∀ (G N k phase : ℝ),\n  0 < k →\n    G + N ≠ 0 →\n      QatlibQuantumEntanglement.Papers.OpticDisord25.correlation\n          (QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k phase 1)\n          (QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k phase (-1))\n          (QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k phase (-1))\n          (QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k phase 1) =\n        QatlibQuantumEntanglement.Papers.FreqBinBell16.visibility G N * Real.cos phase",
+    "statement_sha256": "c0e6efe5d36a2a5a6980f2b6fe30c0d5153e64316fcf398d8467c1eba11a573e"
+  },
+  "QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore_abs_le": {
+    "file": "QatlibQuantumEntanglement/Papers/FreqBinBell16/FrequencyBinVisibility.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FreqBinBell16.FrequencyBinVisibility",
+    "note": "The entire real-delay fringe is bounded in magnitude by the\nattainable envelope for nonnegative visibility.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FreqBinBell16"
+      }
+    ],
+    "statement": "theorem shiftedScore_abs_le : ∀ (V phase : ℝ), 0 ≤ V → |QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore V phase| ≤ 2 * √2 * V",
+    "statement_sha256": "03c61ef44dfa8a536abf7fe42574a5ce8db5791a842a7858146e9bd0e723513f"
+  },
+  "QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore_attained": {
+    "file": "QatlibQuantumEntanglement/Papers/FreqBinBell16/FrequencyBinVisibility.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FreqBinBell16.FrequencyBinVisibility",
+    "note": "A phase of minus π/4 yields the positive envelope value.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FreqBinBell16"
+      }
+    ],
+    "statement": "theorem shiftedScore_attained : ∀ (V : ℝ), QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore V (-(Real.pi / 4)) = 2 * √2 * V",
+    "statement_sha256": "95ef6db82dc44aefe56653885eafefdde2137007b2448de1aa7211d3539b1fbb"
+  },
+  "QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/FreqBinBell16/FrequencyBinVisibility.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FreqBinBell16.FrequencyBinVisibility",
+    "note": "The time-dependent phase expression of the source's Eq. (9).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FreqBinBell16"
+      }
+    ],
+    "statement": "theorem shiftedScore_eq : ∀ (V phase : ℝ),\n  QatlibQuantumEntanglement.Papers.FreqBinBell16.shiftedScore V phase = 2 * V * (Real.cos phase - Real.sin phase)",
+    "statement_sha256": "83f190a8d43c30bddbf6df786e915ff99a3d894d508ec85a953e58b116245a44"
+  },
+  "QatlibQuantumEntanglement.Papers.FreqBinBell16.twoDetector_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/FreqBinBell16/FrequencyBinVisibility.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FreqBinBell16.FrequencyBinVisibility",
+    "note": "The two-detector alternative has exactly the same visibility as the\nfour-detector expression at a fixed delay.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FreqBinBell16"
+      }
+    ],
+    "statement": "theorem twoDetector_eq : ∀ (G N k phase : ℝ),\n  k ≠ 0 →\n    G + N ≠ 0 →\n      (QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k phase 1 -\n            QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k (phase + Real.pi) 1) /\n          (QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k phase 1 +\n            QatlibQuantumEntanglement.Papers.FreqBinBell16.counts G N k (phase + Real.pi) 1) =\n        QatlibQuantumEntanglement.Papers.FreqBinBell16.visibility G N * Real.cos phase",
+    "statement_sha256": "5e021e970e98ebb076d89543011a0b82a577d432797fec4a44081186a7bc5537"
+  },
   "QatlibQuantumEntanglement.Papers.FullBloch25.correlation_eq": {
     "file": "QatlibQuantumEntanglement/Papers/FullBloch25/FullBlochCorrelations.lean",
     "module": "QatlibQuantumEntanglement.Papers.FullBloch25.FullBlochCorrelations",
@@ -3858,6 +4098,70 @@
     ],
     "statement": "theorem witness_trace : ∀ (c q r : ℝ),\n  (QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness c *\n          QatlibQuantumEntanglement.Papers.GhzDeath08.dephasedGhz q r).trace.re =\n    c - (1 + 3 * q + 4 * q * r) / 8",
     "statement_sha256": "ac461a94b1744ac375eeee2c2c72d54b73c4656d984691ab522a657d5f72a65f"
+  },
+  "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_some_le": {
+    "file": "QatlibQuantumEntanglement/Papers/GhzLocal21/GhzPostselection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection",
+    "note": "At least one of the perfect postselected setting samples has\nunconditioned detection probability at most three quarters.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GhzLocal21"
+      }
+    ],
+    "statement": "theorem perfect_detection_some_le : ∀ {H : Type u_1} [inst : Fintype H] (q : H → ℝ) (a b c : H → Bool → Bool) (detect : H → Fin 4 → Bool),\n  (∀ (h : H), 0 ≤ q h) →\n    ∑ h, q h = 1 →\n      (∀ (h : H) (i : Fin 4),\n          detect h i = true →\n            QatlibQuantumEntanglement.Papers.GhzLocal21.parity (a h) (b h) (c h) i =\n              QatlibQuantumEntanglement.Papers.GhzLocal21.ideal i) →\n        ∃ i, (QatlibQuantumEntanglement.Papers.LogicalBell12.probability q fun h => detect h i) ≤ 3 / 4",
+    "statement_sha256": "0c9599f58c785e2088856f1e3ed3647e13af47442b01a14d72e76343b9243be4"
+  },
+  "QatlibQuantumEntanglement.Papers.GhzLocal21.perfect_detection_sum_le_three": {
+    "file": "QatlibQuantumEntanglement/Papers/GhzLocal21/GhzPostselection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection",
+    "note": "If a setting's finite detected sample agrees perfectly with the ideal\nparity, the sum of its four unconditioned detection rates is at most three.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GhzLocal21"
+      }
+    ],
+    "statement": "theorem perfect_detection_sum_le_three : ∀ {H : Type u_1} [inst : Fintype H] (q : H → ℝ) (a b c : H → Bool → Bool) (detect : H → Fin 4 → Bool),\n  (∀ (h : H), 0 ≤ q h) →\n    ∑ h, q h = 1 →\n      (∀ (h : H) (i : Fin 4),\n          detect h i = true →\n            QatlibQuantumEntanglement.Papers.GhzLocal21.parity (a h) (b h) (c h) i =\n              QatlibQuantumEntanglement.Papers.GhzLocal21.ideal i) →\n        (∑ i, QatlibQuantumEntanglement.Papers.LogicalBell12.probability q fun h => detect h i) ≤ 3",
+    "statement_sha256": "bcaeda239b068b4fca822c4326294b688dcde91f6960aed256d7685f8d694e90"
+  },
+  "QatlibQuantumEntanglement.Papers.GhzLocal21.score_abs_eq_two": {
+    "file": "QatlibQuantumEntanglement/Papers/GhzLocal21/GhzPostselection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection",
+    "note": "Every deterministic assignment has absolute Mermin score two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GhzLocal21"
+      }
+    ],
+    "statement": "theorem score_abs_eq_two : ∀ (a b c : Bool → Bool), |QatlibQuantumEntanglement.Papers.GhzLocal21.score a b c| = 2",
+    "statement_sha256": "a8376943bf03ea91faae26f66590a9419af4b2d87ed6b81018d5e074dfbcf5db"
+  },
+  "QatlibQuantumEntanglement.Papers.GhzLocal21.some_failed_setting": {
+    "file": "QatlibQuantumEntanglement/Papers/GhzLocal21/GhzPostselection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection",
+    "note": "At least one of the four ideal product signs disagrees with every\ndeterministic local outcome table.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GhzLocal21"
+      }
+    ],
+    "statement": "theorem some_failed_setting : ∀ (a b c : Bool → Bool),\n  ∃ i, QatlibQuantumEntanglement.Papers.GhzLocal21.parity a b c i ≠ QatlibQuantumEntanglement.Papers.GhzLocal21.ideal i",
+    "statement_sha256": "9303867833742a51fc73bb1dec3d1f1001acbb429543a1cb62fddf2c37899b26"
   },
   "QatlibQuantumEntanglement.Papers.GraphBell21.bellAction_starKet": {
     "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
@@ -4450,6 +4754,54 @@
     ],
     "statement": "theorem vertexWeight_probability : ∀ {X : Type u_1} {Y : Type u_2} {A : Type u_3} {B : Type u_4} {H : Type u_5} [inst : Fintype X] [inst_1 : Fintype Y]\n  [inst_2 : Fintype A] [inst_3 : Fintype B] [inst_4 : Fintype H] [inst_5 : DecidableEq X] [inst_6 : DecidableEq Y]\n  (w : H → ℝ) (p : H → X → A → ℝ) (q : H → Y → B → ℝ),\n  (∀ (h : H), 0 ≤ w h) →\n    (∀ (h : H) (x : X) (a : A), 0 ≤ p h x a) →\n      (∀ (h : H) (y : Y) (b : B), 0 ≤ q h y b) →\n        ∑ h, w h = 1 →\n          (∀ (h : H) (x : X), ∑ a, p h x a = 1) →\n            (∀ (h : H) (y : Y), ∑ b, q h y b = 1) →\n              (∀ (s : X → A) (t : Y → B), 0 ≤ QatlibQuantumEntanglement.Papers.LhvEntangled14.vertexWeight w p q s t) ∧\n                ∑ s, ∑ t, QatlibQuantumEntanglement.Papers.LhvEntangled14.vertexWeight w p q s t = 1",
     "statement_sha256": "f6378d60e4161bcbf4b77e78068a413875612a88bb463ce8ea2296e54fec017b"
+  },
+  "QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments_roundtrip": {
+    "file": "QatlibQuantumEntanglement/Papers/LiangBell08/BinaryMomentCoordinates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LiangBell08.BinaryMomentCoordinates",
+    "note": "The two marginals and correlation determine all four probabilities,\nfor every normalized binary table.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LiangBell08"
+      }
+    ],
+    "statement": "theorem fromMoments_roundtrip : ∀ (p : Bool → Bool → ℝ),\n  p false false + p false true + p true false + p true true = 1 →\n    ∀ (a b : Bool),\n      QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments (QatlibQuantumEntanglement.Papers.LiangBell08.alice p)\n          (QatlibQuantumEntanglement.Papers.LiangBell08.bob p) (QatlibQuantumEntanglement.Papers.LiangBell08.corr p) a\n          b =\n        p a b",
+    "statement_sha256": "c636d1e053bde8f64aa799fc1db0d5fd946e44456aa1bc440408ba48c74ce849"
+  },
+  "QatlibQuantumEntanglement.Papers.LiangBell08.moments_roundtrip": {
+    "file": "QatlibQuantumEntanglement/Papers/LiangBell08/BinaryMomentCoordinates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LiangBell08.BinaryMomentCoordinates",
+    "note": "Reconstructing a table from any three coordinates yields a normalized\ntable with exactly those moments.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LiangBell08"
+      }
+    ],
+    "statement": "theorem moments_roundtrip : ∀ (x y z : ℝ),\n  have p := QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments x y z;\n  p false false + p false true + p true false + p true true = 1 ∧\n    QatlibQuantumEntanglement.Papers.LiangBell08.alice p = x ∧\n      QatlibQuantumEntanglement.Papers.LiangBell08.bob p = y ∧ QatlibQuantumEntanglement.Papers.LiangBell08.corr p = z",
+    "statement_sha256": "4d2695beeeb1fa8c49eafe0bd97807b6ea2e5f0e3571713e6e10f7698be26302"
+  },
+  "QatlibQuantumEntanglement.Papers.LiangBell08.recovered_marginals": {
+    "file": "QatlibQuantumEntanglement/Papers/LiangBell08/BinaryMomentCoordinates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LiangBell08.BinaryMomentCoordinates",
+    "note": "A setting-independent first moment on each side gives exactly the\nsetting-independent binary marginal on that side after reconstruction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LiangBell08"
+      }
+    ],
+    "statement": "theorem recovered_marginals : ∀ (x y z : ℝ) (a b : Bool),\n  QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments x y z a false +\n        QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments x y z a true =\n      (1 + QatlibQuantumEntanglement.Papers.LiangBell08.sign a * x) / 2 ∧\n    QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments x y z false b +\n        QatlibQuantumEntanglement.Papers.LiangBell08.fromMoments x y z true b =\n      (1 + QatlibQuantumEntanglement.Papers.LiangBell08.sign b * y) / 2",
+    "statement_sha256": "6e998501957687f608f8d24583ad987ce544ba861780e28a61ded1ecc571da66"
   },
   "QatlibQuantumEntanglement.Papers.LightLevels26.local_variance_sum_ge_dim_sub_one": {
     "file": "QatlibQuantumEntanglement/Papers/LightLevels26/CollectiveVariance.lean",
@@ -6046,6 +6398,54 @@
     "statement": "theorem complementState_ppt_density : ∀ {A : Type u_1} {B : Type u_2} {K : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : Fintype K]\n  [inst_3 : DecidableEq A] [inst_4 : DecidableEq B] [inst_5 : DecidableEq K] (a : K → A → ℂ) (b : K → B → ℂ),\n  (QatlibQuantumEntanglement.Papers.MultiUpb22.productColumns a b).conjTranspose *\n        QatlibQuantumEntanglement.Papers.MultiUpb22.productColumns a b =\n      1 →\n    Fintype.card K < Fintype.card (A × B) →\n      (QatlibQuantumEntanglement.Papers.MultiUpb22.complementState a b).PosSemidef ∧\n        (QatlibQuantumEntanglement.Papers.MultiUpb22.complementState a b).trace = 1 ∧\n          (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n              (QatlibQuantumEntanglement.Papers.MultiUpb22.complementState a b)).PosSemidef",
     "statement_sha256": "6753d50e31ebaef00d90cc7a2cca6a10a798db34269ce779557edd39b65008ef"
   },
+  "QatlibQuantumEntanglement.Papers.MultiUpper16.local_interval": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiUpper16/SignedBellAverages.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiUpper16.SignedBellAverages",
+    "note": "If each deterministic assignment lies in the source's lower and\nupper bounds then each nonnegative normalized local mixture does as well.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiUpper16"
+      }
+    ],
+    "statement": "theorem local_interval : ∀ {H : Type u_1} {S : Type u_2} [inst : Fintype H] [inst_1 : Fintype S] (w : H → ℝ) (payoff : H → S → ℝ) (L U : ℝ),\n  (∀ (h : H), 0 ≤ w h) →\n    ∑ h, w h = 1 →\n      (∀ (h : H), L ≤ QatlibQuantumEntanglement.Papers.MultiUpper16.localValue payoff h) →\n        (∀ (h : H), QatlibQuantumEntanglement.Papers.MultiUpper16.localValue payoff h ≤ U) →\n          L ≤ QatlibQuantumEntanglement.Papers.MultiUpper16.value w payoff ∧\n            QatlibQuantumEntanglement.Papers.MultiUpper16.value w payoff ≤ U",
+    "statement_sha256": "d028b653ac9e3cdfd8d55d00a09b6326f6928f814a7741c3e0e36ee37703bb21"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiUpper16.signed_value_abs_le": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiUpper16/SignedBellAverages.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiUpper16.SignedBellAverages",
+    "note": "An absolute deterministic bound increases by at most the total\nvariation in a finite signed local representation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiUpper16"
+      }
+    ],
+    "statement": "theorem signed_value_abs_le : ∀ {H : Type u_1} {S : Type u_2} [inst : Fintype H] [inst_1 : Fintype S] (w : H → ℝ) (payoff : H → S → ℝ) (B : ℝ),\n  (∀ (k : H), |QatlibQuantumEntanglement.Papers.MultiUpper16.localValue payoff k| ≤ B) →\n    |QatlibQuantumEntanglement.Papers.MultiUpper16.value w payoff| ≤\n      QatlibQuantumEntanglement.Papers.MultiUpper16.totalVariation w * B",
+    "statement_sha256": "a1b0b864ca0bf175ad8d17595f3baf0c6361032136f4b209cc841e2c493107a8"
+  },
+  "QatlibQuantumEntanglement.Papers.MultiUpper16.totalVariation_eq_one": {
+    "file": "QatlibQuantumEntanglement/Papers/MultiUpper16/SignedBellAverages.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MultiUpper16.SignedBellAverages",
+    "note": "The usual local case has variation one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiUpper16"
+      }
+    ],
+    "statement": "theorem totalVariation_eq_one : ∀ {H : Type u_1} [inst : Fintype H] (w : H → ℝ),\n  (∀ (h : H), 0 ≤ w h) → ∑ h, w h = 1 → QatlibQuantumEntanglement.Papers.MultiUpper16.totalVariation w = 1",
+    "statement_sha256": "8c4343f75316ecf3619fadcb1c9a4f1f788849ed86552f8d7b7914003093bde1"
+  },
   "QatlibQuantumEntanglement.Papers.MumWitness19.mumImage_posSemidef": {
     "file": "QatlibQuantumEntanglement/Papers/MumWitness19/RescaledMeasurement.lean",
     "module": "QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement",
@@ -6109,6 +6509,54 @@
     ],
     "statement": "theorem recenter_trace_complete : ∀ {I : Type u_1} {J : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype J] (P : J → Matrix I I ℂ)\n  (t : ℝ),\n  0 < Fintype.card I →\n    Fintype.card J = Fintype.card I →\n      (∀ (j : J), (P j).trace = 1) →\n        ∑ j, P j = 1 →\n          (∀ (j : J), (QatlibQuantumEntanglement.Papers.MumWitness19.recenter (P j) t).trace = 1) ∧\n            ∑ j, QatlibQuantumEntanglement.Papers.MumWitness19.recenter (P j) t = 1",
     "statement_sha256": "a3f035a8434deda07039278bd9245e6c9e716b56d0f0fed7ffdc2beb87369286"
+  },
+  "QatlibQuantumEntanglement.Papers.NessBell20.correlation_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/NessBell20/XStateChshParameters.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NessBell20.XStateChshParameters",
+    "note": "The real-coherence X-state has the three diagonal correlation values\n(2(u+v),2(v-u),a+d-b-c).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NessBell20"
+      }
+    ],
+    "statement": "theorem correlation_eq : ∀ (a b c d u v : ℝ) (x y : Fin 3 → ℝ),\n  QatlibQuantumEntanglement.Papers.NessBell20.correlation a b c d u v x y =\n    2 * (u + v) * x 0 * y 0 + 2 * (v - u) * x 1 * y 1 + (a + d - b - c) * x 2 * y 2",
+    "statement_sha256": "305c88b8b6155b1225e98be152b7961a588a934b8ef801870482d18550b7c4b1"
+  },
+  "QatlibQuantumEntanglement.Papers.NessBell20.energy_eq_pair_max": {
+    "file": "QatlibQuantumEntanglement/Papers/NessBell20/XStateChshParameters.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NessBell20.XStateChshParameters",
+    "note": "The maximum pair sum of squared Cartesian correlations reduces to\nthe two terms displayed in Eq. (10) in the nonnegative real-coherence model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NessBell20"
+      }
+    ],
+    "statement": "theorem energy_eq_pair_max : ∀ (a b c d u v : ℝ),\n  0 ≤ u →\n    0 ≤ v →\n      have x := 2 * (u + v);\n      have y := 2 * (v - u);\n      have z := a + d - b - c;\n      max (x ^ 2 + y ^ 2) (max (x ^ 2 + z ^ 2) (y ^ 2 + z ^ 2)) =\n        QatlibQuantumEntanglement.Papers.NessBell20.energy a b c d u v",
+    "statement_sha256": "0cbb5de6099c89a78c05eadf2e8aa2e189c0d86ecce35124541655fbc57e4101"
+  },
+  "QatlibQuantumEntanglement.Papers.NessBell20.visibility_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/NessBell20/XStateChshParameters.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NessBell20.XStateChshParameters",
+    "note": "The source's candidate score exceeds two exactly when its energy\nexceeds one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NessBell20"
+      }
+    ],
+    "statement": "theorem visibility_iff : ∀ (a b c d u v : ℝ),\n  2 < 2 * √(QatlibQuantumEntanglement.Papers.NessBell20.energy a b c d u v) ↔\n    1 < QatlibQuantumEntanglement.Papers.NessBell20.energy a b c d u v",
+    "statement_sha256": "f4f11ebff1eea53f1198e6cc70aaa4a2c0dfcaacca3a4a6b69e9bfa35187407e"
   },
   "QatlibQuantumEntanglement.Papers.NptSubspace13.exists_npt_subspace": {
     "file": "QatlibQuantumEntanglement/Papers/NptSubspace13/AntiDiagonalSubspace.lean",
@@ -7627,6 +8075,70 @@
     ],
     "statement": "theorem gaussian_sub : ∀ {E : Type u_1} [inst : SeminormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (f g : E),\n  QatlibQuantumEntanglement.Papers.QftChsh24.gaussian (f - g) =\n    QatlibQuantumEntanglement.Papers.QftChsh24.gaussian f * QatlibQuantumEntanglement.Papers.QftChsh24.gaussian g *\n      Real.exp (inner ℝ f g)",
     "statement_sha256": "ebad54ca39828ca0e336a03c86a411f0d34dbfd5bb612d7301e508c5bf1a9ebe"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_lower": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantumBell19/AngularFourCycles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantumBell19.AngularFourCycles",
+    "note": "Three edges of the bipartite four-cycle bound the remaining edge.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumBell19"
+      }
+    ],
+    "statement": "theorem angle_cycle_lower : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] (u v x y : V),\n  0 ≤\n    InnerProductGeometry.angle u y + InnerProductGeometry.angle v x + InnerProductGeometry.angle v y -\n      InnerProductGeometry.angle u x",
+    "statement_sha256": "05545870a39cd0910a81729311f91f8781d383bc342e3f020c5033da13d3db7d"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantumBell19/AngularFourCycles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantumBell19.AngularFourCycles",
+    "note": "Flipping one measurement direction gives the complementary\nfour-cycle upper bound of two π.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumBell19"
+      }
+    ],
+    "statement": "theorem angle_cycle_upper : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] (u v x y : V),\n  InnerProductGeometry.angle u y + InnerProductGeometry.angle v x + InnerProductGeometry.angle v y -\n      InnerProductGeometry.angle u x ≤\n    2 * Real.pi",
+    "statement_sha256": "4cd82b51e8a617e30c4585b3bb97c15e38867b8de13f38fa35b35e27d6f5ac42"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantumBell19.cosine_coordinate": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantumBell19/AngularFourCycles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantumBell19.AngularFourCycles",
+    "note": "The vector correlation equals the cosine of the angular coordinate\nwhen both measurement vectors are unit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumBell19"
+      }
+    ],
+    "statement": "theorem cosine_coordinate : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] (x y : V),\n  ‖x‖ = 1 → ‖y‖ = 1 → Real.cos (InnerProductGeometry.angle x y) = inner ℝ x y",
+    "statement_sha256": "3266d64a56649f7b4503228095f14a63495c4168206a63b7f955523b3a51853f"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantumBell19.four_cycle_certificate": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantumBell19/AngularFourCycles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantumBell19.AngularFourCycles",
+    "note": "Four unit vector pairs give the displayed cosine coordinates and\nboth inequalities for the chosen angular cycle orientation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumBell19"
+      }
+    ],
+    "statement": "theorem four_cycle_certificate : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] (u v x y : V),\n  ‖u‖ = 1 →\n    ‖v‖ = 1 →\n      ‖x‖ = 1 →\n        ‖y‖ = 1 →\n          Real.cos (InnerProductGeometry.angle u x) = inner ℝ u x ∧\n            Real.cos (InnerProductGeometry.angle u y) = inner ℝ u y ∧\n              Real.cos (InnerProductGeometry.angle v x) = inner ℝ v x ∧\n                Real.cos (InnerProductGeometry.angle v y) = inner ℝ v y ∧\n                  0 ≤\n                      InnerProductGeometry.angle u y + InnerProductGeometry.angle v x + InnerProductGeometry.angle v y -\n                        InnerProductGeometry.angle u x ∧\n                    InnerProductGeometry.angle u y + InnerProductGeometry.angle v x + InnerProductGeometry.angle v y -\n                        InnerProductGeometry.angle u x ≤\n                      2 * Real.pi",
+    "statement_sha256": "f571e574d2528376f07b9d053346677b328d00c20c9c80e244a506d8b3d4744f"
   },
   "QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments_posSemidef": {
     "file": "QatlibQuantumEntanglement/Papers/QubitNonlin20/QubitBlockWitness.lean",
