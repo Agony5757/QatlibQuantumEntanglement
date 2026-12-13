@@ -1,0 +1,55 @@
+{
+  "paper_id": "SymmetricLhs19",
+  "source_sha256": "556ee7c7541cf1f74fa5e323d37bff64660277e9b3051610596fcefb80f78651",
+  "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a",
+  "dimensions": {
+    "math": {
+      "target": "Verify the symmetric local-hidden-state inequality and its self-testing conclusions.",
+      "boundary": "Positive normalized qubit blocks give the quarter bound under finite product mixing, and the ideal Bell coherence is one half. Device inference and general dimensions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SymmetricLhs19.qubit_coherence_le_half": {
+              "coverage": "restricted",
+              "note": "Uses the exact positive qubit block criterion with unit trace."
+            },
+            "QatlibQuantumEntanglement.Papers.SymmetricLhs19.hidden_coherence_le_quarter": {
+              "coverage": "restricted",
+              "note": "Combines two local bounds in every hidden component and averages them."
+            },
+            "QatlibQuantumEntanglement.Papers.SymmetricLhs19.even_bell_coherence": {
+              "coverage": "restricted",
+              "note": "Evaluates the off-diagonal Schmidt entry of the actual normalized Bell projector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reported extension to growing local dimensions.",
+      "boundary": "The finite normalized qubit formula is compiled. The higher-dimensional and asymptotic claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

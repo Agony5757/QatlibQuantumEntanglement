@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Lijiong Shen",
+    "Christian Kurtsiefer"
+  ],
+  "year": "2022",
+  "cite_key": "ShenKurtsiefer2022DetectorSelf",
+  "doi": "10.1063/5.0233772",
+  "summary": "The finite honest-receiver count shift and normalization of its calibrated test flags.",
+  "id": "DetectorSelf22",
+  "title": "Countering detector manipulation attacks in quantum communication through detector self-testing",
+  "arxiv_id": "2204.06155",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2204.06155v2",
+    "version": "v2",
+    "sha256": "123ac9e7837c3d2f53e3ddb3843a66cc5b3d63df1b17c63096395db31a5fe8e6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 2(b)–(c), first and second receiver tests under honest operation",
+      "statement": "The receiver's independent calibrated flags give the expected additive count increase and the corresponding missed-flag probability.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Experimental results and conclusions, detector inference",
+      "statement": "The stated observations and apparatus yield the reported detector characterization and monitoring guarantees.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DetectorSelf22.honest_probe_mean",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact count change for every finite normalized baseline distribution."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DetectorSelf22.flag_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the two flag weights exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DetectorSelf22.no_flag_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the probability for independent ideal flags all being absent."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the intended detector self-test and its statistical guarantees.",
+      "boundary": "An independent honest additive test flag gives the exact count shift and finite missed-flag probability. Dependence, experimental calibration and inference guarantees remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DetectorSelf22.flag_normalized",
+          "coverage": "restricted",
+          "note": "Checks the two flag weights exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DetectorSelf22.honest_probe_mean",
+          "coverage": "restricted",
+          "note": "Computes the exact count change for every finite normalized baseline distribution."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DetectorSelf22.no_flag_probability",
+          "coverage": "restricted",
+          "note": "Evaluates the probability for independent ideal flags all being absent."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the receiver-side measurement and monitoring resources.",
+      "boundary": "The ideal finite probe model is compiled. The apparatus and empirical comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

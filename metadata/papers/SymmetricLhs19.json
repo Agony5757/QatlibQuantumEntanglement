@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "Debasis Mondal",
+    "Dagomir Kaszlikowski"
+  ],
+  "year": "2019",
+  "cite_key": "MondalKaszlikowski2019SymmetricLhs",
+  "summary": "The exact finite quarter coherence bound and the even-Bell Schmidt coherence.",
+  "id": "SymmetricLhs19",
+  "title": "Self-testing of quantum states using symmetric local hidden state model",
+  "arxiv_id": "1911.07517",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1911.07517v3",
+    "version": "v3",
+    "sha256": "556ee7c7541cf1f74fa5e323d37bff64660277e9b3051610596fcefb80f78651"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eqs. (5)–(6), symmetric qubit transition correlations",
+      "statement": "The finite positive local-hidden-state product mixture is bounded by one quarter, and the canonical Bell off-diagonal transition has magnitude one half.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, device certification and higher-dimensional results",
+      "statement": "The source inequalities yield the reported general self-tests and dimension-dependent conclusions.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.qubit_coherence_le_half",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the exact positive qubit block criterion with unit trace."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.hidden_coherence_le_quarter",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines two local bounds in every hidden component and averages them."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.even_bell_coherence",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the off-diagonal Schmidt entry of the actual normalized Bell projector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the symmetric local-hidden-state inequality and its self-testing conclusions.",
+      "boundary": "Positive normalized qubit blocks give the quarter bound under finite product mixing, and the ideal Bell coherence is one half. Device inference and general dimensions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.even_bell_coherence",
+          "coverage": "restricted",
+          "note": "Evaluates the off-diagonal Schmidt entry of the actual normalized Bell projector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.hidden_coherence_le_quarter",
+          "coverage": "restricted",
+          "note": "Combines two local bounds in every hidden component and averages them."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.qubit_coherence_le_half",
+          "coverage": "restricted",
+          "note": "Uses the exact positive qubit block criterion with unit trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the reported extension to growing local dimensions.",
+      "boundary": "The finite normalized qubit formula is compiled. The higher-dimensional and asymptotic claims remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

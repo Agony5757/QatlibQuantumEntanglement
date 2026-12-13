@@ -1224,6 +1224,38 @@
     "statement": "theorem trace_channel : ∀ {I : Type u_1} [inst : Fintype I] (X Z ρ O : Matrix I I ℂ) (a b c s t : ℂ),\n  X * O * X = s • O →\n    Z * O * Z = t • O →\n      (QatlibQuantumEntanglement.Papers.Bilateral22.channel X Z ρ a b c * O).trace = (a + b * s + c * t) * (ρ * O).trace",
     "statement_sha256": "5209d7c29ef19dfa8beaa4222ee7003192fc27ffdf4ac2eac9cfa174e5ca5db8"
   },
+  "QatlibQuantumEntanglement.Papers.BilocChar22.conditional_middle_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/BilocChar22/FiniteEndpointMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BilocChar22.FiniteEndpointMixture",
+    "note": "For every pair of positive-mass endpoint plans, conditioning the\njoint weight on that pair yields a normalized Bob response table.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BilocChar22"
+      }
+    ],
+    "statement": "theorem conditional_middle_normalized : ∀ {S : Type u_1} {T : Type u_2} {A : Type u_3} {B : Type u_4} {C : Type u_5} [inst : Fintype S] [inst_1 : Fintype T]\n  [inst_2 : Fintype B] (q : S → ℝ) (r : T → ℝ) (left : S → A → ℝ) (mid : S → T → B → ℝ) (right : T → C → ℝ),\n  (∀ (s : S) (t : T), ∑ b, mid s t b = 1) →\n    ∀ (a : A) (c : C),\n      QatlibQuantumEntanglement.Papers.BilocChar22.endpointWeight q left a *\n            QatlibQuantumEntanglement.Papers.BilocChar22.endpointWeight r right c ≠\n          0 →\n        ∑ b,\n            QatlibQuantumEntanglement.Papers.BilocChar22.planWeight q r left mid right a b c /\n              (QatlibQuantumEntanglement.Papers.BilocChar22.endpointWeight q left a *\n                QatlibQuantumEntanglement.Papers.BilocChar22.endpointWeight r right c) =\n          1",
+    "statement_sha256": "df9f4acef6f63de25b6b900ad2291ee182e5a36074cf0b7c91903473dc321e31"
+  },
+  "QatlibQuantumEntanglement.Papers.BilocChar22.endpoint_weights_factor": {
+    "file": "QatlibQuantumEntanglement/Papers/BilocChar22/FiniteEndpointMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BilocChar22.FiniteEndpointMixture",
+    "note": "Eliminating Bob's response plan leaves a product of the two\nendpoint weights. This is the finite marginal in Eq. (2.11).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BilocChar22"
+      }
+    ],
+    "statement": "theorem endpoint_weights_factor : ∀ {S : Type u_1} {T : Type u_2} {A : Type u_3} {B : Type u_4} {C : Type u_5} [inst : Fintype S] [inst_1 : Fintype T]\n  [inst_2 : Fintype B] (q : S → ℝ) (r : T → ℝ) (left : S → A → ℝ) (mid : S → T → B → ℝ) (right : T → C → ℝ),\n  (∀ (s : S) (t : T), ∑ b, mid s t b = 1) →\n    ∀ (a : A) (c : C),\n      ∑ b, QatlibQuantumEntanglement.Papers.BilocChar22.planWeight q r left mid right a b c =\n        QatlibQuantumEntanglement.Papers.BilocChar22.endpointWeight q left a *\n          QatlibQuantumEntanglement.Papers.BilocChar22.endpointWeight r right c",
+    "statement_sha256": "eddb031e3a699fea32f46a516d5e51642175a091db19b8a680450e7c8035150f"
+  },
   "QatlibQuantumEntanglement.Papers.BilocalBranc11.bilocal_inequality": {
     "file": "QatlibQuantumEntanglement/Papers/BilocalBranc11/IndependentSourceBilocal.lean",
     "module": "QatlibQuantumEntanglement.Papers.BilocalBranc11.IndependentSourceBilocal",
@@ -3381,6 +3413,38 @@
     "statement": "theorem reference_value : ∑ i, QatlibQuantumEntanglement.Papers.ContextRobust18.event i 2 ^ 2 = √5",
     "statement_sha256": "855b12c9c5797cba5456bf905ecc3b99082603067122e82aa1af863f4a2f8265"
   },
+  "QatlibQuantumEntanglement.Papers.ContextSos20.ordered_half_anticommutator": {
+    "file": "QatlibQuantumEntanglement/Papers/ContextSos20/SequentialAnticommutator.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ContextSos20.SequentialAnticommutator",
+    "note": "The two-order statistics are governed by a half anticommutator\nin either order, without assuming the two operators commute.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContextSos20"
+      }
+    ],
+    "statement": "theorem ordered_half_anticommutator : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : QatlibQuantumEntanglement.Papers.ContextSos20.Op I),\n  QatlibQuantumEntanglement.Papers.ContextSos20.ordered A B = (1 / 2) • (A * B + B * A)",
+    "statement_sha256": "df1fae2219cbb1d89022593a6196c3505d6bbc7c7ef2ab43313b65189aba7fce"
+  },
+  "QatlibQuantumEntanglement.Papers.ContextSos20.sum_orders_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/ContextSos20/SequentialAnticommutator.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ContextSos20.SequentialAnticommutator",
+    "note": "The sum of the two temporal order trace pairings is exactly the\nanticommutator pairing of Eq. (4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContextSos20"
+      }
+    ],
+    "statement": "theorem sum_orders_trace : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I]\n  (A B ρ : QatlibQuantumEntanglement.Papers.ContextSos20.Op I),\n  (ρ * QatlibQuantumEntanglement.Papers.ContextSos20.ordered A B).trace +\n      (ρ * QatlibQuantumEntanglement.Papers.ContextSos20.ordered B A).trace =\n    (ρ * (A * B + B * A)).trace",
+    "statement_sha256": "846214f1222169f98d0e86fbe840a5d02cfb893e85e37f76f15e7e23d799b7c4"
+  },
   "QatlibQuantumEntanglement.Papers.ConvexAlgo09.exists_signedPauliScore_eq_one": {
     "file": "QatlibQuantumEntanglement/Papers/ConvexAlgo09/PauliFacets.lean",
     "module": "QatlibQuantumEntanglement.Papers.ConvexAlgo09.PauliFacets",
@@ -4371,6 +4435,54 @@
     ],
     "statement": "theorem symmetric_detection_probability : ((∫ (z : ℝ) in -1..1, |z|) / 2 + 1) / 2 = 3 / 4",
     "statement_sha256": "8e113b40ef8569b7581c64b79d3b39abbefd9c520eee1d9243f25bc3af9d6921"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectorSelf22.flag_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectorSelf22/HonestDetectorProbe.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectorSelf22.HonestDetectorProbe",
+    "note": "The ideal independent calibration flags have total weight one for\neach single probe.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DetectorSelf22"
+      }
+    ],
+    "statement": "theorem flag_normalized : ∀ (η : ℝ), ∑ b, QatlibQuantumEntanglement.Papers.DetectorSelf22.flagWeight η b = 1",
+    "statement_sha256": "bdcdb17494dc7d4dd8054467a9d4298d6ba442f97521806c14bae8468afba7e8"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectorSelf22.honest_probe_mean": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectorSelf22/HonestDetectorProbe.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectorSelf22.HonestDetectorProbe",
+    "note": "In the additive honest detector model, adding one independent\nprobe increases the expected receiver count by its detection probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DetectorSelf22"
+      }
+    ],
+    "statement": "theorem honest_probe_mean : ∀ {S : Type u_1} [inst : Fintype S] (p : S → ℝ),\n  ∑ s, p s = 1 →\n    ∀ (count : S → ℝ) (η : ℝ),\n      ∑ s,\n          ∑ b,\n            p s * QatlibQuantumEntanglement.Papers.DetectorSelf22.flagWeight η b *\n              (count s + if b = true then 1 else 0) =\n        ∑ s, p s * count s + η",
+    "statement_sha256": "969e32676a44237d22e78178c7109b0e39bcf5dbb3e2dff47d202923260ca80a"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectorSelf22.no_flag_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectorSelf22/HonestDetectorProbe.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectorSelf22.HonestDetectorProbe",
+    "note": "The probability of seeing no flags in all independent calibrated\nprobes is the product of their missed-detection probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DetectorSelf22"
+      }
+    ],
+    "statement": "theorem no_flag_probability : ∀ {S : Type u_1} [inst : Fintype S] (η : S → ℝ),\n  ∏ s, QatlibQuantumEntanglement.Papers.DetectorSelf22.flagWeight (η s) false = ∏ s, (1 - η s)",
+    "statement_sha256": "af90f5946fc6d56f83ad7ba00da106826039f00528422850522da2bbf2ddf8f6"
   },
   "QatlibQuantumEntanglement.Papers.Disconnect15.channel_comp": {
     "file": "QatlibQuantumEntanglement/Papers/Disconnect15/BinaryChannelConcatenation.lean",
@@ -12871,6 +12983,22 @@
     "statement": "theorem score_partition : ∀ {Q : Type u_1} {A : Type u_2} [inst : Fintype Q] [inst_1 : Fintype A] (μ : Q → ℝ) (p : Q → A → ℝ)\n  (accept : Q → A → Bool),\n  ∑ q, μ q = 1 →\n    (∀ (q : Q), ∑ a, p q a = 1) →\n      QatlibQuantumEntanglement.Papers.RobustGame24.winValue μ p accept +\n          QatlibQuantumEntanglement.Papers.RobustGame24.lossValue μ p accept =\n        1",
     "statement_sha256": "246c391f583a5461b8fe38e42107e30fa31fbf9e5c0aaeffd952963600711599"
   },
+  "QatlibQuantumEntanglement.Papers.RobustMaxEnt25.paired_weyl_fixes": {
+    "file": "QatlibQuantumEntanglement/Papers/RobustMaxEnt25/WeylPairedReference.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RobustMaxEnt25.WeylPairedReference",
+    "note": "Every canonical Weyl and its conjugate preserve the actual\ndiagonal-support Bell vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustMaxEnt25"
+      }
+    ],
+    "statement": "theorem paired_weyl_fixes : ∀ {d : ℕ} [inst : NeZero d] (s t : ZMod d) (p c : ℂ),\n  p * star p = 1 →\n    ∀ (i j : ZMod d),\n      QatlibQuantumEntanglement.Papers.RobustMaxEnt25.pairedWeyl s t p\n          (QatlibQuantumEntanglement.Papers.RobustMaxEnt25.bellVector c) i j =\n        QatlibQuantumEntanglement.Papers.RobustMaxEnt25.bellVector c i j",
+    "statement_sha256": "f835ab29011ac6ae8d47a9bf4ff01d26323a018f1c3be82bf528ffe88cf118f3"
+  },
   "QatlibQuantumEntanglement.Papers.RobustSinglet12.branch_complete": {
     "file": "QatlibQuantumEntanglement/Papers/RobustSinglet12/SingletSwapBranches.lean",
     "module": "QatlibQuantumEntanglement.Papers.RobustSinglet12.SingletSwapBranches",
@@ -13222,6 +13350,38 @@
     ],
     "statement": "theorem effects_complete : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (strength : ℝ),\n  -1 ≤ strength →\n    strength ≤ 1 →\n      ∀ (P Q : Matrix I I ℂ),\n        P * P = P →\n          Q * Q = Q →\n            P * Q = 0 →\n              Q * P = 0 →\n                P + Q = 1 →\n                  have r := √((1 + strength) / 2);\n                  have s := √((1 - strength) / 2);\n                  QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q *\n                        QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q =\n                      ((1 + strength) / 2) • P + ((1 - strength) / 2) • Q ∧\n                    QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q *\n                          QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q +\n                        QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r P Q *\n                          QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r P Q =\n                      1",
     "statement_sha256": "055e54e4fc7190898e4d408b0e46382dc3b1f0eb4db0e1a6c99dbd9aba22e412"
+  },
+  "QatlibQuantumEntanglement.Papers.SequentialRac19.average_plane": {
+    "file": "QatlibQuantumEntanglement/Papers/SequentialRac19/SequentialPauliChannel.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SequentialRac19.SequentialPauliChannel",
+    "note": "Averaging the two ideal anticommuting settings attenuates each\ntested plane direction by the same factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SequentialRac19"
+      }
+    ],
+    "statement": "theorem average_plane : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (c : ℝ)\n  (X Z : QatlibQuantumEntanglement.Papers.SequentialRac19.Op I),\n  X * X = 1 →\n    Z * Z = 1 →\n      X * Z = -(Z * X) →\n        (1 / 2) •\n              (QatlibQuantumEntanglement.Papers.SequentialRac19.channel c X X +\n                QatlibQuantumEntanglement.Papers.SequentialRac19.channel c Z X) =\n            ((1 + c) / 2) • X ∧\n          (1 / 2) •\n              (QatlibQuantumEntanglement.Papers.SequentialRac19.channel c X Z +\n                QatlibQuantumEntanglement.Papers.SequentialRac19.channel c Z Z) =\n            ((1 + c) / 2) • Z",
+    "statement_sha256": "bbf5459b8d26189988a1a7ea4bdb839e5440f0827a9eff4abd7e7a1c1a1a6c0c"
+  },
+  "QatlibQuantumEntanglement.Papers.SequentialRac19.luders_channel": {
+    "file": "QatlibQuantumEntanglement/Papers/SequentialRac19/SequentialPauliChannel.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SequentialRac19.SequentialPauliChannel",
+    "note": "The two actual Lüders branches give the stated channel with the\nsource's square-root coherence.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SequentialRac19"
+      }
+    ],
+    "statement": "theorem luders_channel : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (η : ℝ),\n  0 ≤ η →\n    η ≤ 1 →\n      ∀ (S O : QatlibQuantumEntanglement.Papers.SequentialRac19.Op I),\n        have r := √((1 + η) / 2);\n        have s := √((1 - η) / 2);\n        QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s\n                  (QatlibQuantumEntanglement.Papers.SequentialRac19.plus S)\n                  (QatlibQuantumEntanglement.Papers.SequentialRac19.minus S) *\n                O *\n              QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s\n                (QatlibQuantumEntanglement.Papers.SequentialRac19.plus S)\n                (QatlibQuantumEntanglement.Papers.SequentialRac19.minus S) +\n            QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r\n                  (QatlibQuantumEntanglement.Papers.SequentialRac19.plus S)\n                  (QatlibQuantumEntanglement.Papers.SequentialRac19.minus S) *\n                O *\n              QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r\n                (QatlibQuantumEntanglement.Papers.SequentialRac19.plus S)\n                (QatlibQuantumEntanglement.Papers.SequentialRac19.minus S) =\n          QatlibQuantumEntanglement.Papers.SequentialRac19.channel (√(1 - η ^ 2)) S O",
+    "statement_sha256": "59a5726315e7189fef3ca26fae592e4d753b27d1b6c8d43bdc4a84af2e5c24a2"
   },
   "QatlibQuantumEntanglement.Papers.SicWitness20.sic_centered_second_moment_le": {
     "file": "QatlibQuantumEntanglement/Papers/SicWitness20/QubitMoments.lean",
@@ -15060,6 +15220,54 @@
     "statement": "theorem trace_same_observable_eq_quadratic : ∀ {ι : Type u_1} [inst : Fintype ι] (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n    ∀ (A : Matrix ι ι ℂ),\n      A.IsHermitian →\n        have v := fun p => A p.2 p.1;\n        (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A A).trace =\n          star v ⬝ᵥ (QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst ρ).mulVec v",
     "statement_sha256": "7e307958abfbf07d65a2e146fc68c95f7e93f957e507f733349bc838f28c1428"
   },
+  "QatlibQuantumEntanglement.Papers.SymmetricLhs19.even_bell_coherence": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricLhs19/SymmetricCoherenceBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.SymmetricCoherenceBound",
+    "note": "The even Bell state has transition amplitude one half between\nits two supported Schmidt labels, exceeding the quarter model bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymmetricLhs19"
+      }
+    ],
+    "statement": "theorem even_bell_coherence : ‖QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector (0, 0) (1, 1)‖ = 1 / 2",
+    "statement_sha256": "d4af55e76e84f2698dc62882c806d0667f81864adfe84161b567ebe9984eb9ea"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricLhs19.hidden_coherence_le_quarter": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricLhs19/SymmetricCoherenceBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.SymmetricCoherenceBound",
+    "note": "Finite normalized mixtures of products of local qubit coherences\nsatisfy the quarter bound in the symmetric hidden-state model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymmetricLhs19"
+      }
+    ],
+    "statement": "theorem hidden_coherence_le_quarter : ∀ {S : Type u_1} [inst : Fintype S] (p : S → ℝ),\n  (∀ (s : S), 0 ≤ p s) →\n    ∑ s, p s = 1 →\n      ∀ (a d b e : S → ℝ) (z w : S → ℂ),\n        (∀ (s : S), (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.pairBlock (a s) (d s) (z s)).PosSemidef) →\n          (∀ (s : S),\n              (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.pairBlock (b s) (e s) (w s)).PosSemidef) →\n            (∀ (s : S), a s + d s = 1) → (∀ (s : S), b s + e s = 1) → ∑ s, p s * (‖z s‖ * ‖w s‖) ≤ 1 / 4",
+    "statement_sha256": "bbfe7c0d285c13655c5c37de3a8e5ebd4fabca032141b27455e4589cb6fb4018"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricLhs19.qubit_coherence_le_half": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricLhs19/SymmetricCoherenceBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricLhs19.SymmetricCoherenceBound",
+    "note": "A normalized positive qubit block has coherence magnitude at\nmost one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymmetricLhs19"
+      }
+    ],
+    "statement": "theorem qubit_coherence_le_half : ∀ (a d : ℝ) (z : ℂ),\n  (QatlibQuantumEntanglement.Concepts.Separability.XBlocks.pairBlock a d z).PosSemidef → a + d = 1 → ‖z‖ ≤ 1 / 2",
+    "statement_sha256": "38efc98776c89825691d9a542e4a6b8ad087beeefda9fc0fb04360cfa0d55f21"
+  },
   "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_eq": {
     "file": "QatlibQuantumEntanglement/Papers/TemporalSq20/TemporalAnticommutator.lean",
     "module": "QatlibQuantumEntanglement.Papers.TemporalSq20.TemporalAnticommutator",
@@ -15601,6 +15809,38 @@
     ],
     "statement": "theorem link_abs : ∀ (a b : Bool → Bool), |QatlibQuantumEntanglement.Papers.TopoBell24.link a b| = 2",
     "statement_sha256": "80dbf18d2aa357b7cb8a9601aded51baf1f26d97cd71432b2cbfed0c3f75f58d"
+  },
+  "QatlibQuantumEntanglement.Papers.TopoRobust24.total_tokens": {
+    "file": "QatlibQuantumEntanglement/Papers/TopoRobust24/TokenConservation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TopoRobust24.TokenConservation",
+    "note": "For any finite topology, a fixed number of tokens emitted by\neach source gives a fixed global sum of party outputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TopoRobust24"
+      }
+    ],
+    "statement": "theorem total_tokens : ∀ {S : Type u_1} {A : Type u_2} [inst : Fintype S] [inst_1 : Fintype A] (tokens : S → A → ℕ) (n : S → ℕ),\n  (∀ (s : S), ∑ a, tokens s a = n s) → ∑ a, QatlibQuantumEntanglement.Papers.TopoRobust24.received tokens a = ∑ s, n s",
+    "statement_sha256": "1bd10c7ad3569f7be89debbfb56dfb706f4fccc161616864f806c6434c1baaf1"
+  },
+  "QatlibQuantumEntanglement.Papers.TopoRobust24.triangle_all_one_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/TopoRobust24/TokenConservation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TopoRobust24.TokenConservation",
+    "note": "The all-one coarse outcome occurs exactly for the two consistent\ncyclic orientations, which are the two branches in the triangle analysis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TopoRobust24"
+      }
+    ],
+    "statement": "theorem triangle_all_one_iff : ∀ (t : Fin 3 → Bool),\n  (∀ (i : Fin 3), QatlibQuantumEntanglement.Papers.TopoRobust24.triangleCount t i = 1) ↔ ∀ (i : Fin 3), t i = t 0",
+    "statement_sha256": "ffa41be7fa7d19cfc4dac3ef12747c2db35a3ef3866dcdf07b418bf969738b28"
   },
   "QatlibQuantumEntanglement.Papers.ToricQudit25.commute_of_balanced_intersection": {
     "file": "QatlibQuantumEntanglement/Papers/ToricQudit25/OrientedToricCommute.lean",
@@ -16545,6 +16785,38 @@
     ],
     "statement": "theorem starValue_unit : ∀ {N : Type u_1} [inst : Fintype N] {M : Type u_2} [inst_1 : Fintype M] (base : ℝ),\n  (QatlibQuantumEntanglement.Papers.WeakStar22.starValue base fun x =>\n      QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor (fun x => 1) 1) =\n    base",
     "statement_sha256": "3a186b5dde8ccdb7a6125a04c8934286b7cd53eed4852d9177dd9ae882aa142e"
+  },
+  "QatlibQuantumEntanglement.Papers.WeakSwap18.balanced_no_jump": {
+    "file": "QatlibQuantumEntanglement/Papers/WeakSwap18/BalancedWeakReversal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeakSwap18.BalancedWeakReversal",
+    "note": "Reversal matched to the product attenuation makes the selected\nno-jump branch an exact scalar multiple of the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeakSwap18"
+      }
+    ],
+    "statement": "theorem balanced_no_jump : ∀ (p w : ℝ),\n  p ≤ 1 →\n    QatlibQuantumEntanglement.Papers.WeakSwap18.reversal (1 - (1 - p) * (1 - w)) *\n          QatlibQuantumEntanglement.Papers.WeakSwap18.noJump p *\n        QatlibQuantumEntanglement.Papers.WeakSwap18.noClick w =\n      (√(1 - p) * √(1 - w)) • 1",
+    "statement_sha256": "51ca622eac76d2655941e59d41cb908b57201cc745816f9f056e832cf141c430"
+  },
+  "QatlibQuantumEntanglement.Papers.WeakSwap18.selected_state": {
+    "file": "QatlibQuantumEntanglement/Papers/WeakSwap18/BalancedWeakReversal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeakSwap18.BalancedWeakReversal",
+    "note": "Pairing the complete selected no-jump operation with any input\noperator scales it by the exact survival factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeakSwap18"
+      }
+    ],
+    "statement": "theorem selected_state : ∀ (p w : ℝ),\n  p ≤ 1 →\n    w ≤ 1 →\n      ∀ (ρ : QatlibQuantumEntanglement.Papers.WeakSwap18.Qubit),\n        have K :=\n          QatlibQuantumEntanglement.Papers.WeakSwap18.reversal (1 - (1 - p) * (1 - w)) *\n              QatlibQuantumEntanglement.Papers.WeakSwap18.noJump p *\n            QatlibQuantumEntanglement.Papers.WeakSwap18.noClick w;\n        K * ρ * K.conjTranspose = ((1 - p) * (1 - w)) • ρ",
+    "statement_sha256": "32c4b185020dd89aeb7c50a7795a77655473b6b477ac8ce01b18e793d3eab22a"
   },
   "QatlibQuantumEntanglement.Papers.WernerBell08.correlation_eq": {
     "file": "QatlibQuantumEntanglement/Papers/WernerBell08/WernerChsh.lean",

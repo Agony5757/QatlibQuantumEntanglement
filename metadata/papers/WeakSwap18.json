@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Shashank Gupta",
+    "Shounak Datta",
+    "A. S. Majumdar"
+  ],
+  "year": "2018",
+  "cite_key": "GuptaEtAl2018WeakSwap",
+  "doi": "10.1103/physreva.98.042322",
+  "summary": "Exact finite balancing of the selected no-jump Kraus branch by weak reversal.",
+  "id": "WeakSwap18",
+  "title": "Preservation of quantum non-bilocal correlations in noisy entanglement-swapping experiments using weak measurements",
+  "arxiv_id": "1807.07827",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1807.07827v1",
+    "version": "v1",
+    "sha256": "096eaf6c3d2b46bbb0f77effe092501ed6bf04d280bcef10266d18fee975ca66"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eqs. (9)–(12), selected no-click and no-jump branch",
+      "statement": "Balancing the reverse branch against the combined weak and damping attenuation makes the no-jump transformation proportional to the identity.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, averaged normalized protocols and correlation bounds",
+      "statement": "The full noisy swapping protocol yields the reported recovery and optimized non-bilocality ranges.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakSwap18.balanced_no_jump",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplies the three actual qubit diagonal matrices and checks the matched positive square root."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakSwap18.selected_state",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact scaling of every input operator in the selected branch."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify weak reversal and the resulting non-bilocality bounds.",
+      "boundary": "The actual premeasurement, no-jump and reversal compose to a scalar at the balanced parameter. The remaining jump branch, normalized Bell outcomes and optimized bilocal bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakSwap18.balanced_no_jump",
+          "coverage": "restricted",
+          "note": "Multiplies the three actual qubit diagonal matrices and checks the matched positive square root."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakSwap18.selected_state",
+          "coverage": "restricted",
+          "note": "Computes the exact scaling of every input operator in the selected branch."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the postselected protocol and its success cost.",
+      "boundary": "The exact selected-branch scaling is compiled for arbitrary qubit inputs. The overall postselection and operating-region comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakSwap18.balanced_no_jump",
+          "coverage": "restricted",
+          "note": "Multiplies the three actual qubit diagonal matrices and checks the matched positive square root."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakSwap18.selected_state",
+          "coverage": "restricted",
+          "note": "Computes the exact scaling of every input operator in the selected branch."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

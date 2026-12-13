@@ -1,0 +1,51 @@
+{
+  "paper_id": "BilocChar22",
+  "source_sha256": "b04a8345431ccf770e10c587ab9fef01d76da5c22be5bbe426fd47e5cbfd9024",
+  "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a",
+  "dimensions": {
+    "math": {
+      "target": "Verify the equivalences characterizing finite and general bilocal and n-local tensors.",
+      "boundary": "The finite deterministic weights have the exact product endpoint marginal. Conditioning on nonzero endpoint masses normalizes the central table. The remaining equivalences and general spaces remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BilocChar22.endpoint_weights_factor": {
+              "coverage": "restricted",
+              "note": "Sums out the middle plan and factorizes the remaining independent finite weights."
+            },
+            "QatlibQuantumEntanglement.Papers.BilocChar22.conditional_middle_normalized": {
+              "coverage": "restricted",
+              "note": "Divides by the endpoint product and verifies exact mass one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the n-local extensions and limits.",
+      "boundary": "The finite two-source factorization step is compiled. The general n-source and limiting results remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
