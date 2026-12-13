@@ -1,0 +1,59 @@
+{
+  "paper_id": "CompositeNet23",
+  "source_sha256": "3b811e916cf17e4ea225ca14bd7c0de93efcac26285656e8594c7e4d1322b2b5",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the composite measurement and bound entangled state certification.",
+      "boundary": "The four explicit real Shifts projectors have exact orthogonality, and the complement is positive with trace four. Unextendibility, bound entanglement and self-testing remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CompositeNet23.shifts_mul": {
+              "coverage": "restricted",
+              "note": "Verifies the exact finite pairwise products of the four actual effects."
+            },
+            "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_idempotent": {
+              "coverage": "restricted",
+              "note": "Subtracts their orthogonal sum from the identity."
+            },
+            "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_pos": {
+              "coverage": "restricted",
+              "note": "Derives positivity from the symmetric idempotent."
+            },
+            "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_trace": {
+              "coverage": "restricted",
+              "note": "Computes the trace on the full three-qubit space."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the single-network and experimental implementation claims.",
+      "boundary": "The five-outcome reference operators have the exact complement geometry. Realization and certification costs remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

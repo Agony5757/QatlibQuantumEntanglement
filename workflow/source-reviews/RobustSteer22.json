@@ -1,0 +1,58 @@
+{
+  "paper_id": "RobustSteer22",
+  "source_sha256": "ef8fadbabacdef279680bb35e06455f989bdc884b530443256c67aeb815d4b42",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify local steering bounds and robust one-sided self-testing.",
+      "boundary": "The actual deterministic finite three-axis operator has the claimed squared scale. The local optimization and robust device extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RobustSteer22.operator_square": {
+              "coverage": "restricted",
+              "note": "Squares the actual signed Pauli sum using the verified cross-term relation."
+            },
+            "QatlibQuantumEntanglement.Papers.RobustSteer22.eigenvalue_sq": {
+              "coverage": "restricted",
+              "note": "Evaluates the square on every nonzero eigenvector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify sample-efficiency and scaling claims.",
+      "boundary": "The exact three-setting spectral step is established. Scaling analysis and sample guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify noise tolerance and protocol resource comparisons.",
+      "boundary": "The ideal trusted-axis eigenvalue magnitude is exact. The reported noise and measurement efficiencies remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

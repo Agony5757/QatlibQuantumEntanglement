@@ -1,0 +1,48 @@
+{
+  "paper_id": "ProjectGhz17",
+  "source_sha256": "915bfab0a4cd6aa5c9ca2b8b37836ec5a76b0a7db44e2d952e73589ec0ee8b04",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the projection scheme and multipartite self-testing.",
+      "boundary": "Product projections on the ideal GHZ reference give the exact two remaining amplitudes and success mass. Reconstruction from correlations and robustness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ProjectGhz17.projected_eq": {
+              "coverage": "restricted",
+              "note": "Computes both exact projected coefficients for all real product outcomes."
+            },
+            "QatlibQuantumEntanglement.Papers.ProjectGhz17.all_plus_eq": {
+              "coverage": "restricted",
+              "note": "Verifies the common factor of the positive X projections."
+            },
+            "QatlibQuantumEntanglement.Papers.ProjectGhz17.all_plus_mass": {
+              "coverage": "restricted",
+              "note": "Evaluates the total conditional event mass."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

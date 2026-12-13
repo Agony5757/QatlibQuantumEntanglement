@@ -1,0 +1,119 @@
+{
+  "authors": [
+    "Shubhayan Sarkar",
+    "Chandan Datta",
+    "Saronath Halder",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2023",
+  "cite_key": "SarkarEtAl2023CompositeNet",
+  "doi": "10.1103/physrevlett.134.190203",
+  "summary": "The finite Shifts measurement effects and their positive complementary projector.",
+  "id": "CompositeNet23",
+  "title": "Self-testing composite measurements and bound entangled state in a single quantum network",
+  "arxiv_id": "2301.11409",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.11409v2",
+    "version": "v2",
+    "sha256": "3b811e916cf17e4ea225ca14bd7c0de93efcac26285656e8594c7e4d1322b2b5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3), ideal Shifts complement",
+      "statement": "The four listed product effects are orthogonal and their complementary operator is a positive trace-four projector.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, composite measurement and bound entanglement",
+      "statement": "The network data certify the stated measurements and bound entangled state.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.shifts_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the exact finite pairwise products of the four actual effects."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Subtracts their orthogonal sum from the identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives positivity from the symmetric idempotent."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the trace on the full three-qubit space."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the composite measurement and bound entangled state certification.",
+      "boundary": "The four explicit real Shifts projectors have exact orthogonality, and the complement is positive with trace four. Unextendibility, bound entanglement and self-testing remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_idempotent",
+          "coverage": "restricted",
+          "note": "Subtracts their orthogonal sum from the identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_pos",
+          "coverage": "restricted",
+          "note": "Derives positivity from the symmetric idempotent."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.complement_trace",
+          "coverage": "restricted",
+          "note": "Computes the trace on the full three-qubit space."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompositeNet23.shifts_mul",
+          "coverage": "restricted",
+          "note": "Verifies the exact finite pairwise products of the four actual effects."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the single-network and experimental implementation claims.",
+      "boundary": "The five-outcome reference operators have the exact complement geometry. Realization and certification costs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef"
+  }
+}

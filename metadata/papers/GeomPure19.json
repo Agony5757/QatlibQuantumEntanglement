@@ -1,0 +1,90 @@
+{
+  "authors": [
+    "Satoshi Ishizaka"
+  ],
+  "year": "2019",
+  "cite_key": "Ishizaka2019GeomPure",
+  "doi": "10.1088/1367-2630/ab6e49",
+  "summary": "Exact centered planar correlators of a pure real Schmidt state.",
+  "id": "GeomPure19",
+  "title": "Geometrical self-testing of partially entangled two-qubit states",
+  "arxiv_id": "1910.04989",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1910.04989v3",
+    "version": "v3",
+    "sha256": "75b74031f04be0d8c89cffe7595b597551c73eba10e808c37932ed235a097918"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), centered correlators in the ideal real measurement plane",
+      "statement": "Subtracting the two marginal expectations gives the displayed Schmidt-coherence decomposition.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, geometry and uniqueness",
+      "statement": "The stated saturation and extremality conditions imply the reported self-testing equivalences.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeomPure19.planar_correlations",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the actual joint and both marginal traces."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeomPure19.centered_correlation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Subtracts their product using normalized Schmidt weights."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify geometric constraints and pure-state self-testing conditions.",
+      "boundary": "The actual normalized planar Schmidt Born model gives the exact centered correlator. Extremality characterizations and uniqueness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeomPure19.centered_correlation",
+          "coverage": "restricted",
+          "note": "Subtracts their product using normalized Schmidt weights."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeomPure19.planar_correlations",
+          "coverage": "restricted",
+          "note": "Evaluates the actual joint and both marginal traces."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef"
+  }
+}

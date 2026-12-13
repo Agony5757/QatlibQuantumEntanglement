@@ -1,0 +1,51 @@
+{
+  "paper_id": "ExpTilt18",
+  "source_sha256": "6ddd6ef39f597928ecc63e4768d3b56244106c47218d1749b7c95b2c02f34220",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the tilted optimum and experimental Schmidt-block certification.",
+      "boundary": "The explicit real Schmidt operator trace and the chosen-angle square-root value are exact. The general upper bound, block reconstruction and inverse certification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpTilt18.ideal_score": {
+              "coverage": "restricted",
+              "note": "Evaluates the actual ideal operator trace on the rank-one target."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpTilt18.normalized_score": {
+              "coverage": "restricted",
+              "note": "Uses normalized Schmidt coefficients to evaluate the square-root ideal score."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify experiment performance and uncertainty.",
+      "boundary": "The ideal tilted score has the exact reference value. The experimental robustness and uncertainty comparison remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

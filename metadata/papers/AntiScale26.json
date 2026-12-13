@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Souradeep Sasmal",
+    "Ritesh K. Singh",
+    "Prabuddha Roy",
+    "A. K. Pan"
+  ],
+  "year": "2026",
+  "cite_key": "SasmalEtAl2026AntiScale",
+  "summary": "Weighted squares of finite families of anticommuting involutions.",
+  "id": "AntiScale26",
+  "title": "Scalable Self-Testing of Mutually Anticommuting Observables and Maximally Entangled Two-Qudits",
+  "arxiv_id": "2603.15018",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.15018v1",
+    "version": "v1",
+    "sha256": "8a1b22aabad57399c8e5608c570a7988f18bd7da9031a90d60a5876d33ade1f0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, ideal Clifford relations",
+      "statement": "A weighted sum of pairwise anticommuting involutions has square the squared-weight sum times identity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VI, scalable certification and minimum dimension",
+      "statement": "The observed Bell optima certify the stated families with dimensional and robustness bounds.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AntiScale26.weighted_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cancels all finite cross terms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AntiScale26.normalized_involution",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalizes the squared-weight sum to obtain an involution."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify optimal anti-commuting measurements and maximally entangled states.",
+      "boundary": "The full finite weighted square is correct for anticommuting involutions. Correlations-to-measurements, representation dimension and extraction estimates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AntiScale26.normalized_involution",
+          "coverage": "restricted",
+          "note": "Normalizes the squared-weight sum to obtain an involution."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AntiScale26.weighted_square",
+          "coverage": "restricted",
+          "note": "Cancels all finite cross terms."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the robustness scaling and finite dimension bounds.",
+      "boundary": "The weighted algebra identity is uniform for finite families. The robustness and dimension scaling remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef"
+  }
+}

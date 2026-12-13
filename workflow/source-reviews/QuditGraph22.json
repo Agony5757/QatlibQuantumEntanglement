@@ -1,0 +1,55 @@
+{
+  "paper_id": "QuditGraph22",
+  "source_sha256": "c0072f26b0da6bf15292d6502ab1c60fb71cd510e72887f0b52f5e21931d7069",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the finite graph stabilizer representation and scalable Bell inequalities.",
+      "boundary": "The qudit shift and multiplicative diagonal phase obey exact Weyl commutation and the shift preserves the vector norm. Graph witnesses and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QuditGraph22.phase_shift": {
+              "coverage": "restricted",
+              "note": "Identifies the Weyl factor from the additive character identity."
+            },
+            "QatlibQuantumEntanglement.Papers.QuditGraph22.inverse_phase_shift": {
+              "coverage": "restricted",
+              "note": "Specializes to a unit cyclic shift and the inverse phase."
+            },
+            "QatlibQuantumEntanglement.Papers.QuditGraph22.shift_norm": {
+              "coverage": "restricted",
+              "note": "Preserves the finite squared norm by a basis permutation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify scalable graph-family results and their dependence on dimension.",
+      "boundary": "The finite Weyl identities are uniform over basis sizes. Graph-family and dimension scaling remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
