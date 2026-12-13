@@ -1,0 +1,58 @@
+{
+  "paper_id": "CommonCause12",
+  "source_sha256": "0edf47484cb76bdde736de8346d515d084e6335e5a4bf048fd1755dfcc32dbd9",
+  "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the screening construction and implications for Bell inequalities.",
+      "boundary": "Finite orthogonal pinching fixes commuting events and reduces to each branch. The actual screened CH expression lies in the source interval and finite mixtures preserve it. Algebraic quantum field theory, localization and the derivation of screening-off hypotheses remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CommonCause12.pinch_eq_of_commute": {
+              "coverage": "full",
+              "note": "Commutation and completeness collapse the projected sum to the original matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.CommonCause12.pinch_mul_branch": {
+              "coverage": "full",
+              "note": "Orthogonality localizes the pinching to a chosen branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CommonCause12.screened_score_bounds": {
+              "coverage": "restricted",
+              "note": "Checks both inequalities over the full four-dimensional unit box."
+            },
+            "QatlibQuantumEntanglement.Papers.CommonCause12.finite_screened_bounds": {
+              "coverage": "restricted",
+              "note": "A normalized finite nonnegative branch measure preserves both endpoints."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

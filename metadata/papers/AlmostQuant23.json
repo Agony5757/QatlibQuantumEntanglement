@@ -1,0 +1,118 @@
+{
+  "authors": [
+    "Yuan Liu",
+    "Ho Yiu Chung",
+    "Ravishankar Ramanathan"
+  ],
+  "year": "2023",
+  "cite_key": "LiuEtAl2023AlmostQuantum",
+  "doi": "10.22331/q-2024-10-02-1489",
+  "summary": "Positivity, normalization and word consistency of finite Bell moment matrices.",
+  "id": "AlmostQuant23",
+  "title": "(Almost-)Quantum Bell Inequalities and Device-Independent Applications",
+  "arxiv_id": "2309.06304",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2309.06304v4",
+    "version": "v4",
+    "sha256": "d7074ac04a5dc1fd56c0fb62d0d8d5a8010e8386687c14e6b7948e4c24c6ac28"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Moment matrix hierarchy construction before Theorem 1",
+      "statement": "A finite operator model produces a positive semidefinite moment matrix with the same entries for equal word products and a normalized unit word.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–5 and device-independent applications",
+      "statement": "The face and nonlocal-game conclusions hold in the respective almost-quantum sets with the stated operational consequences.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The state actions form columns of an actual Gram matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each entry equals the expectation of the corresponding ordered word product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_equal_of_word_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "Operator equality forces exact equality of the selected moment entries."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "The empty word has diagonal entry one for a normalized state."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the almost-quantum moment construction and face obstructions.",
+      "boundary": "Every finite matrix word model gives the actual positive Gram matrix, with exact entries, word-product consistency and normalization. The almost-quantum facial characterizations and device-independent applications remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_apply",
+          "coverage": "full",
+          "note": "Each entry equals the expectation of the corresponding ordered word product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_equal_of_word_product",
+          "coverage": "full",
+          "note": "Operator equality forces exact equality of the selected moment entries."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_identity",
+          "coverage": "full",
+          "note": "The empty word has diagonal entry one for a normalized state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_posSemidef",
+          "coverage": "full",
+          "note": "The state actions form columns of an actual Gram matrix."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the device-independent randomness and nonlocal-game resource comparisons.",
+      "boundary": "The basic finite Gram data are exact. The operational optimality and randomness statements remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d"
+  }
+}
