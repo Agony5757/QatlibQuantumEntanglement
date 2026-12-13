@@ -1,0 +1,109 @@
+{
+  "authors": [
+    "Salome Hayes-Shuptar",
+    "Daniel Bhatti",
+    "Ana Belen Sainz",
+    "David Elkouss"
+  ],
+  "year": "2025",
+  "cite_key": "HayesShuptarEtAl2025LinearNetwork",
+  "doi": "10.1109/jsac.2026.3686349",
+  "summary": "Exact marginal agreement for a deterministic-strategy conditional LP table.",
+  "id": "LinearNetwork25",
+  "title": "Linear Program Witness for Network Nonlocality in Arbitrary Networks",
+  "arxiv_id": "2512.21962",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.21962v1",
+    "version": "v1",
+    "sha256": "79de2e3eef087afea28ac3d1e49204da536279df76e4991ad87a98c5d48b80a3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eqs. (12)–(21), deterministic strategy conditioning",
+      "statement": "The auxiliary table has the reported conditional observed and strategy marginals and is normalized.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VI, feasibility witness and network families",
+      "statement": "The complete finite LP rules out the reported network-local models at the given resource parameters.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LinearNetwork25.outcome_marginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the marginal along the inverse image of the event."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LinearNetwork25.strategy_marginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the selected strategy marginal."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LinearNetwork25.conditioned_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Establishes normalization when the selected event has positive mass."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the linear program witness and its network-local constraints.",
+      "boundary": "Both conditional marginals and unit total mass are proved exactly for any finite deterministic strategy map. The remaining independence constraints and infeasibility criterion remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LinearNetwork25.conditioned_normalized",
+          "coverage": "restricted",
+          "note": "Establishes normalization when the selected event has positive mass."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LinearNetwork25.outcome_marginal",
+          "coverage": "restricted",
+          "note": "Computes the marginal along the inverse image of the event."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LinearNetwork25.strategy_marginal",
+          "coverage": "restricted",
+          "note": "Computes the selected strategy marginal."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the witness for network families and scaling comparisons.",
+      "boundary": "Every finite strategy set is supported. The family-specific bounds and scaling evaluations remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify experimental witness robustness and comparative feasibility.",
+      "boundary": "The normalization works at every positive selected mass. Numerical robustness and experimental comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}

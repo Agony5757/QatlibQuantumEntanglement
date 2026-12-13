@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "C. Jebarathinam",
+    "Jui-Chen Hung",
+    "Shin-Liang Chen",
+    "Yeong-Cherng Liang"
+  ],
+  "year": "2019",
+  "cite_key": "JebarathinamEtAl2019BroadLift",
+  "doi": "10.1103/physrevresearch.1.033073",
+  "summary": "Finite outcome-lift equivalence for the entire attainable nonsignaling score set.",
+  "id": "BroadLift19",
+  "title": "Maximal Violation of a Broad Class of Bell Inequalities and Its Implications on Self-Testing",
+  "arxiv_id": "1905.09867",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1905.09867v2",
+    "version": "v2",
+    "sha256": "f37d06550184397ebf01d35316b03ecafd75332983e51eb97f4cb8b18c972fe1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.B.1 Proposition 1, nonsignaling outcome lift",
+      "statement": "Finite outcome lifting preserves attainable nonsignaling scores for every Bell coefficient table and per-setting surjective outcome map.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, quantum lifting, other lifts and self-testing",
+      "statement": "The other lifts preserve the stated quantum bounds and certification conclusions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.merge_nonsignaling",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves closure of the full finite nonsignaling constraints under output relabeling."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.lifted_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the lifted score with that of the merged table."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.merge_section",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the deterministic choice of one padded outcome per base outcome."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.attainable_score_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows both inclusions of the attainable nonsignaling score set."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify preservation of Bell maxima and lifting-based self-testing.",
+      "boundary": "All finite nonsignaling scores are exactly preserved by outcome lifting with per-setting sections. Quantum, input and party lifting and self-testing remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.attainable_score_iff",
+          "coverage": "full",
+          "note": "Shows both inclusions of the attainable nonsignaling score set."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.lifted_score",
+          "coverage": "full",
+          "note": "Identifies the lifted score with that of the merged table."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.merge_nonsignaling",
+          "coverage": "full",
+          "note": "Proves closure of the full finite nonsignaling constraints under output relabeling."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BroadLift19.merge_section",
+          "coverage": "full",
+          "note": "Verifies the deterministic choice of one padded outcome per base outcome."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}

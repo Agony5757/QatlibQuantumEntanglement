@@ -1,0 +1,63 @@
+{
+  "paper_id": "GeneralChsh20",
+  "source_sha256": "73d6b8b723221f69377e3b8bdee7f3b426a915e3c862a7c771ebbe86425d96d1",
+  "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify weighted CHSH bounds and extractability for all underlying dimensions.",
+      "boundary": "The deterministic upper value is sharp, the real-vector bound is exact, and an actual even Bell strategy attains it. General extraction maps and quantified fidelity remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GeneralChsh20.strategyScore_le": {
+              "coverage": "restricted",
+              "note": "Proves the deterministic local upper bound."
+            },
+            "QatlibQuantumEntanglement.Papers.GeneralChsh20.strategyScore_attains": {
+              "coverage": "restricted",
+              "note": "Constructs a sign strategy for the larger coefficient."
+            },
+            "QatlibQuantumEntanglement.Papers.GeneralChsh20.vector_correlator_disk": {
+              "coverage": "restricted",
+              "note": "Derives the disk from Cauchy–Schwarz and the parallelogram identity."
+            },
+            "QatlibQuantumEntanglement.Papers.GeneralChsh20.score_abs_le": {
+              "coverage": "restricted",
+              "note": "Optimizes each normalized coefficient direction on that disk."
+            },
+            "QatlibQuantumEntanglement.Papers.GeneralChsh20.evenBell_score_attains": {
+              "coverage": "restricted",
+              "note": "Supplies the actual even Bell state and planar settings."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the fidelity advantage for experimental scores.",
+      "boundary": "The exact ideal Bell-state score is proved. Noisy score and fidelity comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

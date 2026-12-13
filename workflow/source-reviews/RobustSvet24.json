@@ -1,0 +1,79 @@
+{
+  "paper_id": "RobustSvet24",
+  "source_sha256": "4fc376fb6d9554af2ef14e0e2f83b99dc16df5df841a2b8507973c82f5cf51d6",
+  "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the multipartite Svetlichny maxima, saturation and self-testing.",
+      "boundary": "The grouped three-party score, unscaled involution squares and scalar envelope are exact. General-dimensional quantum optima and self-testing remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_abs_le": {
+              "coverage": "restricted",
+              "note": "Bounds both signs of the grouped score."
+            },
+            "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_sharp": {
+              "coverage": "restricted",
+              "note": "Four is attained by deterministic signs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RobustSvet24.involution_squares": {
+              "coverage": "restricted",
+              "note": "Expands both squares in an arbitrary unital ring for involutions."
+            },
+            "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_le": {
+              "coverage": "restricted",
+              "note": "Bounds the corrected scalar expression on its real domain."
+            },
+            "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_eq_iff": {
+              "coverage": "restricted",
+              "note": "Characterizes scalar equality by zero expectation."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RobustSvet24.printed_radicals_at_zero": {
+              "coverage": "partial_support",
+              "note": "At zero the printed left expression has value four."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the certified randomness from multipartite violations.",
+      "boundary": "The scalar optimum is fixed. The randomness and noise comparisons remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

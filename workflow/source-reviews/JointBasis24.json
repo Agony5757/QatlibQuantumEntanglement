@@ -1,0 +1,55 @@
+{
+  "paper_id": "JointBasis24",
+  "source_sha256": "df72d09b7e2a787ab70ed6dacd361d6cad06444ed5e86e67add4ff8b1c2ce7b9",
+  "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the phase-dependent measurement and resulting nonlocality-sharing behavior.",
+      "boundary": "Exact single-vector weights and their equal-weight endpoint are proved. Joint basis completeness, swapping distributions and nonlocality-sharing bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.JointBasis24.amplitude_probabilities": {
+              "coverage": "restricted",
+              "note": "Computes each squared amplitude from the complex coefficients."
+            },
+            "QatlibQuantumEntanglement.Papers.JointBasis24.amplitude_normalized": {
+              "coverage": "restricted",
+              "note": "Explicitly verifies unit total weight."
+            },
+            "QatlibQuantumEntanglement.Papers.JointBasis24.bell_endpoint": {
+              "coverage": "restricted",
+              "note": "Specializes to equal probabilities at the imaginary phase."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify pointer-quality and simultaneous violation thresholds.",
+      "boundary": "The normalized ideal phase weights are exact. Pointer-quality and simultaneous-violation comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

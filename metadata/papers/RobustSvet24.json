@@ -1,0 +1,190 @@
+{
+  "authors": [
+    "Ritesh K. Singh",
+    "Souradeep Sasmal",
+    "A. K. Pan"
+  ],
+  "year": "2024",
+  "cite_key": "SinghEtAl2024RobustSvet",
+  "summary": "Three-party Svetlichny signs, the corrected radical envelope and the Appendix A normalization discrepancy.",
+  "id": "RobustSvet24",
+  "title": "Robust self-testing of the $m-$partite maximally entangled state and observables",
+  "arxiv_id": "2408.10732",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.10732v1",
+    "version": "v1",
+    "sha256": "4fc376fb6d9554af2ef14e0e2f83b99dc16df5df841a2b8507973c82f5cf51d6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A Eq. (A1), one deterministic party",
+      "statement": "For the grouped three-party signs the sharp deterministic upper value is four.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Appendix A Eqs. (A2)–(A3), corrected radical normalization",
+      "statement": "The squared norms yield the corrected scalar envelope with constant two and the stated maximum at zero expectation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "p. 15, equation preceding (A3) and Eq. (A3) as printed",
+      "statement": "The displayed expression with unit radical constants attains four times the square root of two at zero anticommutator.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§§IV–VII, arbitrary-dimensional and robust certification",
+      "statement": "The state, measurements and randomness are certified at the reported ideal and robustness levels.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds both signs of the grouped score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_sharp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Four is attained by deterministic signs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.involution_squares",
+      "claims": [
+        "c002"
+      ],
+      "note": "Expands both squares in an arbitrary unital ring for involutions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bounds the corrected scalar expression on its real domain."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_eq_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Characterizes scalar equality by zero expectation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.printed_radicals_at_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "At zero the printed left expression has value four."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "The unscaled squared-observable constant in the radicals of (A3) should be two.",
+      "source": {
+        "locator": "p. 15, line above (A3) and Eq. (A3)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2408.10732v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The printed radicals give four at zero anticommutator expectation. Squaring the unscaled sum or difference of two involutions gives two plus or minus their anticommutator. The corrected envelope reaches four times the square root of two at zero expectation."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.printed_radicals_at_zero",
+          "file": "QatlibQuantumEntanglement/Papers/RobustSvet24/SvetlichnyThreeParty.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.involution_squares",
+          "file": "QatlibQuantumEntanglement/Papers/RobustSvet24/SvetlichnyThreeParty.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_eq_iff",
+          "file": "QatlibQuantumEntanglement/Papers/RobustSvet24/SvetlichnyThreeParty.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the multipartite Svetlichny maxima, saturation and self-testing.",
+      "boundary": "The grouped three-party score, unscaled involution squares and scalar envelope are exact. General-dimensional quantum optima and self-testing remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_abs_le",
+          "coverage": "restricted",
+          "note": "Bounds both signs of the grouped score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_sharp",
+          "coverage": "restricted",
+          "note": "Four is attained by deterministic signs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_eq_iff",
+          "coverage": "restricted",
+          "note": "Characterizes scalar equality by zero expectation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.envelope_le",
+          "coverage": "restricted",
+          "note": "Bounds the corrected scalar expression on its real domain."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.involution_squares",
+          "coverage": "restricted",
+          "note": "Expands both squares in an arbitrary unital ring for involutions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSvet24.printed_radicals_at_zero",
+          "coverage": "partial_support",
+          "note": "At zero the printed left expression has value four."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the certified randomness from multipartite violations.",
+      "boundary": "The scalar optimum is fixed. The randomness and noise comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}

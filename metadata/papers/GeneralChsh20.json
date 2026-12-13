@@ -1,0 +1,131 @@
+{
+  "authors": [
+    "Xavier Valcarce",
+    "Julian Zivy",
+    "Nicolas Sangouard",
+    "Pavel Sekatski"
+  ],
+  "year": "2020",
+  "cite_key": "ValcarceEtAl2020GeneralChsh",
+  "doi": "10.1103/physrevresearch.4.013049",
+  "summary": "The exact deterministic weighted CHSH bound, the vector correlator disk and a Bell-state optimizer.",
+  "id": "GeneralChsh20",
+  "title": "Self-testing two-qubit maximally entangled states from generalized CHSH tests",
+  "arxiv_id": "2011.03047",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2011.03047v2",
+    "version": "v2",
+    "sha256": "73d6b8b723221f69377e3b8bdee7f3b426a915e3c862a7c771ebbe86425d96d1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), deterministic signs and real-vector correlators",
+      "statement": "The local weighted score has the reported sharp bound, and the unit-vector disk yields the exact Bell-state optimum.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, extraction maps and experimental advantage",
+      "statement": "The generalized tests certify the reported fidelities and experimental gains.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.strategyScore_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the deterministic local upper bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.strategyScore_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "Constructs a sign strategy for the larger coefficient."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.vector_correlator_disk",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the disk from Cauchy–Schwarz and the parallelogram identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.score_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Optimizes each normalized coefficient direction on that disk."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.evenBell_score_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "Supplies the actual even Bell state and planar settings."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify weighted CHSH bounds and extractability for all underlying dimensions.",
+      "boundary": "The deterministic upper value is sharp, the real-vector bound is exact, and an actual even Bell strategy attains it. General extraction maps and quantified fidelity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.evenBell_score_attains",
+          "coverage": "restricted",
+          "note": "Supplies the actual even Bell state and planar settings."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.score_abs_le",
+          "coverage": "restricted",
+          "note": "Optimizes each normalized coefficient direction on that disk."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.strategyScore_attains",
+          "coverage": "restricted",
+          "note": "Constructs a sign strategy for the larger coefficient."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.strategyScore_le",
+          "coverage": "restricted",
+          "note": "Proves the deterministic local upper bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralChsh20.vector_correlator_disk",
+          "coverage": "restricted",
+          "note": "Derives the disk from Cauchy–Schwarz and the parallelogram identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the fidelity advantage for experimental scores.",
+      "boundary": "The exact ideal Bell-state score is proved. Noisy score and fidelity comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "authors": [
+    "Kaushiki Mukherjee",
+    "Nirman Ganguly"
+  ],
+  "year": "2025",
+  "cite_key": "MukherjeeGanguly2025NetworkBreak",
+  "summary": "The depolarizing map on traceless qubit operators and the repeated scalar network cutoff.",
+  "id": "NetworkBreak25",
+  "title": "Network nonlocality breaking channels",
+  "arxiv_id": "2510.26417",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.26417v1",
+    "version": "v1",
+    "sha256": "7c5d3dbc618a32fb3961f26f3d6ba4dbda19024def6a922e172d72d3ee034a85"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV Eqs. (32), (35), repeated depolarization factor",
+      "statement": "The trace-linear depolarizing map has visibility factor one minus noise on every traceless direction, with the displayed repeated scalar cutoff.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, breaking criteria in independent-source networks",
+      "statement": "The cited channel classes satisfy the reported linear, star and full-network tests.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.depolarize_traceless",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the actual single-qubit linear map."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.repeated_traceless",
+      "claims": [
+        "c001"
+      ],
+      "note": "Iterates the map on every traceless input."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.network_cutoff_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Solves the positive-count power cutoff with an exact real exponent."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the network-breaking sufficient conditions and channel construction.",
+      "boundary": "Single-qubit traceless scaling, iteration and algebraic cutoff inversion are exact. The independent-source sufficiency proof and other channel classes remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.depolarize_traceless",
+          "coverage": "restricted",
+          "note": "Evaluates the actual single-qubit linear map."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.network_cutoff_iff",
+          "coverage": "restricted",
+          "note": "Solves the positive-count power cutoff with an exact real exponent."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.repeated_traceless",
+          "coverage": "restricted",
+          "note": "Iterates the map on every traceless input."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the network criteria as the number of nodes or uses grows.",
+      "boundary": "The exact scalar cutoff holds at every positive use count. Growing-network limits and comparisons remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify noise thresholds for each topology and channel.",
+      "boundary": "The scalar repeated-depolarizing cutoff is exact. Other noise thresholds and topology-dependent sufficiency remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.depolarize_traceless",
+          "coverage": "restricted",
+          "note": "Evaluates the actual single-qubit linear map."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.network_cutoff_iff",
+          "coverage": "restricted",
+          "note": "Solves the positive-count power cutoff with an exact real exponent."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NetworkBreak25.repeated_traceless",
+          "coverage": "restricted",
+          "note": "Iterates the map on every traceless input."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}
