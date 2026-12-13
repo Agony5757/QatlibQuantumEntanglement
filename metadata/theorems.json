@@ -1222,6 +1222,70 @@
     "statement": "theorem kayWitness_printed_equation5_eq_zero : ∀ (a : ℝ),\n  -1 < a →\n    (QatlibQuantumEntanglement.Papers.BoundWit24.kayWitness\n            (QatlibQuantumEntanglement.Papers.BoundWit24.kayPrintedAngleCoefficient a)\n            (QatlibQuantumEntanglement.Papers.BoundWit24.kayPrintedAngleCoefficient a) *\n          QatlibQuantumEntanglement.Papers.BoundWit24.kayMatrix a).trace =\n      0",
     "statement_sha256": "1af21a3e2655be0968c822182843de6ddb1c8917518d1a58f4abf9904390fef2"
   },
+  "QatlibQuantumEntanglement.Papers.BrightChsh24.hasDerivAt_opposite": {
+    "file": "QatlibQuantumEntanglement/Papers/BrightChsh24/CoincidenceUncertainty.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BrightChsh24.CoincidenceUncertainty",
+    "note": "The second partial derivative has the opposite sign and uses the\nparallel count as its numerator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BrightChsh24"
+      }
+    ],
+    "statement": "theorem hasDerivAt_opposite : ∀ (p m : ℝ),\n  p + m ≠ 0 → HasDerivAt (QatlibQuantumEntanglement.Papers.BrightChsh24.correlation p) (-2 * p / (p + m) ^ 2) m",
+    "statement_sha256": "128c264af6f9d8fbd78c7365cf3274a497bd57f786163462583dc73404c14dc7"
+  },
+  "QatlibQuantumEntanglement.Papers.BrightChsh24.hasDerivAt_parallel": {
+    "file": "QatlibQuantumEntanglement/Papers/BrightChsh24/CoincidenceUncertainty.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BrightChsh24.CoincidenceUncertainty",
+    "note": "Varying parallel counts with the opposite counts fixed gives the\nfirst partial derivative of the measured correlation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BrightChsh24"
+      }
+    ],
+    "statement": "theorem hasDerivAt_parallel : ∀ (p m : ℝ),\n  p + m ≠ 0 →\n    HasDerivAt (fun x => QatlibQuantumEntanglement.Papers.BrightChsh24.correlation x m) (2 * m / (p + m) ^ 2) p",
+    "statement_sha256": "d1393bef000888071a82b9435d458211dc7f175ae1d593a41dde59152e6e43b8"
+  },
+  "QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/BrightChsh24/CoincidenceUncertainty.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BrightChsh24.CoincidenceUncertainty",
+    "note": "The two derivative contributions simplify to the count-level\nform of the uncertainty in Eq. (7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BrightChsh24"
+      }
+    ],
+    "statement": "theorem propagatedVariance_eq : ∀ (α p m : ℝ),\n  p + m ≠ 0 →\n    QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance α p m =\n      α ^ 2 * ((p + m) ^ 2 - (p - m) ^ 2) / (p + m) ^ 3",
+    "statement_sha256": "914ca8c82bddbd407b4c9519e8cca156bd4ff09cdfdbc5c0ec29d9e53a59bd8f"
+  },
+  "QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance_rescale": {
+    "file": "QatlibQuantumEntanglement/Papers/BrightChsh24/CoincidenceUncertainty.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BrightChsh24.CoincidenceUncertainty",
+    "note": "At fixed count ratio and noise coefficient, multiplying all\ncounts by a positive factor divides the propagated variance by it.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BrightChsh24"
+      }
+    ],
+    "statement": "theorem propagatedVariance_rescale : ∀ (α p m t : ℝ),\n  p + m ≠ 0 →\n    0 < t →\n      QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance α (t * p) (t * m) =\n        QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance α p m / t",
+    "statement_sha256": "e4fe027a947c60208e3964d471a57a29954e3bc8f03bae88bf70ac682f05ecfa"
+  },
   "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_attained": {
     "file": "QatlibQuantumEntanglement/Papers/CausalChsh25/ChshGameBounds.lean",
     "module": "QatlibQuantumEntanglement.Papers.CausalChsh25.ChshGameBounds",
@@ -2388,6 +2452,86 @@
     "statement": "theorem exists_density_shift : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] [Nonempty I] {W : Matrix I I ℂ},\n  W.IsHermitian → ∃ ρ c scale, ρ.PosSemidef ∧ ρ.trace = 1 ∧ 0 ≤ c ∧ 0 < scale ∧ ρ - ↑c • 1 = ↑scale • W",
     "statement_sha256": "3b7a6560e9c40d6140d1e90673135121e2375556f47c25ef0995f9820cdc8ae3"
   },
+  "QatlibQuantumEntanglement.Papers.DetectionLhv99.angularAverage_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectionLhv99/LossConditionedCorrelation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectionLhv99.LossConditionedCorrelation",
+    "note": "The azimuthal component integrates to zero on a full turn.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DetectionLhv99"
+      }
+    ],
+    "statement": "theorem angularAverage_eq : ∀ (α z : ℝ), QatlibQuantumEntanglement.Papers.DetectionLhv99.angularAverage α z = z * Real.cos α",
+    "statement_sha256": "8169a6c3ceba4d227c463bd14f6ffc8a9c9b1c1a4b090d8e7330b9b06fba3cb9"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectionLhv99.conditioned_correlation": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectionLhv99/LossConditionedCorrelation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectionLhv99.LossConditionedCorrelation",
+    "note": "After conditioning on a coincidence, the angular-latitude model\nhas the printed singlet correlation for every angle between settings.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DetectionLhv99"
+      }
+    ],
+    "statement": "theorem conditioned_correlation : ∀ (α : ℝ),\n  -∫ (z : ℝ) in -1..1,\n        QatlibQuantumEntanglement.Papers.DetectionLhv99.angularAverage α z *\n          QatlibQuantumEntanglement.Papers.DetectionLhv99.sign z =\n    -Real.cos α",
+    "statement_sha256": "3d33f53da88b57e4ce2b10abef6fe8ae7aca244ec5698748f14c21ca852d6ecc"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectionLhv99.detection_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectionLhv99/LossConditionedCorrelation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectionLhv99.LossConditionedCorrelation",
+    "note": "The probability of a detection in the lossy arm, using a uniform\nlatitude coordinate along the setting direction, is one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DetectionLhv99"
+      }
+    ],
+    "statement": "theorem detection_probability : (∫ (z : ℝ) in -1..1, |z|) / 2 = 1 / 2",
+    "statement_sha256": "1b41e162e1d8e8f7710a055bc8b991b345894824da5e5ef7407a74139524a711"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectionLhv99.integral_abs_latitude": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectionLhv99/LossConditionedCorrelation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectionLhv99.LossConditionedCorrelation",
+    "note": "Absolute latitude has integral one on the full polar interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DetectionLhv99"
+      }
+    ],
+    "statement": "theorem integral_abs_latitude : ∫ (z : ℝ) in -1..1, |z| = 1",
+    "statement_sha256": "e9f8cffaa468c306c7259ccf2bf42e2e5bc6eeb8ef35c17973098751a7a80f1d"
+  },
+  "QatlibQuantumEntanglement.Papers.DetectionLhv99.symmetric_detection_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/DetectionLhv99/LossConditionedCorrelation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DetectionLhv99.LossConditionedCorrelation",
+    "note": "Uniformly deciding which arm is lossy gives each arm a marginal\ndetection probability of three quarters.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DetectionLhv99"
+      }
+    ],
+    "statement": "theorem symmetric_detection_probability : ((∫ (z : ℝ) in -1..1, |z|) / 2 + 1) / 2 = 3 / 4",
+    "statement_sha256": "8e113b40ef8569b7581c64b79d3b39abbefd9c520eee1d9243f25bc3af9d6921"
+  },
   "QatlibQuantumEntanglement.Papers.EbSeparable10.measurePrepare_maxEntInput": {
     "file": "QatlibQuantumEntanglement/Papers/EbSeparable10/SeparablePreparation.lean",
     "module": "QatlibQuantumEntanglement.Papers.EbSeparable10.SeparablePreparation",
@@ -2867,6 +3011,86 @@
     "statement": "theorem witness_trace : ∀ (c q r : ℝ),\n  (QatlibQuantumEntanglement.Papers.GhzDeath08.ghzWitness c *\n          QatlibQuantumEntanglement.Papers.GhzDeath08.dephasedGhz q r).trace.re =\n    c - (1 + 3 * q + 4 * q * r) / 8",
     "statement_sha256": "ac461a94b1744ac375eeee2c2c72d54b73c4656d984691ab522a657d5f72a65f"
   },
+  "QatlibQuantumEntanglement.Papers.GraphBell21.bellAction_starKet": {
+    "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell",
+    "note": "The star graph amplitude vector has the exact eigenvalue\n2√2 times the number of leaves for the source Bell operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphBell21"
+      }
+    ],
+    "statement": "theorem bellAction_starKet : ∀ {L : Type u_1} [inst : Fintype L] [inst_1 : DecidableEq L] (c : ℂ) (b : Bool × (L → Bool)),\n  QatlibQuantumEntanglement.Papers.GraphBell21.bellAction (QatlibQuantumEntanglement.Papers.GraphBell21.starKet c) b =\n    2 * ↑√2 * ↑(Fintype.card L) * QatlibQuantumEntanglement.Papers.GraphBell21.starKet c b",
+    "statement_sha256": "137f13345c1b00f7d59aa7143f0408b9b8449fa174b3fb32ffba98d82384374a"
+  },
+  "QatlibQuantumEntanglement.Papers.GraphBell21.center_fixes_starKet": {
+    "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell",
+    "note": "The constructed star ket is a positive-one eigenvector of the center stabilizer.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphBell21"
+      }
+    ],
+    "statement": "theorem center_fixes_starKet : ∀ {L : Type u_1} [inst : Fintype L] (c : ℂ) (b : Bool × (L → Bool)),\n  QatlibQuantumEntanglement.Papers.GraphBell21.centerAction (QatlibQuantumEntanglement.Papers.GraphBell21.starKet c) b =\n    QatlibQuantumEntanglement.Papers.GraphBell21.starKet c b",
+    "statement_sha256": "2e887ca86856a299d764d1b171a3166566b0d141b7dd3d5224ea73ad1a2f1e56"
+  },
+  "QatlibQuantumEntanglement.Papers.GraphBell21.leaf_fixes_starKet": {
+    "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell",
+    "note": "Every leaf stabilizer also fixes the same star ket.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphBell21"
+      }
+    ],
+    "statement": "theorem leaf_fixes_starKet : ∀ {L : Type u_1} [inst : Fintype L] [inst_1 : DecidableEq L] (i : L) (c : ℂ) (b : Bool × (L → Bool)),\n  QatlibQuantumEntanglement.Papers.GraphBell21.leafAction i (QatlibQuantumEntanglement.Papers.GraphBell21.starKet c) b =\n    QatlibQuantumEntanglement.Papers.GraphBell21.starKet c b",
+    "statement_sha256": "33b23191e624bf661a46579e6c60b777a5ad8e1743492b6f6bf3ce86458562db"
+  },
+  "QatlibQuantumEntanglement.Papers.GraphBell21.pathPhase_two_layers": {
+    "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell",
+    "note": "Applying all path controlled-Z gates is the product of the two\ndisjoint edge layers used in the source's preparation circuit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GraphBell21"
+      }
+    ],
+    "statement": "theorem pathPhase_two_layers : ∀ {n : ℕ} (s : Fin (n + 1) → Bool),\n  ∏ i, QatlibQuantumEntanglement.Papers.GraphBell21.pathEdgePhase s i =\n    (∏ i with ↑i % 2 = 0, QatlibQuantumEntanglement.Papers.GraphBell21.pathEdgePhase s i) *\n      ∏ i with ¬↑i % 2 = 0, QatlibQuantumEntanglement.Papers.GraphBell21.pathEdgePhase s i",
+    "statement_sha256": "4ac3ef7ea11cf17d36d0ed79ce5ad68613c3223ce90e932dff326af3100eb9e5"
+  },
+  "QatlibQuantumEntanglement.Papers.GraphBell21.pathSupport_disjoint_parity": {
+    "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell",
+    "note": "Distinct path edges of the same index parity are disjoint, so\nall their controlled-Z gates can occupy one parallel layer.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GraphBell21"
+      }
+    ],
+    "statement": "theorem pathSupport_disjoint_parity : ∀ {n : ℕ} (i j : Fin n),\n  i ≠ j →\n    ↑i % 2 = ↑j % 2 →\n      Disjoint (QatlibQuantumEntanglement.Papers.GraphBell21.pathSupport i)\n        (QatlibQuantumEntanglement.Papers.GraphBell21.pathSupport j)",
+    "statement_sha256": "80ff8831a49ba06b5213cb4fbff84b5c673a61aa5c51932b06b32b07d5bb8a19"
+  },
   "QatlibQuantumEntanglement.Papers.IncompatLhv15.born_noisy_left_eq": {
     "file": "QatlibQuantumEntanglement/Papers/IncompatLhv15/ParentMeasurement.lean",
     "module": "QatlibQuantumEntanglement.Papers.IncompatLhv15.ParentMeasurement",
@@ -3026,6 +3250,86 @@
     ],
     "statement": "theorem trace_refMap_product_adjoint : ∀ {A : Type u_1} {I : Type u_2} [inst : Fintype A] [inst_1 : Fintype I] [DecidableEq A]\n  (Φ Ψ : Matrix I I ℂ →ₗ[ℂ] Matrix I I ℂ),\n  (∀ (X Y : Matrix I I ℂ), (Φ X * Y).trace = (X * Ψ Y).trace) →\n    ∀ (W : Matrix (A × I) (A × I) ℂ) (P : Matrix A A ℂ) (Q : Matrix I I ℂ),\n      ((Qatlib.Foundations.PPTMatrix.OperatorCones.refMap A Φ) W *\n            Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P Q).trace =\n        (W * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P (Ψ Q)).trace",
     "statement_sha256": "86ffe9941d06311bfd1b5ec164f1ecf57eba5e1c309f2c3ea475961ad4913044"
+  },
+  "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_affine": {
+    "file": "QatlibQuantumEntanglement/Papers/IsotropBell05/IsotropicBellProbabilities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities",
+    "note": "The fixed-measurement Bell value interpolates exactly between the\nwhite-noise and maximally-entangled endpoint values.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsotropBell05"
+      }
+    ],
+    "statement": "theorem chValue_affine : ∀ (α : ℝ) (E E' F F' : Matrix (Fin 3) (Fin 3) ℂ),\n  QatlibQuantumEntanglement.Papers.IsotropBell05.chValue α E E' F F' =\n    (1 - α) * QatlibQuantumEntanglement.Papers.IsotropBell05.chValue 0 E E' F F' +\n      α * QatlibQuantumEntanglement.Papers.IsotropBell05.chValue 1 E E' F F'",
+    "statement_sha256": "ede264b7887b250f29bb88ccc639e93355ea696da2a92d9e745ff06db208b736"
+  },
+  "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_whiteNoise": {
+    "file": "QatlibQuantumEntanglement/Papers/IsotropBell05/IsotropicBellProbabilities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities",
+    "note": "For rank-one effects, the qutrit white-noise value of the\nfirst CH probability table is exactly minus four ninths.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsotropBell05"
+      }
+    ],
+    "statement": "theorem chValue_whiteNoise : ∀ (E E' F F' : Matrix (Fin 3) (Fin 3) ℂ),\n  E.trace = 1 →\n    E'.trace = 1 →\n      F.trace = 1 → F'.trace = 1 → QatlibQuantumEntanglement.Papers.IsotropBell05.chValue 0 E E' F F' = -4 / 9",
+    "statement_sha256": "b8446919aadad8dba9a4747adb35b03fa19f39c97550f13abca5b31804d79b67"
+  },
+  "QatlibQuantumEntanglement.Papers.IsotropBell05.joint_isotropic": {
+    "file": "QatlibQuantumEntanglement/Papers/IsotropBell05/IsotropicBellProbabilities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities",
+    "note": "The exact joint outcome pairing in the isotropic mixture,\nfor all finite local effects and every real mixture parameter.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsotropBell05"
+      }
+    ],
+    "statement": "theorem joint_isotropic : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (α : ℝ) (E F : Matrix I I ℂ),\n  (QatlibQuantumEntanglement.Papers.SicWitness20.isotropicState α *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) E F).trace =\n    ↑((1 - α) / ↑(Fintype.card I) ^ 2) * E.trace * F.trace + ↑α * ((E.transpose * F).trace / ↑(Fintype.card I))",
+    "statement_sha256": "cd33c54ed74e3f6000714aa57cf00df8af1f1716af6ced8b82ed8e3204d528ab"
+  },
+  "QatlibQuantumEntanglement.Papers.IsotropBell05.maximallyEntangled_joint": {
+    "file": "QatlibQuantumEntanglement/Papers/IsotropBell05/IsotropicBellProbabilities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities",
+    "note": "The maximally entangled component evaluates local effects through\nthe trace of one transposed effect times the other.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsotropBell05"
+      }
+    ],
+    "statement": "theorem maximallyEntangled_joint : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (E F : Matrix I I ℂ),\n  (QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) E F).trace =\n    (E.transpose * F).trace / ↑(Fintype.card I)",
+    "statement_sha256": "1e45e748ca8c116d82660e544479c531638392b8bd5ac41c23e05659a3173a86"
+  },
+  "QatlibQuantumEntanglement.Papers.IsotropBell05.relabelled_whiteNoise": {
+    "file": "QatlibQuantumEntanglement/Papers/IsotropBell05/IsotropicBellProbabilities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities",
+    "note": "The white-noise contribution of the outcome-relabelled probability\ntable is the distinct value minus five ninths.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsotropBell05"
+      }
+    ],
+    "statement": "theorem relabelled_whiteNoise : ∀ (E E' F F' : Matrix (Fin 3) (Fin 3) ℂ),\n  E.trace = 1 →\n    E'.trace = 1 →\n      F.trace = 1 →\n        F'.trace = 1 →\n          have q := fun X Y =>\n            (QatlibQuantumEntanglement.Papers.SicWitness20.isotropicState 0 *\n                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X Y).trace.re;\n          q E' 1 + q 1 F' + q E F - q E F' - q E' F - q E' F' - 1 = -5 / 9",
+    "statement_sha256": "b60afeca372de88a35d975e6c4734f125e48ce2512cbd201c72041831bac9932"
   },
   "QatlibQuantumEntanglement.Papers.LhvEntangled14.correlation_eq_vertex_mixture": {
     "file": "QatlibQuantumEntanglement/Papers/LhvEntangled14/FiniteLocalPolytope.lean",
@@ -4764,6 +5068,166 @@
     "statement": "theorem schmidtExpectation_quadratic : ∀ (ρ : Matrix QatlibQuantumEntanglement.Papers.PhBell07.TwoQubit QatlibQuantumEntanglement.Papers.PhBell07.TwoQubit ℂ)\n  (t : ℝ),\n  4 *\n      (ρ *\n            Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef\n              (Qatlib.Foundations.PPTMatrix.OperatorCones.pureState\n                (QatlibQuantumEntanglement.Papers.PhBell07.schmidtKet t 1))).trace.re =\n    (QatlibQuantumEntanglement.Papers.PhBell07.yTwo ρ + QatlibQuantumEntanglement.Papers.PhBell07.yThree ρ) * t ^ 2 +\n        2 * QatlibQuantumEntanglement.Papers.PhBell07.yOne ρ * t +\n      (QatlibQuantumEntanglement.Papers.PhBell07.yThree ρ - QatlibQuantumEntanglement.Papers.PhBell07.yTwo ρ)",
     "statement_sha256": "af035e2427a26ca9432b7d0fe9b9d4352c4af42dcb8ce556e2153094029a6b37"
   },
+  "QatlibQuantumEntanglement.Papers.PhotonChsh22.outcomeProbability_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/PhotonChsh22/SequentialPhaseGame.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame",
+    "note": "For either sign of the X outcome, the Born probability is the\ncorresponding phase fringe.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhotonChsh22"
+      }
+    ],
+    "statement": "theorem outcomeProbability_eq : ∀ (s θ : ℝ), s ^ 2 = 1 → QatlibQuantumEntanglement.Papers.PhotonChsh22.outcomeProbability s θ = (1 + s * Real.cos θ) / 2",
+    "statement_sha256": "940f271b81a5070a1b9f583c665143d755075fd58b76b310d2892948ef09972a"
+  },
+  "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_at_optimum": {
+    "file": "QatlibQuantumEntanglement/Papers/PhotonChsh22/SequentialPhaseGame.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame",
+    "note": "The phase model reaches the Tsirelson game probability at π/4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhotonChsh22"
+      }
+    ],
+    "statement": "theorem winProbability_at_optimum : QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability (Real.pi / 4) = 1 / 2 + √2 / 4",
+    "statement_sha256": "12a6e2f5480f9d293469245d9c827fbaef8c4ecee7b52e736cdaa9d3fd3341ae"
+  },
+  "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_at_pi_div_two": {
+    "file": "QatlibQuantumEntanglement/Papers/PhotonChsh22/SequentialPhaseGame.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame",
+    "note": "At π/2 the phase model as printed gives three quarters.\nThis distinguishes the stated phase convention from the optimum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhotonChsh22"
+      }
+    ],
+    "statement": "theorem winProbability_at_pi_div_two : QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability (Real.pi / 2) = 3 / 4",
+    "statement_sha256": "d080143e1b7cefa44c2fab37d6b565eb04d15462f5fe793d03514cda29178c03"
+  },
+  "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/PhotonChsh22/SequentialPhaseGame.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame",
+    "note": "The four source phases give the exact single-photon win fringe.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhotonChsh22"
+      }
+    ],
+    "statement": "theorem winProbability_eq : ∀ (θ : ℝ), QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability θ = 1 / 2 + (Real.cos θ + Real.sin θ) / 4",
+    "statement_sha256": "9a27d6974a3e4e0836759deed2652ef45cb2bc8cd82b5e8a018959a0ac6ab7dd"
+  },
+  "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_le": {
+    "file": "QatlibQuantumEntanglement/Papers/PhotonChsh22/SequentialPhaseGame.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame",
+    "note": "Every real choice of the source phase obeys that win bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhotonChsh22"
+      }
+    ],
+    "statement": "theorem winProbability_le : ∀ (θ : ℝ), QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability θ ≤ 1 / 2 + √2 / 4",
+    "statement_sha256": "54fd229a03ff74e214bc8a46758e2b9923467406f4d71c265f14a2bdd8b73dad"
+  },
+  "QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability_optimum_cos_sq": {
+    "file": "QatlibQuantumEntanglement/Papers/PhotonChsh22/SequentialPhaseGame.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame",
+    "note": "The theoretical value equals the cos-squared expression reported\nfor the unitary strategy.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhotonChsh22"
+      }
+    ],
+    "statement": "theorem winProbability_optimum_cos_sq : QatlibQuantumEntanglement.Papers.PhotonChsh22.winProbability (Real.pi / 4) = Real.cos (Real.pi / 8) ^ 2",
+    "statement_sha256": "7b07d6dd68d42429f590eafa22d614065a116fd481c57b501235d4b47bf0eae6"
+  },
+  "QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect_povm": {
+    "file": "QatlibQuantumEntanglement/Papers/PhysTsirel11/FiniteTensorRealization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhysTsirel11.FiniteTensorRealization",
+    "note": "Hermitian inverse transport sends a positive assemblage to positive\neffects. Its total must be one if the sum of the source assemblage is\nthe square of the invertible positive root.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "PhysTsirel11"
+      }
+    ],
+    "statement": "theorem assemblageEffect_povm : ∀ {A : Type u_1} {O : Type u_3} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Fintype O] (S R : Matrix A A ℂ)\n  (σ : O → Matrix A A ℂ),\n  R.IsHermitian →\n    R * S = 1 →\n      S * R = 1 →\n        ∑ a, σ a = S * S →\n          (∀ (a : O), (σ a).PosSemidef) →\n            (∀ (a : O), (QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect R (σ a)).PosSemidef) ∧\n              ∑ a, QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect R (σ a) = 1",
+    "statement_sha256": "e04a32e69dd5cda19242fb157ec472a9dd0b79a7e67d8361ae3fb742f85c307e"
+  },
+  "QatlibQuantumEntanglement.Papers.PhysTsirel11.recover_assemblage": {
+    "file": "QatlibQuantumEntanglement/Papers/PhysTsirel11/FiniteTensorRealization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhysTsirel11.FiniteTensorRealization",
+    "note": "Transporting a positive source effect back through the same root\nrecovers the original assemblage contribution.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "PhysTsirel11"
+      }
+    ],
+    "statement": "theorem recover_assemblage : ∀ {A : Type u_1} [inst : Fintype A] [inst_1 : DecidableEq A] (S R σ : Matrix A A ℂ),\n  R * S = 1 → S * R = 1 → S * (QatlibQuantumEntanglement.Papers.PhysTsirel11.assemblageEffect R σ).transpose * S = σ",
+    "statement_sha256": "83550b1f5931e59327089c94b02bc3b174594dd5545bdcf515445ffc4f185647"
+  },
+  "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_effect_products": {
+    "file": "QatlibQuantumEntanglement/Papers/PhysTsirel11/FiniteTensorRealization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhysTsirel11.FiniteTensorRealization",
+    "note": "A tensor representation embeds into a commuting operator model\nwith the same joint effect.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhysTsirel11"
+      }
+    ],
+    "statement": "theorem tensor_effect_products : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] (P : Matrix A A ℂ) (Q : Matrix B B ℂ),\n  QatlibQuantumEntanglement.Papers.PhysTsirel11.left P * QatlibQuantumEntanglement.Papers.PhysTsirel11.right Q =\n      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P Q ∧\n    QatlibQuantumEntanglement.Papers.PhysTsirel11.right Q * QatlibQuantumEntanglement.Papers.PhysTsirel11.left P =\n      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P Q",
+    "statement_sha256": "c02fd5513316009d692855a79e1169a03e19d14139ab57af9e5d28c8d2f04673"
+  },
+  "QatlibQuantumEntanglement.Papers.PhysTsirel11.tensor_left_measurement": {
+    "file": "QatlibQuantumEntanglement/Papers/PhysTsirel11/FiniteTensorRealization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PhysTsirel11.FiniteTensorRealization",
+    "note": "Positivity, the identity sum and the projection equation are\npreserved by the embedding of Alice's measurement.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhysTsirel11"
+      }
+    ],
+    "statement": "theorem tensor_left_measurement : ∀ {A : Type u_1} {B : Type u_2} {O : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] [inst_4 : Fintype O] (P : O → Matrix A A ℂ),\n  ∑ a, P a = 1 →\n    (∀ (a : O), (P a).PosSemidef) →\n      (∀ (a : O), P a * P a = P a) →\n        ∑ a, QatlibQuantumEntanglement.Papers.PhysTsirel11.left (P a) = 1 ∧\n          (∀ (a : O), (QatlibQuantumEntanglement.Papers.PhysTsirel11.left (P a)).PosSemidef) ∧\n            ∀ (a : O),\n              QatlibQuantumEntanglement.Papers.PhysTsirel11.left (P a) *\n                  QatlibQuantumEntanglement.Papers.PhysTsirel11.left (P a) =\n                QatlibQuantumEntanglement.Papers.PhysTsirel11.left (P a)",
+    "statement_sha256": "1c9cc68e1f5b75bc88b7a5d2d9ec1d3eaa1f394ac52b56750a9492365577bd56"
+  },
   "QatlibQuantumEntanglement.Papers.PptApprox09.partialTranspose_tensorPower": {
     "file": "QatlibQuantumEntanglement/Papers/PptApprox09/TensorPower.lean",
     "module": "QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower",
@@ -5995,6 +6459,38 @@
     ],
     "statement": "theorem tuned_effect_basis_bounds : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι] (M : ι → Matrix ι ι ℂ),\n  (∀ (i : ι), (M i).PosSemidef) →\n    ∑ i, M i = 1 →\n      ∀ (ε : ℝ),\n        QatlibQuantumEntanglement.Papers.RandWit24.measurementInfidelity M ≤ ε →\n          ∀ (i : ι),\n            1 - ↑(Fintype.card ι) * ε ≤ (M i i i).re ∧\n              (M i i i).re ≤ 1 ∧ ∀ (j : ι), j ≠ i → (M i j j).re ≤ ↑(Fintype.card ι) * ε",
     "statement_sha256": "2459fa637f20ae0d4cd3baf5ed372143b88ae00d08b73e288bec05960c5dddc5"
+  },
+  "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_fourth_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/RandomChsh15/AnticommutingChsh.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandomChsh15.AnticommutingChsh",
+    "note": "With two anticommuting pairs, the fourth power collapses to\neight times the square of the CHSH operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomChsh15"
+      }
+    ],
+    "statement": "theorem chsh_fourth_eq : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] (X X' : Matrix A A ℂ) (Y Y' : Matrix B B ℂ),\n  X * X = 1 →\n    X' * X' = 1 →\n      Y * Y = 1 →\n        Y' * Y' = 1 →\n          X' * X = -(X * X') →\n            Y' * Y = -(Y * Y') →\n              QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y' *\n                    QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y' *\n                  (QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y' *\n                    QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y') =\n                8 •\n                  (QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y' *\n                    QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y')",
+    "statement_sha256": "ed45eb3955680fb6e548f1925b779b29f0e0a68e636a8bc06abc01d618b75b4a"
+  },
+  "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_norm_eq_of_anticommute": {
+    "file": "QatlibQuantumEntanglement/Papers/RandomChsh15/AnticommutingChsh.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RandomChsh15.AnticommutingChsh",
+    "note": "Anticommuting Hermitian involutions on each nonempty finite side\ngive the exact operator norm 2√2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomChsh15"
+      }
+    ],
+    "statement": "theorem chsh_norm_eq_of_anticommute : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] [Nonempty A] [Nonempty B] (X X' : Matrix A A ℂ) (Y Y' : Matrix B B ℂ),\n  X.IsHermitian →\n    X'.IsHermitian →\n      Y.IsHermitian →\n        Y'.IsHermitian →\n          X * X = 1 →\n            X' * X' = 1 →\n              Y * Y = 1 →\n                Y' * Y' = 1 →\n                  X' * X = -(X * X') →\n                    Y' * Y = -(Y * Y') → ‖QatlibQuantumEntanglement.Papers.PptBell99.chsh X X' Y Y'‖ = 2 * √2",
+    "statement_sha256": "6f35be54435b98ebbad159068f5d5f2f6ad25e59583ad92ffc1550a59fa69f91"
   },
   "QatlibQuantumEntanglement.Papers.RealWitness24.detects_entrywiseConj": {
     "file": "QatlibQuantumEntanglement/Papers/RealWitness24/RealPart.lean",
@@ -7889,6 +8385,70 @@
     ],
     "statement": "theorem local_coefficients_bound : ∀ {ι : Type u_1} {X : Type u_2} [inst : Fintype ι] [inst_1 : Fintype X] [DecidableEq ι] [Nonempty ι]\n  [inst_4 : DecidableEq X] (ρ : Matrix ι ι ℂ),\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (G : X → Matrix ι ι ℂ) (k : ℝ),\n        0 < k →\n          (∀ (i : X), (G i).trace = 0) →\n            (∀ (i j : X), ((G i).conjTranspose * G j).trace = if i = j then ↑k else 0) →\n              have d := ↑(Fintype.card ι);\n              ∑ i, Complex.normSq (↑(d / k) * (ρ * G i).trace) ≤ (d ^ 2 - d) / k",
     "statement_sha256": "e73f1d465b0ef9a19a87440b292acd1fd7d4e1da1d6f1945191b428d0bf91f26"
+  },
+  "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_eq_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/TwoQubitSos24/StateWeightedSquares.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares",
+    "note": "Equality holds exactly when all the state-vector residuals vanish.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQubitSos24"
+      }
+    ],
+    "statement": "theorem expectation_eq_iff : ∀ {E : Type u_1} {I : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [inst_2 : Fintype I]\n  (u v : I → E),\n  (∀ (x : I), ‖u x‖ = 1) →\n    (∀ (x : I), v x ≠ 0) →\n      (QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation u v = ∑ x, ‖v x‖ ↔\n        ∀ (x : I), QatlibQuantumEntanglement.Papers.TwoQubitSos24.residual (u x) (v x) = 0)",
+    "statement_sha256": "8a6de53f4e436052aa31f74392b8a22b3531628c46396c5810ed1d0fe46e218e"
+  },
+  "QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation_le": {
+    "file": "QatlibQuantumEntanglement/Papers/TwoQubitSos24/StateWeightedSquares.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares",
+    "note": "Every finite score in the state-vector model is bounded by the\nsum of the norms of the Bob action vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQubitSos24"
+      }
+    ],
+    "statement": "theorem expectation_le : ∀ {E : Type u_1} {I : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [inst_2 : Fintype I]\n  (u v : I → E),\n  (∀ (x : I), ‖u x‖ = 1) →\n    (∀ (x : I), v x ≠ 0) → QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation u v ≤ ∑ x, ‖v x‖",
+    "statement_sha256": "79e62415c8dc0f887d86934306df22d241ba11d8b8e37c65a5bfa92a44e1071e"
+  },
+  "QatlibQuantumEntanglement.Papers.TwoQubitSos24.gap_eq_weighted_squares": {
+    "file": "QatlibQuantumEntanglement/Papers/TwoQubitSos24/StateWeightedSquares.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares",
+    "note": "The score gap is the actual sum of weighted squared residuals.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQubitSos24"
+      }
+    ],
+    "statement": "theorem gap_eq_weighted_squares : ∀ {E : Type u_1} {I : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [inst_2 : Fintype I]\n  (u v : I → E),\n  (∀ (x : I), ‖u x‖ = 1) →\n    (∀ (x : I), v x ≠ 0) →\n      ∑ x, ‖v x‖ - QatlibQuantumEntanglement.Papers.TwoQubitSos24.expectation u v =\n        ∑ x, ‖v x‖ / 2 * ‖QatlibQuantumEntanglement.Papers.TwoQubitSos24.residual (u x) (v x)‖ ^ 2",
+    "statement_sha256": "30521194529ff7446d810f28e9b35d5eae980c8c7b132200e4492272600ec431"
+  },
+  "QatlibQuantumEntanglement.Papers.TwoQubitSos24.weighted_square": {
+    "file": "QatlibQuantumEntanglement/Papers/TwoQubitSos24/StateWeightedSquares.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares",
+    "note": "The individual weighted state square is the norm of the\nBob action minus the real expectation of the two actions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQubitSos24"
+      }
+    ],
+    "statement": "theorem weighted_square : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (u v : E),\n  ‖u‖ = 1 → v ≠ 0 → ‖v‖ / 2 * ‖QatlibQuantumEntanglement.Papers.TwoQubitSos24.residual u v‖ ^ 2 = ‖v‖ - inner ℝ u v",
+    "statement_sha256": "df3df5b60cfd6fd7132c0bdb10036b90c4ae72e2f537fef161b2c5f4e786447c"
   },
   "QatlibQuantumEntanglement.Papers.Ultrafine18.detection_mono": {
     "file": "QatlibQuantumEntanglement/Papers/Ultrafine18/RotatedTest.lean",

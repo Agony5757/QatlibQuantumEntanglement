@@ -1,0 +1,96 @@
+{
+  "authors": [
+    "Z. Yin",
+    "A. W. Harrow",
+    "M. Horodecki",
+    "M. Marciniak",
+    "A. Rutkowski"
+  ],
+  "year": "2015",
+  "cite_key": "YinEtAl2015RandomChsh",
+  "doi": "10.1103/physreva.95.032101",
+  "summary": "The finite anticommuting subcase of exact CHSH norm saturation.",
+  "id": "RandomChsh15",
+  "title": "Random and free observables saturate the Tsirelson bound for CHSH inequality",
+  "arxiv_id": "1512.00223",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1512.00223v3",
+    "version": "v3",
+    "sha256": "f24af1443a1c9c0139395d5b5c1ea0e0005712777d446d3c7311cbf4ec17ec33"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Discussion of the CHSH square and Theorem 2",
+      "statement": "The CHSH operator can attain the norm 2√2 for suitable dichotomic observables.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and Proposition 1",
+      "statement": "The Haar-random observables, freely independent model and truncations reach the Tsirelson norm in their respective senses.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_fourth_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both finite anticommutators force the fourth power to be eight times the square."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_norm_eq_of_anticommute",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace excludes the zero square and the actual operator norm reaches 2√2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the CHSH saturation in the random and freely independent models.",
+      "boundary": "The finite anticommuting case has exact norm 2√2 by the matrix square and the C-star norm identity. It supplies a concrete saturating regime. Moment limits and the free-product representation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_fourth_eq",
+          "coverage": "restricted",
+          "note": "Both finite anticommutators force the fourth power to be eight times the square."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomChsh15.chsh_norm_eq_of_anticommute",
+          "coverage": "restricted",
+          "note": "The trace excludes the zero square and the actual operator norm reaches 2√2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify almost-sure random matrix and finite truncation convergence.",
+      "boundary": "The formal norm is exact for anticommuting finite pairs. Neither the Haar convergence nor the free truncation limit is proved."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "authors": [
+    "Bo Yang",
+    "Rudy Raymond",
+    "Hiroshi Imai",
+    "Hyungseok Chang",
+    "Hidefumi Hiraishi"
+  ],
+  "year": "2021",
+  "cite_key": "YangEtAl2021GraphBell",
+  "doi": "10.1109/jetcas.2022.3201730",
+  "summary": "Star graph stabilizer Bell values and two-layer path preparation.",
+  "id": "GraphBell21",
+  "title": "Testing Scalable Bell Inequalities for Quantum Graph States on IBM Quantum Devices",
+  "arxiv_id": "2101.10307",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2101.10307v2",
+    "version": "v2",
+    "sha256": "99c183a844f65551331e26307f6fb03c5f12b641df2a76196f103c60bdab6f90"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.A–B, Eqs. (1), (4)",
+      "statement": "The star stabilizers fix the graph state and the star Bell expression has the reported graph-state value.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.C.1, path graph CZ circuit",
+      "statement": "Every finite path's CZ gates split into two layers of mutually disjoint nearest-neighbor pairs.",
+      "aspects": [
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§II.C.2–3 and Appendix A, device setup and graph depth",
+      "statement": "The star resource scaling and all device routing, grouping and experimental comparisons hold.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.center_fixes_starKet",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact center Pauli product fixes all signed amplitudes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.leaf_fixes_starKet",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each leaf Pauli product fixes the same amplitude vector."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.bellAction_starKet",
+      "claims": [
+        "c001"
+      ],
+      "note": "The weighted stabilizer sum acts with the exact star Bell eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.pathSupport_disjoint_parity",
+      "claims": [
+        "c002"
+      ],
+      "note": "Distinct edges of equal parity act on disjoint pairs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.pathPhase_two_layers",
+      "claims": [
+        "c002"
+      ],
+      "note": "The two-layer action equals the full computational-basis phase product."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the graph stabilizer expression and quantum and classical bounds.",
+      "boundary": "Both types of star generator fix the actual signed computational amplitudes and give the exact star Bell eigenvalue. The classical graph bound and optimized vertex sets remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.bellAction_starKet",
+          "coverage": "restricted",
+          "note": "The weighted stabilizer sum acts with the exact star Bell eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.center_fixes_starKet",
+          "coverage": "restricted",
+          "note": "Exact center Pauli product fixes all signed amplitudes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.leaf_fixes_starKet",
+          "coverage": "restricted",
+          "note": "Each leaf Pauli product fixes the same amplitude vector."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the scaling of the star preparation circuit on the device graph.",
+      "boundary": "The finite path schedule gives two layers for every path. The subdivided device-graph star-depth asymptotic remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify the path and star graph preparation circuits.",
+      "boundary": "For arbitrary finite path length, the exact CZ amplitude phase splits into two layers with disjoint supports. Star hardware routing and native gate compilation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.pathPhase_two_layers",
+          "coverage": "full",
+          "note": "The two-layer action equals the full computational-basis phase product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphBell21.pathSupport_disjoint_parity",
+          "coverage": "full",
+          "note": "Distinct edges of equal parity act on disjoint pairs."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify circuit depth, measurement grouping and device comparisons.",
+      "boundary": "The path-level gate partition verifies constant logical CZ depth for the diagonal part. The optimal grouping, preparation details and evidence from the device experiments remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe"
+  }
+}

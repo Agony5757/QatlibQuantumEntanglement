@@ -1,0 +1,63 @@
+{
+  "paper_id": "IsotropBell05",
+  "source_sha256": "8926eb6044ebdc49d91c0df412145496021dee4ea1b102fe1fab9a0ce97b154d",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the qutrit isotropic comparisons and their exact local thresholds.",
+      "boundary": "The joint trace formula and the two white-noise endpoint values are exact. The ordinary CH score is affine for each fixed effect table. The optimized pure endpoint and stronger inequalities remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IsotropBell05.maximallyEntangled_joint": {
+              "coverage": "partial_support",
+              "note": "Uses the maximally entangled projector and exact transpose-flip trace pairing."
+            },
+            "QatlibQuantumEntanglement.Papers.IsotropBell05.joint_isotropic": {
+              "coverage": "partial_support",
+              "note": "Computes the full finite effect statistics of the actual isotropic state."
+            },
+            "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_whiteNoise": {
+              "coverage": "partial_support",
+              "note": "The first probability table at the white-noise endpoint has value minus four ninths."
+            },
+            "QatlibQuantumEntanglement.Papers.IsotropBell05.relabelled_whiteNoise": {
+              "coverage": "partial_support",
+              "note": "The relabelled table gives minus five ninths at the same endpoint."
+            },
+            "QatlibQuantumEntanglement.Papers.IsotropBell05.chValue_affine": {
+              "coverage": "partial_support",
+              "note": "The ordinary CH score interpolates exactly at fixed measurement settings."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the search and numerical comparisons for the candidate inequalities.",
+      "boundary": "The fixed-table evaluation is symbolic. Numerical search and facet enumeration remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

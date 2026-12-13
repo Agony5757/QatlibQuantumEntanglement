@@ -1,0 +1,65 @@
+{
+  "paper_id": "BrightChsh24",
+  "source_sha256": "4c29b8767a65babe82525eb54780010551a26ba856f7aa8c52ec521541349f41",
+  "library_commit": "96d0161dc7e6457555c62117faa3b49ad76f2bbe",
+  "dimensions": {
+    "math": {
+      "target": "Verify the count model and propagated correlation error.",
+      "boundary": "The normalized ratio has exact partial derivatives. The count-level independent-variance formula and its rescaling are exact. The optical multipair coefficients and joint statistical model remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BrightChsh24.hasDerivAt_parallel": {
+              "coverage": "full",
+              "note": "Differentiates the ratio with respect to the parallel coincidence count."
+            },
+            "QatlibQuantumEntanglement.Papers.BrightChsh24.hasDerivAt_opposite": {
+              "coverage": "full",
+              "note": "Differentiates the ratio with respect to the opposite coincidence count."
+            },
+            "QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance_eq": {
+              "coverage": "full",
+              "note": "Expands and simplifies the two independent squared contributions."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify brightness, count-rate and error trade-offs.",
+      "boundary": "The propagated variance scales inversely under common positive count scaling when the ratio and noise coefficient are fixed. The laboratory rate and high-brightness deviation were not formalized.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BrightChsh24.propagatedVariance_rescale": {
+              "coverage": "restricted",
+              "note": "The count-only formula scales exactly with the reciprocal of a common positive count multiplier."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
