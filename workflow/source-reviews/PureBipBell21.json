@@ -1,0 +1,51 @@
+{
+  "paper_id": "PureBipBell21",
+  "source_sha256": "c6e5207a635f70b30074c8024581cf3806b650ba84f1ee3c6bade131107e86eb",
+  "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375",
+  "dimensions": {
+    "math": {
+      "target": "Verify the pure-bipartite general Bell upper bound.",
+      "boundary": "The normalized Schmidt weights give the rank upper bound for the coefficient term by Cauchy–Schwarz, including the separate setting caps. The operator-algebraic derivation and state examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PureBipBell21.schmidtTerm_le_rank": {
+              "coverage": "restricted",
+              "note": "Uses Cauchy–Schwarz and exact normalization of squared amplitudes."
+            },
+            "QatlibQuantumEntanglement.Papers.PureBipBell21.coefficient_cap_le_rank_cap": {
+              "coverage": "restricted",
+              "note": "The original setting caps persist under the rank replacement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the stated infinite Schmidt expansion and state families.",
+      "boundary": "The finite result holds for every finite rank. Infinite sums and unbounded family behavior remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

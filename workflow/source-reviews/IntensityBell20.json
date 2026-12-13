@@ -1,0 +1,55 @@
+{
+  "paper_id": "IntensityBell20",
+  "source_sha256": "7f7253f6bbf4fc785cb97d7666760d4f5ae33a8d2755d538789a1960ac79abfb",
+  "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375",
+  "dimensions": {
+    "math": {
+      "target": "Verify the intensity-only Bell predictions and their finite resource comparisons.",
+      "boundary": "An odd total precludes ties and swapping the two channels flips the binary readout. Every common-label local intensity comparison satisfies the finite CHSH bound. The actual multi-pair quantum distribution and optimized predictions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IntensityBell20.odd_no_tie": {
+              "coverage": "restricted",
+              "note": "Equal nonnegative integer counts would give an even total."
+            },
+            "QatlibQuantumEntanglement.Papers.IntensityBell20.odd_swap": {
+              "coverage": "restricted",
+              "note": "Exchanging channels complements the bit for every odd total."
+            },
+            "QatlibQuantumEntanglement.Papers.IntensityBell20.intensity_chsh_le": {
+              "coverage": "restricted",
+              "note": "The finite common-label model gives the CHSH bound for these observed intensities."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated intensity, efficiency and photon-flux constraints.",
+      "boundary": "The odd/even readout distinction is exact. The stated visibility, flux and detector comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

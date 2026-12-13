@@ -1,0 +1,51 @@
+{
+  "paper_id": "MemoryBell02",
+  "source_sha256": "8abab55d9eda2a24f19e406afdc6c0af9294af5afe641cd5eae85c6dbee2df82",
+  "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375",
+  "dimensions": {
+    "math": {
+      "target": "Verify the linearized CHSH analysis in the presence of memory.",
+      "boundary": "The fresh uniform questions give the standard conditional bound for each adaptive finite local history. Averaging over histories preserves the bound. General martingale and memory-dependent statistical claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MemoryBell02.conditional_success_le": {
+              "coverage": "restricted",
+              "note": "The finite local response mixture averages deterministic win counts at most three."
+            },
+            "QatlibQuantumEntanglement.Papers.MemoryBell02.histories_success_le": {
+              "coverage": "restricted",
+              "note": "The outer normalized history average cannot increase the bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the statistical convergence and memory-loophole comparisons.",
+      "boundary": "The finite conditional bound holds at every tested history. The growing-sample tail probabilities and limits remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

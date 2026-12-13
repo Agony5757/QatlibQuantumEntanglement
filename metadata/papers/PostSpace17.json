@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "C S Sudheer Kumar"
+  ],
+  "year": "2017",
+  "cite_key": "SudheerKumar2017PostSpace",
+  "doi": "10.1007/s12043-019-1830-3",
+  "summary": "A finite setting-dependent postselection example with exact algebraic CHSH.",
+  "id": "PostSpace17",
+  "title": "Violation of space-time Bell-CHSH inequality beyond Tsirelson bound via post selection and quantum cryptography",
+  "arxiv_id": "1702.05479",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1702.05479v1",
+    "version": "v1",
+    "sha256": "c19b5b3e6399fcfff8ab51783310bf77724464c5fac705292168d3ed8bf62262"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§II–III, effect of selecting setting-dependent samples",
+      "statement": "The setting-specific selection can produce algebraic CHSH in the selected finite samples.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, temporal unitary, ensemble and protocol realization",
+      "statement": "The reported physical and protocol-specific constructions yield the claimed results.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PostSpace17.mass_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the probability of accepting each setting pair."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PostSpace17.correlation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the four conditional outcome products."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PostSpace17.conditional_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums the selected correlations to the algebraic value."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the space-time correlations and their dependence on postselection.",
+      "boundary": "An explicit uniform local ensemble and its setting-dependent parity filter yield equal positive acceptance and exact CHSH four on the selected samples. The actual sequential unitary model and protocol interpretation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PostSpace17.conditional_score",
+          "coverage": "restricted",
+          "note": "Sums the selected correlations to the algebraic value."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PostSpace17.correlation_eq",
+          "coverage": "restricted",
+          "note": "Evaluates the four conditional outcome products."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PostSpace17.mass_eq",
+          "coverage": "restricted",
+          "note": "Computes the probability of accepting each setting pair."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported cryptographic resource comparison.",
+      "boundary": "The selected finite sample has exact acceptance one half. The protocol resources and cryptographic construction remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "38c101e983b486f64cc1225dc3e465614bb22375"
+  }
+}
