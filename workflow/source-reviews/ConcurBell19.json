@@ -1,0 +1,55 @@
+{
+  "paper_id": "ConcurBell19",
+  "source_sha256": "8d099b8d5bd8b5f398b1a4f7aeefe769eaf933880a49927a5dc2e539757ef77e",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the attainable two-qubit nonlocality and concurrence envelopes.",
+      "boundary": "The two-largest-correlation energy gives one plus concurrence squared for the real nonnegative normalized pure Schmidt state. The source's normalized Bell diagnostic equals concurrence and its candidate score crosses two precisely at positive concurrence. The general mixed-state envelopes and channels remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_energy": {
+              "coverage": "restricted",
+              "note": "Reduces the two-largest-square energy to one plus the square of the exact pure-state concurrence."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_nonlocality": {
+              "coverage": "restricted",
+              "note": "The normalization and positive square root give equality of the two quantities."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_violation": {
+              "coverage": "restricted",
+              "note": "The candidate maximal score crosses two exactly at positive concurrence."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the noise and entanglement comparisons under the stated channels.",
+      "boundary": "The exact pure-state relation is verified. The noise-channel preparation and comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

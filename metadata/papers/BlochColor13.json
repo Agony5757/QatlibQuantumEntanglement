@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Adrian Kent",
+    "Damián Pitalúa-García"
+  ],
+  "year": "2013",
+  "cite_key": "KentPitalua2013BlochColor",
+  "doi": "10.1103/physreva.90.062124",
+  "summary": "The finite path disagreement bound for antipodal colorings.",
+  "id": "BlochColor13",
+  "title": "Bloch sphere colourings and Bell inequalities",
+  "arxiv_id": "1307.6839",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1307.6839v4",
+    "version": "v4",
+    "sha256": "add02ffbc7d5e5092c126565bc42d886a5d369fb25b4bb552b445c3b8957488e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), §III and Lemma 1, finite antipodal paths",
+      "statement": "An antipodal assignment forces at least one change along any path from a direction to its antipode.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, angular inequality and sphere comparisons",
+      "statement": "Integrating and optimizing the full sphere gives the reported bounds and limiting behavior.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlochColor13.exists_change",
+      "claims": [
+        "c001"
+      ],
+      "note": "Opposite endpoint colors contradict agreement on every adjacent edge."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlochColor13.antipodal_changes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the finite chain result to the antipodal property."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BlochColor13.disagreement_total_ge_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "A normalized finite mixture preserves the summed lower bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Bloch-sphere angular correlation inequalities and their optimal colorings.",
+      "boundary": "Every finite antipodal path contains a differing edge for each deterministic coloring. A normalized finite mixture gives an exact sum-of-disagreements lower bound. Rotational integration, angular optimization and the imperfect anticorrelation bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlochColor13.antipodal_changes",
+          "coverage": "restricted",
+          "note": "Applies the finite chain result to the antipodal property."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlochColor13.disagreement_total_ge_one",
+          "coverage": "restricted",
+          "note": "A normalized finite mixture preserves the summed lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BlochColor13.exists_change",
+          "coverage": "restricted",
+          "note": "Opposite endpoint colors contradict agreement on every adjacent edge."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify small-angle and dense-coloring limits.",
+      "boundary": "The finite disagreement lower bound holds for arbitrary path length. The actual small-angle sphere estimates and limits remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5"
+  }
+}

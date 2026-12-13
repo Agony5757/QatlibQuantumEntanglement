@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Ilya Merkulov",
+    "Rotem Arnon"
+  ],
+  "year": "2025",
+  "cite_key": "MerkulovArnon2025CompBell",
+  "summary": "The exact CHSH measurement-dependent functional bound in a finite classical model.",
+  "id": "CompBell25",
+  "title": "Computational Bell Inequalities",
+  "arxiv_id": "2510.08423",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.08423v2",
+    "version": "v2",
+    "sha256": "231823fbe90453f2a610d59d4f92e06dd0fa40394bc70fc93fc45d1aa2aabc57"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Claim 2.7 and Eqs. (2.12)–(2.13)",
+      "statement": "The stated measurement-dependent CHSH expression is nonpositive for the specified classical response model.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, computational comparison",
+      "statement": "Under the computational assumptions, the corresponding transcripts and tests give the reported bounds and distinguishability.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompBell25.deterministic_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Enumerates the four response signs and uses the input weight interval on each possible event."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompBell25.mixture_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "The functional is linear in the finite nonnegative classical mixture."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the computational correlation space and its Bell inequalities.",
+      "boundary": "The exact four-term measurement-dependent functional is nonpositive under the prescribed interval for all finite deterministic local responses and their nonnegative mixtures. The computational correlation model, its protocol-specific bounds and optimizations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompBell25.deterministic_bound",
+          "coverage": "restricted",
+          "note": "Enumerates the four response signs and uses the input weight interval on each possible event."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompBell25.mixture_bound",
+          "coverage": "restricted",
+          "note": "The functional is linear in the finite nonnegative classical mixture."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the computational indistinguishability limits.",
+      "boundary": "The finite measurement-dependent statement is uniform in the weights. Asymptotic computational-security implications remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the computational and implementation assumptions.",
+      "boundary": "The finite calculation establishes a classical comparison functional. The protocol and computational resource claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5"
+  }
+}

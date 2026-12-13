@@ -1,0 +1,58 @@
+{
+  "paper_id": "CompBell25",
+  "source_sha256": "231823fbe90453f2a610d59d4f92e06dd0fa40394bc70fc93fc45d1aa2aabc57",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the computational correlation space and its Bell inequalities.",
+      "boundary": "The exact four-term measurement-dependent functional is nonpositive under the prescribed interval for all finite deterministic local responses and their nonnegative mixtures. The computational correlation model, its protocol-specific bounds and optimizations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CompBell25.deterministic_bound": {
+              "coverage": "restricted",
+              "note": "Enumerates the four response signs and uses the input weight interval on each possible event."
+            },
+            "QatlibQuantumEntanglement.Papers.CompBell25.mixture_bound": {
+              "coverage": "restricted",
+              "note": "The functional is linear in the finite nonnegative classical mixture."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the computational indistinguishability limits.",
+      "boundary": "The finite measurement-dependent statement is uniform in the weights. Asymptotic computational-security implications remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the computational and implementation assumptions.",
+      "boundary": "The finite calculation establishes a classical comparison functional. The protocol and computational resource claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

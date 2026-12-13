@@ -1,0 +1,55 @@
+{
+  "paper_id": "BlochColor13",
+  "source_sha256": "add02ffbc7d5e5092c126565bc42d886a5d369fb25b4bb552b445c3b8957488e",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify Bloch-sphere angular correlation inequalities and their optimal colorings.",
+      "boundary": "Every finite antipodal path contains a differing edge for each deterministic coloring. A normalized finite mixture gives an exact sum-of-disagreements lower bound. Rotational integration, angular optimization and the imperfect anticorrelation bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BlochColor13.exists_change": {
+              "coverage": "restricted",
+              "note": "Opposite endpoint colors contradict agreement on every adjacent edge."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochColor13.antipodal_changes": {
+              "coverage": "restricted",
+              "note": "Applies the finite chain result to the antipodal property."
+            },
+            "QatlibQuantumEntanglement.Papers.BlochColor13.disagreement_total_ge_one": {
+              "coverage": "restricted",
+              "note": "A normalized finite mixture preserves the summed lower bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify small-angle and dense-coloring limits.",
+      "boundary": "The finite disagreement lower bound holds for arbitrary path length. The actual small-angle sphere estimates and limits remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

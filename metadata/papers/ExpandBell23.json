@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Lewis Wooltorton",
+    "Peter Brown",
+    "Roger Colbeck"
+  ],
+  "year": "2023",
+  "cite_key": "WooltortonEtAl2023ExpandBell",
+  "doi": "10.22331/q-2025-12-05-1930",
+  "summary": "Exact finite conditional Bell weighting and the bound on sequentially seeded scores.",
+  "id": "ExpandBell23",
+  "title": "Expanding bipartite Bell inequalities for maximum multi-partite randomness",
+  "arxiv_id": "2308.07030",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2308.07030v3",
+    "version": "v3",
+    "sha256": "0951cd6ad94ac27dbacea13c630eb2a88cd70b4ff8bd20228c9542ff458dc07e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2, Eq. (7), Lemma 1 and Appendix B.1",
+      "statement": "The conditional expansion is bounded by the sum of seed optima and attains it on saturated weighted support.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1 and multipartite construction",
+      "statement": "The quantum realization and self-testing construction certify the reported number of random bits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalizes every conditional outcome family and sums the nonnegative coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expresses the total deficit as the weighted sum of conditional deficits."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_eq_of_saturated_support",
+      "claims": [
+        "c001"
+      ],
+      "note": "All nonzero weighted conditional branches attain their seed targets."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the expanded Bell bound, saturation and randomness claims.",
+      "boundary": "Per-seed bounds give the weighted aggregate upper value and its exact conditional-gap decomposition. Pointwise attainment on the weighted support realizes the bound. The actual quantum conditioning and certification arguments remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_eq_of_saturated_support",
+          "coverage": "restricted",
+          "note": "All nonzero weighted conditional branches attain their seed targets."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_gap",
+          "coverage": "restricted",
+          "note": "Expresses the total deficit as the weighted sum of conditional deficits."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_le",
+          "coverage": "restricted",
+          "note": "Normalizes every conditional outcome family and sums the nonnegative coefficients."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the expanded family for arbitrarily many sites.",
+      "boundary": "The aggregation algebra is valid at arbitrary finite cardinality. Uniform multipartite attainment and growth results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify maximum multipartite randomness.",
+      "boundary": "The weighted saturation conditions are exact. The number of certified randomness bits and the statements about implementation remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5"
+  }
+}

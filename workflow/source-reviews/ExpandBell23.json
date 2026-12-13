@@ -1,0 +1,62 @@
+{
+  "paper_id": "ExpandBell23",
+  "source_sha256": "0951cd6ad94ac27dbacea13c630eb2a88cd70b4ff8bd20228c9542ff458dc07e",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the expanded Bell bound, saturation and randomness claims.",
+      "boundary": "Per-seed bounds give the weighted aggregate upper value and its exact conditional-gap decomposition. Pointwise attainment on the weighted support realizes the bound. The actual quantum conditioning and certification arguments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_le": {
+              "coverage": "restricted",
+              "note": "Normalizes every conditional outcome family and sums the nonnegative coefficients."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_gap": {
+              "coverage": "restricted",
+              "note": "Expresses the total deficit as the weighted sum of conditional deficits."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpandBell23.expanded_eq_of_saturated_support": {
+              "coverage": "restricted",
+              "note": "All nonzero weighted conditional branches attain their seed targets."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the expanded family for arbitrarily many sites.",
+      "boundary": "The aggregation algebra is valid at arbitrary finite cardinality. Uniform multipartite attainment and growth results remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify maximum multipartite randomness.",
+      "boundary": "The weighted saturation conditions are exact. The number of certified randomness bits and the statements about implementation remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

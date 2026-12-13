@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Oscar C. O. Dahlsten",
+    "Daniel Lercher",
+    "Renato Renner"
+  ],
+  "year": "2011",
+  "cite_key": "DahlstenEtAl2011DataTsirel",
+  "doi": "10.1088/1367-2630/14/6/063024",
+  "summary": "The exact binary success-bias implication for the Tsirelson CHSH bound.",
+  "id": "DataTsirel11",
+  "title": "Tsirelson's bound from a Generalised Data Processing Inequality",
+  "arxiv_id": "1108.4549",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1108.4549v2",
+    "version": "v2",
+    "sha256": "ed9f6c4064271dd2b36e826f2dc590eda76b04af8ac2bea9e417dffb943b08d5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Main theorem and Appendix A, binary-correlation reduction",
+      "statement": "Restricting the two success biases to the unit disk implies the exact CHSH Tsirelson bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2, entropy and generalized data processing",
+      "statement": "The generalized entropy axioms imply the required information-causality and Tsirelson conclusions.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DataTsirel11.score_eq_biases",
+      "claims": [
+        "c001"
+      ],
+      "note": "Relates the two averaging columns to the four-term expression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DataTsirel11.tsirelson_of_bias_disk",
+      "claims": [
+        "c001"
+      ],
+      "note": "Squares the sum and uses the nonnegative square of the bias difference."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DataTsirel11.biases_exceed_disk",
+      "claims": [
+        "c001"
+      ],
+      "note": "Gives the converse obstruction to the quadratic hypothesis at any excessive score."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the implication from generalized data processing to Tsirelson's bound.",
+      "boundary": "The two retrieval biases combine to the exact CHSH score. A verified quadratic constraint on them implies the bound, and any excess score violates the quadratic constraint. The entropy and data-processing derivation of that constraint remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DataTsirel11.biases_exceed_disk",
+          "coverage": "restricted",
+          "note": "Gives the converse obstruction to the quadratic hypothesis at any excessive score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DataTsirel11.score_eq_biases",
+          "coverage": "restricted",
+          "note": "Relates the two averaging columns to the four-term expression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DataTsirel11.tsirelson_of_bias_disk",
+          "coverage": "restricted",
+          "note": "Squares the sum and uses the nonnegative square of the bias difference."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the iterated binary retrieval argument.",
+      "boundary": "The algebraic implication holds for any finite correlator table. The concatenation and growth arguments remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5"
+  }
+}
