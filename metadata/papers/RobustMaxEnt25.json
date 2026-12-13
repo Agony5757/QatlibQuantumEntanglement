@@ -1,0 +1,84 @@
+{
+  "authors": [
+    "Uta Isabella Meyer",
+    "Ivan Šupić",
+    "Frédéric Grosshans",
+    "Damian Markham"
+  ],
+  "year": "2025",
+  "cite_key": "MeyerEtAl2025RobustMaxEnt",
+  "summary": "The finite maximally entangled reference is fixed by matched Weyl operations.",
+  "id": "RobustMaxEnt25",
+  "title": "Robustly self-testing all maximally entangled states in every finite dimension",
+  "arxiv_id": "2508.01071",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2508.01071v1",
+    "version": "v1",
+    "sha256": "852193d309b3d0e41aa49d396a6509b8b48bdcabbb49db2a31529cd4c331ea02"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4), (8)–(12), canonical maximally entangled reference action",
+      "statement": "A matched Weyl operation and its conjugate preserve the canonical equal-index maximally entangled vector.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and App. B–E, SOPO and robust extraction",
+      "statement": "The stated Bell correlation maximum implies the claimed all-dimension state and observable extraction quantitatively.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustMaxEnt25.paired_weyl_fixes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cancels the exact local phase on equal labels while preserving their support under the common shift."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the reference score and robust extraction for every finite dimension.",
+      "boundary": "The canonical matched Weyl phase and shift preserve each Bell amplitude. The full SOPO, quantum optimum, extraction and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustMaxEnt25.paired_weyl_fixes",
+          "coverage": "restricted",
+          "note": "Cancels the exact local phase on equal labels while preserving their support under the common shift."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the explicit error bounds in all finite dimensions.",
+      "boundary": "The Weyl coefficient identity is uniform in positive dimensions. The robust error scaling remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the published measurement-setting and dimension resources.",
+      "boundary": "The finite reference action is compiled. The test resource claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "paper_id": "DetectorSelf22",
+  "source_sha256": "123ac9e7837c3d2f53e3ddb3843a66cc5b3d63df1b17c63096395db31a5fe8e6",
+  "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a",
+  "dimensions": {
+    "math": {
+      "target": "Verify the intended detector self-test and its statistical guarantees.",
+      "boundary": "An independent honest additive test flag gives the exact count shift and finite missed-flag probability. Dependence, experimental calibration and inference guarantees remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DetectorSelf22.honest_probe_mean": {
+              "coverage": "restricted",
+              "note": "Computes the exact count change for every finite normalized baseline distribution."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectorSelf22.flag_normalized": {
+              "coverage": "restricted",
+              "note": "Checks the two flag weights exactly."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectorSelf22.no_flag_probability": {
+              "coverage": "restricted",
+              "note": "Evaluates the probability for independent ideal flags all being absent."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the receiver-side measurement and monitoring resources.",
+      "boundary": "The ideal finite probe model is compiled. The apparatus and empirical comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

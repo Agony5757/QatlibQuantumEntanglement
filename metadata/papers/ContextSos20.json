@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Debashis Saha",
+    "Rafael Santos",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2020",
+  "cite_key": "SahaEtAl2020ContextSos",
+  "doi": "10.22331/q-2020-08-03-302",
+  "summary": "Exact finite ordered-measurement anticommutator identity used to pass from experimental scores to operators.",
+  "id": "ContextSos20",
+  "title": "Sum-of-squares decompositions for a family of noncontextuality inequalities and self-testing of quantum devices",
+  "arxiv_id": "2002.12216",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2002.12216v3",
+    "version": "v3",
+    "sha256": "bfc877c422e4e12b682319e65be9430723ce3fa87e7066c40b2a0556138fdf43"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eqs. (2)–(5), sequential projective test",
+      "statement": "The sum of the ordered and reversed two-measurement correlations is the trace pairing of their anticommutator.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (21), (27)–(28) and subsequent self-tests",
+      "statement": "The proposed Bell-type expressions have the stated finite SOS, optimum and robust device characterization.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ContextSos20.ordered_half_anticommutator",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the two signed sequential projective branches."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ContextSos20.sum_orders_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines both Born trace pairings into the exact operator expression in Eq. (4)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the temporal operator correspondence, odd-cycle SOS and device tests.",
+      "boundary": "The exact two-order trace identity holds without a commutation assumption. The coefficients of the complete odd-cycle SOS and device extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ContextSos20.ordered_half_anticommutator",
+          "coverage": "restricted",
+          "note": "Expands the two signed sequential projective branches."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ContextSos20.sum_orders_trace",
+          "coverage": "restricted",
+          "note": "Combines both Born trace pairings into the exact operator expression in Eq. (4)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the general odd cycle and quantitative claims.",
+      "boundary": "The ordered-observable algebra is uniform. The general-cycle optimality and robustness remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

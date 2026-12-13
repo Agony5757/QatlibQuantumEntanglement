@@ -1,0 +1,98 @@
+{
+  "authors": [
+    "Sadra Boreiri",
+    "Tamas Krivachy",
+    "Pavel Sekatski",
+    "Antoine Girardin",
+    "Nicolas Brunner"
+  ],
+  "year": "2024",
+  "cite_key": "BoreiriEtAl2024TopologyRobust",
+  "doi": "10.1103/physrevlett.134.010202",
+  "summary": "Finite token conservation and the exact two orientation branches at the all-one triangle outcome.",
+  "id": "TopoRobust24",
+  "title": "Topologically Robust Quantum Network Nonlocality",
+  "arxiv_id": "2406.09510",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.09510v1",
+    "version": "v1",
+    "sha256": "cab6abbc1f5b039b34f2012a4b295750ad42ae608b80693f1e1a4d6b13d7c849"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "App. B, token-counting strategy and triangle refinement before Eq. (B5)",
+      "statement": "The number of received tokens is conserved globally, and the triangle all-one outcome comes from exactly the two consistent orientations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Results 1–3 and appendices, robust network separation",
+      "statement": "The source models yield the stated topologically robust separations and resource guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TopoRobust24.total_tokens",
+      "claims": [
+        "c001"
+      ],
+      "note": "Interchanges the exact finite sums over sources and parties."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TopoRobust24.triangle_all_one_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Enumerates the possible edge directions with the actual cyclic routing rule."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify topologically robust network nonlocality and its rigidity steps.",
+      "boundary": "Finite source token totals imply the exact global count, and the all-one triangle output admits exactly the two cyclic orientations. The topology-dependent rigidity and quantum separation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TopoRobust24.total_tokens",
+          "coverage": "restricted",
+          "note": "Interchanges the exact finite sums over sources and parties."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TopoRobust24.triangle_all_one_iff",
+          "coverage": "restricted",
+          "note": "Enumerates the possible edge directions with the actual cyclic routing rule."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the network families and robustness across network sizes.",
+      "boundary": "The token conservation formula is finite-size uniform. The conclusions for growing topologies remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the advertised weakest network-topology assumptions and required source resources.",
+      "boundary": "The finite count identities are compiled. Minimal topology and source-resource sufficiency remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

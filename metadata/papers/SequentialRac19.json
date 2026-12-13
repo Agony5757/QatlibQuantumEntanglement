@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Karthik Mohan",
+    "Armin Tavakoli",
+    "Nicolas Brunner"
+  ],
+  "year": "2019",
+  "cite_key": "MohanEtAl2019SequentialRac",
+  "doi": "10.1088/1367-2630/ab3773",
+  "summary": "The actual finite weak Lüders channel and its averaged attenuation on the two tested directions.",
+  "id": "SequentialRac19",
+  "title": "Sequential random access codes and self-testing of quantum measurement instruments",
+  "arxiv_id": "1905.06726",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1905.06726v2",
+    "version": "v2",
+    "sha256": "d4ca9b26ed9b23209983be42bd71430bc1bb61e9cb1c2c0f4798e1a2b85e4684"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5), (10)–(11), the ideal Lüders realization",
+      "statement": "Discarding the weak outcome yields the specified Lüders coherence, and averaging the two ideal anticommuting settings gives the common attenuation of the tested plane.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Results 1–2 and App. A, optimality and certification",
+      "statement": "The witness tradeoff and near-optimal statistics identify the claimed states, instruments and final measurements with the stated resources.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SequentialRac19.luders_channel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the actual weak branches and normalizes the coherence coefficient."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SequentialRac19.average_plane",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves the parallel direction in each setting, contracts the orthogonal one, and averages the two actions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the optimal sequential random-access tradeoff and instrument self-test.",
+      "boundary": "The finite weak branches realize the positive square-root coherence and the tested plane contracts by the exact ideal factor. Global optimization and robust device extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SequentialRac19.average_plane",
+          "coverage": "restricted",
+          "note": "Preserves the parallel direction in each setting, contracts the orthogonal one, and averages the two actions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SequentialRac19.luders_channel",
+          "coverage": "restricted",
+          "note": "Expands the actual weak branches and normalizes the coherence coefficient."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the resources and reported device implementation.",
+      "boundary": "The two chosen finite measurement settings and weak branch responses are compiled. The device-dependent and experimental resource statements remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Shu Xiao",
+    "Huaixin Cao",
+    "Zhihua Guo",
+    "Kanyuan Han"
+  ],
+  "year": "2022",
+  "cite_key": "XiaoEtAl2022BilocCharacter",
+  "summary": "The finite deterministic endpoint marginal factorization and normalized central response.",
+  "id": "BilocChar22",
+  "title": "Characterizations of bilocality and $n$-locality of correlation tensors",
+  "arxiv_id": "2210.04207",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.04207v1",
+    "version": "v1",
+    "sha256": "b04a8345431ccf770e10c587ab9fef01d76da5c22be5bbe426fd47e5cbfd9024"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 2.1, Eqs. (2.9)–(2.11), classical finite deterministic representation",
+      "statement": "The deterministic response-plan weights have independent endpoint marginals, and the central response is normalized when conditioned on a nonzero-mass pair.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2.1 in full and n-local extension",
+      "statement": "The reported classical, separable-quantum and deterministic characterizations are equivalent in the stated generality.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BilocChar22.endpoint_weights_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums out the middle plan and factorizes the remaining independent finite weights."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BilocChar22.conditional_middle_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Divides by the endpoint product and verifies exact mass one."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the equivalences characterizing finite and general bilocal and n-local tensors.",
+      "boundary": "The finite deterministic weights have the exact product endpoint marginal. Conditioning on nonzero endpoint masses normalizes the central table. The remaining equivalences and general spaces remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BilocChar22.conditional_middle_normalized",
+          "coverage": "restricted",
+          "note": "Divides by the endpoint product and verifies exact mass one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BilocChar22.endpoint_weights_factor",
+          "coverage": "restricted",
+          "note": "Sums out the middle plan and factorizes the remaining independent finite weights."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the n-local extensions and limits.",
+      "boundary": "The finite two-source factorization step is compiled. The general n-source and limiting results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fbf648a0fd004e5217fd2511d8af0d5dcfaa101a"
+  }
+}
