@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Matthew McKague",
+    "Tzyh Haur Yang",
+    "Valerio Scarani"
+  ],
+  "year": "2012",
+  "cite_key": "McKagueEtAl2012RobustSinglet",
+  "doi": "10.1088/1751-8113/45/45/455304",
+  "summary": "The exact two-branch swap-isometry completeness and mismatched-branch operator identity.",
+  "id": "RobustSinglet12",
+  "title": "Robust Self Testing of the Singlet",
+  "arxiv_id": "1203.2976",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1203.2976v1",
+    "version": "v1",
+    "sha256": "edc2d577998f038fd989f777ac9e7d134ad2c14c67ccc55085721c69ea57ce64"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (3)–(8), local extraction branches",
+      "statement": "The two local swap branches form an isometric column, and a mismatched Z branch factors through the difference of the two Z observables.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2, robust singlet correlation estimates",
+      "statement": "The observed near-optimal correlations imply the reported robust state and measurement extraction.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSinglet12.branch_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the actual half-projectors and corrected minus branch to establish the Gram identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSinglet12.mismatched_branch_factors",
+      "claims": [
+        "c001"
+      ],
+      "note": "Factors the wrong-sign expression through the observable matching error."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the robust singlet extraction from the stated observed correlations.",
+      "boundary": "The finite branch Gram normalization and operator factorization controlling a mismatched branch are exact. Propagating the observed errors through the full extraction remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSinglet12.branch_complete",
+          "coverage": "restricted",
+          "note": "Uses the actual half-projectors and corrected minus branch to establish the Gram identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSinglet12.mismatched_branch_factors",
+          "coverage": "restricted",
+          "note": "Factors the wrong-sign expression through the observable matching error."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the approximation estimates and exponents.",
+      "boundary": "The exact finite identities isolate two steps of the proof. The total norm error estimate and exponent remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

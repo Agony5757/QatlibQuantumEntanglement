@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Honghao Fu"
+  ],
+  "year": "2019",
+  "cite_key": "Fu2019ConstantRobust",
+  "doi": "10.22331/q-2022-01-03-614",
+  "summary": "The exact finite weighted-CHSH EPR reference probability table.",
+  "id": "ConstRobust19",
+  "title": "Constant-sized correlations are sufficient to robustly self-test maximally entangled states with unbounded dimension",
+  "arxiv_id": "1911.01494",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1911.01494v3",
+    "version": "v3",
+    "sha256": "b8b1f76235a724263eac4ef99204d9a5b18452a935779f9a15b0b8f4a1a13eb7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 1.2 and Lemma 1.3, weighted-CHSH reference",
+      "statement": "The EPR reference probability table has the stated Pauli-direction Born correlations and uniform local marginals.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and its construction, robust constant-sized correlations",
+      "statement": "The reference games give the stated robust self-tests with uniform size in the target dimensions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstRobust19.probability_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes all outcomes for the actual real Alice and Bob reference directions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstRobust19.uniform_margins",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums each pair of outcome entries exactly."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the qubit reference correlations and the unbounded-dimension self-tests.",
+      "boundary": "The weighted-qubit reference Born table and uniform marginals are exact. The group-operator construction and robust high-dimensional extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstRobust19.probability_eq",
+          "coverage": "restricted",
+          "note": "Computes all outcomes for the actual real Alice and Bob reference directions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstRobust19.uniform_margins",
+          "coverage": "restricted",
+          "note": "Sums each pair of outcome entries exactly."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify robust tests as the target dimension grows.",
+      "boundary": "The finite qubit component is compiled. The claimed growth, scaling and error exponents remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the constant-sized correlation alphabet.",
+      "boundary": "The binary reference component is compiled. Proving the uniform correlation size for high-dimensional targets remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

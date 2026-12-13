@@ -1,0 +1,126 @@
+{
+  "authors": [
+    "Shubhayan Sarkar",
+    "Alexandre C. Orthey,",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2023",
+  "cite_key": "SarkarEtAl2023UniversalScheme",
+  "doi": "10.1038/s41567-026-03181-y",
+  "summary": "The exact ideal measurement-conditioned operator and outcome probability.",
+  "id": "UnivScheme23",
+  "title": "A universal scheme to self-test any quantum state or measurement",
+  "arxiv_id": "2312.04405",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2312.04405v4",
+    "version": "v4",
+    "sha256": "80d2773e8e0cbc96e393e2f0ecf71d4850d0543fdeb91351a58806cffb3cc64c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (6) and Theorem 2, ideal conditioned reference branch",
+      "statement": "Measuring one half of canonical maximally entangled input produces the reference conditional operator determined by the transposed effect, and its trace gives the outcome probability.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and verification of arbitrary states and measurements",
+      "statement": "The observed correlations yield the source network extraction and certification of general reference targets.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.conditioned_born",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies all finite test probabilities from the remote effect transpose."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.conditioned_weight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the normalized trace probability."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.sum_conditioned",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses complete outcomes to recover the remote maximally mixed operator."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the universal state and measurement self-testing scheme.",
+      "boundary": "The ideal remote operator, Born pairing, outcome trace and unconditional state are exact for finite canonical entanglement. The network rigidity and measurement tomography remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.conditioned_born",
+          "coverage": "restricted",
+          "note": "Identifies all finite test probabilities from the remote effect transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.conditioned_weight",
+          "coverage": "restricted",
+          "note": "Computes the normalized trace probability."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.sum_conditioned",
+          "coverage": "restricted",
+          "note": "Uses complete outcomes to recover the remote maximally mixed operator."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify certification across arbitrary finite target dimensions and party counts.",
+      "boundary": "The ideal marginal calculation is dimension-uniform. The general network theorem remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the required reference states, auxiliary sites and outcome probabilities.",
+      "boundary": "The ideal outcome probability is exactly the normalized effect trace. The full claimed resources and success guarantees remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.conditioned_born",
+          "coverage": "restricted",
+          "note": "Identifies all finite test probabilities from the remote effect transpose."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.conditioned_weight",
+          "coverage": "restricted",
+          "note": "Computes the normalized trace probability."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UnivScheme23.sum_conditioned",
+          "coverage": "restricted",
+          "note": "Uses complete outcomes to recover the remote maximally mixed operator."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

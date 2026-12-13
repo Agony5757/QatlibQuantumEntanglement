@@ -1,0 +1,51 @@
+{
+  "paper_id": "RobustSinglet12",
+  "source_sha256": "edc2d577998f038fd989f777ac9e7d134ad2c14c67ccc55085721c69ea57ce64",
+  "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8",
+  "dimensions": {
+    "math": {
+      "target": "Verify the robust singlet extraction from the stated observed correlations.",
+      "boundary": "The finite branch Gram normalization and operator factorization controlling a mismatched branch are exact. Propagating the observed errors through the full extraction remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RobustSinglet12.branch_complete": {
+              "coverage": "restricted",
+              "note": "Uses the actual half-projectors and corrected minus branch to establish the Gram identity."
+            },
+            "QatlibQuantumEntanglement.Papers.RobustSinglet12.mismatched_branch_factors": {
+              "coverage": "restricted",
+              "note": "Factors the wrong-sign expression through the observable matching error."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the approximation estimates and exponents.",
+      "boundary": "The exact finite identities isolate two steps of the proof. The total norm error estimate and exponent remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

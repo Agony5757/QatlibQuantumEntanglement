@@ -1,0 +1,119 @@
+{
+  "authors": [
+    "Ivan Šupić",
+    "Jean-Daniel Bancal",
+    "Yu Cai",
+    "Nicolas Brunner"
+  ],
+  "year": "2021",
+  "cite_key": "SupicEtAl2021GenuineNet",
+  "doi": "10.1103/physreva.105.022206",
+  "summary": "The complete conditional correlation table of the ideal two-source swapping strategy.",
+  "id": "GenuineNet21",
+  "title": "Genuine network quantum nonlocality and self-testing",
+  "arxiv_id": "2105.12341",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2105.12341v1",
+    "version": "v1",
+    "sha256": "cfb8b69b9998d594a836d6f1e08c841768474696ffda70bebb0d24a175c83f51"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Eqs. (8)–(13), ideal bilocal reference",
+      "statement": "Each ideal Bell outcome has probability one quarter and prepares the labeled reference Bell pair with the specified endpoint marginals and correlators.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and §V, network rigidity and separation",
+      "statement": "The observed data certify the network state and measurement and give the stated separation from quantum-wirable models.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.middle_outcome_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalizes the actual four central Bell vectors and invokes the two-source contraction."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.endpoint_vector",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the unnormalized endpoint vector exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.conditional_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes every endpoint setting and outcome-label correlator from the source Pauli matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.conditional_zero_marginals",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies both endpoint means for every conditioned reference state."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ideal reference correlations, genuine network separation and self-testing.",
+      "boundary": "The four actual Bell outcomes have their stated probabilities, endpoint vectors and conditional correlators. The non-wirable separation, device rigidity and noise claims remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.conditional_score",
+          "coverage": "restricted",
+          "note": "Computes every endpoint setting and outcome-label correlator from the source Pauli matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.conditional_zero_marginals",
+          "coverage": "restricted",
+          "note": "Verifies both endpoint means for every conditioned reference state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.endpoint_vector",
+          "coverage": "restricted",
+          "note": "Identifies the unnormalized endpoint vector exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineNet21.middle_outcome_probability",
+          "coverage": "restricted",
+          "note": "Normalizes the actual four central Bell vectors and invokes the two-source contraction."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the claimed applicability with the stated bilocal resources.",
+      "boundary": "The ideal two-source binary endpoint protocol and full four-outcome reference table are proved. General resource and robustness claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}
