@@ -1,0 +1,102 @@
+{
+  "authors": [
+    "Yang Xiang"
+  ],
+  "year": "2010",
+  "cite_key": "Xiang2010HardyBell",
+  "doi": "10.1088/1674-1056/20/6/060301",
+  "summary": "The exact Hardy and Cabello probability-gap identity for normalized no-signaling boxes.",
+  "id": "HardyBell10",
+  "title": "The relation between Hardy's non-locality and violation of Bell inequality",
+  "arxiv_id": "1007.0072",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1007.0072v2",
+    "version": "v2",
+    "sha256": "e7745717631dcc75b4709183ad3498ad889920fd0bb983a674817e934b7f0289"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(8), (12), (14), and (16)",
+      "statement": "The signed CHSH expression equals two plus four times the Cabello gap on the prescribed face of the no-signaling set.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, information-causality and quantum bounds",
+      "statement": "The separate probabilistic principles imply the stated maxima and thresholds.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardyBell10.bell_eq_event_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eliminates the full set of binary row and column marginals and retains the forbidden probabilities."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardyBell10.bell_eq_cabello",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sets the two forbidden probabilities to zero exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardyBell10.bell_violation_of_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "A strict probability gap forces a strict bound violation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Hardy and Cabello CHSH relation and the physical theory bounds.",
+      "boundary": "The four normalized conditional tables and the marginal equalities give the exact CHSH identity, including noisy forbidden terms, and the strict violation for a positive ideal gap. The information-causality and optimal realization bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardyBell10.bell_eq_cabello",
+          "coverage": "full",
+          "note": "Sets the two forbidden probabilities to zero exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardyBell10.bell_eq_event_gap",
+          "coverage": "full",
+          "note": "Eliminates the full set of binary row and column marginals and retains the forbidden probabilities."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardyBell10.bell_violation_of_gap",
+          "coverage": "full",
+          "note": "A strict probability gap forces a strict bound violation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}

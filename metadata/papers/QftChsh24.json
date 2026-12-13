@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "M. S. Guimaraes",
+    "I. Roditi",
+    "S. P. Sorella"
+  ],
+  "year": "2024",
+  "cite_key": "GuimaraesEtAl2024QftChsh",
+  "summary": "Finite Gaussian covariance identities for Weyl vacuum coefficients.",
+  "id": "QftChsh24",
+  "title": "Gluing together Quantum Field Theory and Quantum Mechanics: a look at the Bell-CHSH inequality",
+  "arxiv_id": "2407.14636",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.14636v2",
+    "version": "v2",
+    "sha256": "0884702a8c338f35aa68783f8d71c5585b1686534f75a650c0dbe93d34ba7c9a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (11), (24), and (30)",
+      "statement": "The Gaussian Weyl coefficient factors on orthogonal test vectors and otherwise acquires the stated signed overlap correction.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, modular construction and coupled examples",
+      "statement": "The stated field-theoretic realization and spectral arguments yield the coupled CHSH results.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "The norm of the signed test vector is invariant under negation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared norm of a sum produces the negative overlap in the exponent."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared norm of a difference produces the positive overlap in the exponent."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_factor_of_orthogonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both signs have the same factorized value under orthogonality."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the field and finite-state Bell-operator construction and its computed violations.",
+      "boundary": "Given the stated Gaussian vacuum law, real norm expansion gives the two signs of the inner-product correction and exact factorization on orthogonal smearing data. The field-theoretic Gaussian law, wedge locality and coupled CHSH example remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_add",
+          "coverage": "restricted",
+          "note": "The squared norm of a sum produces the negative overlap in the exponent."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_factor_of_orthogonal",
+          "coverage": "restricted",
+          "note": "Both signs have the same factorized value under orthogonality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_neg",
+          "coverage": "restricted",
+          "note": "The norm of the signed test vector is invariant under negation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_sub",
+          "coverage": "restricted",
+          "note": "The squared norm of a difference produces the positive overlap in the exponent."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the limiting modular spectral and parameter arguments.",
+      "boundary": "The conditional finite Gaussian identities are exact. The limiting spectral and vacuum estimates remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}

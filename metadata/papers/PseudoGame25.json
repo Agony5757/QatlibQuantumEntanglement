@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Gábor Homa",
+    "András Bodor",
+    "József Zsolt Bernád"
+  ],
+  "year": "2025",
+  "cite_key": "HomaEtAl2025PseudoGame",
+  "doi": "10.1088/1751-8121/ae3e45",
+  "summary": "The exact classical agreement bound for the Mermin–Peres magic square.",
+  "id": "PseudoGame25",
+  "title": "Quantitative comparison of quantum pseudo-telepathy games and Bell inequalities",
+  "arxiv_id": "2509.18033",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.18033v2",
+    "version": "v2",
+    "sha256": "7ed535020b1c7ad9e2565eb2acf2749ff826b4ce5efa079d3b15cce5abeb76b8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II and Eqs. (10)–(11), Mermin–Peres parity and uniform questions",
+      "statement": "The largest fraction of agreements for parity-valid classical tables is 8/9.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V",
+      "statement": "The quantum game thresholds, doily game and geometry and noise comparisons behave as reported.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoGame25.exists_disagreement",
+      "claims": [
+        "c001"
+      ],
+      "note": "Opposite products over the same nine cells are incompatible with total agreement."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoGame25.agreement_le_eight_ninths",
+      "claims": [
+        "c001"
+      ],
+      "note": "A proper subset of nine questions has cardinality at most eight."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoGame25.agreement_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Gives exact checked tables with one disagreement."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the magic-square and doily game values and their Bell-diagonal comparisons.",
+      "boundary": "For deterministic parity-valid tables the global parity conflict forces disagreement, and a concrete one-cell conflict attains 8/9. The state-dependent quantum values, doily strategy and volume comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoGame25.agreement_attained",
+          "coverage": "restricted",
+          "note": "Gives exact checked tables with one disagreement."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoGame25.agreement_le_eight_ninths",
+          "coverage": "restricted",
+          "note": "A proper subset of nine questions has cardinality at most eight."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoGame25.exists_disagreement",
+          "coverage": "restricted",
+          "note": "Opposite products over the same nine cells are incompatible with total agreement."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the quantum resource and noise comparisons.",
+      "boundary": "The classical square benchmark is computed exactly. Fidelity and resource comparisons for the quantum games remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "paper_id": "AlmostFacet20",
+  "source_sha256": "a386464cd115a48ed29f3ffffa04353a61796c2909164ee0e2b7e9aa737d6511",
+  "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb",
+  "dimensions": {
+    "math": {
+      "target": "Verify the characterization and violation of all two-party facet Bell inequalities.",
+      "boundary": "For an arbitrary clique in an orthogonal representation, squared handle overlaps satisfy the graph inequality by Bessel's inequality, including an unnormalized handle. The full face and facet theorems remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_norm_sq": {
+              "coverage": "full",
+              "note": "The clique vectors are actually orthonormal and obey Bessel's inequality."
+            },
+            "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_one": {
+              "coverage": "full",
+              "note": "Normalization of the handle gives the graph probability bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

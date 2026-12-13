@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Adam Bene Watts",
+    "Nicole Yunger Halpern",
+    "Aram Harrow"
+  ],
+  "year": "2019",
+  "cite_key": "WattsEtAl2019MacroBell",
+  "doi": "10.1103/physreva.103.l010202",
+  "summary": "The exact covariance expansion for sums of microscopic pair measurements.",
+  "id": "MacroBell19",
+  "title": "Nonlinear Bell inequality for macroscopic measurements",
+  "arxiv_id": "1911.09122",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1911.09122v2",
+    "version": "v2",
+    "sha256": "a5fdd66eb0c8213858cece51522173c51929f5806e9411738e526ab0fcf50274"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(7)",
+      "statement": "Under independence of distinct pairs, the macroscopic covariance is the sum of the covariances of individual pairs.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and experimental discussion",
+      "statement": "The noise-tolerant bound, scalable violations and implementation comparisons hold under the stated regimes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_sums",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands both expectation and mean-product terms over all pairs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_independent_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses equality of relevant raw moments to cancel all off-diagonal terms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_identical_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Gives the exact finite population factor when the diagonal terms agree."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the nonlinear macroscopic Bell bound and its violations.",
+      "boundary": "Finite expectations give the complete covariance decomposition, the termwise reduction under independent cross-pair moments and exact same-pair scaling. Shared randomness and additive noise inequalities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_identical_pairs",
+          "coverage": "restricted",
+          "note": "Gives the exact finite population factor when the diagonal terms agree."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_independent_pairs",
+          "coverage": "restricted",
+          "note": "Uses equality of relevant raw moments to cancel all off-diagonal terms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_sums",
+          "coverage": "restricted",
+          "note": "Expands both expectation and mean-product terms over all pairs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the large-population behavior of the Bell probability and error terms.",
+      "boundary": "The finite independent identical-pair covariance is linear in population size. The reported asymptotic error and violation results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify noise and measurement-resolution requirements.",
+      "boundary": "Finite covariance identities hold with arbitrary outcome cardinality. Resolution and noise bounds for the experimental implementations remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}

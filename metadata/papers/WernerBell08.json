@@ -1,0 +1,116 @@
+{
+  "authors": [
+    "T. Vértesi"
+  ],
+  "year": "2008",
+  "cite_key": "Vertesi2008WernerBell",
+  "doi": "10.1103/physreva.78.032112",
+  "summary": "Exact white-noise scaling and the planar CHSH benchmark for two-qubit Werner states.",
+  "id": "WernerBell08",
+  "title": "More efficient Bell inequalities for Werner states",
+  "arxiv_id": "0806.0096",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0806.0096v1",
+    "version": "v1",
+    "sha256": "cbd62397ae2fac920b3af6a2cb7be95ada943e81ca9e0bd938657f052f1d1195"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and §I, CHSH benchmark",
+      "statement": "The singlet visibility scales the ideal correlation and the planar settings violate CHSH above 1/√2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V",
+      "statement": "The explicit many-setting inequalities give the improved threshold and the reported efficiency comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.joint_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the normalized identity component against two rank-one effects."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.correlation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cancels its contribution to the signed sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.score_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the magnitude at four explicit angles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.score_violation_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Gives the strict visibility condition for these angles."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the two-qubit Werner-state Bell thresholds.",
+      "boundary": "The actual singlet and identity mixture gives a uniform noise term for each joint outcome, cancels it in the correlation and yields the exact CHSH threshold at the fixed planar settings. The many-setting construction and its stronger threshold remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.correlation_eq",
+          "coverage": "restricted",
+          "note": "Cancels its contribution to the signed sum."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.joint_eq",
+          "coverage": "restricted",
+          "note": "Evaluates the normalized identity component against two rank-one effects."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.score_attained",
+          "coverage": "restricted",
+          "note": "Computes the magnitude at four explicit angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WernerBell08.score_violation_iff",
+          "coverage": "restricted",
+          "note": "Gives the strict visibility condition for these angles."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the setting-count and violation-efficiency comparisons.",
+      "boundary": "Four planar settings yield the formalized benchmark. The number of settings and its comparison for the optimized inequalities remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}

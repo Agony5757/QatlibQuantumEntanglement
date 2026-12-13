@@ -1,0 +1,90 @@
+{
+  "authors": [
+    "Ravishankar Ramanathan"
+  ],
+  "year": "2020",
+  "cite_key": "Ramanathan2020AlmostFacet",
+  "doi": "10.1103/physrevresearch.3.033100",
+  "summary": "The finite graph theta representation implies every clique probability bound.",
+  "id": "AlmostFacet20",
+  "title": "All two-party facet Bell inequalities are violated by Almost Quantum correlations",
+  "arxiv_id": "2004.07673",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2004.07673v1",
+    "version": "v1",
+    "sha256": "a386464cd115a48ed29f3ffffa04353a61796c2909164ee0e2b7e9aa737d6511"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 1 and Eq. (16)",
+      "statement": "The theta-set event weights sum to at most one on every clique.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 2–3",
+      "statement": "The normalization and no-signaling face gives the claimed almost-quantum set and every two-party facet can be violated.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_norm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The clique vectors are actually orthonormal and obey Bessel's inequality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of the handle gives the graph probability bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the characterization and violation of all two-party facet Bell inequalities.",
+      "boundary": "For an arbitrary clique in an orthogonal representation, squared handle overlaps satisfy the graph inequality by Bessel's inequality, including an unnormalized handle. The full face and facet theorems remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_norm_sq",
+          "coverage": "full",
+          "note": "The clique vectors are actually orthonormal and obey Bessel's inequality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AlmostFacet20.clique_sum_le_one",
+          "coverage": "full",
+          "note": "Normalization of the handle gives the graph probability bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "paper_id": "WernerBell08",
+  "source_sha256": "cbd62397ae2fac920b3af6a2cb7be95ada943e81ca9e0bd938657f052f1d1195",
+  "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb",
+  "dimensions": {
+    "math": {
+      "target": "Verify the two-qubit Werner-state Bell thresholds.",
+      "boundary": "The actual singlet and identity mixture gives a uniform noise term for each joint outcome, cancels it in the correlation and yields the exact CHSH threshold at the fixed planar settings. The many-setting construction and its stronger threshold remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.WernerBell08.joint_eq": {
+              "coverage": "restricted",
+              "note": "Evaluates the normalized identity component against two rank-one effects."
+            },
+            "QatlibQuantumEntanglement.Papers.WernerBell08.correlation_eq": {
+              "coverage": "restricted",
+              "note": "Cancels its contribution to the signed sum."
+            },
+            "QatlibQuantumEntanglement.Papers.WernerBell08.score_attained": {
+              "coverage": "restricted",
+              "note": "Computes the magnitude at four explicit angles."
+            },
+            "QatlibQuantumEntanglement.Papers.WernerBell08.score_violation_iff": {
+              "coverage": "restricted",
+              "note": "Gives the strict visibility condition for these angles."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the setting-count and violation-efficiency comparisons.",
+      "boundary": "Four planar settings yield the formalized benchmark. The number of settings and its comparison for the optimized inequalities remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
