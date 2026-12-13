@@ -1,0 +1,121 @@
+{
+  "authors": [
+    "J. Tura",
+    "A. B. Sainz",
+    "T. Vértesi",
+    "A. Acín",
+    "M. Lewenstein",
+    "R. Augusiak"
+  ],
+  "year": "2013",
+  "cite_key": "TuraEtAl2013TransBell",
+  "doi": "10.1088/1751-8113/47/42/424024",
+  "summary": "Translation and displacement identities of the finite two-body correlators.",
+  "id": "TransBell13",
+  "title": "Translationally invariant multipartite Bell inequalities involving only two-body correlators",
+  "arxiv_id": "1312.0265",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1312.0265v2",
+    "version": "v2",
+    "sha256": "bb58a43344f9ce29c63c427938327aecd481629941ab9f5c6675872725511741"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.2, finite translational correlators",
+      "statement": "The finite cyclic correlations admit the stated translation and displacement symmetries.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, projected facets and quantum examples",
+      "statement": "The complete finite polytope classification and optimization results hold.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.translated_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "A cyclic shift permutes the one-body sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.translated_correlation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Simultaneously shifting all sites leaves the fixed-distance sum unchanged."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.reversed_correlation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exchange of the configurations reverses the displacement exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.summed_displacement",
+      "claims": [
+        "c001"
+      ],
+      "note": "Summing all separations yields the full product of single-site sums."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the finite translation-reduced Bell correlators and polytope results.",
+      "boundary": "One-body and fixed-displacement correlations are invariant under translation. Reversing the displacement exchanges the two settings. Summing over displacements gives the exact collective product. The facet and violation classifications remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.reversed_correlation",
+          "coverage": "restricted",
+          "note": "Exchange of the configurations reverses the displacement exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.summed_displacement",
+          "coverage": "restricted",
+          "note": "Summing all separations yields the full product of single-site sums."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.translated_correlation",
+          "coverage": "restricted",
+          "note": "Simultaneously shifting all sites leaves the fixed-distance sum unchanged."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransBell13.translated_sum",
+          "coverage": "restricted",
+          "note": "A cyclic shift permutes the one-body sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the finite enumeration and quantum searches.",
+      "boundary": "The formalized equalities reduce the coordinate description. The enumeration and numeric cost comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}

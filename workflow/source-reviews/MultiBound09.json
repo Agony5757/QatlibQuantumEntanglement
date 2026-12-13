@@ -1,0 +1,44 @@
+{
+  "paper_id": "MultiBound09",
+  "source_sha256": "870faa69d0f3ac2711bd8df31fe70f4fa3f34d9756afe36ec1cad9d0083097f5",
+  "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Bell-violation bound on bipartite distillability.",
+      "boundary": "The finite GHZ diagonal budget and the exact strict nondistillable count follow from the prescribed weights and Bell multiplier. The derivation of the bipartition distillability test and construction of bound-entangled violating states remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MultiBound09.nonDistillable_mass_le": {
+              "coverage": "restricted",
+              "note": "Accumulates the lower weight on every index failing the numeric distillability test."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiBound09.nonDistillable_count_lt": {
+              "coverage": "restricted",
+              "note": "The strict violation and positive splitting parameter imply the strict cardinality bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

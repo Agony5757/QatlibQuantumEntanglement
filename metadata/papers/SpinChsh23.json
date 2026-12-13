@@ -1,0 +1,138 @@
+{
+  "authors": [
+    "Giovani Peruzzo",
+    "Silvio Paolo Sorella"
+  ],
+  "year": "2023",
+  "cite_key": "PeruzzoSorella2023SpinChsh",
+  "doi": "10.1016/j.physleta.2023.128847",
+  "summary": "Exact integer- and half-integer-spin phase scores in the antipodal-pair model.",
+  "id": "SpinChsh23",
+  "title": "Entanglement and maximal violation of the CHSH inequality in a system of two spins j: a novel construction and further observations",
+  "arxiv_id": "2301.09183",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.09183v1",
+    "version": "v1",
+    "sha256": "cd679e91d9c571aaece75f4871bcb416f877f1fac56d56d8a0a6dd267f273c5a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (15)–(22), selected phase and finite scores",
+      "statement": "The given phases attain the stated distinct integer and half-integer CHSH values.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Text following Eq. (18), arbitrary large integer spin",
+      "statement": "The selected integer-spin value converges to the Tsirelson limit.",
+      "aspects": [
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (8)–(14) and the general construction",
+      "statement": "The singlet and measurement operators realize the full reduced expressions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.pairScore_source",
+      "claims": [
+        "c001"
+      ],
+      "note": "The explicit four cosine terms sum to 2√2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_at_source",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the finite average including the unpaired central term."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_strict",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positive integer spin is above two and strictly below the Tsirelson value in this strategy."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.halfIntegerScore_at_source",
+      "claims": [
+        "c001"
+      ],
+      "note": "All nonzero half-integer pair counts give the exact negative Tsirelson score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_tendsto",
+      "claims": [
+        "c002"
+      ],
+      "note": "Reduces the difference to a fixed constant times the inverse growing spin dimension."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the spin singlet CHSH calculation and the explicit settings.",
+      "boundary": "The phase-pair formula, its exact attainable value, the distinct integer and half-integer scores and their finite comparison are checked. Deriving the reduced formulas directly from the spin operators remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.halfIntegerScore_at_source",
+          "coverage": "restricted",
+          "note": "All nonzero half-integer pair counts give the exact negative Tsirelson score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_at_source",
+          "coverage": "restricted",
+          "note": "Computes the finite average including the unpaired central term."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_strict",
+          "coverage": "restricted",
+          "note": "Positive integer spin is above two and strictly below the Tsirelson value in this strategy."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.pairScore_source",
+          "coverage": "restricted",
+          "note": "The explicit four cosine terms sum to 2√2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "A",
+      "target": "Verify the large integer-spin limit of the phase strategy.",
+      "boundary": "The actual chosen integer-spin score tends to the Tsirelson value as the number of magnetic pairs grows.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_tendsto",
+          "coverage": "full",
+          "note": "Reduces the difference to a fixed constant times the inverse growing spin dimension."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}

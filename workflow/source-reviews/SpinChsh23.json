@@ -1,0 +1,64 @@
+{
+  "paper_id": "SpinChsh23",
+  "source_sha256": "cd679e91d9c571aaece75f4871bcb416f877f1fac56d56d8a0a6dd267f273c5a",
+  "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the spin singlet CHSH calculation and the explicit settings.",
+      "boundary": "The phase-pair formula, its exact attainable value, the distinct integer and half-integer scores and their finite comparison are checked. Deriving the reduced formulas directly from the spin operators remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpinChsh23.pairScore_source": {
+              "coverage": "restricted",
+              "note": "The explicit four cosine terms sum to 2√2."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_at_source": {
+              "coverage": "restricted",
+              "note": "Computes the finite average including the unpaired central term."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_strict": {
+              "coverage": "restricted",
+              "note": "Positive integer spin is above two and strictly below the Tsirelson value in this strategy."
+            },
+            "QatlibQuantumEntanglement.Papers.SpinChsh23.halfIntegerScore_at_source": {
+              "coverage": "restricted",
+              "note": "All nonzero half-integer pair counts give the exact negative Tsirelson score."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the large integer-spin limit of the phase strategy.",
+      "boundary": "The actual chosen integer-spin score tends to the Tsirelson value as the number of magnetic pairs grows.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpinChsh23.integerScore_tendsto": {
+              "coverage": "full",
+              "note": "Reduces the difference to a fixed constant times the inverse growing spin dimension."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

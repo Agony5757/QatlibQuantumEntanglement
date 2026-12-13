@@ -1,0 +1,125 @@
+{
+  "authors": [
+    "Fabian Bernards",
+    "Otfried Gühne"
+  ],
+  "year": "2021",
+  "cite_key": "BernardsGuhne2021ConeProj",
+  "doi": "10.1103/physreva.104.012206",
+  "summary": "The coordinate and exposed-ray kernel steps of constrained cone projection.",
+  "id": "ConeProj21",
+  "title": "Finding optimal Bell inequalities using the cone-projection technique",
+  "arxiv_id": "2103.17247",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2103.17247v1",
+    "version": "v1",
+    "sha256": "99412ec905021024c7d97c7ef71a2cdf2b4599168c839d55805679fc33373c98"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(11), projected rays",
+      "statement": "The projected rays pair equally with the coordinate normal, preserving the valid inequality and its zero set.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, rank step",
+      "statement": "The projected exposed-ray matrix has rank one less than the coordinate dimension.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 1 and the Bell examples",
+      "statement": "The complete facet search and its numerical and resource comparisons behave as reported.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_ray_pairing",
+      "claims": [
+        "c001"
+      ],
+      "note": "Actual matrix and vector duality proves the equality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_ray_face",
+      "claims": [
+        "c001"
+      ],
+      "note": "All original nonpositive pairings and equality indices carry over."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_kernel",
+      "claims": [
+        "c002"
+      ],
+      "note": "The original normal span is pulled back under the injective coordinate map."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_range_finrank",
+      "claims": [
+        "c002"
+      ],
+      "note": "Rank–nullity gives the exact projected rank."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the constrained facet transfer and Bell inequality examples.",
+      "boundary": "Finite ray pairing and the equality set transfer exactly. Injective coordinate transport gives the actual codimension-one projected kernel. The full polyhedral facet characterization and computed examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_kernel",
+          "coverage": "restricted",
+          "note": "The original normal span is pulled back under the injective coordinate map."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_range_finrank",
+          "coverage": "restricted",
+          "note": "Rank–nullity gives the exact projected rank."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_ray_face",
+          "coverage": "full",
+          "note": "All original nonpositive pairings and equality indices carry over."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConeProj21.projected_ray_pairing",
+          "coverage": "full",
+          "note": "Actual matrix and vector duality proves the equality."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the efficiency of searching for constrained inequalities.",
+      "boundary": "The derived rank statement reduces coordinate dimension. Enumeration performance and the reported examples remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}

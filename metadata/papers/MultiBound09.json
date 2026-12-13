@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Dong Pyo Chi",
+    "Kabgyun Jeong",
+    "Taewan Kim",
+    "Kyungjin Lee",
+    "Soojoon Lee"
+  ],
+  "year": "2009",
+  "cite_key": "ChiEtAl2009MultiBoundBell",
+  "doi": "10.1103/physreva.80.032330",
+  "summary": "The exact finite nondistillable split weight budget.",
+  "id": "MultiBound09",
+  "title": "Multipartite bound entanglement and multi-setting Bell inequalities",
+  "arxiv_id": "0904.4818",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0904.4818v1",
+    "version": "v1",
+    "sha256": "870faa69d0f3ac2711bd8df31fe70f4fa3f34d9756afe36ec1cad9d0083097f5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 2, Eqs. (13)–(15) and Theorem 3",
+      "statement": "The normalized diagonal weights and violation force the claimed bound on the nondistillable split count.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1 and the bound-entangled examples",
+      "statement": "The stated criterion matches actual distillability and all reported entangled-state examples.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiBound09.nonDistillable_mass_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Accumulates the lower weight on every index failing the numeric distillability test."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiBound09.nonDistillable_count_lt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The strict violation and positive splitting parameter imply the strict cardinality bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Bell-violation bound on bipartite distillability.",
+      "boundary": "The finite GHZ diagonal budget and the exact strict nondistillable count follow from the prescribed weights and Bell multiplier. The derivation of the bipartition distillability test and construction of bound-entangled violating states remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiBound09.nonDistillable_count_lt",
+          "coverage": "restricted",
+          "note": "The strict violation and positive splitting parameter imply the strict cardinality bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiBound09.nonDistillable_mass_le",
+          "coverage": "restricted",
+          "note": "Accumulates the lower weight on every index failing the numeric distillability test."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "authors": [
+    "Qi Zhao",
+    "You Zhou"
+  ],
+  "year": "2020",
+  "cite_key": "ZhaoZhou2020StabBell",
+  "summary": "The exact two-stabilizer Bell replacement and single-pair values.",
+  "id": "StabBell20",
+  "title": "Constructing Multipartite Bell inequalities from stabilizers",
+  "arxiv_id": "2002.01843",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2002.01843v1",
+    "version": "v1",
+    "sha256": "63e0fd08b3230cef0d3ff505ce8d7677a1d67f166303cad62ebb20059b90ccd8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, Eq. (5)",
+      "statement": "The paired stabilizer Bell term has classical bound two and attains 2√2 on the stated stabilizer expectation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and the self-testing statements",
+      "statement": "The multi-pair construction and self-testing equivalence hold for the full graph and stabilizer families.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabBell20.localScore_abs",
+      "claims": [
+        "c001"
+      ],
+      "note": "All deterministic signs at the designated site and the two residual products yield absolute value two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabBell20.pairOperator_rotated",
+      "claims": [
+        "c001"
+      ],
+      "note": "The matrix Bell operator equals √2 times the sum of the original two stabilizers."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabBell20.pairOperator_saturation",
+      "claims": [
+        "c001"
+      ],
+      "note": "The stabilized expectations produce exactly 2√2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the paired stabilizer construction and self-testing characterization.",
+      "boundary": "The designated-site local value is two in absolute value. The bisecting measurements give the exact stabilizer sum and attain 2√2 when the state expectation fixes both stabilizers. The complete pairing algorithm and operator self-test remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabBell20.localScore_abs",
+          "coverage": "restricted",
+          "note": "All deterministic signs at the designated site and the two residual products yield absolute value two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabBell20.pairOperator_rotated",
+          "coverage": "restricted",
+          "note": "The matrix Bell operator equals √2 times the sum of the original two stabilizers."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabBell20.pairOperator_saturation",
+          "coverage": "restricted",
+          "note": "The stabilized expectations produce exactly 2√2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}
