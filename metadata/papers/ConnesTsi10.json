@@ -1,0 +1,155 @@
+{
+  "authors": [
+    "M. Junge",
+    "M. Navascues",
+    "C. Palazuelos",
+    "D. Perez-Garcia",
+    "V. B. Scholz",
+    "R. F. Werner"
+  ],
+  "year": "2010",
+  "cite_key": "JungeEtAl2010ConnesTsirelson",
+  "doi": "10.1063/1.3514538",
+  "summary": "The finite-dimensional tensor measurement model embeds in the commuting model with identical correlation.",
+  "id": "ConnesTsi10",
+  "title": "Connes' embedding problem and Tsirelson's problem",
+  "arxiv_id": "1008.1142",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1008.1142v1",
+    "version": "v1",
+    "sha256": "0c9e46811794a5b9cdff1c929c174fd02215e26e3e7eaec4106613f84ecd5a5a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, Eqs. (3)–(4), finite tensor inclusion",
+      "statement": "Tensor event operators on separate factors yield commuting event operators with the same correlation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1 and 5 and Proposition 4",
+      "statement": "The C*-tensor-norm and Connes/QWEP statements yield the stated implications for the correlation sets.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.tensor_event",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both multiplication orders give exactly the tensor event."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.left_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "The embedded left family still sums to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.right_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "The embedded right family still sums to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.left_multiplicative",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves all multiplication relations for the left projectors."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.right_multiplicative",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves the corresponding right relations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.embedded_adjoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "The actual embedded effects remain Hermitian."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.trace_event_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same finite density gives the same expectation in both representations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the tensor-versus-commuting relation and its connection to the operator-algebraic conjectures.",
+      "boundary": "Actual finite matrix embeddings preserve each projective relation and completeness. Their joint product reproduces the source's tensor probability formula. The infinite C*-algebraic and QWEP reductions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.embedded_adjoint",
+          "coverage": "restricted",
+          "note": "The actual embedded effects remain Hermitian."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.left_complete",
+          "coverage": "restricted",
+          "note": "The embedded left family still sums to the identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.left_multiplicative",
+          "coverage": "restricted",
+          "note": "Preserves all multiplication relations for the left projectors."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.right_complete",
+          "coverage": "restricted",
+          "note": "The embedded right family still sums to the identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.right_multiplicative",
+          "coverage": "restricted",
+          "note": "Preserves the corresponding right relations."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.tensor_event",
+          "coverage": "restricted",
+          "note": "Both multiplication orders give exactly the tensor event."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConnesTsi10.trace_event_eq",
+          "coverage": "restricted",
+          "note": "The same finite density gives the same expectation in both representations."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}

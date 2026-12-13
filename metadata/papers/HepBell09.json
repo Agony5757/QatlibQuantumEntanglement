@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Xi-Qing Hao",
+    "Hong-Wei Ke",
+    "Yi-Bing Ding",
+    "Peng-Nian Shen",
+    "Xue-Qian Li"
+  ],
+  "year": "2009",
+  "cite_key": "HaoEtAl2009HepBell",
+  "doi": "10.1088/1674-1137/34/3/002",
+  "summary": "The full spin-singlet angular relation and a noncoplanar violation of Bell's three-setting inequality.",
+  "id": "HepBell09",
+  "title": "Testing the Bell Inequality at Experiments of High Energy Physics",
+  "arxiv_id": "0904.1000",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0904.1000v1",
+    "version": "v1",
+    "sha256": "853a86c7c5701d19d1c00a5447b23510be8e8dde926691800432c02a27d6943e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3)–(5)",
+      "statement": "Three perfectly anticorrelated local responses obey Bell's bound one, while the spin singlet admits strictly violating directions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV",
+      "statement": "The hadronic decays and detector arrangements yield the reported experimental angular statistics and comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HepBell09.local_bell_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "A pointwise sign identity and normalized weighting give the bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HepBell09.correlation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the actual singlet trace in full Cartesian coordinates."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HepBell09.noncoplanar_example",
+      "claims": [
+        "c001"
+      ],
+      "note": "Three exact unit vectors are noncoplanar and give value 31/25."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the angular Bell test and the correlations of the high-energy processes.",
+      "boundary": "The perfectly anticorrelated finite local model satisfies the three-direction bound. The actual two-qubit singlet trace gives the full angular correlation and explicit noncoplanar violating settings. The hadronic decay dynamics and correlated detection models remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HepBell09.correlation_eq",
+          "coverage": "restricted",
+          "note": "Computes the actual singlet trace in full Cartesian coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HepBell09.local_bell_bound",
+          "coverage": "restricted",
+          "note": "A pointwise sign identity and normalized weighting give the bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HepBell09.noncoplanar_example",
+          "coverage": "restricted",
+          "note": "Three exact unit vectors are noncoplanar and give value 31/25."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the proposed analyzer and collider requirements.",
+      "boundary": "The geometric example gives three noncoplanar settings. The experimental analyzer and statistics comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}

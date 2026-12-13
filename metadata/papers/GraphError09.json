@@ -1,0 +1,125 @@
+{
+  "authors": [
+    "Qing Chen",
+    "Sixia Yu",
+    "C. H. Oh"
+  ],
+  "year": "2009",
+  "cite_key": "ChenYuOh2009GraphError",
+  "summary": "The tolerated graph-basis subspace and the exact deterministic three-site star bound.",
+  "id": "GraphError09",
+  "title": "Error-Tolerating Bell Inequalities via Graph States",
+  "arxiv_id": "0903.3318",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0903.3318v1",
+    "version": "v1",
+    "sha256": "4bd596cf98b60d7427c984d8ee0b9483a15c61ef9d0a4167c20866d5126913c1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3), (5), and (9), graph-basis support reduction",
+      "statement": "A normalized Kraus output supported on the tolerated graph-basis subspace is accepted with probability one.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (4), three-site star with no error",
+      "statement": "The deterministic local maximum of the star expression is 3/4.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Propositions 1–3, qubit-error realization and reported families",
+      "statement": "The Pauli support reduction and error-tolerating Bell constructions give the stated qubit requirements and full bounds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.tolerated_outputDensity",
+      "claims": [
+        "c001"
+      ],
+      "note": "The actual diagonal projector fixes every supported output matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.tolerated_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Taking the trace gives unit acceptance."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.starScore_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Factors the expression into the three-sign Mermin term and the remaining bounded terms."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.starScore_attained",
+      "claims": [
+        "c002"
+      ],
+      "note": "The all-positive assignment reaches equality."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the graph-state error tolerance and local Bell bounds.",
+      "boundary": "A finite Kraus output supported on the tolerated graph-basis labels has unit projector acceptance when normalized. The three-site star score has exact local maximum three quarters. The general Pauli-to-graph reduction and optimal graph classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.starScore_attained",
+          "coverage": "full",
+          "note": "The all-positive assignment reaches equality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.starScore_le",
+          "coverage": "full",
+          "note": "Factors the expression into the three-sign Mermin term and the remaining bounded terms."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.tolerated_expectation",
+          "coverage": "restricted",
+          "note": "Taking the trace gives unit acceptance."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GraphError09.tolerated_outputDensity",
+          "coverage": "restricted",
+          "note": "The actual diagonal projector fixes every supported output matrix."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated qubit counts for tolerating t errors.",
+      "boundary": "The star case uses three sites and the projector lemma has arbitrary finite labels. The qubit counts for the reported error-tolerating families remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "Samson Abramsky",
+    "Lucien Hardy"
+  ],
+  "year": "2012",
+  "cite_key": "AbramskyHardy2012LogicalBell",
+  "doi": "10.1103/physreva.85.062114",
+  "summary": "A weighted logical Bell bound for finite normalized global assignments.",
+  "id": "LogicalBell12",
+  "title": "Logical Bell Inequalities",
+  "arxiv_id": "1203.1352",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1203.1352v6",
+    "version": "v6",
+    "sha256": "3b0a794980d13cc8b68743961e310db07373eacce1a562975d491c926c3944b5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (1) and §§IV–V",
+      "statement": "An inconsistent list of N propositions has a sum of satisfaction probabilities at most N−1, with the corresponding weighted deficit.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§VI–VIII",
+      "statement": "The logical inequalities characterize all finite noncontextual probability models and the stated special cases.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LogicalBell12.weighted_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "A failing formula per assignment bounds the weight, and averaging preserves that deficit."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LogicalBell12.inconsistent_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "All-one weights give the exact N−1 probability sum bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the logical Bell inequalities and the completeness claims for noncontextuality.",
+      "boundary": "Every finite weighted global assignment model satisfies the logical Bell bound, with a quantified penalty for an unsatisfied formula. The characterization and construction of all detecting inequalities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LogicalBell12.inconsistent_bound",
+          "coverage": "full",
+          "note": "All-one weights give the exact N−1 probability sum bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LogicalBell12.weighted_bound",
+          "coverage": "full",
+          "note": "A failing formula per assignment bounds the weight, and averaging preserves that deficit."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}

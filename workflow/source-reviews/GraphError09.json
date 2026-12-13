@@ -1,0 +1,65 @@
+{
+  "paper_id": "GraphError09",
+  "source_sha256": "4bd596cf98b60d7427c984d8ee0b9483a15c61ef9d0a4167c20866d5126913c1",
+  "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664",
+  "dimensions": {
+    "math": {
+      "target": "Verify the graph-state error tolerance and local Bell bounds.",
+      "boundary": "A finite Kraus output supported on the tolerated graph-basis labels has unit projector acceptance when normalized. The three-site star score has exact local maximum three quarters. The general Pauli-to-graph reduction and optimal graph classification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GraphError09.tolerated_outputDensity": {
+              "coverage": "restricted",
+              "note": "The actual diagonal projector fixes every supported output matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.GraphError09.tolerated_expectation": {
+              "coverage": "restricted",
+              "note": "Taking the trace gives unit acceptance."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GraphError09.starScore_le": {
+              "coverage": "full",
+              "note": "Factors the expression into the three-sign Mermin term and the remaining bounded terms."
+            },
+            "QatlibQuantumEntanglement.Papers.GraphError09.starScore_attained": {
+              "coverage": "full",
+              "note": "The all-positive assignment reaches equality."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated qubit counts for tolerating t errors.",
+      "boundary": "The star case uses three sites and the projector lemma has arbitrary finite labels. The qubit counts for the reported error-tolerating families remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

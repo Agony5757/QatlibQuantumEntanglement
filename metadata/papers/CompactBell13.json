@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Yu-Chun Wu",
+    "Marek Żukowski",
+    "Jing-Ling Chen",
+    "Guang-Can Guo"
+  ],
+  "year": "2013",
+  "cite_key": "WuEtAl2013CompactBell",
+  "doi": "10.1103/physreva.88.022126",
+  "summary": "The exact local value of the four-term eight-party Bell polynomial and its equatorial phase value.",
+  "id": "CompactBell13",
+  "title": "Compact Bell inequalities for multipartite experiments",
+  "arxiv_id": "1302.6698",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1302.6698v3",
+    "version": "v3",
+    "sha256": "44eb091c86b21ccf61f4568016844d7dfe485fc2113e309d9957617b4c60c2c4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (12)–(13)",
+      "statement": "The exact compact eight-site Bell expression has local bound one and gives value two for a GHZ equatorial correlation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV",
+      "statement": "The reported inequalities are facets with the stated noise and experimental efficiency.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompactBell13.score_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Regroups the actual four products into a two-branch expression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompactBell13.score_abs_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each grouped product is a sign, and all sign cases have absolute value one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompactBell13.ghz_phase_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks phase offsets giving the four required cosine values."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the compact eight-party inequality and its claimed quantum and facet properties.",
+      "boundary": "The precise four-term polynomial factors and has absolute local value one for every deterministic assignment. Its phase evaluation gives two in the equatorial GHZ model. The operator derivation and complete facet proof remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompactBell13.ghz_phase_score",
+          "coverage": "restricted",
+          "note": "Checks phase offsets giving the four required cosine values."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompactBell13.score_abs_eq_one",
+          "coverage": "restricted",
+          "note": "Each grouped product is a sign, and all sign cases have absolute value one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompactBell13.score_factor",
+          "coverage": "restricted",
+          "note": "Regroups the actual four products into a two-branch expression."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the four correlations and the experimental and visibility comparisons.",
+      "boundary": "The deterministic polynomial explicitly has the source's four settings tuples. Comparative measurement time and noise thresholds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}
