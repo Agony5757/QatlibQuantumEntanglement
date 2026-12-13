@@ -1,0 +1,62 @@
+{
+  "paper_id": "DistillBell05",
+  "source_sha256": "b7873bb65475763e2e8d5c609bfaf63fff21f4cf0b7bcc0ccb278cd9f6844e46",
+  "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the equivalence between asymptotic Bell violation and distillability.",
+      "boundary": "Finite filtering is positive, normalizes at strictly positive success probability, and divides each Bell expectation by that success trace. The asymptotic and multipartite conversion equivalences remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DistillBell05.unnormalized_posSemidef": {
+              "coverage": "restricted",
+              "note": "Proves positivity of the actual rectangular filter product."
+            },
+            "QatlibQuantumEntanglement.Papers.DistillBell05.postselect_state": {
+              "coverage": "restricted",
+              "note": "Checks the positive trace-one conditional state."
+            },
+            "QatlibQuantumEntanglement.Papers.DistillBell05.postselect_expectation": {
+              "coverage": "restricted",
+              "note": "Shows the exact scaling of any tested matrix."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the asymptotic filtering and distillation claims.",
+      "boundary": "The finite heralded update is exact. The use of sequences of copies and asymptotic conversion remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated copy and distillation resources.",
+      "boundary": "The proof accounts for the common success probability of one finite filter. The required copies and LOCC protocol implementation remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

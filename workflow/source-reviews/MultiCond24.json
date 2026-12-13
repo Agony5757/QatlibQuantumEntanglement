@@ -1,0 +1,55 @@
+{
+  "paper_id": "MultiCond24",
+  "source_sha256": "1b86d278bcd25910066b2e3dc064833dfca2fd38bbe957ef062d0ae2d691ed87",
+  "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the local bound and the state-specific quantum condition.",
+      "boundary": "The sign rows have an absolute sum independent of the deterministic Bob choices and Alice can attain the exact finite sum. The explicit binomial reduction and the source's singular-value and quantum conditions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MultiCond24.sum_abs_rows": {
+              "coverage": "restricted",
+              "note": "An involutive sign reindexing removes the Bob signs from the absolute row sum."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiCond24.local_value_le": {
+              "coverage": "restricted",
+              "note": "Alice's selections cannot exceed the sum of row magnitudes."
+            },
+            "QatlibQuantumEntanglement.Papers.MultiCond24.local_value_attained": {
+              "coverage": "restricted",
+              "note": "Alice chooses each row's sign and attains the exact value."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify dimension and measurement requirements.",
+      "boundary": "The classical proof holds for every finite sign-row type. The anticommutation dimension and measurement comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

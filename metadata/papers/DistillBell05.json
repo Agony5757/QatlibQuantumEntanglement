@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Ll. Masanes"
+  ],
+  "year": "2005",
+  "cite_key": "Masanes2005DistillBell",
+  "doi": "10.1103/physrevlett.97.050503",
+  "summary": "Exact positive finite filtering and its normalized Bell expectation.",
+  "id": "DistillBell05",
+  "title": "Asymptotic violation of Bell inequalities and distillability",
+  "arxiv_id": "quant-ph/0512153",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0512153v3",
+    "version": "v3",
+    "sha256": "b7873bb65475763e2e8d5c609bfaf63fff21f4cf0b7bcc0ccb278cd9f6844e46"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Finite local filtering and postselection step",
+      "statement": "The successful Bell-test branch gives a normalized positive state and divides each Bell expectation by its success trace.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Asymptotic violation and distillability theorems",
+      "statement": "The reported local filtering and distillability equivalences hold in the stated asymptotic systems.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DistillBell05.unnormalized_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves positivity of the actual rectangular filter product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DistillBell05.postselect_state",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the positive trace-one conditional state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DistillBell05.postselect_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the exact scaling of any tested matrix."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the equivalence between asymptotic Bell violation and distillability.",
+      "boundary": "Finite filtering is positive, normalizes at strictly positive success probability, and divides each Bell expectation by that success trace. The asymptotic and multipartite conversion equivalences remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DistillBell05.postselect_expectation",
+          "coverage": "restricted",
+          "note": "Shows the exact scaling of any tested matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DistillBell05.postselect_state",
+          "coverage": "restricted",
+          "note": "Checks the positive trace-one conditional state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DistillBell05.unnormalized_posSemidef",
+          "coverage": "restricted",
+          "note": "Proves positivity of the actual rectangular filter product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the asymptotic filtering and distillation claims.",
+      "boundary": "The finite heralded update is exact. The use of sequences of copies and asymptotic conversion remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated copy and distillation resources.",
+      "boundary": "The proof accounts for the common success probability of one finite filter. The required copies and LOCC protocol implementation remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}

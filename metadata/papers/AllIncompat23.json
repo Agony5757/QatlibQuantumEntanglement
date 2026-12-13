@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "Priya Ghosh",
+    "Chirag Srivastava",
+    "Swati Choudhary",
+    "Ujjwal Sen"
+  ],
+  "year": "2023",
+  "cite_key": "GhoshEtAl2023AllIncompat",
+  "doi": "10.1103/physreva.111.052208",
+  "summary": "Bilateral sharpness scaling and the CHSH unit-vector bound.",
+  "id": "AllIncompat23",
+  "title": "Measurement incompatibility at all remote parties do not always permit Bell nonlocality",
+  "arxiv_id": "2312.15705",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2312.15705v2",
+    "version": "v2",
+    "sha256": "cd8777e33876250ebd0386a1e5422567e570bd476755a9224aaf4c6adf5b763f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, identical local sharpness case",
+      "statement": "The sharpnesses multiply in the two-setting Bell correlator and sufficiently small product preserves the CHSH bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V",
+      "statement": "The full compatibility and Bell-violation comparisons hold for the stated measurement and state classes.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllIncompat23.score_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bilinearity gives the exact product factor."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllIncompat23.scaled_score_abs_le_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "The unit-ball Tsirelson bound gives the stated no-violation region."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the scenarios in which incompatibility does or does not give Bell nonlocality.",
+      "boundary": "The exact bilinear sharpness scaling and the scaled CHSH bound are proved for arbitrary unit-ball vectors. The joint-measurability criteria and arbitrary-state optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllIncompat23.scaled_score_abs_le_two",
+          "coverage": "restricted",
+          "note": "The unit-ball Tsirelson bound gives the stated no-violation region."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllIncompat23.score_smul",
+          "coverage": "restricted",
+          "note": "Bilinearity gives the exact product factor."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "TransPerfect13",
+  "source_sha256": "e08db0a42f434bdf3871e27a6dd87d6cd89b7a45ad240868c234bea9bc96df50",
+  "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the translation-invariant geometric restriction and the spin-system examples.",
+      "boundary": "A noninvolutive displacement gives three distinct sites, and the actual translation relation makes the consecutive scores equal. The source monogamy hypothesis then bounds each by two. The monogamy theorem and many-body Hamiltonian results remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TransPerfect13.distinct_translate": {
+              "coverage": "restricted",
+              "note": "Checks exactly when the third translated site is distinct."
+            },
+            "QatlibQuantumEntanglement.Papers.TransPerfect13.translated_pair": {
+              "coverage": "restricted",
+              "note": "Translation maps an offset pair to its consecutive pair."
+            },
+            "QatlibQuantumEntanglement.Papers.TransPerfect13.translated_abs_le_two": {
+              "coverage": "restricted",
+              "note": "Equal scores in the squared bound give the stated absolute limit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

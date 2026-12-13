@@ -1,0 +1,51 @@
+{
+  "paper_id": "BellEntang20",
+  "source_sha256": "83820bbd19ec6541e13ae43a1f6a9c15371c43f18f93841c5ca0edeb8d743b2b",
+  "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the timing-sensitive entanglement and nonlocality resource equivalences.",
+      "boundary": "The finite classical-output restriction contracts variation distance and bounds functional changes. The quantum channel, superprocess and state transformation equivalences remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BellEntang20.process_distance_le": {
+              "coverage": "restricted",
+              "note": "Uses the actual nonnegative postprocessing weights and normalized row sums."
+            },
+            "QatlibQuantumEntanglement.Papers.BellEntang20.score_difference_le": {
+              "coverage": "restricted",
+              "note": "A signed bounded Bell coefficient vector controls the score change by variation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the resource-distance interpretation and conversion.",
+      "boundary": "An explicit finite outcome stochastic map cannot increase variation distance. The general resource interconversion and timing claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

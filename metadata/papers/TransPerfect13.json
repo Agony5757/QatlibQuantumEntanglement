@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Zhao-Yu Sun",
+    "Yu-Ying Wu",
+    "Hai-Lin Huang",
+    "Bo-Jun Chen",
+    "Bo Wang"
+  ],
+  "year": "2013",
+  "cite_key": "SunEtAl2013TransPerfect",
+  "doi": "10.1103/physreva.88.054101",
+  "summary": "Consecutive translated pairs obey the CHSH monogamy restriction when their third site is distinct.",
+  "id": "TransPerfect13",
+  "title": "Violation of Bell inequality in perfect translation invariant systems",
+  "arxiv_id": "1308.0131",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1308.0131v1",
+    "version": "v1",
+    "sha256": "e08db0a42f434bdf3871e27a6dd87d6cd89b7a45ad240868c234bea9bc96df50"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (2), translation-related equal pair scores",
+      "statement": "Distinct translated neighbors with equal pair scores satisfy a common local CHSH upper bound under squared monogamy.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, even-lattice exceptional pairs and Hamiltonian states",
+      "statement": "The reported even antipodal states and lattice correlations realize the claimed violation behavior.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransPerfect13.distinct_translate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks exactly when the third translated site is distinct."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransPerfect13.translated_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "Translation maps an offset pair to its consecutive pair."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TransPerfect13.translated_abs_le_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equal scores in the squared bound give the stated absolute limit."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the translation-invariant geometric restriction and the spin-system examples.",
+      "boundary": "A noninvolutive displacement gives three distinct sites, and the actual translation relation makes the consecutive scores equal. The source monogamy hypothesis then bounds each by two. The monogamy theorem and many-body Hamiltonian results remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransPerfect13.distinct_translate",
+          "coverage": "restricted",
+          "note": "Checks exactly when the third translated site is distinct."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransPerfect13.translated_abs_le_two",
+          "coverage": "restricted",
+          "note": "Equal scores in the squared bound give the stated absolute limit."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TransPerfect13.translated_pair",
+          "coverage": "restricted",
+          "note": "Translation maps an offset pair to its consecutive pair."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}

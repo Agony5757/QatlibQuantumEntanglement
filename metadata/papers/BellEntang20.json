@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Kuntal Sengupta",
+    "Rana Zibakhsh",
+    "Eric Chitambar",
+    "Gilad Gour"
+  ],
+  "year": "2020",
+  "cite_key": "SenguptaEtAl2020BellEntang",
+  "doi": "10.1103/physreva.104.052208",
+  "summary": "Finite variation-distance contraction under normalized stochastic processing.",
+  "id": "BellEntang20",
+  "title": "Quantum Bell Nonlocality is Entanglement",
+  "arxiv_id": "2012.06918",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.06918v1",
+    "version": "v1",
+    "sha256": "83820bbd19ec6541e13ae43a1f6a9c15371c43f18f93841c5ca0edeb8d743b2b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§II–IV, finite classical-output restriction of resource processing and distance",
+      "statement": "Finite stochastic output processing preserves the relevant distance bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and channel/state transformation discussion",
+      "statement": "The timing-sensitive resource equivalences follow for the stated states, channels and superprocesses.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellEntang20.process_distance_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the actual nonnegative postprocessing weights and normalized row sums."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellEntang20.score_difference_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "A signed bounded Bell coefficient vector controls the score change by variation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the timing-sensitive entanglement and nonlocality resource equivalences.",
+      "boundary": "The finite classical-output restriction contracts variation distance and bounds functional changes. The quantum channel, superprocess and state transformation equivalences remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellEntang20.process_distance_le",
+          "coverage": "restricted",
+          "note": "Uses the actual nonnegative postprocessing weights and normalized row sums."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellEntang20.score_difference_le",
+          "coverage": "restricted",
+          "note": "A signed bounded Bell coefficient vector controls the score change by variation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the resource-distance interpretation and conversion.",
+      "boundary": "An explicit finite outcome stochastic map cannot increase variation distance. The general resource interconversion and timing claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}
