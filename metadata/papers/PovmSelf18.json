@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Armin Tavakoli",
+    "Massimiliano Smania",
+    "Tamás Vértesi",
+    "Nicolas Brunner",
+    "Mohamed Bourennane"
+  ],
+  "year": "2018",
+  "cite_key": "TavakoliEtAl2018PovmSelf",
+  "doi": "10.1126/sciadv.aaw6664",
+  "summary": "The positive and complete finite tetrahedral qubit effects for the orientation in Eq. (14).",
+  "id": "PovmSelf18",
+  "title": "Self-testing non-projective quantum measurements in prepare-and-measure experiments",
+  "arxiv_id": "1811.12712",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1811.12712v2",
+    "version": "v2",
+    "sha256": "75f46b2d83c2343adf4d72f1f2e6e7c5754d58756d9602d7bc8acafac84c38d7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III A, Eqs. (4) and (14), regular tetrahedron reference",
+      "statement": "The four weighted Bloch effects are positive and sum to the identity, and their distinct directions have dot product minus one third.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV and appendices, device inference and fidelity",
+      "statement": "The noiseless and robust prepare-and-measure tests certify the intended measurements with the stated experimental resources.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PovmSelf18.tetrahedral_overlap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact overlap for every distinct pair of the four printed directions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PovmSelf18.positive_effect",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves positivity and the exact scaled-projector square for every effect."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PovmSelf18.resolution_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums the actual four complex qubit matrices."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ideal POVM and the noiseless and robust self-testing theorems.",
+      "boundary": "The actual tetrahedral effects are positive and complete with their exact Bloch overlaps. The witness optimum and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PovmSelf18.positive_effect",
+          "coverage": "restricted",
+          "note": "Proves positivity and the exact scaled-projector square for every effect."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PovmSelf18.resolution_identity",
+          "coverage": "restricted",
+          "note": "Sums the actual four complex qubit matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PovmSelf18.tetrahedral_overlap",
+          "coverage": "restricted",
+          "note": "Computes the exact overlap for every distinct pair of the four printed directions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify reported preparation and detector resources and experimental fidelity.",
+      "boundary": "The four ideal effects are compiled. The implementation and uncertainty claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

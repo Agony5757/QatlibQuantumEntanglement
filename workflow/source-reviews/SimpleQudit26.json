@@ -1,0 +1,55 @@
+{
+  "paper_id": "SimpleQudit26",
+  "source_sha256": "114c09403a36732f5450dc8d1422ace615421e1b46bb9ab026e44b7db65af068",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify Theorem 1, the sharp value and the qutrit self-testing classification.",
+      "boundary": "The finite Theorem 1 identity is proved with the single stated complex coefficient condition. The printed intermediate Gram sum has an exact counterexample. Optimality and state and measurement extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SimpleQudit26.bell_sos": {
+              "coverage": "equivalent",
+              "note": "Proves the exact operator identity for arbitrary finite bipartite unitary settings. Bounding the scalar value and extracting the strategy are separate obligations."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SimpleQudit26.printed_cross_terms_counterexample": {
+              "coverage": "equivalent",
+              "note": "The explicit coefficient tuple satisfies the stated conjugate relation, and both mismatched operators are computed exactly."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "NsBoundary22",
+  "source_sha256": "2b38cda3437a8a3e88fb63b1d035f9e0b04b2481989da176db0c0bf21f192a0c",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify classification of quantum correlations on the nonsignaling boundary and corresponding self-tests.",
+      "boundary": "The eight PR tables are positive, normalized and nonsignaling with no supported deterministic local strategy. The quantum boundary classification and device extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NsBoundary22.uniform_margins": {
+              "coverage": "restricted",
+              "note": "Sums over both parties' outcomes for every input and parity label."
+            },
+            "QatlibQuantumEntanglement.Papers.NsBoundary22.table_normalized": {
+              "coverage": "restricted",
+              "note": "Checks nonnegativity and total mass one at each input pair."
+            },
+            "QatlibQuantumEntanglement.Papers.NsBoundary22.support_not_local": {
+              "coverage": "restricted",
+              "note": "Shows no deterministic local table meets all four input parity requirements."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

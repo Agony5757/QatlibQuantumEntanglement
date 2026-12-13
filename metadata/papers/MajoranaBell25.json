@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Patryk Michalski",
+    "Arturo Konderak",
+    "Wojciech Bruzda",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2025",
+  "cite_key": "MichalskiEtAl2025MajoranaBell",
+  "summary": "The exact finite Pauli-prefix induction step of the Jordan–Wigner reference.",
+  "id": "MajoranaBell25",
+  "title": "Certifying Majorana Fermions with Elegant-Like Bell Inequalities and a New Self-Testing Equivalence",
+  "arxiv_id": "2511.17764",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.17764v1",
+    "version": "v1",
+    "sha256": "526e322a4140e5b92d79475db22937bf0a2a8b8cfd3a8a26b918b93a41526b02"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II C, Eqs. (14), (16)–(17)",
+      "statement": "A Jordan–Wigner step introduces an X and Z generator and prefixes the old generators by Y while preserving the Clifford relations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, ROCN self-tests and resource comparisons",
+      "statement": "The ROCN designs have the stated optimality, robustness and equivalence properties at the specified sizes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MajoranaBell25.new_generators",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the two actual new Pauli tensors are Hermitian, involutory and anticommuting."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_generator",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves each prior generator and checks anticommutation with the new pair."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_anticommutation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lifts anticommutation of any prior pair."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Clifford realization, ROCN optimality and the new self-testing equivalence.",
+      "boundary": "The finite Jordan–Wigner Pauli-prefix step preserves all required anticommutation and involution identities. Representation uniqueness, ROCN criteria and device extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_anticommutation",
+          "coverage": "restricted",
+          "note": "Lifts anticommutation of any prior pair."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MajoranaBell25.extend_generator",
+          "coverage": "restricted",
+          "note": "Preserves each prior generator and checks anticommutation with the new pair."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MajoranaBell25.new_generators",
+          "coverage": "restricted",
+          "note": "Checks the two actual new Pauli tensors are Hermitian, involutory and anticommuting."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the arbitrary-generator Bell families and scaling results.",
+      "boundary": "The finite prefix step is dimension-uniform. The Bell-family scaling statements remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the specified reference qubits and measurement counts.",
+      "boundary": "One explicit extra qubit supplies two further Clifford generators. Resource optimality and Bell certification remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

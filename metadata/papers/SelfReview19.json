@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Ivan Šupić",
+    "Joseph Bowles"
+  ],
+  "year": "2019",
+  "cite_key": "SupicBowles2019SelfReview",
+  "doi": "10.22331/q-2020-09-30-337",
+  "summary": "Exact finite statistical equivalence under rectangular local isometries.",
+  "id": "SelfReview19",
+  "title": "Self-testing of quantum systems: a review",
+  "arxiv_id": "1904.10042",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1904.10042v4",
+    "version": "v4",
+    "sha256": "0ef661e94910d1c0ebf329af5852f8e8d1e6fc6860f956f351f178764c965a4a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2, Fig. 3 and §3, local-isometry equivalence",
+      "statement": "Simultaneously embedding the state and its local effects by local isometries preserves each observed Born probability.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–8, surveyed self-testing and extensions",
+      "statement": "The surveyed scenarios yield the stated reference strategies and robustness or resource behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SelfReview19.trace_isometric_embedding",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves a finite trace pairing under a rectangular isometry."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SelfReview19.local_born_invariance",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies both local rectangular isometries to an arbitrary bipartite operator and tensor product of effects."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the operational equivalences and representative self-testing statements in the review.",
+      "boundary": "The local-isometry invariance of Born statistics is exact. The surveyed device extraction and quantitative robustness results remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SelfReview19.local_born_invariance",
+          "coverage": "restricted",
+          "note": "Applies both local rectangular isometries to an arbitrary bipartite operator and tensor product of effects."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SelfReview19.trace_isometric_embedding",
+          "coverage": "restricted",
+          "note": "Preserves a finite trace pairing under a rectangular isometry."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify finite-to-growing families and robustness discussed in the review.",
+      "boundary": "The isometric trace pairing is uniform in finite dimensions. The reviewed scaling theorems remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated experiment and test-resource comparisons.",
+      "boundary": "The exact trace identity provides the equivalence step. The reviewed resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}

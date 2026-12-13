@@ -1,0 +1,58 @@
+{
+  "paper_id": "ConstantSize23",
+  "source_sha256": "45525407a9766212a89573b755a3c13f04521322fcf89811543cd3be14956f19",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the arbitrary-dimensional maximally entangled and projective measurement self-tests.",
+      "boundary": "The normalized trace formula holds exactly for finite operators and eliminates mismatched outcomes for identical transpose-paired PVMs. The representation rigidity and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConstantSize23.born_trace": {
+              "coverage": "restricted",
+              "note": "Computes the finite Born trace by collapsing the two equal-index conditions of the canonical state."
+            },
+            "QatlibQuantumEntanglement.Papers.ConstantSize23.matching_pvm": {
+              "coverage": "restricted",
+              "note": "Uses idempotence and pairwise orthogonality for the equal and unequal outcomes."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify uniform verification as the target dimension grows.",
+      "boundary": "The ideal trace identity is dimension-uniform. The fixed-size self-testing construction across all dimensions remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated constant number of settings and outcomes.",
+      "boundary": "The reference Born pairing is compiled. The advertised fixed experimental alphabets remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

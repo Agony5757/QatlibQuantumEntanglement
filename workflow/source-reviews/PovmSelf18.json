@@ -1,0 +1,55 @@
+{
+  "paper_id": "PovmSelf18",
+  "source_sha256": "75f46b2d83c2343adf4d72f1f2e6e7c5754d58756d9602d7bc8acafac84c38d7",
+  "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the ideal POVM and the noiseless and robust self-testing theorems.",
+      "boundary": "The actual tetrahedral effects are positive and complete with their exact Bloch overlaps. The witness optimum and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PovmSelf18.tetrahedral_overlap": {
+              "coverage": "restricted",
+              "note": "Computes the exact overlap for every distinct pair of the four printed directions."
+            },
+            "QatlibQuantumEntanglement.Papers.PovmSelf18.positive_effect": {
+              "coverage": "restricted",
+              "note": "Proves positivity and the exact scaled-projector square for every effect."
+            },
+            "QatlibQuantumEntanglement.Papers.PovmSelf18.resolution_identity": {
+              "coverage": "restricted",
+              "note": "Sums the actual four complex qubit matrices."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify reported preparation and detector resources and experimental fidelity.",
+      "boundary": "The four ideal effects are compiled. The implementation and uncertainty claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

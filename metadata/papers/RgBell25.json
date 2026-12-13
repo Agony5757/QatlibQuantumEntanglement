@@ -1,0 +1,84 @@
+{
+  "authors": [
+    "Paolo Abiuso",
+    "Julian Fischer",
+    "Miguel Navascués"
+  ],
+  "year": "2025",
+  "cite_key": "AbiusoEtAl2025RgBell",
+  "doi": "10.1103/993r-lzzm",
+  "summary": "The equivalence of finite Born evaluation and linear connector contraction.",
+  "id": "RgBell25",
+  "title": "Tight and self-testing multipartite quantum Bell inequalities from the renormalization group",
+  "arxiv_id": "2503.03878",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.03878v2",
+    "version": "v2",
+    "sha256": "d0cc7fcd6fd4b8be8f832fd4e1ec2943716db0fd707591b4a8abbd1af05cdf92"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (1)–(2)",
+      "statement": "The Born pairing of the contracted operator row with a spectator effect equals the corresponding finite connector contraction of the input statistics.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VII, tight connector families",
+      "statement": "The analytic connector families yield the claimed tight violations, resource scaling and full self-tests.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RgBell25.born_connector",
+      "claims": [
+        "c001"
+      ],
+      "note": "Interchanges the finite coefficient sum, spectator tensor product, multiplication by the state and trace."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the finite connector construction, tightness and self-testing.",
+      "boundary": "The finite operator contraction agrees exactly with contraction of its Born probabilities. Connector positivity, network tightness and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RgBell25.born_connector",
+          "coverage": "restricted",
+          "note": "Interchanges the finite coefficient sum, spectator tensor product, multiplication by the state and trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the asserted growth of quantum-to-classical quotients.",
+      "boundary": "The finite contraction is uniform in the index set. The claimed Bell-violation growth remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the generated tensor-network reference strategies and measurement resources.",
+      "boundary": "The finite Born evaluation is proved. Network realizations and resource statements remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "31884b9c89eca208e4802237d478d7d58f95845c"
+  }
+}
