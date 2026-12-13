@@ -1,0 +1,58 @@
+{
+  "paper_id": "SatwapSelf19",
+  "source_sha256": "547d5165675a8c7700f1e2088bba58ba4d1b79a25ffd34adf6119562fd78dc1f",
+  "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8",
+  "dimensions": {
+    "math": {
+      "target": "Verify the arbitrary-dimensional SATWAP optimality and self-test.",
+      "boundary": "The actual two-setting coefficient matrix of each mode is isometric and preserves the full Gram sum. The final positive decomposition, saturation and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SatwapSelf19.mixing_isometry": {
+              "coverage": "restricted",
+              "note": "Checks the actual complex phase and both independent column conditions."
+            },
+            "QatlibQuantumEntanglement.Papers.SatwapSelf19.satwap_gram": {
+              "coverage": "restricted",
+              "note": "Lifts the coefficient isometry to the operator-valued Gram sum."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify dimension-uniform certification for the SATWAP family.",
+      "boundary": "The coefficient mixing is uniform in the mode angle. The all-dimension rigidity result remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the minimal measurement and outcome resources.",
+      "boundary": "The actual two-setting mode mixing is compiled. Sufficiency and minimality for full certification remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

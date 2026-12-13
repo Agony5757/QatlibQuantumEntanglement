@@ -1,0 +1,58 @@
+{
+  "paper_id": "ConstRobust19",
+  "source_sha256": "b8b1f76235a724263eac4ef99204d9a5b18452a935779f9a15b0b8f4a1a13eb7",
+  "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8",
+  "dimensions": {
+    "math": {
+      "target": "Verify the qubit reference correlations and the unbounded-dimension self-tests.",
+      "boundary": "The weighted-qubit reference Born table and uniform marginals are exact. The group-operator construction and robust high-dimensional extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConstRobust19.probability_eq": {
+              "coverage": "restricted",
+              "note": "Computes all outcomes for the actual real Alice and Bob reference directions."
+            },
+            "QatlibQuantumEntanglement.Papers.ConstRobust19.uniform_margins": {
+              "coverage": "restricted",
+              "note": "Sums each pair of outcome entries exactly."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify robust tests as the target dimension grows.",
+      "boundary": "The finite qubit component is compiled. The claimed growth, scaling and error exponents remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the constant-sized correlation alphabet.",
+      "boundary": "The binary reference component is compiled. Proving the uniform correlation size for high-dimensional targets remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

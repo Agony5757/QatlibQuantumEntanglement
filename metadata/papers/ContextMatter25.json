@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Oliver Hart",
+    "David T. Stephen",
+    "Evan Wickenden",
+    "Rahul Nandkishore"
+  ],
+  "year": "2025",
+  "cite_key": "HartEtAl2025ContextMatter",
+  "summary": "The actual local Pauli phase product and even-overlap winning sign in finite CSS games.",
+  "id": "ContextMatter25",
+  "title": "Many-body contextuality and self-testing quantum matter via nonlocal games",
+  "arxiv_id": "2512.16886",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.16886v1",
+    "version": "v1",
+    "sha256": "c165cbb3f7bf3b4c3cb8dd4f6dc2084259437760a569a42c7bc7eafad5459443"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (1)–(2) and Proposition 1, ideal Pauli strategy",
+      "statement": "The product of the local Pauli phases gives the sign determined by half the even CSS overlap.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–5, successes and device extraction",
+      "statement": "The specified many-body game families have the stated performance, robustness and self-testing properties.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ContextMatter25.tensor_phase_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Counts the sites at which both Pauli choices are present."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ContextMatter25.even_phase_sign",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reduces the exact imaginary power to the parity sign for even overlap."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ContextMatter25.winning_sign_action",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the resulting phase to any vector fixed by the corresponding stabilizer."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the CSS game construction, success comparisons and self-tests.",
+      "boundary": "The product of finite Pauli phase factors and its even-overlap sign are exact, including the sign on a fixed code vector. The game-optimum and rigidity theorems remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ContextMatter25.even_phase_sign",
+          "coverage": "restricted",
+          "note": "Reduces the exact imaginary power to the parity sign for even overlap."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ContextMatter25.tensor_phase_eq",
+          "coverage": "restricted",
+          "note": "Counts the sites at which both Pauli choices are present."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ContextMatter25.winning_sign_action",
+          "coverage": "restricted",
+          "note": "Applies the resulting phase to any vector fixed by the corresponding stabilizer."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify success scaling with system size and the thermodynamic claims.",
+      "boundary": "The sign calculation is uniform in finite site sets. The many-body scaling and thermodynamic results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated measurement and state-preparation resources.",
+      "boundary": "The local Pauli-sign mechanism is compiled. Resource and experimental robustness comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

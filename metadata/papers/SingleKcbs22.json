@@ -1,0 +1,118 @@
+{
+  "authors": [
+    "Xiao-Min Hu",
+    "Yi Xie",
+    "Atul Singh Arora",
+    "Ming-Zhong Ai",
+    "Kishor Bharti",
+    "Jie Zhang",
+    "Wei Wu",
+    "Ping-Xing Chen",
+    "Jin-Ming Cui",
+    "Bi-Heng Liu",
+    "Yun-Feng Huang",
+    "Chuan-Feng Li",
+    "Guang-Can Guo",
+    "Jérémie Roland",
+    "Adán Cabello",
+    "Leong-Chuan Kwek"
+  ],
+  "year": "2022",
+  "cite_key": "HuEtAl2022SingleKcbs",
+  "summary": "The compiled single-system KCBS event projectors, orthogonality and exact ideal Born score.",
+  "id": "SingleKcbs22",
+  "title": "Self-Testing of a Single Quantum System: Theory and Experiment",
+  "arxiv_id": "2203.09003",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2203.09003v1",
+    "version": "v1",
+    "sha256": "872cd25042d9bc2d593d9b585478a74af492410f6eeb964ceabd3a353c6f9c67"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II B Assumption 1, Eq. (II.1), the five-event ideal system",
+      "statement": "The ideal event projectors are repeatable and Hermitian, with zero product on adjacent events and total Born score equal to square root of five.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II B–IV, robust inference and experimental analysis",
+      "statement": "The measured data give the stated lower fidelity and certify the single system with the reported resources.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleKcbs22.projector_hermitian_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Turns the normalized reference event vectors into actual repeatable Hermitian measurements."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleKcbs22.neighboring_projectors_orthogonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the adjacent vector orthogonality including the wraparound edge."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleKcbs22.reference_born_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the five projector trace pairings with the source qutrit handle."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the single-system reference, robustness and fidelity bounds.",
+      "boundary": "The five real qutrit projectors are Hermitian and idempotent, are orthogonal on all required edges, and attain the ideal Born sum. The SDP-based extraction and quantitative fidelity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleKcbs22.neighboring_projectors_orthogonal",
+          "coverage": "restricted",
+          "note": "Uses the adjacent vector orthogonality including the wraparound edge."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleKcbs22.projector_hermitian_idempotent",
+          "coverage": "restricted",
+          "note": "Turns the normalized reference event vectors into actual repeatable Hermitian measurements."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleKcbs22.reference_born_sum",
+          "coverage": "restricted",
+          "note": "Evaluates the five projector trace pairings with the source qutrit handle."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the trapped-ion implementation and the reported measurement and tomography resources.",
+      "boundary": "The exact qutrit reference is available. The apparatus model and experimental analysis remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

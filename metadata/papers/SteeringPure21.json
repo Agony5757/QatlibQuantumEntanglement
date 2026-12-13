@@ -1,0 +1,99 @@
+{
+  "authors": [
+    "Shubhayan Sarkar",
+    "Jakub J. Borkała",
+    "Chellasamy Jebarathinam",
+    "Owidiusz Makuta",
+    "Debashis Saha",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2021",
+  "cite_key": "SarkarEtAl2021SteeringPure",
+  "doi": "10.1103/physrevapplied.19.034038",
+  "summary": "The exact finite Fourier diagonal of the steering coefficients.",
+  "id": "SteeringPure21",
+  "title": "Self-testing of any pure entangled state with minimal number of measurements and optimal randomness certification in one-sided device-independent scenario",
+  "arxiv_id": "2110.15176",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2110.15176v3",
+    "version": "v3",
+    "sha256": "3107fc9b6272daf830acca49c69ffefc955ee2a9981f8d8dbf54c8de1c23df95"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (7) and App. C Eqs. (C9)–(C11), steering Fourier sums",
+      "statement": "The additive-character sum reduces the Fourier steering coefficients to the selected Schmidt-ratio diagonal, with the stated zero-mode adjustment.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–3, quantum maximum, extraction and randomness",
+      "statement": "The source tests certify the targets with the claimed optimal value, minimum number of measurements and dimension-dependent randomness.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteeringPure21.delta_fourier_diagonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the actual finite coefficients and uses orthogonality of the standard additive character."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteeringPure21.nonzero_delta_diagonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Removes the zero mode, contributing exactly one under the stated normalization."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the optimal steering score, pure state extraction and measurement certification.",
+      "boundary": "The actual additive-character Fourier sum isolates the Schmidt-ratio diagonal, including the nonzero-mode offset. The quantum and classical optima and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteeringPure21.delta_fourier_diagonal",
+          "coverage": "restricted",
+          "note": "Expands the actual finite coefficients and uses orthogonality of the standard additive character."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteeringPure21.nonzero_delta_diagonal",
+          "coverage": "restricted",
+          "note": "Removes the zero mode, contributing exactly one under the stated normalization."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the dimension-dependent steering and randomness formulas.",
+      "boundary": "The Fourier calculation is uniform in all positive moduli. Certified randomness scaling and general optimality remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the minimal observable counts and reported randomness resources.",
+      "boundary": "The finite coefficient step is compiled. The optimal resource statements remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

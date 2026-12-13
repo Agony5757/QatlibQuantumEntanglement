@@ -1,0 +1,97 @@
+{
+  "authors": [
+    "Shubhayan Sarkar",
+    "Debashis Saha",
+    "Jędrzej Kaniewski",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2019",
+  "cite_key": "SarkarEtAl2019SatwapSelf",
+  "doi": "10.1038/s41534-021-00490-3",
+  "summary": "The exact SATWAP mode mixing isometry and operator Gram sum.",
+  "id": "SatwapSelf19",
+  "title": "Self-testing quantum systems of arbitrary local dimension with minimal number of measurements",
+  "arxiv_id": "1909.12722",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.12722v2",
+    "version": "v2",
+    "sha256": "547d5165675a8c7700f1e2088bba58ba4d1b79a25ffd34adf6119562fd78dc1f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "App. A, Eqs. (A2), (A4), (A6), per-mode coefficient conditions",
+      "statement": "The two source combinations of Bob's operators preserve their total Gram sum in every mode.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main theorem and App. A, exact SATWAP self-test",
+      "statement": "The stated Bell maximum implies the recognized state and local measurements at the claimed resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SatwapSelf19.mixing_isometry",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the actual complex phase and both independent column conditions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SatwapSelf19.satwap_gram",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lifts the coefficient isometry to the operator-valued Gram sum."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the arbitrary-dimensional SATWAP optimality and self-test.",
+      "boundary": "The actual two-setting coefficient matrix of each mode is isometric and preserves the full Gram sum. The final positive decomposition, saturation and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SatwapSelf19.mixing_isometry",
+          "coverage": "restricted",
+          "note": "Checks the actual complex phase and both independent column conditions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SatwapSelf19.satwap_gram",
+          "coverage": "restricted",
+          "note": "Lifts the coefficient isometry to the operator-valued Gram sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify dimension-uniform certification for the SATWAP family.",
+      "boundary": "The coefficient mixing is uniform in the mode angle. The all-dimension rigidity result remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the minimal measurement and outcome resources.",
+      "boundary": "The actual two-setting mode mixing is compiled. Sufficiency and minimality for full certification remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "paper_id": "ContextMatter25",
+  "source_sha256": "c165cbb3f7bf3b4c3cb8dd4f6dc2084259437760a569a42c7bc7eafad5459443",
+  "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8",
+  "dimensions": {
+    "math": {
+      "target": "Verify the CSS game construction, success comparisons and self-tests.",
+      "boundary": "The product of finite Pauli phase factors and its even-overlap sign are exact, including the sign on a fixed code vector. The game-optimum and rigidity theorems remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ContextMatter25.tensor_phase_eq": {
+              "coverage": "restricted",
+              "note": "Counts the sites at which both Pauli choices are present."
+            },
+            "QatlibQuantumEntanglement.Papers.ContextMatter25.even_phase_sign": {
+              "coverage": "restricted",
+              "note": "Reduces the exact imaginary power to the parity sign for even overlap."
+            },
+            "QatlibQuantumEntanglement.Papers.ContextMatter25.winning_sign_action": {
+              "coverage": "restricted",
+              "note": "Applies the resulting phase to any vector fixed by the corresponding stabilizer."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify success scaling with system size and the thermodynamic claims.",
+      "boundary": "The sign calculation is uniform in finite site sets. The many-body scaling and thermodynamic results remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the stated measurement and state-preparation resources.",
+      "boundary": "The local Pauli-sign mechanism is compiled. Resource and experimental robustness comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

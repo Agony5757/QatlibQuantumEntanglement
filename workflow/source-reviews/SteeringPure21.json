@@ -1,0 +1,58 @@
+{
+  "paper_id": "SteeringPure21",
+  "source_sha256": "3107fc9b6272daf830acca49c69ffefc955ee2a9981f8d8dbf54c8de1c23df95",
+  "library_commit": "41e6b5de3b8682a17323cc22be32bb8c8f9f69f8",
+  "dimensions": {
+    "math": {
+      "target": "Verify the optimal steering score, pure state extraction and measurement certification.",
+      "boundary": "The actual additive-character Fourier sum isolates the Schmidt-ratio diagonal, including the nonzero-mode offset. The quantum and classical optima and extraction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SteeringPure21.delta_fourier_diagonal": {
+              "coverage": "restricted",
+              "note": "Expands the actual finite coefficients and uses orthogonality of the standard additive character."
+            },
+            "QatlibQuantumEntanglement.Papers.SteeringPure21.nonzero_delta_diagonal": {
+              "coverage": "restricted",
+              "note": "Removes the zero mode, contributing exactly one under the stated normalization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the dimension-dependent steering and randomness formulas.",
+      "boundary": "The Fourier calculation is uniform in all positive moduli. Certified randomness scaling and general optimality remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the minimal observable counts and reported randomness resources.",
+      "boundary": "The finite coefficient step is compiled. The optimal resource statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
