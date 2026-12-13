@@ -1,0 +1,92 @@
+{
+  "authors": [
+    "Michael Epping",
+    "Hermann Kampermann",
+    "Dagmar Bruß"
+  ],
+  "year": "2013",
+  "cite_key": "EppingEtAl2013DesignTsirel",
+  "doi": "10.1103/physrevlett.111.240404",
+  "summary": "Constructive saturation of the rectangular Tsirelson bound in a normalized singular-space vector model.",
+  "id": "DesignTsirel13",
+  "title": "Designing Bell inequalities from a Tsirelson bound",
+  "arxiv_id": "1306.3805",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1306.3805v2",
+    "version": "v2",
+    "sha256": "5e16eaf71dc36d61de6fe8ed96f98788e9adc708f59537173c12eb917de6627c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 2, Eqs. (8)–(11), sufficient direction",
+      "statement": "Normalized transformed singular rows attain the rectangular spectral upper value.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2, Corollaries and Appendix A–B",
+      "statement": "The operator realization and necessary characterization apply to all the stated optimum examples.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DesignTsirel13.value_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "The matrix column relation gives the exact count-scaled score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DesignTsirel13.optimal_among_vectors",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both normalized parties give an admissible real-vector maximizer."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify spectral bound attainment and design criteria.",
+      "boundary": "The supplied maximal-singular column relation and normalized rows give exact attainment in the real vector model. The necessary direction, quantum realization and dimensional witness examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DesignTsirel13.optimal_among_vectors",
+          "coverage": "restricted",
+          "note": "Both normalized parties give an admissible real-vector maximizer."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DesignTsirel13.value_attains",
+          "coverage": "restricted",
+          "note": "The matrix column relation gives the exact count-scaled score."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}

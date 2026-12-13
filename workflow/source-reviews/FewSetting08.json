@@ -1,0 +1,58 @@
+{
+  "paper_id": "FewSetting08",
+  "source_sha256": "2d04c3450c174478f3b11fe1720feb0a8c1c51ed52784f60c9452b6e30e5e1e6",
+  "library_commit": "0b16214612437714a733f20bd030761f9f9fc804",
+  "dimensions": {
+    "math": {
+      "target": "Verify the local slice construction and the classification of tight Bell inequalities.",
+      "boundary": "The two-slice equivalence and the three-setting relation, including the fourth sign slice, are exact for all deterministic signs. Facet dimension, tensor basis independence and the listed quantum violations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FewSetting08.two_local_iff": {
+              "coverage": "full",
+              "note": "Both deterministic selectors appear and negating both signs preserves the absolute value."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FewSetting08.threeValue_eq": {
+              "coverage": "full",
+              "note": "The expression in slice variables exactly reconstructs the original functional."
+            },
+            "QatlibQuantumEntanglement.Papers.FewSetting08.remaining_slice": {
+              "coverage": "full",
+              "note": "The fourth choice gives minus the first slice plus the other two."
+            },
+            "QatlibQuantumEntanglement.Papers.FewSetting08.three_local_iff": {
+              "coverage": "full",
+              "note": "All deterministic sign triples yield precisely the four stated constraints."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

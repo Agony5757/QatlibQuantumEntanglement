@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Gerard Anglès Munné",
+    "Paweł Cieśliński",
+    "Jan Wójcik",
+    "Wiesław Laskowski"
+  ],
+  "year": "2025",
+  "cite_key": "AnglesMunneEtAl2025BellPolygamy",
+  "doi": "10.1002/qute.202501020",
+  "summary": "Optimization of the finite disjoint Dicke-amplitude pair score.",
+  "id": "BellPoly25",
+  "title": "The Richness of Bell Nonlocality: Generalized Bell Polygamy and Hyper-Polygamy",
+  "arxiv_id": "2512.09034",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.09034v2",
+    "version": "v2",
+    "sha256": "b756d2ddb471a28991a0d16764e5837b7a0ee15b05cc5b55017e014ee0641727"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4), (6)–(7), normalized disjoint Dicke pair optimization",
+      "statement": "The maximum of the paired amplitudes is one half of the maximal weight and is attained on a balanced pair.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Eqs. (8)–(10) and Proposition 1",
+      "statement": "The coefficient profile and subsystem construction give the claimed simultaneous Bell violations and scaling.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellPoly25.pairedScore_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each product is bounded by half its squared-amplitude mass."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BellPoly25.equalPair_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two equal supported amplitudes attain half the selected weight at total mass one."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Dicke reduction and simultaneous Bell violations.",
+      "boundary": "The reduced paired-amplitude optimization is exact for any nonnegative finite coefficients, with an explicit normalized maximizer. Deriving the coefficients from subsystem reductions and certifying simultaneous violations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellPoly25.equalPair_attains",
+          "coverage": "full",
+          "note": "Two equal supported amplitudes attain half the selected weight at total mass one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BellPoly25.pairedScore_le",
+          "coverage": "full",
+          "note": "Each product is bounded by half its squared-amplitude mass."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the existence and scaling of the hyper-polygamy construction.",
+      "boundary": "The finite maximum is exact at fixed coefficients. The asymptotic simultaneous-violation bound remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}

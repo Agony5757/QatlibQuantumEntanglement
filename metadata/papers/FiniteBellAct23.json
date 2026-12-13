@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Jonathan Steinberg",
+    "H. Chau Nguyen",
+    "Matthias Kleinmann"
+  ],
+  "year": "2023",
+  "cite_key": "SteinbergEtAl2023FiniteBellActivation",
+  "doi": "10.1103/physreva.111.012205",
+  "summary": "Finite confidence hyperoctahedron containment and its convex vertex certificate.",
+  "id": "FiniteBellAct23",
+  "title": "Certifying the activation of Bell nonlocality with finite data",
+  "arxiv_id": "2305.03748",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2305.03748v2",
+    "version": "v2",
+    "sha256": "13b17fb4fa09798061115a2c0d9302a2c0d6c12ab9a1b3c56dab339391247700"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III and Appendix D, coordinate-space confidence polytope",
+      "statement": "A scaled one-norm ball contains the Euclidean ball and its two signed axis vertices per dimension suffice for a convex test.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (6)–(7), §IV and the experiment",
+      "statement": "The statistical region and finite sample counts certify locality prior to activation in the given experiment.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FiniteBellAct23.ellipsoid_in_scaled_oneBall",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cauchy–Schwarz gives the actual √dimension scale."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FiniteBellAct23.oneBall_certified_by_vertices",
+      "claims": [
+        "c001"
+      ],
+      "note": "Constructs an exact convex signed-vertex decomposition with the remaining weight at the center."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the confidence-region geometric step and the Bell locality certificate.",
+      "boundary": "Finite Euclidean containment has the exact √dimension factor. Every point in the unit one-norm ball is certified by positive and negative coordinate vertices in any convex set. Statistical coverage and the source-specific local models remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FiniteBellAct23.ellipsoid_in_scaled_oneBall",
+          "coverage": "full",
+          "note": "Cauchy–Schwarz gives the actual √dimension scale."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FiniteBellAct23.oneBall_certified_by_vertices",
+          "coverage": "full",
+          "note": "Constructs an exact convex signed-vertex decomposition with the remaining weight at the center."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the finite data and measurement count estimates.",
+      "boundary": "The convex geometry is exact. The experimental confidence estimates and measurement sample counts remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}

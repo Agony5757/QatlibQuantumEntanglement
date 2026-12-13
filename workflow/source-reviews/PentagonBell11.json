@@ -1,0 +1,65 @@
+{
+  "paper_id": "PentagonBell11",
+  "source_sha256": "001f62a3c7db6f3130014853215f3d81b68b2a6698486be2478dc4d10b369c32",
+  "library_commit": "0b16214612437714a733f20bd030761f9f9fc804",
+  "dimensions": {
+    "math": {
+      "target": "Verify the pentagonal Bell inequalities and their relation to CHSH.",
+      "boundary": "The first and second tables obey the finite local bound. The second has the exact rescaling and the stated upper bound in the real-vector model. The third table and the claimed unique quantum optima remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PentagonBell11.first_deterministic_bound": {
+              "coverage": "full",
+              "note": "Evaluates the five printed joint events on every deterministic assignment."
+            },
+            "QatlibQuantumEntanglement.Papers.PentagonBell11.second_deterministic_bound": {
+              "coverage": "full",
+              "note": "Checks the four joint events plus the one-site marginal."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.PentagonBell11.secondValue_eq_chsh": {
+              "coverage": "restricted",
+              "note": "Expands the actual event probabilities, and the marginals cancel."
+            },
+            "QatlibQuantumEntanglement.Papers.PentagonBell11.second_vector_bound": {
+              "coverage": "restricted",
+              "note": "Applies the CHSH vector norm bound to the exact shifted table."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the experimental pentagonal tests and their statistics.",
+      "boundary": "The ideal local and correlation calculations are exact for the stated models. Reported laboratory outcomes and uncertainty estimates remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
