@@ -1,0 +1,59 @@
+{
+  "paper_id": "TraceDyn22",
+  "source_sha256": "7c8737c258e4c2f076b683959563249af8e08e13ad934f8eb0e6e5e1ae358386",
+  "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16",
+  "dimensions": {
+    "math": {
+      "target": "Verify the trace-dynamics algebra and the pre-quantum CHSH score.",
+      "boundary": "The effective part commutes with the complex structure and vanishes for an anticommuting perturbation. Finite complex matrices cannot satisfy the claimed canonical commutator with identity. The stated scalar formula exceeds its reference exactly for positive perturbation. The actual pre-quantum dynamics and its realization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TraceDyn22.effective_commutes": {
+              "coverage": "restricted",
+              "note": "The algebraic projection numerator commutes with the complex structure."
+            },
+            "QatlibQuantumEntanglement.Papers.TraceDyn22.effective_anticomm_zero": {
+              "coverage": "restricted",
+              "note": "A component which anticommutes maps to zero."
+            },
+            "QatlibQuantumEntanglement.Papers.TraceDyn22.no_finite_canonical_pair": {
+              "coverage": "restricted",
+              "note": "Cyclicity of trace excludes canonical commutator identity in every nonempty finite complex carrier."
+            },
+            "QatlibQuantumEntanglement.Papers.TraceDyn22.correction_threshold": {
+              "coverage": "restricted",
+              "note": "The sign of the perturbation gives the exact threshold in the stated scalar formula."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the emergence of the quantum expectation after coarse graining.",
+      "boundary": "The finite effective-projection equations are exact. The emergence and averaging limits remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

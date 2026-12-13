@@ -1,0 +1,96 @@
+{
+  "authors": [
+    "Guannan Zhang",
+    "Jiamin Xu",
+    "Ming Li",
+    "Shuqian Shen",
+    "Lei Li",
+    "Shao-ming Fei"
+  ],
+  "year": "2025",
+  "cite_key": "ZhangEtAl2025ParityChsh",
+  "summary": "The parity-CHSH deterministic bound and its grouped vector bound.",
+  "id": "ParityChsh25",
+  "title": "Tight upper bound and monogamy relation for the maximum quantum value of the parity-CHSH inequality and applied to device-independent randomness",
+  "arxiv_id": "2504.13427",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.13427v1",
+    "version": "v1",
+    "sha256": "cbaa50e1bd86a2e14f0e17389c0214abd9c959b5dfaf8319fdade974bc027f11"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), bounded sign and vector realizations",
+      "statement": "The local parity-CHSH value is bounded by one and the grouped unit-vector value is bounded by √2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and device-independent randomness",
+      "statement": "The state-dependent bound, monogamy and entropy results hold for the specified models.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParityChsh25.local_abs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks all five deterministic outcomes in the parity expression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParityChsh25.vector_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the usual vector CHSH bound to the effective second Alice vector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the state-dependent spectral bound, its monogamy and the parity-CHSH family.",
+      "boundary": "Every deterministic local response has magnitude one. Any unit-ball vector representation of the grouped correlations gives the √2 bound. The tighter state-dependent formula and monogamy remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParityChsh25.local_abs",
+          "coverage": "restricted",
+          "note": "Checks all five deterministic outcomes in the parity expression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParityChsh25.vector_abs_le",
+          "coverage": "restricted",
+          "note": "Applies the usual vector CHSH bound to the effective second Alice vector."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify device-independent randomness from the parity-CHSH score.",
+      "boundary": "The grouped vector bound provides an exact comparison. The entropy and randomness certification remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}

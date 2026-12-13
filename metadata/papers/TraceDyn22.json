@@ -1,0 +1,116 @@
+{
+  "authors": [
+    "Rabsan G. Ahmed",
+    "Tejinder P. Singh"
+  ],
+  "year": "2022",
+  "cite_key": "AhmedSingh2022TraceDyn",
+  "summary": "The effective trace projection identities, finite canonical obstruction and score threshold.",
+  "id": "TraceDyn22",
+  "title": "A violation of the Tsirelson bound in the pre-quantum theory of trace dynamics",
+  "arxiv_id": "2208.02209",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2208.02209v1",
+    "version": "v1",
+    "sha256": "7c8737c258e4c2f076b683959563249af8e08e13ad934f8eb0e6e5e1ae358386"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Effective projection, Eqs. (14)–(17)",
+      "statement": "Commuting and anticommuting parts behave differently under the effective projection, and the printed scalar expression crosses its reference for positive real correction.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§B–C, trace-dynamical realization and coarse graining",
+      "statement": "The dynamical perturbation realizes the stated excess and averages to the reported quantum behavior.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.effective_commutes",
+      "claims": [
+        "c001"
+      ],
+      "note": "The algebraic projection numerator commutes with the complex structure."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.effective_anticomm_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "A component which anticommutes maps to zero."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.no_finite_canonical_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cyclicity of trace excludes canonical commutator identity in every nonempty finite complex carrier."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.correction_threshold",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sign of the perturbation gives the exact threshold in the stated scalar formula."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the trace-dynamics algebra and the pre-quantum CHSH score.",
+      "boundary": "The effective part commutes with the complex structure and vanishes for an anticommuting perturbation. Finite complex matrices cannot satisfy the claimed canonical commutator with identity. The stated scalar formula exceeds its reference exactly for positive perturbation. The actual pre-quantum dynamics and its realization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.correction_threshold",
+          "coverage": "restricted",
+          "note": "The sign of the perturbation gives the exact threshold in the stated scalar formula."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.effective_anticomm_zero",
+          "coverage": "restricted",
+          "note": "A component which anticommutes maps to zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.effective_commutes",
+          "coverage": "restricted",
+          "note": "The algebraic projection numerator commutes with the complex structure."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TraceDyn22.no_finite_canonical_pair",
+          "coverage": "restricted",
+          "note": "Cyclicity of trace excludes canonical commutator identity in every nonempty finite complex carrier."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the emergence of the quantum expectation after coarse graining.",
+      "boundary": "The finite effective-projection equations are exact. The emergence and averaging limits remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}

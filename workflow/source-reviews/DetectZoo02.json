@@ -1,0 +1,55 @@
+{
+  "paper_id": "DetectZoo02",
+  "source_sha256": "3844cb784494f88acb705165f0c82023b7e594a6da390a8273d93266da455d28",
+  "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16",
+  "dimensions": {
+    "math": {
+      "target": "Verify detector-loss inequalities and thresholds for the listed Bell settings.",
+      "boundary": "The fixed-output no-click model produces the exact loss-adjusted CHSH score and the threshold of the unbiased ideal reference. The additional dimension and setting-dependent values remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DetectZoo02.lossy_unbiased": {
+              "coverage": "restricted",
+              "note": "The single-click terms vanish for unbiased marginals."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectZoo02.score_eq": {
+              "coverage": "restricted",
+              "note": "The double-no-click term contributes exactly twice its probability."
+            },
+            "QatlibQuantumEntanglement.Papers.DetectZoo02.threshold_iff": {
+              "coverage": "restricted",
+              "note": "Solves the positivity inequality at every strictly positive efficiency."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify improvements in detection efficiency and pair-production assumptions.",
+      "boundary": "The reference detector efficiency is solved exactly. The full family of detector-efficiency and pair-production comparisons remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

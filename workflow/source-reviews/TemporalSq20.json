@@ -1,0 +1,55 @@
+{
+  "paper_id": "TemporalSq20",
+  "source_sha256": "67a8540df7c231a24167374026ca64a8a3dc388e563cad5228dfe301cfd80659",
+  "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16",
+  "dimensions": {
+    "math": {
+      "target": "Verify the temporal Bell formula and its two-mode squeezed values.",
+      "boundary": "The actual ordered matrix events give the exact symmetric anticommutator. Hermitian input gives a real correlator. The continuous squeezed-state realization and Bell optimizations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_eq": {
+              "coverage": "restricted",
+              "note": "Expands the four signed projector events and cancels the odd terms."
+            },
+            "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_swap": {
+              "coverage": "restricted",
+              "note": "The anticommutator is symmetric in the two observables."
+            },
+            "QatlibQuantumEntanglement.Papers.TemporalSq20.temporal_im_eq_zero": {
+              "coverage": "restricted",
+              "note": "Hermitian matrices and cyclic trace force the imaginary part to vanish."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reported time and squeezing parameter limits.",
+      "boundary": "The finite correlator identity holds for all matrices. The continuous dynamical limits remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

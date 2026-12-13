@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Serge Massar",
+    "Stefano Pironio",
+    "Jeremie Roland",
+    "Bernard Gisin"
+  ],
+  "year": "2002",
+  "cite_key": "MassarEtAl2002DetectZoo",
+  "doi": "10.1103/physreva.66.052112",
+  "summary": "The unbiased two-setting CHSH reference with independent detector losses.",
+  "id": "DetectZoo02",
+  "title": "A Zoology of Bell inequalities resistant to detector inefficiency",
+  "arxiv_id": "quant-ph/0205130",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0205130v2",
+    "version": "v2",
+    "sha256": "3844cb784494f88acb705165f0c82023b7e594a6da390a8273d93266da455d28"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§I and Table I, unbiased CHSH reference",
+      "statement": "The equal-efficiency ideal CHSH reference violates above the stated threshold.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–V, other input families and pair-production rates",
+      "statement": "The detector efficiency comparisons and new local facets have their reported values.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DetectZoo02.lossy_unbiased",
+      "claims": [
+        "c001"
+      ],
+      "note": "The single-click terms vanish for unbiased marginals."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DetectZoo02.score_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The double-no-click term contributes exactly twice its probability."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DetectZoo02.threshold_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Solves the positivity inequality at every strictly positive efficiency."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify detector-loss inequalities and thresholds for the listed Bell settings.",
+      "boundary": "The fixed-output no-click model produces the exact loss-adjusted CHSH score and the threshold of the unbiased ideal reference. The additional dimension and setting-dependent values remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DetectZoo02.lossy_unbiased",
+          "coverage": "restricted",
+          "note": "The single-click terms vanish for unbiased marginals."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DetectZoo02.score_eq",
+          "coverage": "restricted",
+          "note": "The double-no-click term contributes exactly twice its probability."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DetectZoo02.threshold_iff",
+          "coverage": "restricted",
+          "note": "Solves the positivity inequality at every strictly positive efficiency."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify improvements in detection efficiency and pair-production assumptions.",
+      "boundary": "The reference detector efficiency is solved exactly. The full family of detector-efficiency and pair-production comparisons remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ab250bb69db17afeb2d506817bf50c88032cd16"
+  }
+}
