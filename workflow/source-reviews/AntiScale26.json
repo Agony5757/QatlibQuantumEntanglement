@@ -1,0 +1,51 @@
+{
+  "paper_id": "AntiScale26",
+  "source_sha256": "8a1b22aabad57399c8e5608c570a7988f18bd7da9031a90d60a5876d33ade1f0",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify optimal anti-commuting measurements and maximally entangled states.",
+      "boundary": "The full finite weighted square is correct for anticommuting involutions. Correlations-to-measurements, representation dimension and extraction estimates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AntiScale26.weighted_square": {
+              "coverage": "restricted",
+              "note": "Cancels all finite cross terms."
+            },
+            "QatlibQuantumEntanglement.Papers.AntiScale26.normalized_involution": {
+              "coverage": "restricted",
+              "note": "Normalizes the squared-weight sum to obtain an involution."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the robustness scaling and finite dimension bounds.",
+      "boundary": "The weighted algebra identity is uniform for finite families. The robustness and dimension scaling remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

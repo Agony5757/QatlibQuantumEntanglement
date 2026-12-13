@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Rafael Santos",
+    "Debashis Saha",
+    "Flavio Baccari",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2022",
+  "cite_key": "SantosEtAl2022QuditGraph",
+  "doi": "10.1088/1367-2630/acd9e3",
+  "summary": "Finite qudit Weyl phase relations and basis-shift normalization.",
+  "id": "QuditGraph22",
+  "title": "Scalable Bell inequalities for graph states of arbitrary prime local dimension and self-testing",
+  "arxiv_id": "2212.07133",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.07133v1",
+    "version": "v1",
+    "sha256": "c0072f26b0da6bf15292d6502ab1c60fb71cd510e72887f0b52f5e21931d7069"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (15), qudit shift and diagonal phase",
+      "statement": "The finite shift and multiplicative phase satisfy the Weyl relation in both equivalent orientations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, Bell bounds and graph-state certification",
+      "statement": "The graph-family strategies and inequalities have the reported self-testing and scalable properties.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditGraph22.phase_shift",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the Weyl factor from the additive character identity."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditGraph22.inverse_phase_shift",
+      "claims": [
+        "c001"
+      ],
+      "note": "Specializes to a unit cyclic shift and the inverse phase."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuditGraph22.shift_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Preserves the finite squared norm by a basis permutation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the finite graph stabilizer representation and scalable Bell inequalities.",
+      "boundary": "The qudit shift and multiplicative diagonal phase obey exact Weyl commutation and the shift preserves the vector norm. Graph witnesses and extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditGraph22.inverse_phase_shift",
+          "coverage": "restricted",
+          "note": "Specializes to a unit cyclic shift and the inverse phase."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditGraph22.phase_shift",
+          "coverage": "restricted",
+          "note": "Identifies the Weyl factor from the additive character identity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuditGraph22.shift_norm",
+          "coverage": "restricted",
+          "note": "Preserves the finite squared norm by a basis permutation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify scalable graph-family results and their dependence on dimension.",
+      "boundary": "The finite Weyl identities are uniform over basis sizes. Graph-family and dimension scaling remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef"
+  }
+}

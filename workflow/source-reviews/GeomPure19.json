@@ -1,0 +1,44 @@
+{
+  "paper_id": "GeomPure19",
+  "source_sha256": "75b74031f04be0d8c89cffe7595b597551c73eba10e808c37932ed235a097918",
+  "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify geometric constraints and pure-state self-testing conditions.",
+      "boundary": "The actual normalized planar Schmidt Born model gives the exact centered correlator. Extremality characterizations and uniqueness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GeomPure19.planar_correlations": {
+              "coverage": "restricted",
+              "note": "Evaluates the actual joint and both marginal traces."
+            },
+            "QatlibQuantumEntanglement.Papers.GeomPure19.centered_correlation": {
+              "coverage": "restricted",
+              "note": "Subtracts their product using normalized Schmidt weights."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

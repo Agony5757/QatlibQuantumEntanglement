@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Wen-Hao Zhang",
+    "Geng Chen",
+    "Xing-Xiang Peng",
+    "Xiao-Min Hu",
+    "Zhi-Bo Hou",
+    "Shang Yu",
+    "Xiang-Jun Ye",
+    "Zong-Quan Zou",
+    "Xiao-Ye Xu",
+    "Jian-Shun Tang",
+    "Jin-Shi Xu",
+    "Yong-Jian Han",
+    "Bi-Heng Liu",
+    "Chuan-Feng Li",
+    "Guang-Can Guo"
+  ],
+  "year": "2018",
+  "cite_key": "ZhangEtAl2018ExpTilt",
+  "summary": "The actual ideal tilted CHSH trace and its exact normalized score.",
+  "id": "ExpTilt18",
+  "title": "Experimental self-testing of entangled states",
+  "arxiv_id": "1803.10961",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1803.10961v1",
+    "version": "v1",
+    "sha256": "6ddd6ef39f597928ecc63e4768d3b56244106c47218d1749b7c95b2c02f34220"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3)–(5), ideal qubit reference",
+      "statement": "The prescribed real Schmidt pair realizes the normalized ideal tilted CHSH value.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, block certification and experimental data",
+      "statement": "The observed correlations yield the reported finite-dimensional extraction and robustness.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpTilt18.ideal_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the actual ideal operator trace on the rank-one target."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpTilt18.normalized_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses normalized Schmidt coefficients to evaluate the square-root ideal score."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the tilted optimum and experimental Schmidt-block certification.",
+      "boundary": "The explicit real Schmidt operator trace and the chosen-angle square-root value are exact. The general upper bound, block reconstruction and inverse certification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpTilt18.ideal_score",
+          "coverage": "restricted",
+          "note": "Evaluates the actual ideal operator trace on the rank-one target."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpTilt18.normalized_score",
+          "coverage": "restricted",
+          "note": "Uses normalized Schmidt coefficients to evaluate the square-root ideal score."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify experiment performance and uncertainty.",
+      "boundary": "The ideal tilted score has the exact reference value. The experimental robustness and uncertainty comparison remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef"
+  }
+}

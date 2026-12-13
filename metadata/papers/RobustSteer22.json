@@ -1,0 +1,98 @@
+{
+  "authors": [
+    "Yukun Wang",
+    "Xinjian Liu",
+    "Shaoxuan Wang",
+    "Haoying Zhang",
+    "Yunguang Han"
+  ],
+  "year": "2022",
+  "cite_key": "WangEtAl2022RobustSteer",
+  "doi": "10.1103/physreva.106.042424",
+  "summary": "Exact square and eigenvalue magnitude for deterministic three-Pauli steering operators.",
+  "id": "RobustSteer22",
+  "title": "Robust one-sided self-testing of two-qubit states via quantum steering",
+  "arxiv_id": "2210.11243",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.11243v2",
+    "version": "v2",
+    "sha256": "ef8fadbabacdef279680bb35e06455f989bdc884b530443256c67aeb815d4b42"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3), deterministic Pauli steering spectrum",
+      "statement": "For the three trusted Pauli axes every deterministic operator has real eigenvalue magnitude equal to the inverse square root of three.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, tilted steering, robust extraction and sample efficiency",
+      "statement": "The reported inequalities certify the target states with the stated sample and noise requirements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSteer22.operator_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Squares the actual signed Pauli sum using the verified cross-term relation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustSteer22.eigenvalue_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the square on every nonzero eigenvector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify local steering bounds and robust one-sided self-testing.",
+      "boundary": "The actual deterministic finite three-axis operator has the claimed squared scale. The local optimization and robust device extraction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSteer22.eigenvalue_sq",
+          "coverage": "restricted",
+          "note": "Evaluates the square on every nonzero eigenvector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustSteer22.operator_square",
+          "coverage": "restricted",
+          "note": "Squares the actual signed Pauli sum using the verified cross-term relation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify sample-efficiency and scaling claims.",
+      "boundary": "The exact three-setting spectral step is established. Scaling analysis and sample guarantees remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify noise tolerance and protocol resource comparisons.",
+      "boundary": "The ideal trusted-axis eigenvalue magnitude is exact. The reported noise and measurement efficiencies remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e93732196a2680bb63f4a7b9987dec04c668a9ef"
+  }
+}
