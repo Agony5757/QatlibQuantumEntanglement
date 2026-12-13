@@ -48,6 +48,7 @@ public import QatlibQuantumEntanglement.Papers.CoarseUpb18.ProductRows
 public import QatlibQuantumEntanglement.Papers.CoarseUpb18.Unextendibility
 public import QatlibQuantumEntanglement.Papers.CollPurity23.WhiteNoisePurity
 public import QatlibQuantumEntanglement.Papers.CollinsGisin03.ThreeSettingInequality
+public import QatlibQuantumEntanglement.Papers.CommBell19.AdditiveCommunicationScore
 public import QatlibQuantumEntanglement.Papers.CommonCause12.ScreenedBellBound
 public import QatlibQuantumEntanglement.Papers.CompBell25.MdlChshFacet
 public import QatlibQuantumEntanglement.Papers.CompactBell13.CompactEightParty
@@ -96,6 +97,7 @@ public import QatlibQuantumEntanglement.Papers.HardyBell10.HardyChsh
 public import QatlibQuantumEntanglement.Papers.HepBell09.HadronSingletCorrelation
 public import QatlibQuantumEntanglement.Papers.HomogBell11.AffineHomogenization
 public import QatlibQuantumEntanglement.Papers.IncompatLhv15.ParentMeasurement
+public import QatlibQuantumEntanglement.Papers.IntensityBell20.IntensityMajority
 public import QatlibQuantumEntanglement.Papers.InvTsirel14.SpectralBellBound
 public import QatlibQuantumEntanglement.Papers.InverseMap15.RestrictedAdjoint
 public import QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities
@@ -119,6 +121,7 @@ public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.WitnessSign
 public import QatlibQuantumEntanglement.Papers.MdiWitness12.LinearPayoff
 public import QatlibQuantumEntanglement.Papers.MeasureDep20.LosingSettingModel
+public import QatlibQuantumEntanglement.Papers.MemoryBell02.HistoryConditionedWins
 public import QatlibQuantumEntanglement.Papers.MinorityBell08.MinorityParityPayoff
 public import QatlibQuantumEntanglement.Papers.MirrorOptimal22.FlipMirror
 public import QatlibQuantumEntanglement.Papers.MirrorWit25.QutritPair
@@ -155,6 +158,7 @@ public import QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame
 public import QatlibQuantumEntanglement.Papers.PhotonPair15.IdealPolarizationChsh
 public import QatlibQuantumEntanglement.Papers.PhysTsirel11.FiniteTensorRealization
 public import QatlibQuantumEntanglement.Papers.PositionBell09.ProjectionCommutator
+public import QatlibQuantumEntanglement.Papers.PostSpace17.SettingPostselection
 public import QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower
 public import QatlibQuantumEntanglement.Papers.PptBell99.PptChsh
 public import QatlibQuantumEntanglement.Papers.PptChanCost26.RankFeasibility
@@ -168,6 +172,7 @@ public import QatlibQuantumEntanglement.Papers.PptMregs05.GhzWBalance
 public import QatlibQuantumEntanglement.Papers.PptPovm12.MaxEntDiscrimination
 public import QatlibQuantumEntanglement.Papers.PseudoGame25.MagicSquareParity
 public import QatlibQuantumEntanglement.Papers.PseudoPauli22.LogicalPauliPair
+public import QatlibQuantumEntanglement.Papers.PureBipBell21.SchmidtRankBound
 public import QatlibQuantumEntanglement.Papers.QftChsh24.GaussianWeylCorrelations
 public import QatlibQuantumEntanglement.Papers.QuantumBell19.AngularFourCycles
 public import QatlibQuantumEntanglement.Papers.QubitNonlin20.QubitBlockWitness
@@ -216,6 +221,7 @@ public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
 public import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Spanning
+public import QatlibQuantumEntanglement.Papers.TightCtx22.ContextualProjectorPairings
 public import QatlibQuantumEntanglement.Papers.TopoBell24.DimerBellWeights
 public import QatlibQuantumEntanglement.Papers.TraceDyn22.EffectiveTracePart
 public import QatlibQuantumEntanglement.Papers.TransBell13.CyclicTwoBodyCorrelations
@@ -227,6 +233,7 @@ public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
 public import QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares
 public import QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest
+public import QatlibQuantumEntanglement.Papers.UnentPhot25.FourPhotonFringe
 public import QatlibQuantumEntanglement.Papers.VerticalBell07.VerticalSchmidtScore
 public import QatlibQuantumEntanglement.Papers.WeakBell25.WeakPhaseChsh
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.IdentityShift
