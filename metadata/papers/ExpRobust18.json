@@ -1,0 +1,186 @@
+{
+  "authors": [
+    "Wen-Hao Zhang",
+    "Geng Chen",
+    "Xing-Xiang Peng",
+    "Xiang-Jun Ye",
+    "Peng Yin",
+    "Ya Xiao",
+    "Zhi-Bo Hou",
+    "Ze-Di Cheng",
+    "Yu-Chun Wu",
+    "Jin-Shi Xu",
+    "Chuan-Feng Li",
+    "Guang-Can Guo"
+  ],
+  "year": "2018",
+  "cite_key": "ZhangEtAl2018ExpRobust",
+  "doi": "10.1103/physrevlett.121.240402",
+  "summary": "Finite trace inference from the CHSH operator certificate and exact ideal endpoint.",
+  "id": "ExpRobust18",
+  "title": "Experimentally Robust Self-testing for Bipartite and Tripartite Entangled States",
+  "arxiv_id": "1804.01375",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1804.01375v1",
+    "version": "v1",
+    "sha256": "3d36c583ad49da1dcaa7e40a521e847454af149f0d37543785691a2e4434e14b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3)–(4), trace transfer for the positive operator gap",
+      "statement": "Every positive normalized state satisfying the operator certificate has the corresponding lower affine fidelity bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (4), ideal endpoint of the displayed interval",
+      "statement": "The displayed strict upper comparison and weak lower comparison jointly cover the ideal endpoint.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–IV, noisy extraction and experiment",
+      "statement": "The experimental data and extraction channels yield the published robust fidelity estimates.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.expectation_certificate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the actual finite trace pairing on two positive matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.lower_at_ideal",
+      "claims": [
+        "c002"
+      ],
+      "note": "Evaluates the lower affine certificate at the ideal score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.upper_at_ideal",
+      "claims": [
+        "c002"
+      ],
+      "note": "Evaluates the upper affine expression at the same score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.printed_ideal_interval_empty",
+      "claims": [
+        "c002"
+      ],
+      "note": "The literal interval has no real value at that endpoint."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The displayed strict upper inequality in Eq. (4) excludes the ideal CHSH endpoint.",
+      "source": {
+        "locator": "p. 4, Eq. (4), upper comparison at the ideal endpoint",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1804.01375v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At beta equal to twice the square root of two, both affine expressions evaluate to one. The constraints lower <= fidelity < upper have no real solution at that endpoint."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.lower_at_ideal",
+          "file": "QatlibQuantumEntanglement/Papers/ExpRobust18/FidelityOperatorCertificate.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.upper_at_ideal",
+          "file": "QatlibQuantumEntanglement/Papers/ExpRobust18/FidelityOperatorCertificate.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.printed_ideal_interval_empty",
+          "file": "QatlibQuantumEntanglement/Papers/ExpRobust18/FidelityOperatorCertificate.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify robust state extraction and the bounds on its fidelity.",
+      "boundary": "The stated positive gap transfers to a finite affine trace estimate, and the strict endpoint interval is empty. The concrete extraction and experimental reconstruction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.expectation_certificate",
+          "coverage": "restricted",
+          "note": "Uses the actual finite trace pairing on two positive matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.lower_at_ideal",
+          "coverage": "partial_support",
+          "note": "Evaluates the lower affine certificate at the ideal score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.printed_ideal_interval_empty",
+          "coverage": "partial_support",
+          "note": "The literal interval has no real value at that endpoint."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.upper_at_ideal",
+          "coverage": "partial_support",
+          "note": "Evaluates the upper affine expression at the same score."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the fidelity bounds and experimental benchmarks for noisy states.",
+      "boundary": "The ideal endpoint of both affine lines is evaluated exactly. Noisy fidelity and experimental confidence comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.lower_at_ideal",
+          "coverage": "partial_support",
+          "note": "Evaluates the lower affine certificate at the ideal score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.printed_ideal_interval_empty",
+          "coverage": "partial_support",
+          "note": "The literal interval has no real value at that endpoint."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpRobust18.upper_at_ideal",
+          "coverage": "partial_support",
+          "note": "Evaluates the upper affine expression at the same score."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}

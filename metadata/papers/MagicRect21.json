@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Sean A. Adamson",
+    "Petros Wallden"
+  ],
+  "year": "2021",
+  "cite_key": "AdamsonWallden2021MagicRect",
+  "doi": "10.1103/physreva.105.032456",
+  "summary": "The finite deterministic sign obstruction for magic-rectangle parity.",
+  "id": "MagicRect21",
+  "title": "Practical parallel self-testing of Bell states via magic rectangles",
+  "arxiv_id": "2105.04044",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2105.04044v4",
+    "version": "v4",
+    "sha256": "9f159d83c0c985ee9aec8b78d6136f585bb7e7abf9dc899d08e00acbc9841605"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 7 and Eq. (11), deterministic sign tables",
+      "statement": "Opposite row and column parity products prohibit a perfect common rectangle.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, one-sided quantum strategies and reconstruction",
+      "statement": "The tests certify parallel Bell pairs with the stated quantitative guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicRect21.rectangle_disagrees",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exhibits a mismatching cell under opposite global requirements."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicRect21.no_perfect_rectangle",
+      "claims": [
+        "c001"
+      ],
+      "note": "Rules out a common deterministic table."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify magic-rectangle strategies and parallel self-testing.",
+      "boundary": "The deterministic parity obstruction holds for arbitrary finite rectangles. Quantum strategies and the device reconstruction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicRect21.no_perfect_rectangle",
+          "coverage": "restricted",
+          "note": "Rules out a common deterministic table."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicRect21.rectangle_disagrees",
+          "coverage": "restricted",
+          "note": "Exhibits a mismatching cell under opposite global requirements."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the robustness dependence on the number of certified Bell pairs.",
+      "boundary": "The deterministic obstruction is uniform in sizes. Quantitative scaling remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify test complexity and the large-size experimental comparison.",
+      "boundary": "The success obstruction holds for any full-support question set. Efficiency comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed12c23008cc82899b81ee236353c2387d437090"
+  }
+}

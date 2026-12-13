@@ -1,0 +1,83 @@
+{
+  "paper_id": "ExpRobust18",
+  "source_sha256": "3d36c583ad49da1dcaa7e40a521e847454af149f0d37543785691a2e4434e14b",
+  "library_commit": "ed12c23008cc82899b81ee236353c2387d437090",
+  "dimensions": {
+    "math": {
+      "target": "Verify robust state extraction and the bounds on its fidelity.",
+      "boundary": "The stated positive gap transfers to a finite affine trace estimate, and the strict endpoint interval is empty. The concrete extraction and experimental reconstruction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.expectation_certificate": {
+              "coverage": "restricted",
+              "note": "Uses the actual finite trace pairing on two positive matrices."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.lower_at_ideal": {
+              "coverage": "partial_support",
+              "note": "Evaluates the lower affine certificate at the ideal score."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.upper_at_ideal": {
+              "coverage": "partial_support",
+              "note": "Evaluates the upper affine expression at the same score."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.printed_ideal_interval_empty": {
+              "coverage": "partial_support",
+              "note": "The literal interval has no real value at that endpoint."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the fidelity bounds and experimental benchmarks for noisy states.",
+      "boundary": "The ideal endpoint of both affine lines is evaluated exactly. Noisy fidelity and experimental confidence comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.lower_at_ideal": {
+              "coverage": "partial_support",
+              "note": "Evaluates the lower affine certificate at the ideal score."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.upper_at_ideal": {
+              "coverage": "partial_support",
+              "note": "Evaluates the upper affine expression at the same score."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpRobust18.printed_ideal_interval_empty": {
+              "coverage": "partial_support",
+              "note": "The literal interval has no real value at that endpoint."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
