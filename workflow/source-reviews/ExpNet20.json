@@ -1,0 +1,51 @@
+{
+  "paper_id": "ExpNet20",
+  "source_sha256": "179b30d46c194d7e54ad40a038774ad4f63e2343a8453651cfad10d8b46f80eb",
+  "library_commit": "ecbbfb517f74819bed09cee5bfaab9ba2f4913ad",
+  "dimensions": {
+    "math": {
+      "target": "Verify full network state certification and extracted fidelity.",
+      "boundary": "Independent outputs and positive product targets have multiplicative normalized overlap. The swap extraction, statistical model and unknown-state certification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpNet20.tensor_fidelity": {
+              "coverage": "restricted",
+              "note": "Computes the actual tensor trace for the product state and target."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpNet20.tensor_fidelity_one_iff": {
+              "coverage": "restricted",
+              "note": "Characterizes unit product for normalized positive factors."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported experimental fidelity and confidence.",
+      "boundary": "Unit product fidelity implies unit factor fidelities. Numerical data and confidence estimates remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
