@@ -1,0 +1,168 @@
+{
+  "authors": [
+    "Jacob A. Barandes",
+    "Mahmudul Hasan",
+    "David Kagan"
+  ],
+  "year": "2025",
+  "cite_key": "BarandesEtAl2025CausalChsh",
+  "doi": "10.1103/xfpf-734d",
+  "summary": "The CHSH game, the classical and no-signaling endpoints, and the quantum vector bound.",
+  "id": "CausalChsh25",
+  "title": "The CHSH Game, Tsirelson's Bound, and Causal Locality",
+  "arxiv_id": "2512.18105",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.18105v1",
+    "version": "v1",
+    "sha256": "1242b3a0fe698ac63d566e2c510c0345ab45e3152089928d62490cef40ddedd0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, game rule and the local strategy bound",
+      "statement": "Local shared-random strategies win at most three quarters of the input pairs, and the bound is attained.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, PR box and no-signaling discussion",
+      "statement": "The PR table has input-independent marginals and wins on every input pair.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§4, CHSH upper bound",
+      "statement": "The real quantum correlation representation is bounded by twice the square root of two.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§§3–4, stochastic-quantum correspondence and causal locality",
+      "statement": "The proposed causal-locality condition selects the quantum CHSH bound in the stochastic formulation.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks every Boolean deterministic assignment."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "The constant zero responses win on three input pairs."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.local_win_probability_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The deterministic bound extends to normalized finite shared randomness."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_left_marginal",
+      "claims": [
+        "c002"
+      ],
+      "note": "Alice's marginal is uniform."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_right_marginal",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bob's marginal is uniform."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_win_probability",
+      "claims": [
+        "c002"
+      ],
+      "note": "The probability of satisfying the win rule is one on every input pair."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.vector_tsirelson_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the inequality for real Hilbert-space vectors of norm at most one."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the CHSH game comparisons and the causal-locality argument.",
+      "boundary": "The finite classical optimum and PR table are exact. The Hilbert-space vector bound is exact as an upper bound. The stochastic-to-quantum correspondence and the paper's broader causal argument remain open here.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_attained",
+          "coverage": "restricted",
+          "note": "The constant zero responses win on three input pairs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_le",
+          "coverage": "restricted",
+          "note": "Checks every Boolean deterministic assignment."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.local_win_probability_le",
+          "coverage": "restricted",
+          "note": "The deterministic bound extends to normalized finite shared randomness."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_left_marginal",
+          "coverage": "full",
+          "note": "Alice's marginal is uniform."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_right_marginal",
+          "coverage": "full",
+          "note": "Bob's marginal is uniform."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_win_probability",
+          "coverage": "full",
+          "note": "The probability of satisfying the win rule is one on every input pair."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalChsh25.vector_tsirelson_bound",
+          "coverage": "restricted",
+          "note": "Proves the inequality for real Hilbert-space vectors of norm at most one."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

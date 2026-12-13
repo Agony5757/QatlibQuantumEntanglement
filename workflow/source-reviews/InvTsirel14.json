@@ -1,0 +1,61 @@
+{
+  "paper_id": "InvTsirel14",
+  "source_sha256": "5a0990c0117331451e2859ea903c90886afbff95ab4a90582d5a4f6b86d3149e",
+  "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the spectral Tsirelson bound and the transformations that preserve the attainable value.",
+      "boundary": "The actual rectangular L2 operator norm bounds all finite real vector representations with the required row radii. The sufficient column gain gives an exact score. The full singular-subspace characterization and preserving transformations are open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.InvTsirel14.value_eq_sum_pairings": {
+              "coverage": "full",
+              "note": "Separates coordinates into the rectangular matrix pairings."
+            },
+            "QatlibQuantumEntanglement.Papers.InvTsirel14.abs_value_le_spectral": {
+              "coverage": "full",
+              "note": "Combines the actual L2 norm with Cauchy–Schwarz and the row radii."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.InvTsirel14.value_eq_of_column_gain": {
+              "coverage": "restricted",
+              "note": "Computes the score when the actual coefficient matrix acts on each Bob column with the stated gain toward its Alice column."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the optimization and finite search comparisons for the classical value.",
+      "boundary": "The formal result evaluates individual vector correlations. Classical search complexity and the reported optimization comparisons remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Remigiusz Augusiak",
+    "Maciej Demianowicz",
+    "Antonio Acín"
+  ],
+  "year": "2014",
+  "cite_key": "AugusiakEtAl2014LocalModels",
+  "doi": "10.1088/1751-8113/47/42/424002",
+  "summary": "Normalized finite local response kernels and deterministic Bell vertices.",
+  "id": "LhvEntangled14",
+  "title": "Local hidden--variable models for entangled quantum states",
+  "arxiv_id": "1405.7321",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1405.7321v1",
+    "version": "v1",
+    "sha256": "d017ae8e1666b253f290a29232e8d9dd93efda6dcd7b0027cecfeef927d69265"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.3, Eqs. (14)–(15)",
+      "statement": "Local responses with shared randomness yield a convex combination of the deterministic product vertices.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, entangled-state models and thresholds",
+      "statement": "The local models and threshold comparisons hold for the surveyed state and measurement classes.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LhvEntangled14.vertexWeight_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "The conditional products are nonnegative and sum over all response tables to one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LhvEntangled14.correlation_eq_vertex_mixture",
+      "claims": [
+        "c001"
+      ],
+      "note": "The convex combination reproduces every joint probability for all finite settings."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify local-factorization foundations and the covered entangled-state models.",
+      "boundary": "Factorized bipartite finite kernels are represented exactly as normalized weights on all deterministic response tables. The integral Werner, Barrett and multipartite constructions and their critical parameters remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LhvEntangled14.correlation_eq_vertex_mixture",
+          "coverage": "restricted",
+          "note": "The convex combination reproduces every joint probability for all finite settings."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LhvEntangled14.vertexWeight_probability",
+          "coverage": "restricted",
+          "note": "The conditional products are nonnegative and sum over all response tables to one."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the noise-robustness and measurement-class comparisons for the surveyed local models.",
+      "boundary": "The finite representation preserves probabilities. The reported critical noise thresholds and changes between measurement classes remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "authors": [
+    "Kiki Dekkers",
+    "Laura Serino",
+    "Nicola DAlessandro",
+    "Abhinandan Bhattacharjee",
+    "Benjamin Brecht",
+    "Armin Tavakoli",
+    "Christine Silberhorn",
+    "Jonathan Leach"
+  ],
+  "year": "2025",
+  "cite_key": "DekkersEtAl2025SpectralCglmp",
+  "summary": "The exact finite modular local bound underlying the multi-outcome CGLMP experiment.",
+  "id": "SpectralCglmp25",
+  "title": "Observing High-dimensional Bell Inequality Violations using Multi-Outcome Spectral Measurements",
+  "arxiv_id": "2506.20796",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2506.20796v3",
+    "version": "v3",
+    "sha256": "a270c4172db0a858f974bf0edeb430730993eeef144ac0476875a7d158ad1456"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Supplement, CGLMP inequality Eq. (1)",
+      "statement": "The cyclic weighted modular events obey the sharp local upper bound two for every outcome dimension at least two.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Supplement Eqs. (2)–(3), (15)–(18) and main figures",
+      "statement": "The multi-outcome experiment realizes the stated quantum probabilities and noise, dimension and significance comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.penalty_ge",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sum of oriented least residues is congruent to minus one and bounded below by d minus one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.residueEventScore_eq_weight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the signed event sum including its possible odd-dimensional midpoint is the affine residue weight."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.event_value_eq_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Matches the four weighted pairs in the supplemental statistic to the score."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.deterministic_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the local bound from the cyclic residue inequality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.deterministic_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "The all-zero deterministic outcome reaches two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.local_mixture_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite normalized mixtures preserve the bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the CGLMP statistic and its optical quantum model.",
+      "boundary": "The finite weighted event expression has the exact sharp local bound two in all dimensions. The quantum optical statistics, noise thresholds and significance calculations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.deterministic_attained",
+          "coverage": "restricted",
+          "note": "The all-zero deterministic outcome reaches two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.deterministic_bound",
+          "coverage": "restricted",
+          "note": "Derives the local bound from the cyclic residue inequality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.event_value_eq_score",
+          "coverage": "restricted",
+          "note": "Matches the four weighted pairs in the supplemental statistic to the score."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.local_mixture_bound",
+          "coverage": "restricted",
+          "note": "Finite normalized mixtures preserve the bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.penalty_ge",
+          "coverage": "restricted",
+          "note": "The sum of oriented least residues is congruent to minus one and bounded below by d minus one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpectralCglmp25.residueEventScore_eq_weight",
+          "coverage": "restricted",
+          "note": "Shows the signed event sum including its possible odd-dimensional midpoint is the affine residue weight."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported multi-outcome measurement and experimental resource comparisons.",
+      "boundary": "The model covers finite event weights. Detector timing, dimensional implementation, and statistical and noise comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}
