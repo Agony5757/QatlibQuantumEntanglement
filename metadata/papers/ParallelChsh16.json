@@ -1,0 +1,103 @@
+{
+  "authors": [
+    "Matthew McKague"
+  ],
+  "year": "2016",
+  "cite_key": "McKague2016ParallelChsh",
+  "summary": "Finite binary-register commutation signs and the normalized parallel reference state.",
+  "id": "ParallelChsh16",
+  "title": "Self-testing in parallel with CHSH",
+  "arxiv_id": "1609.09584",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1609.09584v4",
+    "version": "v4",
+    "sha256": "64492829d24a6474f538c3b808be8e36076240dfc34b1ed4e47de352fcc1d0ad"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(4), ideal binary registers",
+      "statement": "The normalized phase reference state and parallel Pauli operators satisfy the stated ideal sign relations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, robust parallel self-testing",
+      "statement": "Observed values imply the reported device isometry and scaled error guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParallelChsh16.parallel_phase_commute",
+      "claims": [
+        "c001"
+      ],
+      "note": "The binary dot product gives the exact commutation sign for arbitrary real amplitudes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_flip",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two-register state changes by the matching sign under a first-register bit flip."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Counts both finite register spaces and the absolute squared phase."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify reference identities and parallel self-testing of unknown devices.",
+      "boundary": "The reference state's arbitrary register normalization and phase relations are exact. The robustness theorem, constructed extraction isometry and game reduction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParallelChsh16.parallel_phase_commute",
+          "coverage": "restricted",
+          "note": "The binary dot product gives the exact commutation sign for arbitrary real amplitudes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_flip",
+          "coverage": "restricted",
+          "note": "The two-register state changes by the matching sign under a first-register bit flip."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_normalized",
+          "coverage": "restricted",
+          "note": "Counts both finite register spaces and the absolute squared phase."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the claimed polynomial robustness scaling.",
+      "boundary": "The exact reference identities are uniform in register size. The growing-register error bounds remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

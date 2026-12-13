@@ -1,0 +1,55 @@
+{
+  "paper_id": "ParallelChsh16",
+  "source_sha256": "64492829d24a6474f538c3b808be8e36076240dfc34b1ed4e47de352fcc1d0ad",
+  "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147",
+  "dimensions": {
+    "math": {
+      "target": "Verify reference identities and parallel self-testing of unknown devices.",
+      "boundary": "The reference state's arbitrary register normalization and phase relations are exact. The robustness theorem, constructed extraction isometry and game reduction remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ParallelChsh16.parallel_phase_commute": {
+              "coverage": "restricted",
+              "note": "The binary dot product gives the exact commutation sign for arbitrary real amplitudes."
+            },
+            "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_flip": {
+              "coverage": "restricted",
+              "note": "The two-register state changes by the matching sign under a first-register bit flip."
+            },
+            "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_normalized": {
+              "coverage": "restricted",
+              "note": "Counts both finite register spaces and the absolute squared phase."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the claimed polynomial robustness scaling.",
+      "boundary": "The exact reference identities are uniform in register size. The growing-register error bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

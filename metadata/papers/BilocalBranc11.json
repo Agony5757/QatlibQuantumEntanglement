@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Cyril Branciard",
+    "Denis Rosset",
+    "Nicolas Gisin",
+    "Stefano Pironio"
+  ],
+  "year": "2011",
+  "cite_key": "BranciardEtAl2011Bilocal",
+  "doi": "10.1103/physreva.85.032119",
+  "summary": "The square-root inequality from finite independent hidden sources.",
+  "id": "BilocalBranc11",
+  "title": "Bilocal versus non-bilocal correlations in entanglement swapping experiments",
+  "arxiv_id": "1112.4502",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1112.4502v1",
+    "version": "v1",
+    "sha256": "69efa2770bf41924afc3d5a268de046870c246813430de8e1f73ec78ffe12260"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2), (18)–(23), finite bilocal correlators",
+      "statement": "The sum of square roots of absolute finite bilocal correlators does not exceed one.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–V, entanglement swapping examples and noise",
+      "statement": "The swapping models and thresholds have the reported violation and robustness properties.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BilocalBranc11.edge_budget",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the endpoint sum and difference budget at an individual hidden source."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BilocalBranc11.bilocal_inequality",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses product weights, bounded central responses and a two-term root inequality."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the bilocal model, its inequalities and entanglement-swapping predictions.",
+      "boundary": "The principal square-root inequality holds for the exact finite factorized source model and bounded conditional correlators. General measures and quantum-network optima remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BilocalBranc11.bilocal_inequality",
+          "coverage": "restricted",
+          "note": "Uses product weights, bounded central responses and a two-term root inequality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BilocalBranc11.edge_budget",
+          "coverage": "restricted",
+          "note": "Bounds the endpoint sum and difference budget at an individual hidden source."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the noise trade-offs of the swapping schemes.",
+      "boundary": "The finite bilocal witness is exact. Detection and visibility benchmarks remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

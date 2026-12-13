@@ -1,0 +1,44 @@
+{
+  "paper_id": "AnyQubitSelf12",
+  "source_sha256": "601dde3ae7a296e2d4212b2b0d2392cae0340f8e238dcee3946a0c032904901b",
+  "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147",
+  "dimensions": {
+    "math": {
+      "target": "Verify the ideal relations and the robust device-independent self-test.",
+      "boundary": "Both target equalities and the squared-state norm are exact for arbitrary real Schmidt coefficients. State inference and the quantitative robustness bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_relations": {
+              "coverage": "restricted",
+              "note": "Checks both equalities for the actual coordinate Pauli actions."
+            },
+            "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_norm": {
+              "coverage": "restricted",
+              "note": "Computes the norm by summing over both qubit outputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

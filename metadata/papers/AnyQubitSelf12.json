@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "Tzyh Haur Yang",
+    "Miguel Navascues"
+  ],
+  "year": "2012",
+  "cite_key": "YangNavascues2012AnyQubit",
+  "doi": "10.1103/physreva.87.050102",
+  "summary": "The two ideal tilted CHSH state-vector equations in finite Schmidt coordinates.",
+  "id": "AnyQubitSelf12",
+  "title": "Robust Self Testing of Unknown Quantum Systems into Any Entangled Two-Qubit States",
+  "arxiv_id": "1210.4409",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1210.4409v2",
+    "version": "v2",
+    "sha256": "601dde3ae7a296e2d4212b2b0d2392cae0340f8e238dcee3946a0c032904901b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (4), ideal two-qubit target",
+      "statement": "The real Schmidt target satisfies the two Pauli vector equalities and has the expected norm.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, robust unknown-state certification",
+      "statement": "Near-maximal tilted Bell scores imply the stated local-isometry and robustness conclusions.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_relations",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks both equalities for the actual coordinate Pauli actions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the norm by summing over both qubit outputs."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ideal relations and the robust device-independent self-test.",
+      "boundary": "Both target equalities and the squared-state norm are exact for arbitrary real Schmidt coefficients. State inference and the quantitative robustness bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_norm",
+          "coverage": "restricted",
+          "note": "Computes the norm by summing over both qubit outputs."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_relations",
+          "coverage": "restricted",
+          "note": "Checks both equalities for the actual coordinate Pauli actions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

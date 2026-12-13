@@ -1,0 +1,125 @@
+{
+  "authors": [
+    "Shyam Sundar Mahato",
+    "A. K. Pan"
+  ],
+  "year": "2022",
+  "cite_key": "MahatoPan2022SeqNetwork",
+  "doi": "10.1103/physreva.106.042218",
+  "summary": "Exact Kraus normalization and off-diagonal contraction for a weak observer.",
+  "id": "SeqNetwork22",
+  "title": "Sharing nonlocality in quantum network by unbounded sequential observers",
+  "arxiv_id": "2212.14325",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.14325v1",
+    "version": "v1",
+    "sha256": "71c15607d89570e39cf9184b6bddf02e7b1e09b1acd4704e9e24542f41cf895b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (14)–(19), one fixed two-outcome setting",
+      "statement": "The two weak Kraus operators give normalized effects and preserve diagonal blocks while multiplying off-diagonal blocks by the residual coherence factor.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, multi-observer network sequences",
+      "statement": "The symmetric and asymmetric networks have the claimed observer limits and families of violations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.effects_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "Squares both Kraus operators and verifies completeness."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.channel_block_formula",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the summed two-branch map into its four blocks."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.coherence_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the common factor as the square root of one minus squared strength."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the sequential-observer network formulas and sharing bounds.",
+      "boundary": "The fixed-setting measurement completeness and diagonal/off-diagonal map are exact. Input averaging, network optimization and unbounded sharing remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.channel_block_formula",
+          "coverage": "restricted",
+          "note": "Expands the summed two-branch map into its four blocks."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.coherence_factor",
+          "coverage": "restricted",
+          "note": "Identifies the common factor as the square root of one minus squared strength."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.effects_complete",
+          "coverage": "restricted",
+          "note": "Squares both Kraus operators and verifies completeness."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify unbounded sharing in the stated network families.",
+      "boundary": "The single-observer rule is proved. Observer and network growth analyses remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the sharpness trade-offs and network requirements.",
+      "boundary": "The exact weak-observer coherence coefficient is proved. Full-network thresholds and observer limits remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.channel_block_formula",
+          "coverage": "restricted",
+          "note": "Expands the summed two-branch map into its four blocks."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.coherence_factor",
+          "coverage": "restricted",
+          "note": "Identifies the common factor as the square root of one minus squared strength."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SeqNetwork22.effects_complete",
+          "coverage": "restricted",
+          "note": "Squares both Kraus operators and verifies completeness."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

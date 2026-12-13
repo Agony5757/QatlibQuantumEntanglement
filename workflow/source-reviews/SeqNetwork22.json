@@ -1,0 +1,80 @@
+{
+  "paper_id": "SeqNetwork22",
+  "source_sha256": "71c15607d89570e39cf9184b6bddf02e7b1e09b1acd4704e9e24542f41cf895b",
+  "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147",
+  "dimensions": {
+    "math": {
+      "target": "Verify the sequential-observer network formulas and sharing bounds.",
+      "boundary": "The fixed-setting measurement completeness and diagonal/off-diagonal map are exact. Input averaging, network optimization and unbounded sharing remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SeqNetwork22.effects_complete": {
+              "coverage": "restricted",
+              "note": "Squares both Kraus operators and verifies completeness."
+            },
+            "QatlibQuantumEntanglement.Papers.SeqNetwork22.channel_block_formula": {
+              "coverage": "restricted",
+              "note": "Expands the summed two-branch map into its four blocks."
+            },
+            "QatlibQuantumEntanglement.Papers.SeqNetwork22.coherence_factor": {
+              "coverage": "restricted",
+              "note": "Identifies the common factor as the square root of one minus squared strength."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify unbounded sharing in the stated network families.",
+      "boundary": "The single-observer rule is proved. Observer and network growth analyses remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the sharpness trade-offs and network requirements.",
+      "boundary": "The exact weak-observer coherence coefficient is proved. Full-network thresholds and observer limits remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SeqNetwork22.effects_complete": {
+              "coverage": "restricted",
+              "note": "Squares both Kraus operators and verifies completeness."
+            },
+            "QatlibQuantumEntanglement.Papers.SeqNetwork22.channel_block_formula": {
+              "coverage": "restricted",
+              "note": "Expands the summed two-branch map into its four blocks."
+            },
+            "QatlibQuantumEntanglement.Papers.SeqNetwork22.coherence_factor": {
+              "coverage": "restricted",
+              "note": "Identifies the common factor as the square root of one minus squared strength."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
