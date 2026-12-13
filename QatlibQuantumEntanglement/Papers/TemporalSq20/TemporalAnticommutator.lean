@@ -16,7 +16,7 @@ ArXiv:2007.00458v2, Eqs. (2.3)–(2.6).
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.TemporalSqueez20
+namespace QatlibQuantumEntanglement.Papers.TemporalSq20
 
 open Matrix
 
@@ -76,4 +76,4 @@ theorem temporal_im_eq_zero (ρ A B : Matrix I I ℂ) (hρ : ρ.IsHermitian)
   norm_num [Complex.mul_im,Complex.div_re,Complex.div_im]
   linarith
 
-end QatlibQuantumEntanglement.Papers.TemporalSqueez20
+end QatlibQuantumEntanglement.Papers.TemporalSq20

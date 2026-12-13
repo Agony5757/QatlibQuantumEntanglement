@@ -1,6 +1,6 @@
 module
 
-import QatlibQuantumEntanglement.Papers.TemporalSqueez20.TemporalAnticommutator
+import QatlibQuantumEntanglement.Papers.TemporalSq20.TemporalAnticommutator
 import QatlibQuantumEntanglement.Papers.DetectZoo02.LossAssignedChsh
 import QatlibQuantumEntanglement.Papers.ChannelCompat17.CompatibleJointBell
 import QatlibQuantumEntanglement.Papers.TraceDyn22.EffectiveTracePart
@@ -12,8 +12,8 @@ import QatlibQuantumEntanglement.Papers.FourSetting07.FourSettingLocalTable
 open QatlibQuantumEntanglement.Papers Matrix
 
 example {I : Type*} [Fintype I] [DecidableEq I] (ρ A B : Matrix I I ℂ) :
-    TemporalSqueez20.temporal ρ A B = (1/2 : ℂ) * (ρ * (A*B+B*A)).trace :=
-  TemporalSqueez20.temporal_eq ρ A B
+    TemporalSq20.temporal ρ A B = (1/2 : ℂ) * (ρ * (A*B+B*A)).trace :=
+  TemporalSq20.temporal_eq ρ A B
 
 example (η : ℝ) (hη : 0 < η) :
     2 < η^2*(2*Real.sqrt 2)+2*(1-η)^2 ↔ 2/(1+Real.sqrt 2) < η :=

@@ -204,7 +204,7 @@ public import QatlibQuantumEntanglement.Papers.SymWit09.Covariance
 public import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 public import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 public import QatlibQuantumEntanglement.Papers.SymWit09.TransposedObservable
-public import QatlibQuantumEntanglement.Papers.TemporalSqueez20.TemporalAnticommutator
+public import QatlibQuantumEntanglement.Papers.TemporalSq20.TemporalAnticommutator
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
 public import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
