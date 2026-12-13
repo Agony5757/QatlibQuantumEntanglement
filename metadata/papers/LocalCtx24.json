@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Lucas E. A. Porto",
+    "Gabriel Ruffolo",
+    "Rafael Rabelo",
+    "Marcelo Terra Cunha",
+    "Pawel Kurzynski"
+  ],
+  "year": "2024",
+  "cite_key": "PortoEtAl2024LocalContextual",
+  "doi": "10.1088/1367-2630/ad7167",
+  "summary": "A finite convex-mixture derivation of the normalized contextuality trade-off from vertex cases.",
+  "id": "LocalCtx24",
+  "title": "Trade-off relations between Bell nonlocality and local Kochen-Specker contextuality in generalized Bell scenarios",
+  "arxiv_id": "2405.02964",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.02964v2",
+    "version": "v2",
+    "sha256": "81b3ea589f0f068ee4edfae41822cbe49167ade0e9109bb71f09166f96babc4a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3 Result 1 and §4 Eqs. (13)–(16), finite vertex mixture",
+      "statement": "The stipulated disjoint score violations at vertices give a combined bound and a maximal-score consequence.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Result 3 and Appendices A–C",
+      "statement": "The concrete NSND vertices and fraction conditions give the claimed equivalence and scenario limits.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalCtx24.tradeoff_of_vertex_cases",
+      "claims": [
+        "c001"
+      ],
+      "note": "Averages the pointwise score budget of the two vertex cases."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalCtx24.contextuality_le_of_bell_max",
+      "claims": [
+        "c001"
+      ],
+      "note": "A Bell score equal to one forces the other score to be nonpositive."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalCtx24.score_le_mixing_weight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each normalized functional is bounded by the candidate nonclassical mixing weight."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Bell and contextuality trade-off, its fraction form and changed scenarios.",
+      "boundary": "The combined affine bound and extremal consequence hold for every explicitly classified finite vertex mixture. The component-mixing bound is checked. The NSND vertex classification and the full fraction equivalence remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalCtx24.contextuality_le_of_bell_max",
+          "coverage": "restricted",
+          "note": "A Bell score equal to one forces the other score to be nonpositive."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalCtx24.score_le_mixing_weight",
+          "coverage": "restricted",
+          "note": "Each normalized functional is bounded by the candidate nonclassical mixing weight."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalCtx24.tradeoff_of_vertex_cases",
+          "coverage": "restricted",
+          "note": "Averages the pointwise score budget of the two vertex cases."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "26c829402c8cad3b521f2969080366835d93ca46"
+  }
+}

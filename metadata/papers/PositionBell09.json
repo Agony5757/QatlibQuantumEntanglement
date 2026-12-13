@@ -1,0 +1,129 @@
+{
+  "authors": [
+    "J. Kiukas",
+    "R. F. Werner"
+  ],
+  "year": "2009",
+  "cite_key": "KiukasWerner2009PositionBell",
+  "doi": "10.1063/1.3447736",
+  "summary": "Exact central algebra of two idempotent position projections.",
+  "id": "PositionBell09",
+  "title": "Maximal violation of Bell inequalities by position measurements",
+  "arxiv_id": "0912.3740",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0912.3740v1",
+    "version": "v1",
+    "sha256": "d8f103e915a2a0a74176bacfd3be38d517afd8454b30a74053c5dd0027230add"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(7), two projection algebra",
+      "statement": "The central difference square commutes with both projections and its product with its complement gives the negative commutator square.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV and Propositions 1–2",
+      "statement": "The spatial observable and limiting-state constructions reach maximal CHSH correlations and behave as reported.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.central_comm_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Directly checks the first projection multiplication."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.central_comm_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Symmetry exchanges the two projections."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.observation_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows that the signed outcome is involutory."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.observation_commutator",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the factor-four conversion."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.commutator_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "The noncommutative polynomial reduces to the stated central expression."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the projection algebra, spatial realization and CHSH saturation.",
+      "boundary": "The central idempotent-pair expression, involutory observation and commutator square are checked for arbitrary unital rings. Continuous positions, spectral decomposition and CHSH saturation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.central_comm_left",
+          "coverage": "full",
+          "note": "Directly checks the first projection multiplication."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.central_comm_right",
+          "coverage": "full",
+          "note": "Symmetry exchanges the two projections."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.commutator_square",
+          "coverage": "full",
+          "note": "The noncommutative polynomial reduces to the stated central expression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.observation_commutator",
+          "coverage": "full",
+          "note": "Verifies the factor-four conversion."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PositionBell09.observation_square",
+          "coverage": "full",
+          "note": "Shows that the signed outcome is involutory."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the dilation-invariant and limiting-state constructions.",
+      "boundary": "The algebra holds before taking limits. The limiting continuous states and their stated support remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "26c829402c8cad3b521f2969080366835d93ca46"
+  }
+}

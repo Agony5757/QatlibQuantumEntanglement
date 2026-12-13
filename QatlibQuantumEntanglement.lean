@@ -24,6 +24,7 @@ public import QatlibQuantumEntanglement.Papers.BellAssump24.FactorizedCorrelator
 public import QatlibQuantumEntanglement.Papers.BellDiag05.QubitBellOptimization
 public import QatlibQuantumEntanglement.Papers.BellDiag21.MidpointDecomposition
 public import QatlibQuantumEntanglement.Papers.BellPoly25.DickePairOptimization
+public import QatlibQuantumEntanglement.Papers.Bilateral22.BilateralPauliNoise
 public import QatlibQuantumEntanglement.Papers.BlindGraph23.ColorProjectors
 public import QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
 public import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
@@ -76,10 +77,12 @@ public import QatlibQuantumEntanglement.Papers.GaussGme24.CovarianceBoundary
 public import QatlibQuantumEntanglement.Papers.GenuineXWit15.CutDecomposition
 public import QatlibQuantumEntanglement.Papers.GhzDeath08.DephasedGhz
 public import QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection
+public import QatlibQuantumEntanglement.Papers.GhzTailor19.GhzModularCorrelators
 public import QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell
 public import QatlibQuantumEntanglement.Papers.GraphError09.GraphErrorProjector
 public import QatlibQuantumEntanglement.Papers.HardyBell10.HardyChsh
 public import QatlibQuantumEntanglement.Papers.HepBell09.HadronSingletCorrelation
+public import QatlibQuantumEntanglement.Papers.HomogBell11.AffineHomogenization
 public import QatlibQuantumEntanglement.Papers.IncompatLhv15.ParentMeasurement
 public import QatlibQuantumEntanglement.Papers.InvTsirel14.SpectralBellBound
 public import QatlibQuantumEntanglement.Papers.InverseMap15.RestrictedAdjoint
@@ -89,6 +92,7 @@ public import QatlibQuantumEntanglement.Papers.LhvEntangled14.FiniteLocalPolytop
 public import QatlibQuantumEntanglement.Papers.LiangBell08.BinaryMomentCoordinates
 public import QatlibQuantumEntanglement.Papers.LightLevels26.CollectiveVariance
 public import QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit
+public import QatlibQuantumEntanglement.Papers.LocalCtx24.ContextualTradeoff
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
 public import QatlibQuantumEntanglement.Papers.LocalUnitary25.AffineReductions
 public import QatlibQuantumEntanglement.Papers.LogicalBell12.WeightedLogicalBound
@@ -132,6 +136,7 @@ public import QatlibQuantumEntanglement.Papers.PhBell07.WernerExample
 public import QatlibQuantumEntanglement.Papers.PhotonChsh22.SequentialPhaseGame
 public import QatlibQuantumEntanglement.Papers.PhotonPair15.IdealPolarizationChsh
 public import QatlibQuantumEntanglement.Papers.PhysTsirel11.FiniteTensorRealization
+public import QatlibQuantumEntanglement.Papers.PositionBell09.ProjectionCommutator
 public import QatlibQuantumEntanglement.Papers.PptApprox09.TensorPower
 public import QatlibQuantumEntanglement.Papers.PptBell99.PptChsh
 public import QatlibQuantumEntanglement.Papers.PptChanCost26.RankFeasibility
@@ -174,6 +179,7 @@ public import QatlibQuantumEntanglement.Papers.SpaOptimal13.Optimality
 public import QatlibQuantumEntanglement.Papers.SpectralCglmp25.ModularBellBound
 public import QatlibQuantumEntanglement.Papers.SpinChsh23.SpinPairScores
 public import QatlibQuantumEntanglement.Papers.SpinMoments23.CenteredMoments
+public import QatlibQuantumEntanglement.Papers.SpinOneChsh25.SpinOneObservables
 public import QatlibQuantumEntanglement.Papers.StabBell20.PairedStabilizerBell
 public import QatlibQuantumEntanglement.Papers.StabilizerNpt22.LocalPhase
 public import QatlibQuantumEntanglement.Papers.StrengthBell09.OrthogonalProductChsh
@@ -191,12 +197,14 @@ public import QatlibQuantumEntanglement.Papers.TensorWit14.Indecomposability
 public import QatlibQuantumEntanglement.Papers.TensorWit14.SeparableInputs
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Spanning
 public import QatlibQuantumEntanglement.Papers.TransBell13.CyclicTwoBodyCorrelations
+public import QatlibQuantumEntanglement.Papers.TropicalBell24.ClosedWalkPotential
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BipartiteCriterion
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
 public import QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares
 public import QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest
+public import QatlibQuantumEntanglement.Papers.VerticalBell07.VerticalSchmidtScore
 public import QatlibQuantumEntanglement.Papers.WeakBell25.WeakPhaseChsh
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.IdentityShift
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.PartialTransposeShift

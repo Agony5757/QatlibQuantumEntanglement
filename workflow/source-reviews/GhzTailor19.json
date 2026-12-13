@@ -1,0 +1,52 @@
+{
+  "paper_id": "GhzTailor19",
+  "source_sha256": "8226c6180dd8eee865ca10019385147b240bcac2bc8a10ae9f8317bd29f5caea",
+  "library_commit": "26c829402c8cad3b521f2969080366835d93ca46",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Fourier reformulation and the GHZ-tailored Bell bounds.",
+      "boundary": "The finite product, modular probability indicator and norm bound are exact for arbitrary dimension and finite weights. The full quantum optimization, multipartite local bounds and GHZ realizations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzTailor19.deterministic_product": {
+              "coverage": "full",
+              "note": "Multiplies the powers at the actual deterministic local outcomes."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzTailor19.modular_sum": {
+              "coverage": "full",
+              "note": "The finite geometric series gives either the dimension or zero."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzTailor19.modular_indicator": {
+              "coverage": "full",
+              "note": "Normalizing by the positive dimension gives exactly the event indicator."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzTailor19.correlation_norm_le": {
+              "coverage": "full",
+              "note": "The norm of each outcome phase is one and normalized averaging preserves the bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
