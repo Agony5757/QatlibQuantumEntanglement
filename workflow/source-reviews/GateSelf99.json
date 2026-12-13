@@ -1,0 +1,87 @@
+{
+  "paper_id": "GateSelf99",
+  "source_sha256": "5e5a1ec01f843d8481e3a7bf6897dd353c52a6a6996e70adb0fae768f26d1a6e",
+  "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac",
+  "dimensions": {
+    "math": {
+      "target": "Verify ideal rotation probabilities and the gate-family self-testing claims.",
+      "boundary": "For the ideal projection eigenspaces the calculated phase and return probability are exact. The converse and the robustness arguments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GateSelf99.gate_power": {
+              "coverage": "restricted",
+              "note": "Computes the repeated gate on both orthogonal eigenspaces."
+            },
+            "QatlibQuantumEntanglement.Papers.GateSelf99.weighted_phase_probability": {
+              "coverage": "restricted",
+              "note": "Computes the norm-square of the ideal pole amplitude."
+            },
+            "QatlibQuantumEntanglement.Papers.GateSelf99.repeated_return_probability": {
+              "coverage": "restricted",
+              "note": "Recovers the exact expected diagonal return expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reliability and fault-tolerance scaling.",
+      "boundary": "The exact power identity holds at every finite repetition. Fault-tolerance scaling remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify repeated gate tests and universal circuit constructions.",
+      "boundary": "Repeating the ideal gate gives the precise phase action and return probability. Universal circuit constructions and fault tolerance remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GateSelf99.gate_power": {
+              "coverage": "restricted",
+              "note": "Computes the repeated gate on both orthogonal eigenspaces."
+            },
+            "QatlibQuantumEntanglement.Papers.GateSelf99.weighted_phase_probability": {
+              "coverage": "restricted",
+              "note": "Computes the norm-square of the ideal pole amplitude."
+            },
+            "QatlibQuantumEntanglement.Papers.GateSelf99.repeated_return_probability": {
+              "coverage": "restricted",
+              "note": "Recovers the exact expected diagonal return expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify experimental equation counts and error tolerances.",
+      "boundary": "Every ideal repetition has the exact return expression. Test counts and tolerance requirements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

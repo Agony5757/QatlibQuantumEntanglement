@@ -1,0 +1,66 @@
+{
+  "paper_id": "CtxSelfRand24",
+  "source_sha256": "cd44e0c2336a80ddb5e23f255609b630eb85ee77ad1dc1e678c3820b3af09bc5",
+  "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac",
+  "dimensions": {
+    "math": {
+      "target": "Verify contextuality self-testing and the ideal outcome state.",
+      "boundary": "The finite cq state with common environment blocks is positive and has the claimed trace and environment marginal. Contextuality saturation and robustness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_apply": {
+              "coverage": "restricted",
+              "note": "Computes the outcome blocks directly."
+            },
+            "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_pos": {
+              "coverage": "restricted",
+              "note": "Preserves positivity of the finite cq matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.CtxSelfRand24.environment_marginal": {
+              "coverage": "restricted",
+              "note": "Derives the environment matrix after ignoring the outcome."
+            },
+            "QatlibQuantumEntanglement.Papers.CtxSelfRand24.cqState_trace": {
+              "coverage": "restricted",
+              "note": "Checks the normalized trace identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the multi-round behavior and randomness expansion.",
+      "boundary": "The ideal one-round state is exact. The many-round and asymptotic analysis remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the secure randomness and protocol resource guarantees.",
+      "boundary": "The normalized fixed-environment factorization is exact. The adversarial security and randomness consumption bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

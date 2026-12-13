@@ -1,0 +1,111 @@
+{
+  "authors": [
+    "Jean-Daniel Bancal",
+    "Kai Redeker",
+    "Pavel Sekatski",
+    "Wenjamin Rosenfeld",
+    "Nicolas Sangouard"
+  ],
+  "year": "2018",
+  "cite_key": "BancalEtAl2018FiniteSelf",
+  "doi": "10.22331/q-2021-03-02-401",
+  "summary": "The exact normalized averaging step for the finite CHSH fidelity certificate.",
+  "id": "FiniteSelf18",
+  "title": "Self-testing with finite statistics enabling the certification of a quantum network link",
+  "arxiv_id": "1812.09117",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1812.09117v4",
+    "version": "v4",
+    "sha256": "e2fe3bab44c6bc6b2fbe1ec1626d30d40bc3a0064f107071e7b9d2e86280f707"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (4) and Appendix B.4 Eqs. (33), (40)",
+      "statement": "Normalized averaging commutes with score conversion and lower-bounds the mean fidelity certificate by the certificate at the mean score.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§V–VII and Appendix B, device extraction and confidence",
+      "statement": "The reported device and experimental estimates have the stated finite-statistical guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FiniteSelf18.average_chsh",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the affine score conversion under normalized averaging."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FiniteSelf18.fidelityBound_average",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Jensen for the precise maximum of an affine function and a constant."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the self-test and finite-statistics fidelity guarantee.",
+      "boundary": "The affine score conversion and Jensen step for the displayed bound are exact. Operator certification, confidence and experimental assumptions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FiniteSelf18.average_chsh",
+          "coverage": "restricted",
+          "note": "Verifies the affine score conversion under normalized averaging."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FiniteSelf18.fidelityBound_average",
+          "coverage": "restricted",
+          "note": "Proves Jensen for the precise maximum of an affine function and a constant."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the statistical convergence and finite confidence bounds.",
+      "boundary": "The algebraic average works at every finite size. Confidence and limit analysis remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify fidelity confidence and the reported experimental performance.",
+      "boundary": "The finite fidelity certificate is averaged exactly. The experimental confidence calculation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FiniteSelf18.average_chsh",
+          "coverage": "restricted",
+          "note": "Verifies the affine score conversion under normalized averaging."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FiniteSelf18.fidelityBound_average",
+          "coverage": "restricted",
+          "note": "Proves Jensen for the precise maximum of an affine function and a constant."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

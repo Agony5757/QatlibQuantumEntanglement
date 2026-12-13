@@ -1,0 +1,121 @@
+{
+  "authors": [
+    "Ivan Šupić",
+    "Remigiusz Augusiak",
+    "Alexia Salavrakos",
+    "Antonio Acín"
+  ],
+  "year": "2015",
+  "cite_key": "SupicEtAl2015ChainSelf",
+  "doi": "10.1088/1367-2630/18/3/035013",
+  "summary": "The finite chained deterministic bound and the exact ideal cosine construction.",
+  "id": "ChainSelf15",
+  "title": "Self-testing protocols based on the chained Bell inequalities",
+  "arxiv_id": "1511.09220",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1511.09220v2",
+    "version": "v2",
+    "sha256": "39f1213da4dcf4855c4c35ee64df256d38761186f6666b70c6f5d8080597b57f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3), (6)–(8), deterministic path and ideal planar measurements",
+      "statement": "An opposite closing sign gives the finite local bound, and the even Bell state with the prescribed planar directions yields the stated exact score.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, robust self-testing and randomness",
+      "statement": "The unknown-device and protocol bounds have the stated dimensions and scaling.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.deterministic_chain_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finds a changed sign and removes one possible two-unit edge."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.planeCorrelation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the actual even Bell Born correlation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.planeScore_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the sum on the equally spaced measurements."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.plane_closes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the source's opposite closing direction at the chosen increment."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify chained nonlocality bounds and robust self-testing.",
+      "boundary": "The deterministic bound and actual ideal planar score and closing sign are exact. The general quantum upper bound and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.deterministic_chain_le",
+          "coverage": "restricted",
+          "note": "Finds a changed sign and removes one possible two-unit edge."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.planeCorrelation_eq",
+          "coverage": "restricted",
+          "note": "Uses the actual even Bell Born correlation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.planeScore_eq",
+          "coverage": "restricted",
+          "note": "Evaluates the sum on the equally spaced measurements."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainSelf15.plane_closes",
+          "coverage": "restricted",
+          "note": "Verifies the source's opposite closing direction at the chosen increment."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify device-error scaling in the number of settings.",
+      "boundary": "The exact hypotheses and result hold for every finite setting count. Robust scaling is open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the cryptographic and randomness performance of the chained tests.",
+      "boundary": "The ideal score is exact. Device-independent security and randomness guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

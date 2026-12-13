@@ -1,0 +1,123 @@
+{
+  "authors": [
+    "Mirjam Weilenmann",
+    "Roger Colbeck"
+  ],
+  "year": "2020",
+  "cite_key": "WeilenmannColbeck2020TheorySelf",
+  "doi": "10.1103/physrevlett.125.060406",
+  "summary": "The exact local payoff for each of the four adaptive CHSH variants.",
+  "id": "TheorySelf20",
+  "title": "Self-testing of physical theories, or, is quantum theory optimal with respect to some information-processing task?",
+  "arxiv_id": "2003.00349",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2003.00349v5",
+    "version": "v5",
+    "sha256": "032cd4384570c00b21fc36e9bda4ec59a6dd45809828a3ff48897d568ad28be4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Adaptive CHSH table, uniform finite questions",
+      "statement": "Every listed variant has the same sharp local winning probability, and adapting the variant to a common local label preserves its upper bound.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Following sections, quantum and general theories",
+      "statement": "The game produces the stated comparisons and theory-optimality conclusions.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.wins_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the local endpoint maximum over all four variants."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.wins_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "Produces a three-win strategy for every listed version."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.mixtures_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Averages a label-dependent version and responses."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify adaptive CHSH and theory-comparison bounds.",
+      "boundary": "The four local payoffs and the adaptive local mixture bound are exact. Quantum and other GPT optima remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.mixtures_le",
+          "coverage": "restricted",
+          "note": "Averages a label-dependent version and responses."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.wins_attains",
+          "coverage": "restricted",
+          "note": "Produces a three-win strategy for every listed version."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.wins_le",
+          "coverage": "restricted",
+          "note": "Checks the local endpoint maximum over all four variants."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify information-processing performance under alternative causal resources.",
+      "boundary": "The finite local performance is exactly three quarters. The adaptive quantum/GPT resource comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.mixtures_le",
+          "coverage": "restricted",
+          "note": "Averages a label-dependent version and responses."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.wins_attains",
+          "coverage": "restricted",
+          "note": "Produces a three-win strategy for every listed version."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TheorySelf20.wins_le",
+          "coverage": "restricted",
+          "note": "Checks the local endpoint maximum over all four variants."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

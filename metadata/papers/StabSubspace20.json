@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Owidiusz Makuta",
+    "Remigiusz Augusiak"
+  ],
+  "year": "2020",
+  "cite_key": "MakutaAugusiak2020StabSubspace",
+  "doi": "10.1088/1367-2630/abee40",
+  "summary": "The positive fixed-space characterization of finite commuting stabilizers.",
+  "id": "StabSubspace20",
+  "title": "Self-testing maximally-dimensional genuinely entangled subspaces within the stabilizer formalism",
+  "arxiv_id": "2012.01164",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.01164v2",
+    "version": "v2",
+    "sha256": "4e6d2c12bc7be1f6408b514f396a65eddf988ed34b4d82889bc71c0aa9cc95d5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eq. (9), stabilized fixed spaces",
+      "statement": "The positive stabilizer projector fixes the generator's positive eigenspace, and commuting idempotents give the common fixed space.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, GME subspaces, dimension and self-testing",
+      "statement": "The stabilized spaces have the reported dimension, entanglement and self-testing conclusions.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabSubspace20.positivePart_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Squares the actual half-sum with an involution."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabSubspace20.positivePart_fixed",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the one-generator eigenspace exactly."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StabSubspace20.common_fixed",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the fixed space of a finite commuting product."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the stabilized subspace, its entanglement and dimension.",
+      "boundary": "The single-generator projector and the fixed-space intersection for finite commuting idempotents are exact. Dimension, genuine entanglement and Bell certification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabSubspace20.common_fixed",
+          "coverage": "restricted",
+          "note": "Identifies the fixed space of a finite commuting product."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabSubspace20.positivePart_fixed",
+          "coverage": "restricted",
+          "note": "Identifies the one-generator eigenspace exactly."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StabSubspace20.positivePart_idempotent",
+          "coverage": "restricted",
+          "note": "Squares the actual half-sum with an involution."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the scalable subspace families and maximal dimension.",
+      "boundary": "The fixed-space statement is uniform in finite list length. The dimension growth and extremal family classification remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

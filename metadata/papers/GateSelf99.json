@@ -1,0 +1,129 @@
+{
+  "authors": [
+    "Wim van Dam",
+    "Frederic Magniez",
+    "Michele Mosca",
+    "Miklos Santha"
+  ],
+  "year": "1999",
+  "cite_key": "VanDamEtAl1999GateSelf",
+  "doi": "10.1145/335305.335402",
+  "summary": "Exact powers and computational basis return probabilities for the ideal phase gate.",
+  "id": "GateSelf99",
+  "title": "Self-Testing of Universal and Fault-Tolerant Sets of Quantum Gates",
+  "arxiv_id": "quant-ph/9904108",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/9904108v2",
+    "version": "v2",
+    "sha256": "5e5a1ec01f843d8481e3a7bf6897dd353c52a6a6996e70adb0fae768f26d1a6e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and Theorem 1, ideal gate repetition",
+      "statement": "The ideal phase gate has the displayed computational basis return probability after each repetition.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, characterization, robustness and universality",
+      "statement": "The ideal tests certify unknown gate families with the reported circuit and resource guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.gate_power",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the repeated gate on both orthogonal eigenspaces."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.weighted_phase_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the norm-square of the ideal pole amplitude."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.repeated_return_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Recovers the exact expected diagonal return expression."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify ideal rotation probabilities and the gate-family self-testing claims.",
+      "boundary": "For the ideal projection eigenspaces the calculated phase and return probability are exact. The converse and the robustness arguments remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.gate_power",
+          "coverage": "restricted",
+          "note": "Computes the repeated gate on both orthogonal eigenspaces."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.repeated_return_probability",
+          "coverage": "restricted",
+          "note": "Recovers the exact expected diagonal return expression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.weighted_phase_probability",
+          "coverage": "restricted",
+          "note": "Computes the norm-square of the ideal pole amplitude."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the reliability and fault-tolerance scaling.",
+      "boundary": "The exact power identity holds at every finite repetition. Fault-tolerance scaling remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify repeated gate tests and universal circuit constructions.",
+      "boundary": "Repeating the ideal gate gives the precise phase action and return probability. Universal circuit constructions and fault tolerance remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.gate_power",
+          "coverage": "restricted",
+          "note": "Computes the repeated gate on both orthogonal eigenspaces."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.repeated_return_probability",
+          "coverage": "restricted",
+          "note": "Recovers the exact expected diagonal return expression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GateSelf99.weighted_phase_probability",
+          "coverage": "restricted",
+          "note": "Computes the norm-square of the ideal pole amplitude."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify experimental equation counts and error tolerances.",
+      "boundary": "Every ideal repetition has the exact return expression. Test counts and tolerance requirements remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

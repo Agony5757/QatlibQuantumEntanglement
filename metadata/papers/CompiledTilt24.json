@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Arthur Mehta",
+    "Connor Paddock",
+    "Lewis Wooltorton"
+  ],
+  "year": "2024",
+  "cite_key": "MehtaEtAl2024CompiledTilt",
+  "doi": "10.4230/lipics.tqc.2025.8",
+  "summary": "Exact sum and difference extractor algebra for finite Bob observables.",
+  "id": "CompiledTilt24",
+  "title": "Self-testing in the compiled setting via tilted-CHSH inequalities",
+  "arxiv_id": "2406.04986",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.04986v3",
+    "version": "v3",
+    "sha256": "d256774afc67c250584e1223a4e40245bc23800c18bf0429dacb9f18d6ce69e6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3.16), (4.7)–(4.8), Bob extractor algebra",
+      "statement": "The two rescaled combinations square to the normalization terms with opposite anticommutator signs and obey exact anticommutation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 3.5 and §IV, compiled soundness",
+      "statement": "The compiled game has the reported computational and robust certification guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompiledTilt24.extractor_squares",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applies the finite involution expansion after rescaling."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CompiledTilt24.extractor_anticommutator",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands the sum-difference products and cancels using the involution equations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the compiled tilted-CHSH bounds and extraction.",
+      "boundary": "Both squared extractor identities and exact anticommutation hold for involutive Bob observables. Compiled pseudo-expectation and soundness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompiledTilt24.extractor_anticommutator",
+          "coverage": "restricted",
+          "note": "Expands the sum-difference products and cancels using the involution equations."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CompiledTilt24.extractor_squares",
+          "coverage": "restricted",
+          "note": "Applies the finite involution expansion after rescaling."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the security parameter bounds and robust scaling.",
+      "boundary": "The extractor identities are parameter exact. Computational soundness and security-parameter behavior remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac"
+  }
+}

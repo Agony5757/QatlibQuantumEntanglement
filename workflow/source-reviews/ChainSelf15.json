@@ -1,0 +1,66 @@
+{
+  "paper_id": "ChainSelf15",
+  "source_sha256": "39f1213da4dcf4855c4c35ee64df256d38761186f6666b70c6f5d8080597b57f",
+  "library_commit": "070346699abefa8b41d6c47cdf0adcdceced08ac",
+  "dimensions": {
+    "math": {
+      "target": "Verify chained nonlocality bounds and robust self-testing.",
+      "boundary": "The deterministic bound and actual ideal planar score and closing sign are exact. The general quantum upper bound and robustness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ChainSelf15.deterministic_chain_le": {
+              "coverage": "restricted",
+              "note": "Finds a changed sign and removes one possible two-unit edge."
+            },
+            "QatlibQuantumEntanglement.Papers.ChainSelf15.planeCorrelation_eq": {
+              "coverage": "restricted",
+              "note": "Uses the actual even Bell Born correlation."
+            },
+            "QatlibQuantumEntanglement.Papers.ChainSelf15.planeScore_eq": {
+              "coverage": "restricted",
+              "note": "Evaluates the sum on the equally spaced measurements."
+            },
+            "QatlibQuantumEntanglement.Papers.ChainSelf15.plane_closes": {
+              "coverage": "restricted",
+              "note": "Verifies the source's opposite closing direction at the chosen increment."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify device-error scaling in the number of settings.",
+      "boundary": "The exact hypotheses and result hold for every finite setting count. Robust scaling is open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the cryptographic and randomness performance of the chained tests.",
+      "boundary": "The ideal score is exact. Device-independent security and randomness guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
