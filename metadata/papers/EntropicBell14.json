@@ -1,0 +1,94 @@
+{
+  "authors": [
+    "Zeng-Bing Chen",
+    "Yao Fu",
+    "Yu-Kang Zhao"
+  ],
+  "year": "2014",
+  "cite_key": "ChenEtAl2014EntropicBell",
+  "doi": "10.1103/physreva.90.022124",
+  "summary": "The discrete joint and conditional entropy identity for finite binned quadratures.",
+  "id": "EntropicBell14",
+  "title": "Violations of entropic Bell inequalities with coarse-grained quadrature measurements for continuous-variable states",
+  "arxiv_id": "1409.0437",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1409.0437v1",
+    "version": "v1",
+    "sha256": "78bc450d1082c36b3edb64f41e87dd82d02940cd4524df5dc8f533debaed95d2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4), (6), binned Shannon conditional entropy",
+      "statement": "The discrete conditional entropy is nonnegative and is the difference of joint and marginal entropies.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (9)–(10) and the continuous model",
+      "statement": "The coarse quadrature measurements give the reported continuous-variable entropic violations and detection comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every logarithm of a nonzero conditional weight contributes with the correct sign."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_eq_joint_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands each conditional logarithm and the marginalization sum, including zero cells."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the entropic Bell inequality and the continuous quadrature examples.",
+      "boundary": "Conditional Shannon entropy is nonnegative in the finite model and equals joint entropy minus marginal entropy, with zero joint weights allowed. The continuous-state model and violations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_eq_joint_sub",
+          "coverage": "full",
+          "note": "Expands each conditional logarithm and the marginalization sum, including zero cells."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_nonneg",
+          "coverage": "full",
+          "note": "Every logarithm of a nonzero conditional weight contributes with the correct sign."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the coarse detector resolution and experimental comparisons.",
+      "boundary": "The finite entropy algebra holds at arbitrary bin counts. The numerical detector resolution and experimental setting claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}

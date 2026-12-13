@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "Carlos Cardoso-Isidoro",
+    "Enrique J. Galvez"
+  ],
+  "year": "2025",
+  "cite_key": "CardosoIsidoroGalvez2025FullBloch",
+  "summary": "Full Cartesian Bloch correlations and same-great-circle saturation of the even Bell state.",
+  "id": "FullBloch25",
+  "title": "Clauser-Horne-Shimony-Holt Bell-inequality Violability with the Full Poincaré-Bloch Sphere",
+  "arxiv_id": "2512.23550",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.23550v1",
+    "version": "v1",
+    "sha256": "06cb7beabf07e620dede5044ef9396feb0984f7f4afef0c84f3b41e430b2654a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (30), §II.C, even Bell state",
+      "statement": "The even Bell state has the displayed correlation matrix and reaches the same-great-circle CHSH upper value.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Remaining detector and Bell-state comparisons",
+      "statement": "The other basis combinations and entangled states have the reported correlations, optima and experimental behavior.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullBloch25.correlation_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The actual complex two-qubit trace evaluates the three signed Cartesian coordinates."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullBloch25.score_abs_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "The signed Bob axis reflection preserves the Euclidean radii and gives the full vector bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullBloch25.score_great_circle",
+      "claims": [
+        "c001"
+      ],
+      "note": "The explicit planar directions reach the exact value 2√2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the full Poincaré–Bloch model and its comparison across Bell states and detector bases.",
+      "boundary": "The actual even Bell projector gives the signed Cartesian Bloch pairing. The four-setting bound is valid on the full local unit balls and the specified planar settings attain it. The other Bell states and quantitative cross-basis comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullBloch25.correlation_eq",
+          "coverage": "restricted",
+          "note": "The actual complex two-qubit trace evaluates the three signed Cartesian coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullBloch25.score_abs_bound",
+          "coverage": "restricted",
+          "note": "The signed Bob axis reflection preserves the Euclidean radii and gives the full vector bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullBloch25.score_great_circle",
+          "coverage": "restricted",
+          "note": "The explicit planar directions reach the exact value 2√2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the optical basis choices and measured comparisons.",
+      "boundary": "The theoretical even-Bell calculation is exact. Numerical and optical equipment performance claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c"
+  }
+}

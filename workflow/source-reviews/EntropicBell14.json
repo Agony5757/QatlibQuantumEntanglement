@@ -1,0 +1,51 @@
+{
+  "paper_id": "EntropicBell14",
+  "source_sha256": "78bc450d1082c36b3edb64f41e87dd82d02940cd4524df5dc8f533debaed95d2",
+  "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the entropic Bell inequality and the continuous quadrature examples.",
+      "boundary": "Conditional Shannon entropy is nonnegative in the finite model and equals joint entropy minus marginal entropy, with zero joint weights allowed. The continuous-state model and violations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_nonneg": {
+              "coverage": "full",
+              "note": "Every logarithm of a nonzero conditional weight contributes with the correct sign."
+            },
+            "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_eq_joint_sub": {
+              "coverage": "full",
+              "note": "Expands each conditional logarithm and the marginalization sum, including zero cells."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the coarse detector resolution and experimental comparisons.",
+      "boundary": "The finite entropy algebra holds at arbitrary bin counts. The numerical detector resolution and experimental setting claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

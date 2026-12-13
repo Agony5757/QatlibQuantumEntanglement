@@ -1,0 +1,65 @@
+{
+  "paper_id": "ConeProj21",
+  "source_sha256": "99412ec905021024c7d97c7ef71a2cdf2b4599168c839d55805679fc33373c98",
+  "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the constrained facet transfer and Bell inequality examples.",
+      "boundary": "Finite ray pairing and the equality set transfer exactly. Injective coordinate transport gives the actual codimension-one projected kernel. The full polyhedral facet characterization and computed examples remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConeProj21.projected_ray_pairing": {
+              "coverage": "full",
+              "note": "Actual matrix and vector duality proves the equality."
+            },
+            "QatlibQuantumEntanglement.Papers.ConeProj21.projected_ray_face": {
+              "coverage": "full",
+              "note": "All original nonpositive pairings and equality indices carry over."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConeProj21.projected_kernel": {
+              "coverage": "restricted",
+              "note": "The original normal span is pulled back under the injective coordinate map."
+            },
+            "QatlibQuantumEntanglement.Papers.ConeProj21.projected_range_finrank": {
+              "coverage": "restricted",
+              "note": "Rank–nullity gives the exact projected rank."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the efficiency of searching for constrained inequalities.",
+      "boundary": "The derived rank statement reduces coordinate dimension. Enumeration performance and the reported examples remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

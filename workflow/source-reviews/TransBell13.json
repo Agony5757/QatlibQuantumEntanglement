@@ -1,0 +1,59 @@
+{
+  "paper_id": "TransBell13",
+  "source_sha256": "bb58a43344f9ce29c63c427938327aecd481629941ab9f5c6675872725511741",
+  "library_commit": "b3912fcd97ba162869349738680ca12d03495b6c",
+  "dimensions": {
+    "math": {
+      "target": "Verify the finite translation-reduced Bell correlators and polytope results.",
+      "boundary": "One-body and fixed-displacement correlations are invariant under translation. Reversing the displacement exchanges the two settings. Summing over displacements gives the exact collective product. The facet and violation classifications remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TransBell13.translated_sum": {
+              "coverage": "restricted",
+              "note": "A cyclic shift permutes the one-body sum."
+            },
+            "QatlibQuantumEntanglement.Papers.TransBell13.translated_correlation": {
+              "coverage": "restricted",
+              "note": "Simultaneously shifting all sites leaves the fixed-distance sum unchanged."
+            },
+            "QatlibQuantumEntanglement.Papers.TransBell13.reversed_correlation": {
+              "coverage": "restricted",
+              "note": "Exchange of the configurations reverses the displacement exactly."
+            },
+            "QatlibQuantumEntanglement.Papers.TransBell13.summed_displacement": {
+              "coverage": "restricted",
+              "note": "Summing all separations yields the full product of single-site sums."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the finite enumeration and quantum searches.",
+      "boundary": "The formalized equalities reduce the coordinate description. The enumeration and numeric cost comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
