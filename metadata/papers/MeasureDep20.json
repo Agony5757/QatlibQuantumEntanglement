@@ -1,0 +1,163 @@
+{
+  "authors": [
+    "Michael J. W. Hall",
+    "Cyril Branciard"
+  ],
+  "year": "2020",
+  "cite_key": "HallBranciard2020MeasureDep",
+  "doi": "10.1103/physreva.102.052228",
+  "summary": "The four-label measurement-dependent model achieving the relaxed CHSH value.",
+  "id": "MeasureDep20",
+  "title": "Measurement-dependence cost for Bell nonlocality: causal vs retrocausal models",
+  "arxiv_id": "2007.11903",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2007.11903v1",
+    "version": "v1",
+    "sha256": "3e41b3ef346e2a331a4c423c18164cde5fde06fa97084cd3dd304581fab16772"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (24), (27)–(30), Table I, symmetric construction",
+      "statement": "Four mutually permuted setting distributions give the score 4−8p and the stated mutual information cost.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (27)–(30), resource of the given construction",
+      "statement": "The symmetric model of the source reaches the corresponding binary-log information cost.",
+      "aspects": [
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§III–V, optimality and causal ordering",
+      "statement": "The construction costs are minimal among their specified causal models and obey the reported strict orderings.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.local_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each designated-loss sign table factors into local Boolean functions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.conditional_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "All conditional weights are nonnegative in the physical parameter interval."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.conditional_rows",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each of the four hidden weight rows sums to one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.setting_marginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uniform label mixing makes the setting marginal uniform."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.win_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "At every setting the single forbidden parity has conditional mass p."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.chshScore_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The actual sum of conditional win probabilities gives exactly 4−8p."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.rowInfo_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Expands the information of the four-entry row and simplifies its three equal terms."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the finite optimal-model construction and the causal classes.",
+      "boundary": "The actual local response tables, uniform setting marginal, single loss and achieved CHSH score are exact. The entropy row has the stated cost. Proving the global minima for each causal class remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.chshScore_eq",
+          "coverage": "partial_support",
+          "note": "The actual sum of conditional win probabilities gives exactly 4−8p."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.conditional_nonneg",
+          "coverage": "partial_support",
+          "note": "All conditional weights are nonnegative in the physical parameter interval."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.conditional_rows",
+          "coverage": "partial_support",
+          "note": "Each of the four hidden weight rows sums to one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.local_parity",
+          "coverage": "partial_support",
+          "note": "Each designated-loss sign table factors into local Boolean functions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.setting_marginal",
+          "coverage": "partial_support",
+          "note": "Uniform label mixing makes the setting marginal uniform."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.win_probability",
+          "coverage": "partial_support",
+          "note": "At every setting the single forbidden parity has conditional mass p."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the minimum mutual information over the allowed causal structures.",
+      "boundary": "The attained row information cost of the symmetric construction is exact. The converse costs and comparisons between causal structures remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDep20.rowInfo_eq",
+          "coverage": "restricted",
+          "note": "Expands the information of the four-entry row and simplifies its three equal terms."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d"
+  }
+}

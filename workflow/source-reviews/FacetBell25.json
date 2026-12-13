@@ -1,0 +1,58 @@
+{
+  "paper_id": "FacetBell25",
+  "source_sha256": "a5000df9e924a9103b80a9a8546a400ab1b0555950c9f6f5ee5464dd5b1763d7",
+  "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the collective deterministic reduction and the optimized facet Bell inequalities.",
+      "boundary": "Finite site signs satisfy the exact two correction inequalities, and removing the diagonal recovers the collective two-site expression. Existence of all extreme configurations and numerical optimizing facets remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FacetBell25.sameSite_bounds": {
+              "coverage": "restricted",
+              "note": "Uses the exact two local sign identities and sums their absolute values."
+            },
+            "QatlibQuantumEntanglement.Papers.FacetBell25.offDiagonal_eq_collective": {
+              "coverage": "restricted",
+              "note": "Proves that the product of collective sums minus the diagonal is the off-diagonal observable."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the reported behavior of optimal Bell ratios as the number of parties grows.",
+      "boundary": "The deterministic inequalities are valid for every finite site count. The asymptotic quantum and classical optimum ratios remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the gradient optimization and its computational comparisons.",
+      "boundary": "The finite deterministic geometry is checked. The iterative run and performance claims remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

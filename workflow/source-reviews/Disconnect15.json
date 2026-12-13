@@ -1,0 +1,76 @@
+{
+  "paper_id": "Disconnect15",
+  "source_sha256": "4d7d429c059e9345124d09e2a55dd16ef67efc5422451eb10106c46401f54e1a",
+  "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the channel construction and estimator behavior.",
+      "boundary": "The binary channel composes exactly, and the explicit Bernoulli output probability and limiting output are proved. The van Dam protocol and the efficient estimator's variance remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Disconnect15.channel_probability": {
+              "coverage": "full",
+              "note": "The conditional matrix is nonnegative and has row sum one in the probability range."
+            },
+            "QatlibQuantumEntanglement.Papers.Disconnect15.channel_comp": {
+              "coverage": "full",
+              "note": "Two successive binary channels multiply correlations."
+            },
+            "QatlibQuantumEntanglement.Papers.Disconnect15.iterate_eq_channel": {
+              "coverage": "full",
+              "note": "Repeating a channel raises its correlation to the number of steps."
+            },
+            "QatlibQuantumEntanglement.Papers.Disconnect15.output_one": {
+              "coverage": "full",
+              "note": "Computes the exact output probability after averaging the two signed input probabilities."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the disconnected limit and the source estimator transition.",
+      "boundary": "Each conditional output tends to one half for |c|<1. The variance limit and efficiency at and around the threshold remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Disconnect15.tendsto_disconnected": {
+              "coverage": "full",
+              "note": "Power convergence gives a constant output limit for both inputs and outputs."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify sample count, communication, and estimator efficiency.",
+      "boundary": "The fixed channel transition is formalized. The communication cost and optimality of the exponent-dependent estimator remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

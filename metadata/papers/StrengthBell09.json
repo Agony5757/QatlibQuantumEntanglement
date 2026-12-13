@@ -1,0 +1,103 @@
+{
+  "authors": [
+    "Pavel Lougovski",
+    "S. J. van Enk"
+  ],
+  "year": "2009",
+  "cite_key": "LougovskiVanEnk2009StrengthBell",
+  "doi": "10.1103/physreva.80.034302",
+  "summary": "The exact orthogonal local product-disk CHSH bound and its finite convex extension.",
+  "id": "StrengthBell09",
+  "title": "Strengthened Bell Inequalities for Entanglement Verification",
+  "arxiv_id": "0908.0267",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0908.0267v2",
+    "version": "v2",
+    "sha256": "49321a35b1edc702526d1d63cb6f9a6f3ca6684ca4d2f743d642ed6e2a3e374b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and the strengthened separability bound",
+      "statement": "For orthogonal local component pairs the separable CHSH value is bounded by √2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (7)–(14) and the random-state comparisons",
+      "statement": "The spectral, fidelity and negativity relations give the strengthened verification statistics.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StrengthBell09.product_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two disk constraints and a two-coordinate Cauchy–Schwarz identity give the actual bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StrengthBell09.productScore_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "A unit disk pair attains √2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StrengthBell09.finite_separable_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite nonnegative mixtures preserve the product bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify strengthened CHSH entanglement criteria and comparative performance.",
+      "boundary": "The orthogonal local disk model has sharp √2 product bound and the same bound for normalized finite mixtures. The operator-level assumptions, negativity criterion and numerical comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StrengthBell09.finite_separable_abs_le",
+          "coverage": "restricted",
+          "note": "Finite nonnegative mixtures preserve the product bound."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StrengthBell09.productScore_attained",
+          "coverage": "restricted",
+          "note": "A unit disk pair attains √2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StrengthBell09.product_abs_le",
+          "coverage": "restricted",
+          "note": "The two disk constraints and a two-coordinate Cauchy–Schwarz identity give the actual bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d"
+  }
+}

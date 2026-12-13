@@ -1,0 +1,59 @@
+{
+  "paper_id": "AlmostQuant23",
+  "source_sha256": "d7074ac04a5dc1fd56c0fb62d0d8d5a8010e8386687c14e6b7948e4c24c6ac28",
+  "library_commit": "5fd16e61b3da84fd05335c6cf6600e7c7375986d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the almost-quantum moment construction and face obstructions.",
+      "boundary": "Every finite matrix word model gives the actual positive Gram matrix, with exact entries, word-product consistency and normalization. The almost-quantum facial characterizations and device-independent applications remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_posSemidef": {
+              "coverage": "full",
+              "note": "The state actions form columns of an actual Gram matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_apply": {
+              "coverage": "full",
+              "note": "Each entry equals the expectation of the corresponding ordered word product."
+            },
+            "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_equal_of_word_product": {
+              "coverage": "full",
+              "note": "Operator equality forces exact equality of the selected moment entries."
+            },
+            "QatlibQuantumEntanglement.Papers.AlmostQuant23.moment_identity": {
+              "coverage": "full",
+              "note": "The empty word has diagonal entry one for a normalized state."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the device-independent randomness and nonlocal-game resource comparisons.",
+      "boundary": "The basic finite Gram data are exact. The operational optimality and randomness statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
