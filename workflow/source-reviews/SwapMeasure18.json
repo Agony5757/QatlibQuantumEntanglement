@@ -1,0 +1,55 @@
+{
+  "paper_id": "SwapMeasure18",
+  "source_sha256": "aeed204f0a84170976bfa509a449baf2113b0d7c3c47851ad9b114b4575f4b80",
+  "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca",
+  "dimensions": {
+    "math": {
+      "target": "Verify ideal and robust entangled measurement certification.",
+      "boundary": "The conditional amplitude and probability formulas hold exactly for any finite middle measurement vector. Inverse and robust certification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_eq": {
+              "coverage": "restricted",
+              "note": "Computes the contraction over both middle indices."
+            },
+            "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_probability": {
+              "coverage": "restricted",
+              "note": "Computes the squared norm after summing outer indices."
+            },
+            "QatlibQuantumEntanglement.Papers.SwapMeasure18.qubit_probability": {
+              "coverage": "restricted",
+              "note": "Specializes the result to the ideal qubit Bell measurement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify robustness benchmarks for noisy entangled measurements.",
+      "boundary": "The ideal qubit outcome probability is one quarter. Robust numerical benchmarks remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "paper_id": "SepBiloc22",
+  "source_sha256": "9f659dcb23db0737c33a241ec169dfd02aaa70cfc53c77490b6292585bd9f87e",
+  "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca",
+  "dimensions": {
+    "math": {
+      "target": "Verify the bilocal Werner calculation and reported optimization.",
+      "boundary": "A normalized two-source Cartesian counterexample refutes Eq. (2.5). The finite unnormalized correlator score cannot reach 4.0642. The corrected quantum optimization remains open.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SepBiloc22.displayedI_counterexample": {
+              "coverage": "partial_support",
+              "note": "Two ideal even Bell sources with Cartesian measurements give Born zero and displayed four."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le": {
+              "coverage": "partial_support",
+              "note": "Bounds the unnormalized four-term groups independently and then sums their square roots."
+            },
+            "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound": {
+              "coverage": "partial_support",
+              "note": "The printed constant contradicts the resulting algebraic upper bound."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the visibility domain for the reported one-separable-source violations.",
+      "boundary": "The printed optimal constant is ruled out by the stated score normalization. The corrected visibility region remains open.",
+      "claims": {
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le": {
+              "coverage": "partial_support",
+              "note": "Bounds the unnormalized four-term groups independently and then sums their square roots."
+            },
+            "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound": {
+              "coverage": "partial_support",
+              "note": "The printed constant contradicts the resulting algebraic upper bound."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

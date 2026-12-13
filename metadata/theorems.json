@@ -4212,6 +4212,54 @@
     "statement": "theorem score_le_of_pairing_bounds : ∀ {E : Type u_1} [inst : SeminormedAddCommGroup E] [InnerProductSpace ℝ E] (b₁ b₂ b₃ b₄ : E) (lam z : Fin 3 → ℝ),\n  ‖b₁‖ = 1 →\n    ‖b₂‖ = 1 →\n      ‖b₃‖ = 1 →\n        ‖b₄‖ = 1 →\n          (∀ (i : Fin 3), 0 ≤ lam i) →\n            (∀ (i : Fin 3), z i ≤ lam i * ‖QatlibQuantumEntanglement.Papers.ElegantBound24.groups b₁ b₂ b₃ b₄ i‖) →\n              ∑ i, z i ≤ 4 * √(∑ i, lam i ^ 2)",
     "statement_sha256": "3429b2ded2719c3ae309d148da1c8af58030fa318f87543821f46a280cee8780"
   },
+  "QatlibQuantumEntanglement.Papers.ElegantMulti22.complex_step": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantMulti22/MabkRecursion.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantMulti22.MabkRecursion",
+    "note": "Adding one site multiplies the complex form by the site's complex\nmeasurement pair and the coefficient in (2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElegantMulti22"
+      }
+    ],
+    "statement": "theorem complex_step : ∀ (a a' : ℝ) (v : ℝ × ℝ),\n  QatlibQuantumEntanglement.Papers.ElegantMulti22.complexValue\n      (QatlibQuantumEntanglement.Papers.ElegantMulti22.step a a' v) =\n    (1 - Complex.I) / 2 * (↑a + ↑a' * Complex.I) * QatlibQuantumEntanglement.Papers.ElegantMulti22.complexValue v",
+    "statement_sha256": "210094971be94f5fd29d28443219c1eac916201650c83ff19fc10391c51ce196"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic_abs": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantMulti22/MabkRecursion.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantMulti22.MabkRecursion",
+    "note": "For every number of sites both deterministic components have magnitude one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElegantMulti22"
+      }
+    ],
+    "statement": "theorem deterministic_abs : ∀ (sites : List (Bool × Bool)),\n  |(QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic sites).1| = 1 ∧\n    |(QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic sites).2| = 1",
+    "statement_sha256": "457b84daea9c6dec3b78fd4d2e21526cb0f6a533b7109d3e2ed60c0cbfdefed8"
+  },
+  "QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic_attains": {
+    "file": "QatlibQuantumEntanglement/Papers/ElegantMulti22/MabkRecursion.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ElegantMulti22.MabkRecursion",
+    "note": "The local upper bound one is attained for every number of sites.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElegantMulti22"
+      }
+    ],
+    "statement": "theorem deterministic_attains : ∀ (n : ℕ), (QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic (List.replicate n (true, true))).1 = 1",
+    "statement_sha256": "1461d1a9ca85ec07cd1ffdb0bb35f2d4620f60f4bce862b75a042ab678778792"
+  },
   "QatlibQuantumEntanglement.Papers.EnhRealign20.limitingWitness_scalar_min": {
     "file": "QatlibQuantumEntanglement/Papers/EnhRealign20/CorrelationComparison.lean",
     "module": "QatlibQuantumEntanglement.Papers.EnhRealign20.CorrelationComparison",
@@ -4739,6 +4787,86 @@
     ],
     "statement": "theorem error_lower_bound : ∀ (t u v : Fin 3 → ℝ),\n  |t 1| ≤ |t 0| →\n    |t 2| ≤ |t 1| →\n      ∑ i, u i ^ 2 = 1 →\n        ∑ i, v i ^ 2 = 1 →\n          ∑ i, u i * v i = 0 →\n            (2 - |t 0| - |t 1|) / 4 ≤ QatlibQuantumEntanglement.Papers.FullNetKey26.twoBasisError t u v",
     "statement_sha256": "714de61cfdd8423024ca62eb38b7e57cc82eaa374c29d19e23347a9eec4ea4a2"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetwork21.constant_endpoints": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetwork21/EndpointIndependence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetwork21.EndpointIndependence",
+    "note": "Each deterministic table independently factors at the endpoints.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetwork21"
+      }
+    ],
+    "statement": "theorem constant_endpoints : ∀ (k a c : Bool),\n  ∑ b, QatlibQuantumEntanglement.Papers.FullNetwork21.constantOutputs k a b c =\n    (if a = k then 1 else 0) * if c = k then 1 else 0",
+    "statement_sha256": "16b3c8b42404725a5464286d2e7eb4558d5a16e5922c2c2d491d0d00f73fc24d"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetwork21.constant_source": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetwork21/EndpointIndependence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetwork21.EndpointIndependence",
+    "note": "Each deterministic triple is itself realized with a single classical\nlabel and a deterministic two-party response on the other source.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetwork21"
+      }
+    ],
+    "statement": "theorem constant_source : ∀ (k a b c : Bool),\n  QatlibQuantumEntanglement.Papers.FullNetwork21.constantOutputs k a b c =\n    QatlibQuantumEntanglement.Papers.FullNetwork21.mixedSource (fun x => 1) (fun a x => if a = k then 1 else 0)\n      (fun b c x => if b = k ∧ c = k then 1 else 0) a b c",
+    "statement_sha256": "4e5547021e8a8bdaaa43f42221d7f889b0f2e0d82429c1a84bdc5c7e2533c10c"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetwork21.endpoints_factorize": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetwork21/EndpointIndependence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetwork21.EndpointIndependence",
+    "note": "After the central outcome is discarded, the two endpoint outcome\nweights factor in any such finite independent-source model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetwork21"
+      }
+    ],
+    "statement": "theorem endpoints_factorize : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} {L : Type u_4} [inst : Fintype B] [inst_1 : Fintype L] (p : L → ℝ)\n  (left : A → L → ℝ) (right : B → C → L → ℝ) (r : C → ℝ),\n  (∀ (c : C) (i : L), ∑ b, right b c i = r c) →\n    ∀ (a : A) (c : C),\n      ∑ b, QatlibQuantumEntanglement.Papers.FullNetwork21.mixedSource p left right a b c = (∑ i, p i * left a i) * r c",
+    "statement_sha256": "6b8dfe63ec192c16346a643aab17b1d1390bba41d8f69fd8ac85b5a1f8858930"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetwork21.mixture_endpoint_gap": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetwork21/EndpointIndependence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetwork21.EndpointIndependence",
+    "note": "The uniform mixture fails endpoint independence even though both\ndeterministic tables in it have independent endpoint outcomes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetwork21"
+      }
+    ],
+    "statement": "theorem mixture_endpoint_gap : have p := fun a b c =>\n  (QatlibQuantumEntanglement.Papers.FullNetwork21.constantOutputs false a b c +\n      QatlibQuantumEntanglement.Papers.FullNetwork21.constantOutputs true a b c) /\n    2;\n∑ b, p true b true ≠ (∑ b, ∑ c, p true b c) * ∑ a, ∑ b, p a b true",
+    "statement_sha256": "8c8e4454e6fa565c1bad35b088aa8ac5dc8aa66930e7760e02effe7975453864"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetwork21.mixture_endpoint_values": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetwork21/EndpointIndependence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetwork21.EndpointIndependence",
+    "note": "The uniform mixture has both endpoint marginals one half but joint\nmass one half at the common positive outcome.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetwork21"
+      }
+    ],
+    "statement": "theorem mixture_endpoint_values : have p := fun a b c =>\n  (QatlibQuantumEntanglement.Papers.FullNetwork21.constantOutputs false a b c +\n      QatlibQuantumEntanglement.Papers.FullNetwork21.constantOutputs true a b c) /\n    2;\n∑ b, p true b true = 1 / 2 ∧ ∑ b, ∑ c, p true b c = 1 / 2 ∧ ∑ a, ∑ b, p a b true = 1 / 2",
+    "statement_sha256": "f85261a12696da7d8aaa2ee2bc07a37857e7fb6f5c0bbf9c14ecbef6890c1337"
   },
   "QatlibQuantumEntanglement.Papers.FullSpanWit15.span_eq_top_iff_positive_face_trivial": {
     "file": "QatlibQuantumEntanglement/Papers/FullSpanWit15/SpanningFace.lean",
@@ -8429,6 +8557,54 @@
     "statement": "theorem target_normalized : ∀ (n : ℕ), ∑ u, ∑ v, QatlibQuantumEntanglement.Papers.ParallelChsh16.target u v ^ 2 = 1",
     "statement_sha256": "b9d2ac30eed594181dbbfaf5a816cd64ac1885aff9863c98a880313371e49267"
   },
+  "QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/ParallelTilt16/ParallelTiltedTargets.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ParallelTilt16.ParallelTiltedTargets",
+    "note": "The total square norm of the product reference state is one whenever\neach individual pair is normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelTilt16"
+      }
+    ],
+    "statement": "theorem amplitude_normalized : ∀ {K : Type u_1} [inst : Fintype K] [inst_1 : DecidableEq K] (c s : K → ℝ),\n  (∀ (i : K), c i ^ 2 + s i ^ 2 = 1) → ∑ u, QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude c s u ^ 2 = 1",
+    "statement_sha256": "ffe9d13713691b9f80a1da37802d4a7bb31413501cd211af78fd7072a21b8a2b"
+  },
+  "QatlibQuantumEntanglement.Papers.ParallelTilt16.mismatch_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/ParallelTilt16/ParallelTiltedTargets.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ParallelTilt16.ParallelTiltedTargets",
+    "note": "If any observed pair has mismatched bits, the parallel Schmidt\namplitude vanishes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelTilt16"
+      }
+    ],
+    "statement": "theorem mismatch_zero : ∀ {K : Type u_1} [inst : Fintype K] (c s : K → ℝ) (u : K → Bool × Bool) (i : K),\n  (u i).1 ≠ (u i).2 → QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude c s u = 0",
+    "statement_sha256": "6fedc8f742a630b19bba2a21bb6547eeb1e379f5f92a741e0d3fd198bc1c857e"
+  },
+  "QatlibQuantumEntanglement.Papers.ParallelTilt16.update_amplitude": {
+    "file": "QatlibQuantumEntanglement/Papers/ParallelTilt16/ParallelTiltedTargets.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ParallelTilt16.ParallelTiltedTargets",
+    "note": "Replacing one pair multiplies its new local amplitude by the unchanged\nproduct over the other pairs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelTilt16"
+      }
+    ],
+    "statement": "theorem update_amplitude : ∀ {K : Type u_1} [inst : Fintype K] [inst_1 : DecidableEq K] (c s : K → ℝ) (u : K → Bool × Bool) (i : K)\n  (b : Bool × Bool),\n  QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude c s (Function.update u i b) =\n    QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target (c i) (s i) b *\n      ∏ j ∈ Finset.univ.erase i, QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target (c j) (s j) (u j)",
+    "statement_sha256": "d874d267f1dcefb222ac2585e0222b6f24b10ab065c35a3f72d9ddfd1a6bcebf"
+  },
   "QatlibQuantumEntanglement.Papers.ParityBell20.cosine_score": {
     "file": "QatlibQuantumEntanglement/Papers/ParityBell20/PhaseParityExamples.lean",
     "module": "QatlibQuantumEntanglement.Papers.ParityBell20.PhaseParityExamples",
@@ -11143,6 +11319,38 @@
     "statement": "theorem trace_replica_eq_output_purity : ∀ {I : Type u_1} {J : Type u_2} {K : Type u_3} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : Fintype K]\n  [inst_3 : DecidableEq J] [DecidableEq I] (V : K → Matrix J I ℂ) (X : Matrix I I ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X X *\n        QatlibQuantumEntanglement.Papers.RenyiPpt08.replicaOperator V).trace =\n    (QatlibQuantumEntanglement.Papers.RenyiPpt08.krausOutput V X ^ 2).trace",
     "statement_sha256": "ea74b6a957ca8104a8c4797a40d23532fd565e82d6408f8ac2578d7729e0dd42"
   },
+  "QatlibQuantumEntanglement.Papers.RobustGame24.perfect_iff_zero_losing": {
+    "file": "QatlibQuantumEntanglement/Papers/RobustGame24/PerfectGameSupport.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RobustGame24.PerfectGameSupport",
+    "note": "A normalized strategy is perfect precisely when every losing\nanswer at every positive-weight question has zero mass.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustGame24"
+      }
+    ],
+    "statement": "theorem perfect_iff_zero_losing : ∀ {Q : Type u_1} {A : Type u_2} [inst : Fintype Q] [inst_1 : Fintype A] (μ : Q → ℝ) (p : Q → A → ℝ)\n  (accept : Q → A → Bool),\n  ∑ q, μ q = 1 →\n    (∀ (q : Q), ∑ a, p q a = 1) →\n      (∀ (q : Q), 0 ≤ μ q) →\n        (∀ (q : Q) (a : A), 0 ≤ p q a) →\n          (QatlibQuantumEntanglement.Papers.RobustGame24.winValue μ p accept = 1 ↔\n            ∀ (q : Q) (a : A), 0 < μ q → accept q a = false → p q a = 0)",
+    "statement_sha256": "6d3ce51af7ef7a78753795fdfbfeda6905f447a121027782f063eb075787311c"
+  },
+  "QatlibQuantumEntanglement.Papers.RobustGame24.score_partition": {
+    "file": "QatlibQuantumEntanglement/Papers/RobustGame24/PerfectGameSupport.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RobustGame24.PerfectGameSupport",
+    "note": "The normalized joint question and answer distribution has total score\none when the two complementary scores are added.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustGame24"
+      }
+    ],
+    "statement": "theorem score_partition : ∀ {Q : Type u_1} {A : Type u_2} [inst : Fintype Q] [inst_1 : Fintype A] (μ : Q → ℝ) (p : Q → A → ℝ)\n  (accept : Q → A → Bool),\n  ∑ q, μ q = 1 →\n    (∀ (q : Q), ∑ a, p q a = 1) →\n      QatlibQuantumEntanglement.Papers.RobustGame24.winValue μ p accept +\n          QatlibQuantumEntanglement.Papers.RobustGame24.lossValue μ p accept =\n        1",
+    "statement_sha256": "246c391f583a5461b8fe38e42107e30fa31fbf9e5c0aaeffd952963600711599"
+  },
   "QatlibQuantumEntanglement.Papers.RobustSvet24.bipartitionScore_abs_le": {
     "file": "QatlibQuantumEntanglement/Papers/RobustSvet24/SvetlichnyThreeParty.lean",
     "module": "QatlibQuantumEntanglement.Papers.RobustSvet24.SvetlichnyThreeParty",
@@ -11238,6 +11446,54 @@
     ],
     "statement": "theorem printed_radicals_at_zero : have t := 0;\n2 * (√(1 - t) + √(1 + t)) ≠ 4 * √2",
     "statement_sha256": "69a8da17d3356e8b0282d9d71e1e38fac09ae337271d3d163365a686b643ef0b"
+  },
+  "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le": {
+    "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SepBiloc22.WernerCorrelationNormalization",
+    "note": "With the paper's unnormalized settings, even the algebraic bound for\nthe sum of radicals is four. Signs within each correlator group may be\nabsorbed into the four bounded terms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SepBiloc22"
+      }
+    ],
+    "statement": "theorem algebraic_score_le : ∀ (a b : Fin 4 → ℝ),\n  (∀ (i : Fin 4), |a i| ≤ 1) →\n    (∀ (i : Fin 4), |b i| ≤ 1) →\n      √|QatlibQuantumEntanglement.Papers.SepBiloc22.sumCorrelators a| +\n          √|QatlibQuantumEntanglement.Papers.SepBiloc22.sumCorrelators b| ≤\n        4",
+    "statement_sha256": "d60dcb1a733f369d3f621574c39f0f664389a29816f96ae9dfce5936a32acd29"
+  },
+  "QatlibQuantumEntanglement.Papers.SepBiloc22.displayedI_counterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SepBiloc22.WernerCorrelationNormalization",
+    "note": "For two actual even Bell sources and Bob's product observable Z ⊗ Z,\nthe Born score for matching Z on Alice and X on Charlie is zero. The\ndisplayed factorization assigns the same setting tuple the value four.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SepBiloc22"
+      }
+    ],
+    "statement": "theorem displayedI_counterexample : have z := ![0, 0, 1];\nhave x := ![1, 0, 0];\nhave φ := QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector;\nhave born :=\n  4 *\n    (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) φ φ *\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumEntanglement.Papers.FullBloch25.observable z)\n              (QatlibQuantumEntanglement.Papers.FullBloch25.observable z))\n            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumEntanglement.Papers.FullBloch25.observable z)\n              (QatlibQuantumEntanglement.Papers.FullBloch25.observable x))).trace.re;\nborn = 0 ∧\n  (QatlibQuantumEntanglement.Papers.SepBiloc22.displayedI ![0, 0, 2] ![2, 0, 0] fun i j =>\n      if i = 2 ∧ j = 2 then 1 else 0) =\n    4",
+    "statement_sha256": "956cf63027a5db8cc1b6b7c98f96bd1e3dc2b3c27a01696f98d1a8ea4895aa50"
+  },
+  "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SepBiloc22.WernerCorrelationNormalization",
+    "note": "The numerical optimum printed in §III exceeds the algebraic bound\nfor any eight bounded correlator terms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SepBiloc22"
+      }
+    ],
+    "statement": "theorem printed_optimum_exceeds_bound : ∀ (a b : Fin 4 → ℝ),\n  (∀ (i : Fin 4), |a i| ≤ 1) →\n    (∀ (i : Fin 4), |b i| ≤ 1) →\n      √|QatlibQuantumEntanglement.Papers.SepBiloc22.sumCorrelators a| +\n          √|QatlibQuantumEntanglement.Papers.SepBiloc22.sumCorrelators b| ≠\n        4.0642",
+    "statement_sha256": "1e671107974a5ba43d855b684116a4cf4485c7cbefa58b563d5f95d9c75b6c71"
   },
   "QatlibQuantumEntanglement.Papers.SepMeasureNet26.jointEffect_pos": {
     "file": "QatlibQuantumEntanglement/Papers/SepMeasureNet26/AdaptiveSeparableEffects.lean",
@@ -12246,6 +12502,54 @@
     "statement": "theorem not_ppt_of_locally_noncommuting_stabilizers : ∀ {A : Type u_2} {B : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] {P Q : Matrix A A ℂ} {R S : Matrix B B ℂ},\n  P.conjTranspose * P = 1 →\n    Q.conjTranspose * Q = 1 →\n      R.conjTranspose * R = 1 →\n        S.conjTranspose * S = 1 →\n          ∀ {c : ℂ},\n            c ≠ 1 →\n              P * Q = c • (Q * P) →\n                ∀ {ρ : Matrix (A × B) (A × B) ℂ},\n                  ρ.trace = 1 →\n                    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P R * ρ = ρ →\n                      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) Q S * ρ = ρ →\n                        ¬(Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef ρ).PosSemidef",
     "statement_sha256": "9020255b4702f09ce1a392fef38625063f5db7b83219e3b66b0d331dbdfb14c2"
   },
+  "QatlibQuantumEntanglement.Papers.StarShare26.independent_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/StarShare26/StarSourceFactorization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.StarShare26.StarSourceFactorization",
+    "note": "Independent normalized branches give total mass one for the full network.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StarShare26"
+      }
+    ],
+    "statement": "theorem independent_normalized : ∀ {N : Type u_1} [inst : Fintype N] [inst_1 : DecidableEq N] {Ω : N → Type u_2} [inst_2 : (i : N) → Fintype (Ω i)]\n  (p : (i : N) → Ω i → ℝ), (∀ (i : N), ∑ l, p i l = 1) → ∑ hidden, ∏ i, p i (hidden i) = 1",
+    "statement_sha256": "eb2eb27e4ce7a3be79457546b10b5c187d738b9c385be14fdd68bdf35dda8a4f"
+  },
+  "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_abs_le": {
+    "file": "QatlibQuantumEntanglement/Papers/StarShare26/StarSourceFactorization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.StarShare26.StarSourceFactorization",
+    "note": "The absolute correlator of the independent model remains in the unit\ninterval when each branch response is bounded and each source is normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StarShare26"
+      }
+    ],
+    "statement": "theorem starMoment_abs_le : ∀ {N : Type u_1} [inst : Fintype N] [inst_1 : DecidableEq N] {Ω : N → Type u_2} [inst_2 : (i : N) → Fintype (Ω i)]\n  (p correlation : (i : N) → Ω i → ℝ),\n  (∀ (i : N) (l : Ω i), 0 ≤ p i l) →\n    (∀ (i : N), ∑ l, p i l = 1) →\n      (∀ (i : N) (l : Ω i), |correlation i l| ≤ 1) →\n        |QatlibQuantumEntanglement.Papers.StarShare26.starMoment p correlation| ≤ 1",
+    "statement_sha256": "f7c236517bf09db7b4011948bbce30c9fd59d195686ff8ba98a3bb8f85322373"
+  },
+  "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_factorizes": {
+    "file": "QatlibQuantumEntanglement/Papers/StarShare26/StarSourceFactorization.lean",
+    "module": "QatlibQuantumEntanglement.Papers.StarShare26.StarSourceFactorization",
+    "note": "The finite independent star correlator is exactly the product of branch\ncorrelators, for arbitrary finite source alphabets on each branch.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StarShare26"
+      }
+    ],
+    "statement": "theorem starMoment_factorizes : ∀ {N : Type u_1} [inst : Fintype N] [inst_1 : DecidableEq N] {Ω : N → Type u_2} [inst_2 : (i : N) → Fintype (Ω i)]\n  (p correlation : (i : N) → Ω i → ℝ),\n  QatlibQuantumEntanglement.Papers.StarShare26.starMoment p correlation = ∏ i, ∑ l, p i l * correlation i l",
+    "statement_sha256": "515eb2f4fdc2af0d6378875b2c1fe78e0979af2cc6ab86cc3f6b5bc575087112"
+  },
   "QatlibQuantumEntanglement.Papers.SteerSelf20.meanFidelity_le": {
     "file": "QatlibQuantumEntanglement/Papers/SteerSelf20/AssemblageFidelityBound.lean",
     "module": "QatlibQuantumEntanglement.Papers.SteerSelf20.AssemblageFidelityBound",
@@ -12437,6 +12741,54 @@
     ],
     "statement": "theorem witnessOperator_trace : ∀ {I : Type u_1} {K : Type u_2} [inst : Fintype I] [inst_1 : Fintype K] (c : K → ℝ) (O : K → Matrix I I ℂ)\n  (ρ : Matrix I I ℂ),\n  (QatlibQuantumEntanglement.Papers.SvmWitness21.witnessOperator c O * ρ).trace.re = ∑ k, c k * (O k * ρ).trace.re",
     "statement_sha256": "30fb25d9ae81fc4c28c14682543022b94870499e180881b6da711b85737bef35"
+  },
+  "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/SwapMeasure18/SwappedBellAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwapMeasure18.SwappedBellAmplitudes",
+    "note": "For every measurement vector the conditional output is its\ncoordinatewise conjugate times the inverse local dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapMeasure18"
+      }
+    ],
+    "statement": "theorem conditioned_eq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (v : I × I → ℂ) (a c : I),\n  QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned v a c = star (v (a, c)) * ↑(↑(Fintype.card I))⁻¹",
+    "statement_sha256": "1cff7d93191bb415da97e5c812507a92af02d6f1c7bf4a7ac93fac949e8b8d9f"
+  },
+  "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/SwapMeasure18/SwappedBellAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwapMeasure18.SwappedBellAmplitudes",
+    "note": "A normalized middle outcome has probability the inverse squared\ndimension, independently of its measurement vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapMeasure18"
+      }
+    ],
+    "statement": "theorem conditioned_probability : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (v : I × I → ℂ),\n  ∑ p, Complex.normSq (v p) = 1 →\n    ∑ p, Complex.normSq (QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned v p.1 p.2) =\n      (↑(Fintype.card I))⁻¹ ^ 2",
+    "statement_sha256": "a24b37639aa0ca3d3227d03ea75fd01fd62865f4dad3e361ff8312b911275812"
+  },
+  "QatlibQuantumEntanglement.Papers.SwapMeasure18.qubit_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/SwapMeasure18/SwappedBellAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwapMeasure18.SwappedBellAmplitudes",
+    "note": "Each unit Bell measurement vector has probability one quarter in the\ntwo ideal dual-qubit source experiment.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapMeasure18"
+      }
+    ],
+    "statement": "theorem qubit_probability : ∀ (v : Fin 2 × Fin 2 → ℂ),\n  ∑ p, Complex.normSq (v p) = 1 →\n    ∑ p, Complex.normSq (QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned v p.1 p.2) = 1 / 4",
+    "statement_sha256": "703c1fb5d00db27341c431bccdc5d3bfbeae76de810df777b8dad90122da69b2"
   },
   "QatlibQuantumEntanglement.Papers.SymDimBell26.flagged_dimension": {
     "file": "QatlibQuantumEntanglement/Papers/SymDimBell26/PartySwapAveraging.lean",
@@ -13937,6 +14289,54 @@
     ],
     "statement": "theorem tighten_identityShift_preserves_detection : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] {σ ρ : Matrix (A × B) (A × B) ℂ},\n  ρ.trace = 1 → ∀ {c d : ℝ}, c ≤ d → ((σ - ↑c • 1) * ρ).trace.re < 0 → ((σ - ↑d • 1) * ρ).trace.re < 0",
     "statement_sha256": "87e5a96e56bc63b1750224ed80b88818b0ea0943dabce7f05e5566cfdcf14a3d"
+  },
+  "QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/WeakStar22/WeakStarFactors.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeakStar22.WeakStarFactors",
+    "note": "The finite branch factor lies between zero and one at physical strengths.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeakStar22"
+      }
+    ],
+    "statement": "theorem branchFactor_bounds : ∀ {M : Type u_1} [inst : Fintype M] (quality : M → ℝ) (gain : ℝ),\n  (∀ (o : M), 0 ≤ quality o) →\n    (∀ (o : M), quality o ≤ 1) →\n      0 ≤ gain →\n        gain ≤ 1 →\n          0 ≤ QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor quality gain ∧\n            QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor quality gain ≤ 1",
+    "statement_sha256": "7fc414f72ddafa43e801731d1d775d58696bc912194d3a02c0aa44a9c371ce26"
+  },
+  "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_le_base": {
+    "file": "QatlibQuantumEntanglement/Papers/WeakStar22/WeakStarFactors.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeakStar22.WeakStarFactors",
+    "note": "The sequential observer factors can only reduce a nonnegative baseline.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeakStar22"
+      }
+    ],
+    "statement": "theorem starValue_le_base : ∀ {N : Type u_1} [inst : Fintype N] (base : ℝ) (branch : N → ℝ),\n  0 ≤ base →\n    (∀ (i : N), 0 ≤ branch i) →\n      (∀ (i : N), branch i ≤ 1) → QatlibQuantumEntanglement.Papers.WeakStar22.starValue base branch ≤ base",
+    "statement_sha256": "1f939c5a204698228dced43e68f44d326086c6bafdaea79c8ebb7affee213019"
+  },
+  "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_unit": {
+    "file": "QatlibQuantumEntanglement/Papers/WeakStar22/WeakStarFactors.lean",
+    "module": "QatlibQuantumEntanglement.Papers.WeakStar22.WeakStarFactors",
+    "note": "Unit gains and unit transfer qualities recover the baseline exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WeakStar22"
+      }
+    ],
+    "statement": "theorem starValue_unit : ∀ {N : Type u_1} [inst : Fintype N] {M : Type u_2} [inst_1 : Fintype M] (base : ℝ),\n  (QatlibQuantumEntanglement.Papers.WeakStar22.starValue base fun x =>\n      QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor (fun x => 1) 1) =\n    base",
+    "statement_sha256": "3a186b5dde8ccdb7a6125a04c8934286b7cd53eed4852d9177dd9ae882aa142e"
   },
   "QatlibQuantumEntanglement.Papers.WernerBell08.correlation_eq": {
     "file": "QatlibQuantumEntanglement/Papers/WernerBell08/WernerChsh.lean",

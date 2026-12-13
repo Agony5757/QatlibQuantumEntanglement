@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "Ekta Panwar",
+    "Palash Pandya",
+    "Marcin Wieśniak"
+  ],
+  "year": "2022",
+  "cite_key": "PanwarEtAl2022ElegantMulti",
+  "doi": "10.1038/s41534-023-00735-3",
+  "summary": "The paired scalar MABK recursion and sharp deterministic magnitude.",
+  "id": "ElegantMulti22",
+  "title": "An elegant proof of self-testing for multipartite Bell inequalities",
+  "arxiv_id": "2202.06908",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2202.06908v1",
+    "version": "v1",
+    "sha256": "abc75df38f08e0fee97670c5d8cafad87087607ec37e3836998b496d6f585e81"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (2), deterministic specialization",
+      "statement": "The paired MABK recurrence yields complex multiplication with the stated coefficient and sharp deterministic value one.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, quantum maxima and certification",
+      "statement": "The multipartite constructions certify the corresponding states and observables.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantMulti22.complex_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the one-site multiplier on both components."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic_abs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds both deterministic absolute values for all finite site lists."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic_attains",
+      "claims": [
+        "c001"
+      ],
+      "note": "All-positive settings attain one for every site count."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the multipartite Bell operator bounds and self-testing.",
+      "boundary": "The complex recursion and sharp local deterministic value are exact for finite sign lists. Quantum bounds and self-testing remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantMulti22.complex_step",
+          "coverage": "restricted",
+          "note": "Verifies the one-site multiplier on both components."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic_abs",
+          "coverage": "restricted",
+          "note": "Bounds both deterministic absolute values for all finite site lists."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantMulti22.deterministic_attains",
+          "coverage": "restricted",
+          "note": "All-positive settings attain one for every site count."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}

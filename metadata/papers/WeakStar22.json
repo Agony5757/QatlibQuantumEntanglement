@@ -1,0 +1,125 @@
+{
+  "authors": [
+    "Jian-Hui Wang",
+    "Ya-Jie Wang",
+    "Liu-Jun Wang",
+    "Qing Chen"
+  ],
+  "year": "2022",
+  "cite_key": "WangEtAl2022WeakStar",
+  "doi": "10.1103/physreva.106.052412",
+  "summary": "Finite bounds for the geometric product of weak-observer transfer factors.",
+  "id": "WeakStar22",
+  "title": "Network nonlocality sharing via weak measurements in the generalized star network configuration",
+  "arxiv_id": "2206.03100",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2206.03100v2",
+    "version": "v2",
+    "sha256": "e854a5be76655a0e017b95df486f812cf8bae58bcc0f69c7ab8540a4ce03bbca"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (11), fixed finite transfer factors",
+      "statement": "Each branch factor lies in the unit interval, and the geometric product preserves the baseline when every factor is one.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, network violation and sharing",
+      "statement": "The sequential settings give the reported network witness and observer limits.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the current gain and all earlier factors by one."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_le_base",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the geometric aggregate times a nonnegative baseline."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_unit",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates all unit factors exactly."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the generalized star-network witness and sharing values.",
+      "boundary": "The finite branch and geometric factors obey the exact baseline comparison. Deriving them from averaged operators and the full network remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor_bounds",
+          "coverage": "restricted",
+          "note": "Bounds the current gain and all earlier factors by one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_le_base",
+          "coverage": "restricted",
+          "note": "Bounds the geometric aggregate times a nonnegative baseline."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_unit",
+          "coverage": "restricted",
+          "note": "Evaluates all unit factors exactly."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the quantitative sharing and strength trade-offs.",
+      "boundary": "Unit gains and full transfers recover the baseline. The reported observer and disturbance thresholds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.branchFactor_bounds",
+          "coverage": "restricted",
+          "note": "Bounds the current gain and all earlier factors by one."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_le_base",
+          "coverage": "restricted",
+          "note": "Bounds the geometric aggregate times a nonnegative baseline."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakStar22.starValue_unit",
+          "coverage": "restricted",
+          "note": "Evaluates all unit factors exactly."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}

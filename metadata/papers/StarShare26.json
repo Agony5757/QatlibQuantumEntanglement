@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Hao-Miao Jiang",
+    "Xiang-Jiang Chen",
+    "Liu-Jun Wang",
+    "Qing Chen"
+  ],
+  "year": "2026",
+  "cite_key": "JiangEtAl2026StarShare",
+  "summary": "Exact product-source factorization for finite independent branch weights and correlations.",
+  "id": "StarShare26",
+  "title": "Network Nonlocality Sharing in Generalized Star Network from Bipartite Bell Inequalities",
+  "arxiv_id": "2601.20403",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.20403v1",
+    "version": "v1",
+    "sha256": "7d8c6c0578ffee461b29417a994b4c57a5e7e40f028f54e8680483551cd4e1ba"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2), (9), finite product-source and product-response model",
+      "statement": "The product-form network moment factorizes into one moment per branch.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, weak measurements and network scaling",
+      "statement": "The reported sharing and visibility thresholds hold for the generalized networks.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_factorizes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses finite dependent source alphabets and the complete product sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StarShare26.independent_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every family of independently normalized branch weights has unit total mass."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the product moment for bounded branch responses."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the generalized star-network inequalities and sequential updates.",
+      "boundary": "The independent-source and product-response moments factorize exactly in the finite model. Sequential channel updates and quantum inequalities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StarShare26.independent_normalized",
+          "coverage": "restricted",
+          "note": "Every family of independently normalized branch weights has unit total mass."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_abs_le",
+          "coverage": "restricted",
+          "note": "Bounds the product moment for bounded branch responses."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_factorizes",
+          "coverage": "restricted",
+          "note": "Uses finite dependent source alphabets and the complete product sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify scaling across branch and observer families.",
+      "boundary": "The finite factorization is uniform over branches. The reported scaling guarantees remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify generalized measurement and sharing thresholds.",
+      "boundary": "The product moment has the exact normalized bound. The reported network thresholds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}

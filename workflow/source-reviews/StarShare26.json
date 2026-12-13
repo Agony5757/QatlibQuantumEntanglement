@@ -1,0 +1,62 @@
+{
+  "paper_id": "StarShare26",
+  "source_sha256": "7d8c6c0578ffee461b29417a994b4c57a5e7e40f028f54e8680483551cd4e1ba",
+  "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca",
+  "dimensions": {
+    "math": {
+      "target": "Verify the generalized star-network inequalities and sequential updates.",
+      "boundary": "The independent-source and product-response moments factorize exactly in the finite model. Sequential channel updates and quantum inequalities remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_factorizes": {
+              "coverage": "restricted",
+              "note": "Uses finite dependent source alphabets and the complete product sum."
+            },
+            "QatlibQuantumEntanglement.Papers.StarShare26.independent_normalized": {
+              "coverage": "restricted",
+              "note": "Every family of independently normalized branch weights has unit total mass."
+            },
+            "QatlibQuantumEntanglement.Papers.StarShare26.starMoment_abs_le": {
+              "coverage": "restricted",
+              "note": "Bounds the product moment for bounded branch responses."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify scaling across branch and observer families.",
+      "boundary": "The finite factorization is uniform over branches. The reported scaling guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify generalized measurement and sharing thresholds.",
+      "boundary": "The product moment has the exact normalized bound. The reported network thresholds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

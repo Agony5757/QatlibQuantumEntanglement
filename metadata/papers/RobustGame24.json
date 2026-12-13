@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "Yuming Zhao"
+  ],
+  "year": "2024",
+  "cite_key": "Zhao2024RobustGame",
+  "summary": "Support characterization of perfect finite strategies from the game score.",
+  "id": "RobustGame24",
+  "title": "Robust self-testing for nonlocal games with robust game algebras",
+  "arxiv_id": "2411.03259",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2411.03259v1",
+    "version": "v1",
+    "sha256": "cb92bb6d4e0d040d3bc5c4e33e6496c137eebf8ef1fb1e02d15602984e556d60"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, finite perfect strategies",
+      "statement": "Perfect scores are exactly the strategies with no mass on a losing outcome of a supported question.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IX, algebraic uniqueness, robustness and repetition",
+      "statement": "The game algebra characterizes the stated perfect and robust self-tests.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustGame24.score_partition",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the sum of the complementary scores."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustGame24.perfect_iff_zero_losing",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses nonnegative finite outcome and question weights in both directions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the robust game algebra and perfect-strategy criterion.",
+      "boundary": "Complementary scores partition the probability, and perfect winning is equivalent to zero supported losing mass. The operator-algebraic uniqueness and robustness results remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustGame24.perfect_iff_zero_losing",
+          "coverage": "restricted",
+          "note": "Uses nonnegative finite outcome and question weights in both directions."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustGame24.score_partition",
+          "coverage": "restricted",
+          "note": "Verifies the sum of the complementary scores."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify quantitative robustness and parallel-repetition effects.",
+      "boundary": "The finite support criterion applies at each finite size. Robust and repeated-game results remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}

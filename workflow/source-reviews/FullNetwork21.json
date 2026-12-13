@@ -1,0 +1,63 @@
+{
+  "paper_id": "FullNetwork21",
+  "source_sha256": "e5fd3ea4a8ff0bd966adebae397e80bcd4dfe867d4d22788f3212f204dcb13a9",
+  "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca",
+  "dimensions": {
+    "math": {
+      "target": "Verify the one-classical-source obstruction and full network witnesses.",
+      "boundary": "Finite endpoint independence and the explicit nonconvexity example are exact. Additional witnesses, optimum and quantum constructions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FullNetwork21.endpoints_factorize": {
+              "coverage": "restricted",
+              "note": "Factors the marginal using independence of the right endpoint from the left source label."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetwork21.constant_source": {
+              "coverage": "restricted",
+              "note": "Realizes each deterministic example with an explicit single-label model."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetwork21.constant_endpoints": {
+              "coverage": "restricted",
+              "note": "Evaluates endpoint marginals of the separate examples."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetwork21.mixture_endpoint_values": {
+              "coverage": "restricted",
+              "note": "Computes all marginals and joint probability required for the example."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetwork21.mixture_endpoint_gap": {
+              "coverage": "restricted",
+              "note": "Shows the actual joint probability differs from the product of the marginals."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the experimental robustness of full-network violations.",
+      "boundary": "The exact endpoint gap in the deterministic mixture is proved. Robustness and visibility thresholds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

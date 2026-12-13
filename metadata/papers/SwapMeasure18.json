@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Marc-Olivier Renou",
+    "Jędrzej Kaniewski",
+    "Nicolas Brunner"
+  ],
+  "year": "2018",
+  "cite_key": "RenouEtAl2018SwapMeasure",
+  "doi": "10.1103/physrevlett.121.250507",
+  "summary": "The exact finite swapping amplitude and conditional outcome probability for two ideal sources.",
+  "id": "SwapMeasure18",
+  "title": "Self-testing entangled measurements in quantum networks",
+  "arxiv_id": "1807.04956",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1807.04956v2",
+    "version": "v2",
+    "sha256": "aeed204f0a84170976bfa509a449baf2113b0d7c3c47851ad9b114b4575f4b80"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (3), ideal network swapping",
+      "statement": "Two perfect finite maximally entangled sources and a normalized central vector produce the conjugate endpoint vector with inverse-square-dimension outcome probability.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, inverse and robust self-testing",
+      "statement": "Conditional observed statistics certify the entangled measurement with reported noise thresholds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the contraction over both middle indices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the squared norm after summing outer indices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SwapMeasure18.qubit_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Specializes the result to the ideal qubit Bell measurement."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify ideal and robust entangled measurement certification.",
+      "boundary": "The conditional amplitude and probability formulas hold exactly for any finite middle measurement vector. Inverse and robust certification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_eq",
+          "coverage": "restricted",
+          "note": "Computes the contraction over both middle indices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned_probability",
+          "coverage": "restricted",
+          "note": "Computes the squared norm after summing outer indices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SwapMeasure18.qubit_probability",
+          "coverage": "restricted",
+          "note": "Specializes the result to the ideal qubit Bell measurement."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify robustness benchmarks for noisy entangled measurements.",
+      "boundary": "The ideal qubit outcome probability is one quarter. Robust numerical benchmarks remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}

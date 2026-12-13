@@ -1,0 +1,55 @@
+{
+  "paper_id": "ParallelTilt16",
+  "source_sha256": "b6d94fc1baa07c99e68ee645982a193566256963cb0694b369b8c047d641fbaa",
+  "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca",
+  "dimensions": {
+    "math": {
+      "target": "Verify exact and robust parallel tilted CHSH extraction.",
+      "boundary": "The tensor product of ideal Schmidt pairs has exact norm, single-pair factorization and matching support. Device reconstruction and error bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude_normalized": {
+              "coverage": "restricted",
+              "note": "Transfers normalization of each pair through the full tensor sum."
+            },
+            "QatlibQuantumEntanglement.Papers.ParallelTilt16.update_amplitude": {
+              "coverage": "restricted",
+              "note": "Isolates any changed coordinate in the finite product."
+            },
+            "QatlibQuantumEntanglement.Papers.ParallelTilt16.mismatch_zero": {
+              "coverage": "restricted",
+              "note": "A mismatched pair annihilates the product amplitude."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify parallel certification error in the number of pairs.",
+      "boundary": "Exact identities are uniform across finite pair counts. Robust growing-pair rates remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

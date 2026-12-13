@@ -1,0 +1,103 @@
+{
+  "authors": [
+    "Andrea W. Coladangelo"
+  ],
+  "year": "2016",
+  "cite_key": "Coladangelo2016ParallelTilt",
+  "summary": "Finite normalization and factorization of the ideal tilted product reference.",
+  "id": "ParallelTilt16",
+  "title": "Parallel self-testing of (tilted) EPR pairs via copies of (tilted) CHSH",
+  "arxiv_id": "1609.03687",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1609.03687v2",
+    "version": "v2",
+    "sha256": "b6d94fc1baa07c99e68ee645982a193566256963cb0694b369b8c047d641fbaa"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (84) and Appendix A, product reference amplitudes",
+      "statement": "The ideal parallel reference is supported on matching outcomes and has normalized product Schmidt weights.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, testing unknown implementations",
+      "statement": "The observed correlations give the stated finite and scalable reconstruction and robustness.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers normalization of each pair through the full tensor sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParallelTilt16.update_amplitude",
+      "claims": [
+        "c001"
+      ],
+      "note": "Isolates any changed coordinate in the finite product."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ParallelTilt16.mismatch_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "A mismatched pair annihilates the product amplitude."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify exact and robust parallel tilted CHSH extraction.",
+      "boundary": "The tensor product of ideal Schmidt pairs has exact norm, single-pair factorization and matching support. Device reconstruction and error bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParallelTilt16.amplitude_normalized",
+          "coverage": "restricted",
+          "note": "Transfers normalization of each pair through the full tensor sum."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParallelTilt16.mismatch_zero",
+          "coverage": "restricted",
+          "note": "A mismatched pair annihilates the product amplitude."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ParallelTilt16.update_amplitude",
+          "coverage": "restricted",
+          "note": "Isolates any changed coordinate in the finite product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify parallel certification error in the number of pairs.",
+      "boundary": "Exact identities are uniform across finite pair counts. Robust growing-pair rates remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}
