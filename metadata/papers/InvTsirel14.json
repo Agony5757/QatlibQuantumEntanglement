@@ -1,0 +1,114 @@
+{
+  "authors": [
+    "Michael Epping",
+    "Hermann Kampermann",
+    "Dagmar Bruß"
+  ],
+  "year": "2014",
+  "cite_key": "EppingEtAl2014InvariantTsirel",
+  "doi": "10.1088/1751-8113/47/42/424015",
+  "summary": "Rectangular spectral bounds and equality conditions for real vector Bell functionals.",
+  "id": "InvTsirel14",
+  "title": "Optimisation of Bell inequalities with invariant Tsirelson bound",
+  "arxiv_id": "1402.0378",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1402.0378v1",
+    "version": "v1",
+    "sha256": "5a0990c0117331451e2859ea903c90886afbff95ab4a90582d5a4f6b86d3149e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5) and (7)",
+      "statement": "The Bell value of the real vector correlations is controlled by the coefficient matrix spectral norm and the two numbers of settings.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Eqs. (8)–(9)",
+      "statement": "Normalized vectors obtained from the maximal singular subspace attain the exact score.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Corollary 1 and finite numerical optimization examples",
+      "statement": "The permitted singular-value and rotation operations preserve saturation and improve the classical comparison in the examples.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InvTsirel14.value_eq_sum_pairings",
+      "claims": [
+        "c001"
+      ],
+      "note": "Separates coordinates into the rectangular matrix pairings."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InvTsirel14.abs_value_le_spectral",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines the actual L2 norm with Cauchy–Schwarz and the row radii."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.InvTsirel14.value_eq_of_column_gain",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes the score when the actual coefficient matrix acts on each Bob column with the stated gain toward its Alice column."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the spectral Tsirelson bound and the transformations that preserve the attainable value.",
+      "boundary": "The actual rectangular L2 operator norm bounds all finite real vector representations with the required row radii. The sufficient column gain gives an exact score. The full singular-subspace characterization and preserving transformations are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InvTsirel14.abs_value_le_spectral",
+          "coverage": "full",
+          "note": "Combines the actual L2 norm with Cauchy–Schwarz and the row radii."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InvTsirel14.value_eq_of_column_gain",
+          "coverage": "restricted",
+          "note": "Computes the score when the actual coefficient matrix acts on each Bob column with the stated gain toward its Alice column."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.InvTsirel14.value_eq_sum_pairings",
+          "coverage": "full",
+          "note": "Separates coordinates into the rectangular matrix pairings."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the optimization and finite search comparisons for the classical value.",
+      "boundary": "The formal result evaluates individual vector correlations. Classical search complexity and the reported optimization comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

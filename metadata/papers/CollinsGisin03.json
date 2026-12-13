@@ -1,0 +1,123 @@
+{
+  "authors": [
+    "Daniel Collins",
+    "Nicolas Gisin"
+  ],
+  "year": "2003",
+  "cite_key": "CollinsGisin2003ThreeSettings",
+  "doi": "10.1088/0305-4470/37/5/021",
+  "summary": "The I3322 local inequality and its exact planar singlet example.",
+  "id": "CollinsGisin03",
+  "title": "A Relevant Two Qubit Bell Inequality Inequivalent to the CHSH Inequality",
+  "arxiv_id": "quant-ph/0306129",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0306129v2",
+    "version": "v2",
+    "sha256": "47f670a081fc5fa0c73c5d84c19de79c26bf5bd3568778e659a366e330cef784"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Eq. (19)",
+      "statement": "The I3322 coefficient table defines a valid inequality for deterministic and convex-mixture local responses.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eq. (20)",
+      "statement": "The specified planar singlet settings have I3322 score one quarter.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III and following sections, inequivalence and facet classification",
+      "statement": "The proposed inequality gives genuinely different detection from CHSH and the reported facet and state comparisons hold.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.deterministic_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Visits all Bob response patterns after maximizing each Alice coefficient."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.local_mixture_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks every finite nonnegative deterministic mixture."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.singlet_joint",
+      "claims": [
+        "c002"
+      ],
+      "note": "Expands the complex singlet projector and the two local planar effects."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.singlet_source_violation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Evaluates the source score with uniform singlet marginals and the stated exact directions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the local inequality, the singlet example and its relation to CHSH.",
+      "boundary": "The sharp upper bound and the exact singlet joint probabilities give the evaluated planar example. The complete facet classification and the states separating the CHSH and I3322 tests remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.deterministic_bound",
+          "coverage": "full",
+          "note": "Visits all Bob response patterns after maximizing each Alice coefficient."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.local_mixture_bound",
+          "coverage": "full",
+          "note": "Checks every finite nonnegative deterministic mixture."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.singlet_joint",
+          "coverage": "restricted",
+          "note": "Expands the complex singlet projector and the two local planar effects."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CollinsGisin03.singlet_source_violation",
+          "coverage": "restricted",
+          "note": "Evaluates the source score with uniform singlet marginals and the stated exact directions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "authors": [
+    "Carlos Ernesto Lopetegui-González",
+    "Gaël Massé",
+    "Enky Oudot",
+    "Uta Isabella Meyer",
+    "Federico Centrone",
+    "Frédéric Grosshans",
+    "Pierre-Emmanuel Emeriau",
+    "Ulysse Chabaud",
+    "Mattia Walschaers"
+  ],
+  "year": "2026",
+  "cite_key": "LopeteguiGonzalezEtAl2026Binning",
+  "summary": "Coarse-graining and the finite contextual fraction feasibility hierarchy.",
+  "id": "CvBellCtx26",
+  "title": "A unified framework for Bell inequalities from continuous-variable contextuality",
+  "arxiv_id": "2601.07686",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.07686v1",
+    "version": "v1",
+    "sha256": "228ab9b436eeb30e0851997de34eb2f894533970c455f348101e03c72f39e0c7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A, Eq. (7) and finite monotonicity statement",
+      "statement": "A feasible finite global table retains its mass when outcomes and context restrictions are coarse-grained compatibly.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III.A, limit statement and §IV, numerical cases",
+      "statement": "The refined histogram hierarchy reaches the continuous fraction and yields the reported optimized Bell tests and numerical behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.push_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "The disjoint fibers sum to the original total mass."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.push_comp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two successive bin maps compose on the table."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.push_mono",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pointwise domination survives the sum over each fiber."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.feasible_coarsen",
+      "claims": [
+        "c001"
+      ],
+      "note": "Constructs the coarse feasible table with the inherited mass."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.feasible_mass_subset",
+      "claims": [
+        "c001"
+      ],
+      "note": "Includes every fine feasible mass in the coarse feasible set."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the contextual fraction program and its implications for coarse-grained Bell tests.",
+      "boundary": "Finite pushforward preserves domination, compatibility and mass along a commuting restriction square. The feasible mass inclusion is exact. The continuous relaxation and optimized witnesses remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.feasible_coarsen",
+          "coverage": "full",
+          "note": "Constructs the coarse feasible table with the inherited mass."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.feasible_mass_subset",
+          "coverage": "full",
+          "note": "Includes every fine feasible mass in the coarse feasible set."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.push_comp",
+          "coverage": "full",
+          "note": "Two successive bin maps compose on the table."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.push_mass",
+          "coverage": "full",
+          "note": "The disjoint fibers sum to the original total mass."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvBellCtx26.push_mono",
+          "coverage": "full",
+          "note": "Pointwise domination survives the sum over each fiber."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify refinement convergence to the continuous contextual fraction.",
+      "boundary": "Feasible masses are ordered at any finite refinement. Establishing the continuous limit and tail-control bounds remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the number of bins, relaxation size and computational comparisons.",
+      "boundary": "The finite feasibility relation is formalized. The reported run sizes, resource costs and case studies remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

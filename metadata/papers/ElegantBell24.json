@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Kwangil Bae",
+    "Junghee Ryu",
+    "Ilkwon Sohn",
+    "Wonhyuk Lee"
+  ],
+  "year": "2024",
+  "cite_key": "BaeEtAl2024ElegantBell",
+  "doi": "10.1103/7cpk-3gn5",
+  "summary": "Finite operator square decomposition for generalized elegant Bell correlations.",
+  "id": "ElegantBell24",
+  "title": "Designing generalized elegant Bell inequalities in higher dimensions from a Tsirelson bound",
+  "arxiv_id": "2408.11391",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.11391v4",
+    "version": "v4",
+    "sha256": "120c1aefa87fed50beec84cc346c3a655722c492cb91e913dd50327063287884"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.D, Eq. (7) and Appendix B, Eq. (B1)",
+      "statement": "The Hermitian Bell operator has the stated sum-of-squares bound and attains the scalar bound when the residual operators vanish on the density.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (8)–(11), Appendix B Eqs. (B2)–(B3) and Appendix C",
+      "statement": "The Weyl–Heisenberg construction using a SIC fiducial realizes the stated scalar energy and saturating strategies.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.residual_gram",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expands each Gram term on the actual bipartite matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.energy_sub_bell_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "The total Hermitian gap is positive semidefinite."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.expectation_le_of_energy_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers the scalar energy inequality to every finite density."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.expectation_eq_of_residual_annihilation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annihilation of the density makes the trace of the gap zero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the generalized elegant Bell operator bound and its saturation.",
+      "boundary": "The finite Gram expansion, upper bound under the scalar energy condition and annihilation criterion for equality are exact. Constructing the Weyl–Heisenberg and SIC realization and evaluating its Frobenius constants remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.energy_sub_bell_posSemidef",
+          "coverage": "full",
+          "note": "The total Hermitian gap is positive semidefinite."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.expectation_eq_of_residual_annihilation",
+          "coverage": "full",
+          "note": "Annihilation of the density makes the trace of the gap zero."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.expectation_le_of_energy_eq",
+          "coverage": "full",
+          "note": "Transfers the scalar energy inequality to every finite density."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ElegantBell24.residual_gram",
+          "coverage": "full",
+          "note": "Expands each Gram term on the actual bipartite matrices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

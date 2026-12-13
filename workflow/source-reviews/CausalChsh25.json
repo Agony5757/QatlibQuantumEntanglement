@@ -1,0 +1,76 @@
+{
+  "paper_id": "CausalChsh25",
+  "source_sha256": "1242b3a0fe698ac63d566e2c510c0345ab45e3152089928d62490cef40ddedd0",
+  "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the CHSH game comparisons and the causal-locality argument.",
+      "boundary": "The finite classical optimum and PR table are exact. The Hilbert-space vector bound is exact as an upper bound. The stochastic-to-quantum correspondence and the paper's broader causal argument remain open here.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_le": {
+              "coverage": "restricted",
+              "note": "Checks every Boolean deterministic assignment."
+            },
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.classical_winCount_attained": {
+              "coverage": "restricted",
+              "note": "The constant zero responses win on three input pairs."
+            },
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.local_win_probability_le": {
+              "coverage": "restricted",
+              "note": "The deterministic bound extends to normalized finite shared randomness."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_left_marginal": {
+              "coverage": "full",
+              "note": "Alice's marginal is uniform."
+            },
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_right_marginal": {
+              "coverage": "full",
+              "note": "Bob's marginal is uniform."
+            },
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.prBox_win_probability": {
+              "coverage": "full",
+              "note": "The probability of satisfying the win rule is one on every input pair."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CausalChsh25.vector_tsirelson_bound": {
+              "coverage": "restricted",
+              "note": "Proves the inequality for real Hilbert-space vectors of norm at most one."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

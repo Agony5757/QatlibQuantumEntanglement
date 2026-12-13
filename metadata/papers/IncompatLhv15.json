@@ -1,0 +1,101 @@
+{
+  "authors": [
+    "Marco Túlio Quintino",
+    "Joseph Bowles",
+    "Flavien Hirsch",
+    "Nicolas Brunner"
+  ],
+  "year": "2015",
+  "cite_key": "QuintinoEtAl2015IncompatLocal",
+  "doi": "10.1103/physreva.93.052115",
+  "summary": "Parent POVMs and the measurement-to-state noise transfer used in the compatibility analysis.",
+  "id": "IncompatLhv15",
+  "title": "Incompatible quantum measurements admitting a local hidden variable model",
+  "arxiv_id": "1510.06722",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1510.06722v3",
+    "version": "v3",
+    "sha256": "0637e791dc84ae1ec6e9350b0486da4f97a1a833f5bc1d2769bc085039dd4857"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2), compatible measurements",
+      "statement": "A finite parent POVM yields local correlations for every state and Bob POVM family.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (7)–(8)",
+      "statement": "Noisy Alice effects on the original state give the same statistics as the original effects on the state from Alice depolarization.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (9)–(14) and the incompatible family",
+      "statement": "An incompatible noisy qubit measurement set still gives local behaviors for all bipartite states and Bob dichotomic measurements.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IncompatLhv15.local_of_parent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the parent labels as the hidden variable, including a normalized zero-weight fallback."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.IncompatLhv15.born_noisy_left_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "The ordinary bipartite Born pairing reduces the identity-effect term to Bob's actual reduced state."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify finite compatibility, noise transfer and the incompatible but local measurement family.",
+      "boundary": "The compatible-case local model and the exact noise-transfer identity for trace-one qubit effects are proved. The full incompatible family, its visibility and its local model for every state remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IncompatLhv15.born_noisy_left_eq",
+          "coverage": "full",
+          "note": "The ordinary bipartite Born pairing reduces the identity-effect term to Bob's actual reduced state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.IncompatLhv15.local_of_parent",
+          "coverage": "full",
+          "note": "Uses the parent labels as the hidden variable, including a normalized zero-weight fallback."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5"
+  }
+}

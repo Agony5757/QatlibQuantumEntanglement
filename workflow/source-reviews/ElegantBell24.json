@@ -1,0 +1,52 @@
+{
+  "paper_id": "ElegantBell24",
+  "source_sha256": "120c1aefa87fed50beec84cc346c3a655722c492cb91e913dd50327063287884",
+  "library_commit": "92c3ea64fcf9e73081ec3c9c43951e7c09f533c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the generalized elegant Bell operator bound and its saturation.",
+      "boundary": "The finite Gram expansion, upper bound under the scalar energy condition and annihilation criterion for equality are exact. Constructing the Weyl–Heisenberg and SIC realization and evaluating its Frobenius constants remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ElegantBell24.residual_gram": {
+              "coverage": "full",
+              "note": "Expands each Gram term on the actual bipartite matrices."
+            },
+            "QatlibQuantumEntanglement.Papers.ElegantBell24.energy_sub_bell_posSemidef": {
+              "coverage": "full",
+              "note": "The total Hermitian gap is positive semidefinite."
+            },
+            "QatlibQuantumEntanglement.Papers.ElegantBell24.expectation_le_of_energy_eq": {
+              "coverage": "full",
+              "note": "Transfers the scalar energy inequality to every finite density."
+            },
+            "QatlibQuantumEntanglement.Papers.ElegantBell24.expectation_eq_of_residual_annihilation": {
+              "coverage": "full",
+              "note": "Annihilation of the density makes the trace of the gap zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
