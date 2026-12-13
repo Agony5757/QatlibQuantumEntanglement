@@ -1,0 +1,141 @@
+{
+  "authors": [
+    "Ricardo Faleiro",
+    "Flavien Hirsch",
+    "Emmanuel Zambrini Cruzeiro",
+    "Nicolas Gisin"
+  ],
+  "year": "2026",
+  "cite_key": "FaleiroEtAl2026SmellBell",
+  "summary": "Bipartite local equality probabilities saturate with one more label than the number of left settings.",
+  "id": "SmellBell26",
+  "title": "Bell Inequalities for Smells",
+  "arxiv_id": "2603.17030",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.17030v1",
+    "version": "v1",
+    "sha256": "927c2357a3c830ba000f0fb2160002ffdf48487a6affe5e724d4fd9f0d8fd0f7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (3), Corollary 1 and Appendix A",
+      "statement": "The bipartite local equality-pattern probabilities stabilize with m+1 available outcomes.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–4 and Appendices B–G",
+      "statement": "The multipartite saturation result, vertex counts and optimized Bell and non-signaling bounds behave as stated.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_relabel",
+      "claims": [
+        "c001"
+      ],
+      "note": "An injective common relabeling preserves the equality event."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_compress",
+      "claims": [
+        "c001"
+      ],
+      "note": "A left representative or the extra label realizes every deterministic cross-party equality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_saturation",
+      "claims": [
+        "c001"
+      ],
+      "note": "The original and compressed deterministic behavior sets agree."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.probabilities_saturation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both conversions preserve every term in a finite hidden-variable mixture."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify equality-pattern modeling, saturation and the vertex and facet characterizations.",
+      "boundary": "The whole set of finite local equality tables and their mixtures is preserved under the stated outcome compression. The general multipartite saturation formula, enumerated counts and inequalities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_compress",
+          "coverage": "restricted",
+          "note": "A left representative or the extra label realizes every deterministic cross-party equality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_relabel",
+          "coverage": "restricted",
+          "note": "An injective common relabeling preserves the equality event."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_saturation",
+          "coverage": "restricted",
+          "note": "The original and compressed deterministic behavior sets agree."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.probabilities_saturation",
+          "coverage": "restricted",
+          "note": "Both conversions preserve every term in a finite hidden-variable mixture."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the outcome budget and the comparative complexity of the enumeration.",
+      "boundary": "The exact compression uses one representative per left input plus an extra label while preserving weights. The full multipartite and enumeration resource comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_compress",
+          "coverage": "restricted",
+          "note": "A left representative or the extra label realizes every deterministic cross-party equality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_relabel",
+          "coverage": "restricted",
+          "note": "An injective common relabeling preserves the equality event."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.equalPattern_saturation",
+          "coverage": "restricted",
+          "note": "The original and compressed deterministic behavior sets agree."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SmellBell26.probabilities_saturation",
+          "coverage": "restricted",
+          "note": "Both conversions preserve every term in a finite hidden-variable mixture."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}

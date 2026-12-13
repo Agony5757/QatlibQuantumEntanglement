@@ -43,7 +43,9 @@ public import QatlibQuantumEntanglement.Papers.CoarseUpb18.Unextendibility
 public import QatlibQuantumEntanglement.Papers.CollPurity23.WhiteNoisePurity
 public import QatlibQuantumEntanglement.Papers.CollinsGisin03.ThreeSettingInequality
 public import QatlibQuantumEntanglement.Papers.CommonCause12.ScreenedBellBound
+public import QatlibQuantumEntanglement.Papers.CompactBell13.CompactEightParty
 public import QatlibQuantumEntanglement.Papers.ConeProj21.ProjectedFacetNormals
+public import QatlibQuantumEntanglement.Papers.ConnesTsi10.FiniteTensorModel
 public import QatlibQuantumEntanglement.Papers.ConvexAlgo09.PauliFacets
 public import QatlibQuantumEntanglement.Papers.ConvexWitness09.BallOptimization
 public import QatlibQuantumEntanglement.Papers.CpDistance25.UniformCorrection
@@ -71,7 +73,9 @@ public import QatlibQuantumEntanglement.Papers.GaussGme24.CovarianceBoundary
 public import QatlibQuantumEntanglement.Papers.GenuineXWit15.CutDecomposition
 public import QatlibQuantumEntanglement.Papers.GhzDeath08.DephasedGhz
 public import QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell
+public import QatlibQuantumEntanglement.Papers.GraphError09.GraphErrorProjector
 public import QatlibQuantumEntanglement.Papers.HardyBell10.HardyChsh
+public import QatlibQuantumEntanglement.Papers.HepBell09.HadronSingletCorrelation
 public import QatlibQuantumEntanglement.Papers.IncompatLhv15.ParentMeasurement
 public import QatlibQuantumEntanglement.Papers.InvTsirel14.SpectralBellBound
 public import QatlibQuantumEntanglement.Papers.InverseMap15.RestrictedAdjoint
@@ -82,6 +86,7 @@ public import QatlibQuantumEntanglement.Papers.LightLevels26.CollectiveVariance
 public import QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
 public import QatlibQuantumEntanglement.Papers.LocalUnitary25.AffineReductions
+public import QatlibQuantumEntanglement.Papers.LogicalBell12.WeightedLogicalBound
 public import QatlibQuantumEntanglement.Papers.MacroBell19.FiniteCovariances
 public import QatlibQuantumEntanglement.Papers.MdiClose22.UniformNonlinear
 public import QatlibQuantumEntanglement.Papers.MdiInputNoise20.UniformAdjoint
@@ -155,6 +160,7 @@ public import QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments
 public import QatlibQuantumEntanglement.Papers.SimonPpt99.ReflectedCovariance
 public import QatlibQuantumEntanglement.Papers.SkewProd12.CoefficientMinors
 public import QatlibQuantumEntanglement.Papers.SmallWitness25.ProjectedOperator
+public import QatlibQuantumEntanglement.Papers.SmellBell26.SmellEqualityPatterns
 public import QatlibQuantumEntanglement.Papers.SpaDecomp13.CounterexampleMinor
 public import QatlibQuantumEntanglement.Papers.SpaOptimal13.Optimality
 public import QatlibQuantumEntanglement.Papers.SpectralCglmp25.ModularBellBound
@@ -165,6 +171,7 @@ public import QatlibQuantumEntanglement.Papers.StabilizerNpt22.LocalPhase
 public import QatlibQuantumEntanglement.Papers.StrengthBell09.OrthogonalProductChsh
 public import QatlibQuantumEntanglement.Papers.SuperWitness16.FinerStates
 public import QatlibQuantumEntanglement.Papers.SvmWitness21.WitnessScore
+public import QatlibQuantumEntanglement.Papers.SymDimBell26.PartySwapAveraging
 public import QatlibQuantumEntanglement.Papers.SymMeasure25.AugmentedCorrelations
 public import QatlibQuantumEntanglement.Papers.SymWit09.Correlation
 public import QatlibQuantumEntanglement.Papers.SymWit09.Covariance
@@ -182,6 +189,7 @@ public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
 public import QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares
 public import QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest
+public import QatlibQuantumEntanglement.Papers.WeakBell25.WeakPhaseChsh
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.IdentityShift
 public import QatlibQuantumEntanglement.Papers.WeakOptimal14.PartialTransposeShift
 public import QatlibQuantumEntanglement.Papers.WernerBell08.WernerChsh

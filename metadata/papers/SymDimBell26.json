@@ -1,0 +1,144 @@
+{
+  "authors": [
+    "Hsin-Yu Hsu",
+    "Gelo Noel M. Tabia",
+    "Kai-Siang Chen",
+    "Mu-En Liu",
+    "Tamás Vértesi",
+    "Nicolas Brunner",
+    "Yeong-Cherng Liang"
+  ],
+  "year": "2026",
+  "cite_key": "HsuEtAl2026SymmetryDimension",
+  "doi": "10.1088/2058-9565/ae6bb1",
+  "summary": "Party-swap symmetrization preserves every symmetric Bell functional.",
+  "id": "SymDimBell26",
+  "title": "Trading symmetry for Hilbert-space dimension in Bell-inequality violation",
+  "arxiv_id": "2601.02893",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.02893v4",
+    "version": "v4",
+    "sha256": "2ad7aa4b7e109fbaea0e19a2c1f72c785ddeab26e15528a7c9d88868deb33b14"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(12), Proposition 1",
+      "statement": "A symmetric Bell functional preserves its value under equally weighted averaging over party order.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (19) and the following dimension count",
+      "statement": "Adjoining a binary shared flag doubles each local carrier dimension.",
+      "aspects": [
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§IV–VI",
+      "statement": "The physical flagged construction and specific optimal measurement strategies have the reported minimal dimensions.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.swap_symmetrize",
+      "claims": [
+        "c001"
+      ],
+      "note": "The average is fixed under the actual index transposition."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.value_swap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The swap is a bijection on the pair indices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.value_symmetrize",
+      "claims": [
+        "c001"
+      ],
+      "note": "The average of the two equal values gives the original."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.symmetric_maximizer",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the conclusion for any swap- and midpoint-closed feasible set with an attained maximizer."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.flagged_dimension",
+      "claims": [
+        "c002"
+      ],
+      "note": "The exact count holds for the finite product of basis index and Boolean flag."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify symmetry of finite Bell correlations and the competing dimension optima.",
+      "boundary": "Party reindexing preserves the pairing, the averaged table is fixed by the swap, and symmetric coefficients preserve the value. A symmetric optimum follows under the stated feasibility closure. The physical flagged-state construction and specific optimal strategies remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.swap_symmetrize",
+          "coverage": "full",
+          "note": "The average is fixed under the actual index transposition."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.symmetric_maximizer",
+          "coverage": "full",
+          "note": "Proves the conclusion for any swap- and midpoint-closed feasible set with an attained maximizer."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.value_swap",
+          "coverage": "full",
+          "note": "The swap is a bijection on the pair indices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.value_symmetrize",
+          "coverage": "full",
+          "note": "The average of the two equal values gives the original."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the Hilbert-space dimension trade-off.",
+      "boundary": "The finite flag index doubles its carrier size. Realizing the source's flag with the claimed quantum measurements and proving minimum dimensions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymDimBell26.flagged_dimension",
+          "coverage": "restricted",
+          "note": "The exact count holds for the finite product of basis index and Boolean flag."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}

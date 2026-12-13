@@ -1,0 +1,55 @@
+{
+  "paper_id": "CompactBell13",
+  "source_sha256": "44eb091c86b21ccf61f4568016844d7dfe485fc2113e309d9957617b4c60c2c4",
+  "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664",
+  "dimensions": {
+    "math": {
+      "target": "Verify the compact eight-party inequality and its claimed quantum and facet properties.",
+      "boundary": "The precise four-term polynomial factors and has absolute local value one for every deterministic assignment. Its phase evaluation gives two in the equatorial GHZ model. The operator derivation and complete facet proof remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CompactBell13.score_factor": {
+              "coverage": "restricted",
+              "note": "Regroups the actual four products into a two-branch expression."
+            },
+            "QatlibQuantumEntanglement.Papers.CompactBell13.score_abs_eq_one": {
+              "coverage": "restricted",
+              "note": "Each grouped product is a sign, and all sign cases have absolute value one."
+            },
+            "QatlibQuantumEntanglement.Papers.CompactBell13.ghz_phase_score": {
+              "coverage": "restricted",
+              "note": "Checks phase offsets giving the four required cosine values."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the four correlations and the experimental and visibility comparisons.",
+      "boundary": "The deterministic polynomial explicitly has the source's four settings tuples. Comparative measurement time and noise thresholds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

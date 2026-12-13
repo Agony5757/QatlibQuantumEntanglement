@@ -1,0 +1,141 @@
+{
+  "authors": [
+    "Shalender Singh",
+    "Santosh Kumar"
+  ],
+  "year": "2025",
+  "cite_key": "SinghKumar2025WeakBell",
+  "doi": "10.1038/s41598-026-51406-0",
+  "summary": "Exact CHSH maximization and suppression in the stated Gaussian phase-visibility model.",
+  "id": "WeakBell25",
+  "title": "Bell-Inequality Violation for Continuous, Non-Projective Measurements",
+  "arxiv_id": "2512.22229",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.22229v1",
+    "version": "v1",
+    "sha256": "9be4884b25491fee5a30bdc37e8e9c651cac5fabd7c6bca13b1ff2987fd7d1fe"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2.56)–(2.59)",
+      "statement": "The cosine correlation of nonnegative visibility V has maximal magnitude 2√2 V and violates two precisely above V = 1/√2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2.4.6, Eq. (2.60) and absence of phase locking",
+      "statement": "The Gaussian multiplier is one at zero width and vanishes for increasing unbounded width.",
+      "aspects": [
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§2.3–2.5 and experimental sections",
+      "statement": "The continuous measurement law, record statistics and experimental comparisons behave as reported.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.score_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the actual normalized Euclidean angle vectors for all four settings."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.score_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Substitutes explicit attaining angles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.violation_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines the universal bound with the attaining strategy."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.visibility_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Checks the exact endpoint."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.visibility_tendsto",
+      "claims": [
+        "c002"
+      ],
+      "note": "Composes the quadratic exponent with decay of the exponential at negative infinity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the continuous-record estimator and its analytic Bell value.",
+      "boundary": "The stated analytic correlation satisfies the CHSH bound for all angles, and explicit angles attain it. A positive Gaussian visibility violates precisely above the source threshold. Deriving the visibility law from continuous records remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.score_abs_le",
+          "coverage": "restricted",
+          "note": "Uses the actual normalized Euclidean angle vectors for all four settings."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.score_attained",
+          "coverage": "restricted",
+          "note": "Substitutes explicit attaining angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.violation_iff",
+          "coverage": "restricted",
+          "note": "Combines the universal bound with the attaining strategy."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify the perfect and unbounded phase-locking-width limits.",
+      "boundary": "The zero-width endpoint and the actual unbounded-width Tendsto result are proved for the displayed multiplier. Process-level and empirical estimator limits remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.visibility_tendsto",
+          "coverage": "restricted",
+          "note": "Composes the quadratic exponent with decay of the exponential at negative infinity."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.WeakBell25.visibility_zero",
+          "coverage": "restricted",
+          "note": "Checks the exact endpoint."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the phase coherence, measurement strengths and acquisition constraints.",
+      "boundary": "The visibility inequality separates the two scalar coefficients. The experimental acquisition, uncertainty and apparatus trade-offs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c516acb2d7d9aed60d68fdc36bdc2181088b1664"
+  }
+}
