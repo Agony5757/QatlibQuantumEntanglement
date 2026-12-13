@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Shin-Liang Chen",
+    "Huan-Yu Ku",
+    "Wenbin Zhou",
+    "Jordi Tura",
+    "Yueh-Nan Chen"
+  ],
+  "year": "2020",
+  "cite_key": "ChenEtAl2020SteerSelf",
+  "doi": "10.22331/q-2021-09-28-552",
+  "summary": "Finite scalar fidelity bounds for conditional assemblage probabilities.",
+  "id": "SteerSelf20",
+  "title": "Robust self-testing of steerable quantum assemblages and its applications on device-independent quantum certification",
+  "arxiv_id": "2002.02823",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2002.02823v3",
+    "version": "v3",
+    "sha256": "316e91f5b1390d094517c5fea610fcdbcdd3b7fa688a1c5a38516642079f3f5b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2), normalized finite fidelity terms",
+      "statement": "The fidelity average of normalized outcome weights and bounded overlaps has upper value one, attained for identical weights and unit overlaps.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, robust steering certification from measurements",
+      "statement": "The extraction and robustness analysis yield the stated device-independent fidelity bounds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uses the arithmetic-geometric mean inequality for arbitrary finite outcomes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies exact identity at ideal overlap."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SteerSelf20.meanFidelity_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the average over every nonempty finite setting set."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the assemblage fidelity construction and robust steering self-testing.",
+      "boundary": "Normalized finite terms give exact scalar upper and equality cases and the setting-averaged bound. Extractability and data-driven lower bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteerSelf20.meanFidelity_le",
+          "coverage": "restricted",
+          "note": "Bounds the average over every nonempty finite setting set."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_le",
+          "coverage": "restricted",
+          "note": "Uses the arithmetic-geometric mean inequality for arbitrary finite outcomes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_self",
+          "coverage": "restricted",
+          "note": "Verifies exact identity at ideal overlap."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the assemblage fidelity benchmarks and steering comparison.",
+      "boundary": "Ideal alignment with identical weights gives one in the finite expression. Quantitative benchmarks from observations remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

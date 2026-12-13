@@ -1,0 +1,51 @@
+{
+  "paper_id": "SepMeasureNet26",
+  "source_sha256": "dc689a8f7187e3acddce042aaac3c93fcff965020a0870592ff260a5a591a80c",
+  "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147",
+  "dimensions": {
+    "math": {
+      "target": "Verify the separable measurement and full-network violation.",
+      "boundary": "The actual finite two-order tensor effects and parity grouping form a POVM for arbitrary complete local effects. The full network violation and reported data remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SepMeasureNet26.jointEffect_pos": {
+              "coverage": "partial_support",
+              "note": "Verifies positivity of the average of two tensor products."
+            },
+            "QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityMeasurement": {
+              "coverage": "full",
+              "note": "Verifies positivity and completeness of both actual central effects."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the optical implementation and its resource comparisons.",
+      "boundary": "The finite two-order measurement is exactly normalized. The reported delay, loss and experimental costs remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

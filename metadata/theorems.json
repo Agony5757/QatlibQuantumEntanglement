@@ -731,6 +731,38 @@
     "statement": "theorem moment_posSemidef : ∀ {I : Type u_1} {K : Type u_2} [Fintype I] [inst : Fintype K] (W : I → Matrix K K ℂ) (ψ : K → ℂ),\n  (QatlibQuantumEntanglement.Papers.AlmostQuant23.moment W ψ).PosSemidef",
     "statement_sha256": "b31ed33933f07b4f3ec8cc7f29177701a003e151e488c911e9a9f7454bd81d92"
   },
+  "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_norm": {
+    "file": "QatlibQuantumEntanglement/Papers/AnyQubitSelf12/TiltedQubitTarget.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.TiltedQubitTarget",
+    "note": "The squared target norm is exactly the sum of the two squared Schmidt components.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AnyQubitSelf12"
+      }
+    ],
+    "statement": "theorem target_norm : ∀ (c s : ℝ), ∑ i, QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s i ^ 2 = c ^ 2 + s ^ 2",
+    "statement_sha256": "d0fa7589c2098de69fe935365c3580536379d9a2be153f3e9be03d8808eb4756"
+  },
+  "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target_relations": {
+    "file": "QatlibQuantumEntanglement/Papers/AnyQubitSelf12/TiltedQubitTarget.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AnyQubitSelf12.TiltedQubitTarget",
+    "note": "The two state-vector relations in (4) hold for all the target amplitudes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AnyQubitSelf12"
+      }
+    ],
+    "statement": "theorem target_relations : ∀ (c s : ℝ),\n  QatlibQuantumEntanglement.Papers.AnyQubitSelf12.zLeft (QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s) =\n      QatlibQuantumEntanglement.Papers.AnyQubitSelf12.zRight\n        (QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s) ∧\n    (fun i =>\n        s *\n          QatlibQuantumEntanglement.Papers.AnyQubitSelf12.xLeft\n            (fun j =>\n              QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s j +\n                QatlibQuantumEntanglement.Papers.AnyQubitSelf12.zRight\n                  (QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s) j)\n            i) =\n      fun i =>\n      c *\n        QatlibQuantumEntanglement.Papers.AnyQubitSelf12.xRight\n          (fun j =>\n            QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s j -\n              QatlibQuantumEntanglement.Papers.AnyQubitSelf12.zLeft\n                (QatlibQuantumEntanglement.Papers.AnyQubitSelf12.target c s) j)\n          i",
+    "statement_sha256": "5966cc15b56e9edc0e528c754b83407f31e86567886024f59af820eccb8e54cb"
+  },
   "QatlibQuantumEntanglement.Papers.ApproxWit24.covering_halfspaces_sandwich": {
     "file": "QatlibQuantumEntanglement/Papers/ApproxWit24/CapOrientation.lean",
     "module": "QatlibQuantumEntanglement.Papers.ApproxWit24.CapOrientation",
@@ -1095,6 +1127,38 @@
     ],
     "statement": "theorem trace_channel : ∀ {I : Type u_1} [inst : Fintype I] (X Z ρ O : Matrix I I ℂ) (a b c s t : ℂ),\n  X * O * X = s • O →\n    Z * O * Z = t • O →\n      (QatlibQuantumEntanglement.Papers.Bilateral22.channel X Z ρ a b c * O).trace = (a + b * s + c * t) * (ρ * O).trace",
     "statement_sha256": "5209d7c29ef19dfa8beaa4222ee7003192fc27ffdf4ac2eac9cfa174e5ca5db8"
+  },
+  "QatlibQuantumEntanglement.Papers.BilocalBranc11.bilocal_inequality": {
+    "file": "QatlibQuantumEntanglement/Papers/BilocalBranc11/IndependentSourceBilocal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BilocalBranc11.IndependentSourceBilocal",
+    "note": "The square roots of the two finite bilocal correlators sum to at most one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BilocalBranc11"
+      }
+    ],
+    "statement": "theorem bilocal_inequality : ∀ {L : Type u_1} {M : Type u_2} [inst : Fintype L] [inst_1 : Fintype M] (p : L → ℝ) (q : M → ℝ) (A : Bool → L → ℝ)\n  (C : Bool → M → ℝ) (B : Bool → L → M → ℝ),\n  (∀ (l : L), 0 ≤ p l) →\n    (∀ (m : M), 0 ≤ q m) →\n      ∑ l, p l = 1 →\n        ∑ m, q m = 1 →\n          (∀ (b : Bool) (l : L), |A b l| ≤ 1) →\n            (∀ (b : Bool) (m : M), |C b m| ≤ 1) →\n              (∀ (b : Bool) (l : L) (m : M), |B b l m| ≤ 1) →\n                √|QatlibQuantumEntanglement.Papers.BilocalBranc11.score p q A C B false| +\n                    √|QatlibQuantumEntanglement.Papers.BilocalBranc11.score p q A C B true| ≤\n                  1",
+    "statement_sha256": "881fdb5d4af6f4d036da2112db94a1832c03b35d49628e70923735ec926940a3"
+  },
+  "QatlibQuantumEntanglement.Papers.BilocalBranc11.edge_budget": {
+    "file": "QatlibQuantumEntanglement/Papers/BilocalBranc11/IndependentSourceBilocal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BilocalBranc11.IndependentSourceBilocal",
+    "note": "The edge budgets satisfy the local scalar bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BilocalBranc11"
+      }
+    ],
+    "statement": "theorem edge_budget : ∀ (x y : ℝ),\n  |x| ≤ 1 →\n    |y| ≤ 1 →\n      |QatlibQuantumEntanglement.Papers.BilocalBranc11.edge false x y| +\n          |QatlibQuantumEntanglement.Papers.BilocalBranc11.edge true x y| ≤\n        1",
+    "statement_sha256": "68d31cb5ebdbb37ceacf83aa898a65f1c883308460e7a1cbd499f1efe0041d25"
   },
   "QatlibQuantumEntanglement.Papers.BlindGraph23.colorFidelity_lowerBound": {
     "file": "QatlibQuantumEntanglement/Papers/BlindGraph23/ColorProjectors.lean",
@@ -3393,8 +3457,8 @@
         "paper_id": "CvqnnWitness25"
       }
     ],
-    "statement": "theorem kerrGate_unitary : ∀ (N : ℕ) (κ : ℝ), QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate N κ ∈ Matrix.unitaryGroup (Fin N) ℂ",
-    "statement_sha256": "2941dc2923ea57e09af32ce7f2e0b81da1f134f810cc5eb149fff2c975baaa05"
+    "statement": "theorem kerrGate_unitary : ∀ (N : ℕ) (κ : ℝ), QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate N κ ∈ 𝐔[Fin N]",
+    "statement_sha256": "0261680c93a17bb1873e91bbe4964dcd796bd32c051e2ee87506c76656e8881a"
   },
   "QatlibQuantumEntanglement.Papers.CvqnnWitness25.tracePenalty_eq_escapedMass_sq": {
     "file": "QatlibQuantumEntanglement/Papers/CvqnnWitness25/KerrCutoff.lean",
@@ -3409,8 +3473,8 @@
         "paper_id": "CvqnnWitness25"
       }
     ],
-    "statement": "theorem tracePenalty_eq_escapedMass_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : ↥(Matrix.unitaryGroup I ℂ)) {P ρ : Matrix I I ℂ},\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      P.IsHermitian →\n        P * P = P →\n          have σ := ↑U * ρ * (↑U).conjTranspose;\n          have escaped := ((1 - P) * σ).trace.re;\n          (1 - (P * σ * P).trace.re) ^ 2 = escaped ^ 2 ∧ 0 ≤ escaped ∧ escaped ≤ 1",
-    "statement_sha256": "39438e3d481178222f48a2f1d95bfd3f5c2f9dc511e1c2e7bc9007503022842e"
+    "statement": "theorem tracePenalty_eq_escapedMass_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : ↥𝐔[I]) {P ρ : Matrix I I ℂ},\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      P.IsHermitian →\n        P * P = P →\n          have σ := ↑U * ρ * (↑U).conjTranspose;\n          have escaped := ((1 - P) * σ).trace.re;\n          (1 - (P * σ * P).trace.re) ^ 2 = escaped ^ 2 ∧ 0 ≤ escaped ∧ escaped ≤ 1",
+    "statement_sha256": "2187b0f7af7cdf5a5783f7ac272a8a3a6b6abe502c60f9c1c1986f49c51512a6"
   },
   "QatlibQuantumEntanglement.Papers.CvqnnWitness25.twoLayer_parameterCounts": {
     "file": "QatlibQuantumEntanglement/Papers/CvqnnWitness25/KerrCutoff.lean",
@@ -4628,6 +4692,54 @@
     "statement": "theorem score_great_circle : QatlibQuantumEntanglement.Papers.FullBloch25.score ![0, 0, 1] ![1, 0, 0] ![√2 / 2, 0, √2 / 2] ![-√2 / 2, 0, √2 / 2] =\n  2 * √2",
     "statement_sha256": "41a64544ca5686baf0836681e8f83ef8f0846f4e5d8d98978eff3a5118efee6c"
   },
+  "QatlibQuantumEntanglement.Papers.FullNetKey26.cartesian_error": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetKey26/TwoBasisErrorRate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetKey26.TwoBasisErrorRate",
+    "note": "The two Cartesian directions attaining the bound give exact mismatch.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetKey26"
+      }
+    ],
+    "statement": "theorem cartesian_error : ∀ (t : Fin 3 → ℝ),\n  QatlibQuantumEntanglement.Papers.FullNetKey26.twoBasisError t ![1, 0, 0] ![0, 1, 0] = (2 - |t 0| - |t 1|) / 4",
+    "statement_sha256": "6118bc80b725198f071773f7dc6f9dd312b386563c43bd37108d4f03d00f734d"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetKey26.coordinate_budget": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetKey26/TwoBasisErrorRate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetKey26.TwoBasisErrorRate",
+    "note": "A coordinate has at most one unit of combined weight in two orthonormal directions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetKey26"
+      }
+    ],
+    "statement": "theorem coordinate_budget : ∀ (u v : Fin 3 → ℝ), ∑ i, u i ^ 2 = 1 → ∑ i, v i ^ 2 = 1 → ∑ i, u i * v i = 0 → ∀ (i : Fin 3), u i ^ 2 + v i ^ 2 ≤ 1",
+    "statement_sha256": "00379032dfb846f2527ed850c43ec087404549e12078c6062615c63a5c9cb435"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetKey26.error_lower_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetKey26/TwoBasisErrorRate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetKey26.TwoBasisErrorRate",
+    "note": "Ordered absolute diagonal entries yield the lower bound in (7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetKey26"
+      }
+    ],
+    "statement": "theorem error_lower_bound : ∀ (t u v : Fin 3 → ℝ),\n  |t 1| ≤ |t 0| →\n    |t 2| ≤ |t 1| →\n      ∑ i, u i ^ 2 = 1 →\n        ∑ i, v i ^ 2 = 1 →\n          ∑ i, u i * v i = 0 →\n            (2 - |t 0| - |t 1|) / 4 ≤ QatlibQuantumEntanglement.Papers.FullNetKey26.twoBasisError t u v",
+    "statement_sha256": "714de61cfdd8423024ca62eb38b7e57cc82eaa374c29d19e23347a9eec4ea4a2"
+  },
   "QatlibQuantumEntanglement.Papers.FullSpanWit15.span_eq_top_iff_positive_face_trivial": {
     "file": "QatlibQuantumEntanglement/Papers/FullSpanWit15/SpanningFace.lean",
     "module": "QatlibQuantumEntanglement.Papers.FullSpanWit15.SpanningFace",
@@ -5250,6 +5362,70 @@
     ],
     "statement": "theorem bell_violation_of_gap : ∀ (p : QatlibQuantumEntanglement.Papers.HardyBell10.Table),\n  QatlibQuantumEntanglement.Papers.HardyBell10.NoSignaling p →\n    p true false true true = 0 →\n      p false true true true = 0 →\n        p false false false false < p true true true true → 2 < QatlibQuantumEntanglement.Papers.HardyBell10.bell p",
     "statement_sha256": "42c97eccc6bc300c76149e0fdd539cad27b19867015c7f6c7379e849d90dd40a"
+  },
+  "QatlibQuantumEntanglement.Papers.HardySelf25.contraction_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/HardySelf25/HardyAmplitudeTable.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HardySelf25.HardyAmplitudeTable",
+    "note": "The unnormalized amplitude lacks only the highest rotated-basis term.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HardySelf25"
+      }
+    ],
+    "statement": "theorem contraction_eq : ∀ (a b c x₀ x₁ y₀ y₁ z₀ z₁ : ℝ),\n  QatlibQuantumEntanglement.Papers.HardySelf25.contraction a b c x₀ x₁ y₀ y₁ z₀ z₁ =\n    (x₀ + a * x₁) * (y₀ + b * y₁) * (z₀ + c * z₁) - a * b * c * x₁ * y₁ * z₁",
+    "statement_sha256": "115d735de363830aa172b449605466e2a7e13a084a5142344f9587a78f656b13"
+  },
+  "QatlibQuantumEntanglement.Papers.HardySelf25.forbidden_amplitudes": {
+    "file": "QatlibQuantumEntanglement/Papers/HardySelf25/HardyAmplitudeTable.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HardySelf25.HardyAmplitudeTable",
+    "note": "The three pair zeros hold uniformly in each unobserved coordinate, and\nthe all-negative rotated outcome has zero amplitude.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HardySelf25"
+      }
+    ],
+    "statement": "theorem forbidden_amplitudes : ∀ (a b c p q r s t u : ℝ),\n  a * q = p →\n    b * s = r →\n      c * u = t →\n        (∀ (z₀ z₁ : ℝ), QatlibQuantumEntanglement.Papers.HardySelf25.contraction a b c 1 0 r (-s) z₀ z₁ = 0) ∧\n          (∀ (x₀ x₁ : ℝ), QatlibQuantumEntanglement.Papers.HardySelf25.contraction a b c x₀ x₁ 1 0 t (-u) = 0) ∧\n            (∀ (y₀ y₁ : ℝ), QatlibQuantumEntanglement.Papers.HardySelf25.contraction a b c p (-q) y₀ y₁ 1 0 = 0) ∧\n              QatlibQuantumEntanglement.Papers.HardySelf25.contraction a b c 0 1 0 1 0 1 = 0",
+    "statement_sha256": "ad7d97ea62f5f73988a1206e9b53796a9850c69b611b7966b38c3508606cf0e4"
+  },
+  "QatlibQuantumEntanglement.Papers.HardySelf25.normFactor_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/HardySelf25/HardyAmplitudeTable.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HardySelf25.HardyAmplitudeTable",
+    "note": "The coefficient sum of squares is always a valid positive normalization.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HardySelf25"
+      }
+    ],
+    "statement": "theorem normFactor_pos : ∀ (a b c : ℝ), 0 < 1 + a ^ 2 + b ^ 2 + c ^ 2 + (a * b) ^ 2 + (b * c) ^ 2 + (a * c) ^ 2",
+    "statement_sha256": "6bcb10790d348f33626ab359413b515cb4a9d160430f1096b1a55d96cac62425"
+  },
+  "QatlibQuantumEntanglement.Papers.HardySelf25.success_amplitude": {
+    "file": "QatlibQuantumEntanglement/Papers/HardySelf25/HardyAmplitudeTable.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HardySelf25.HardyAmplitudeTable",
+    "note": "The three unrotated positive coordinates give the product of their\ncosine coefficients, before the state normalization in (11).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HardySelf25"
+      }
+    ],
+    "statement": "theorem success_amplitude : ∀ (a b c p q r s t u : ℝ),\n  a * q = p →\n    b * s = r →\n      c * u = t → QatlibQuantumEntanglement.Papers.HardySelf25.contraction a b c p (-q) r (-s) t (-u) = p * r * t",
+    "statement_sha256": "6111c3ef8a6eff5cc40c4fc396d9440e5850b5cf9c748919b4e6ecddacdbe912"
   },
   "QatlibQuantumEntanglement.Papers.HepBell09.correlation_eq": {
     "file": "QatlibQuantumEntanglement/Papers/HepBell09/HadronSingletCorrelation.lean",
@@ -8205,6 +8381,54 @@
     "statement": "theorem quadratureScore_le : ∀ (x y : ℝ), QatlibQuantumEntanglement.Papers.OscWitness22.quadratureScore x y ≤ 2 / 3",
     "statement_sha256": "8250e4ead69397d27ce1bb9878d7da7e638a26c71c999af7af0a7d934d450d43"
   },
+  "QatlibQuantumEntanglement.Papers.ParallelChsh16.parallel_phase_commute": {
+    "file": "QatlibQuantumEntanglement/Papers/ParallelChsh16/ParallelRegisterPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ParallelChsh16.ParallelRegisterPhase",
+    "note": "The reference Pauli families obey precisely the commutation signs of (3).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelChsh16"
+      }
+    ],
+    "statement": "theorem parallel_phase_commute : ∀ {n : ℕ} (s t : QatlibQuantumEntanglement.Papers.ParallelChsh16.Register n)\n  (ψ : QatlibQuantumEntanglement.Papers.ParallelChsh16.Register n → ℝ)\n  (u : QatlibQuantumEntanglement.Papers.ParallelChsh16.Register n),\n  QatlibQuantumEntanglement.Papers.ParallelChsh16.phaseFlip t (QatlibQuantumEntanglement.Papers.ParallelChsh16.flip s ψ)\n      u =\n    QatlibQuantumEntanglement.Papers.ParallelChsh16.phase (QatlibQuantumEntanglement.Papers.ParallelChsh16.dot s t) *\n      QatlibQuantumEntanglement.Papers.ParallelChsh16.flip s\n        (QatlibQuantumEntanglement.Papers.ParallelChsh16.phaseFlip t ψ) u",
+    "statement_sha256": "f6759576ac250436340d1700af4f6401c7a3f14fb7c5db6b2f0ca43717f43db9"
+  },
+  "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_flip": {
+    "file": "QatlibQuantumEntanglement/Papers/ParallelChsh16/ParallelRegisterPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ParallelChsh16.ParallelRegisterPhase",
+    "note": "The matched first-register bit and second-register phase relation is exact.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelChsh16"
+      }
+    ],
+    "statement": "theorem target_flip : ∀ {n : ℕ} (s u v : QatlibQuantumEntanglement.Papers.ParallelChsh16.Register n),\n  QatlibQuantumEntanglement.Papers.ParallelChsh16.target (u + s) v =\n    QatlibQuantumEntanglement.Papers.ParallelChsh16.phase (QatlibQuantumEntanglement.Papers.ParallelChsh16.dot s v) *\n      QatlibQuantumEntanglement.Papers.ParallelChsh16.target u v",
+    "statement_sha256": "f7952e0a2455ff997ac8ce3379660a4615639a691da3919419521b967dab9757"
+  },
+  "QatlibQuantumEntanglement.Papers.ParallelChsh16.target_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/ParallelChsh16/ParallelRegisterPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ParallelChsh16.ParallelRegisterPhase",
+    "note": "Every finite pair of registers gives a unit amplitude vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelChsh16"
+      }
+    ],
+    "statement": "theorem target_normalized : ∀ (n : ℕ), ∑ u, ∑ v, QatlibQuantumEntanglement.Papers.ParallelChsh16.target u v ^ 2 = 1",
+    "statement_sha256": "b9d2ac30eed594181dbbfaf5a816cd64ac1885aff9863c98a880313371e49267"
+  },
   "QatlibQuantumEntanglement.Papers.ParityBell20.cosine_score": {
     "file": "QatlibQuantumEntanglement/Papers/ParityBell20/PhaseParityExamples.lean",
     "module": "QatlibQuantumEntanglement.Papers.ParityBell20.PhaseParityExamples",
@@ -11015,6 +11239,86 @@
     "statement": "theorem printed_radicals_at_zero : have t := 0;\n2 * (√(1 - t) + √(1 + t)) ≠ 4 * √2",
     "statement_sha256": "69a8da17d3356e8b0282d9d71e1e38fac09ae337271d3d163365a686b643ef0b"
   },
+  "QatlibQuantumEntanglement.Papers.SepMeasureNet26.jointEffect_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/SepMeasureNet26/AdaptiveSeparableEffects.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SepMeasureNet26.AdaptiveSeparableEffects",
+    "note": "Positivity holds separately for each branch before outcome grouping.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SepMeasureNet26"
+      }
+    ],
+    "statement": "theorem jointEffect_pos : ∀ {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J] (A : Bool → Matrix I I ℂ) (B : Bool → Matrix J J ℂ)\n  (Aafter : Bool → Bool → Matrix I I ℂ) (Bafter : Bool → Bool → Matrix J J ℂ),\n  (∀ (a : Bool), (A a).PosSemidef) →\n    (∀ (b : Bool), (B b).PosSemidef) →\n      (∀ (b a : Bool), (Aafter b a).PosSemidef) →\n        (∀ (a b : Bool), (Bafter a b).PosSemidef) →\n          ∀ (a b : Bool),\n            (QatlibQuantumEntanglement.Papers.SepMeasureNet26.jointEffect A B Aafter Bafter a b).PosSemidef",
+    "statement_sha256": "27697e6e22b073d4f1f375113c7e17de34e39488ed26bc6c7073730520e28ea0"
+  },
+  "QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityMeasurement": {
+    "file": "QatlibQuantumEntanglement/Papers/SepMeasureNet26/AdaptiveSeparableEffects.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SepMeasureNet26.AdaptiveSeparableEffects",
+    "note": "The parity measurement preserves positivity and is complete when\neach local and conditional measurement is complete.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SepMeasureNet26"
+      }
+    ],
+    "statement": "theorem parityMeasurement : ∀ {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J] [inst : DecidableEq I] [inst_1 : DecidableEq J]\n  (A : Bool → Matrix I I ℂ) (B : Bool → Matrix J J ℂ) (Aafter : Bool → Bool → Matrix I I ℂ)\n  (Bafter : Bool → Bool → Matrix J J ℂ),\n  (∀ (a : Bool), (A a).PosSemidef) →\n    (∀ (b : Bool), (B b).PosSemidef) →\n      (∀ (b a : Bool), (Aafter b a).PosSemidef) →\n        (∀ (a b : Bool), (Bafter a b).PosSemidef) →\n          A false + A true = 1 →\n            B false + B true = 1 →\n              (∀ (b : Bool), Aafter b false + Aafter b true = 1) →\n                (∀ (a : Bool), Bafter a false + Bafter a true = 1) →\n                  (∀ (v : Bool),\n                      (QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityEffect A B Aafter Bafter v).PosSemidef) ∧\n                    QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityEffect A B Aafter Bafter false +\n                        QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityEffect A B Aafter Bafter true =\n                      1",
+    "statement_sha256": "4b15cd57064c362cdb2b43d02083bd890d6322b79b244212ec8b4776262b0c3b"
+  },
+  "QatlibQuantumEntanglement.Papers.SeqNetwork22.channel_block_formula": {
+    "file": "QatlibQuantumEntanglement/Papers/SeqNetwork22/WeakObserverBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SeqNetwork22.WeakObserverBlocks",
+    "note": "Summing the two Kraus branches preserves the diagonal blocks and\nmultiplies each off-diagonal block by the same coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SeqNetwork22"
+      }
+    ],
+    "statement": "theorem channel_block_formula : ∀ {I : Type u_1} [inst : Fintype I] (strength : ℝ),\n  -1 ≤ strength →\n    strength ≤ 1 →\n      ∀ (P Q ρ : Matrix I I ℂ),\n        have r := √((1 + strength) / 2);\n        have s := √((1 - strength) / 2);\n        QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q * ρ *\n              QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q +\n            QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r P Q * ρ *\n              QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r P Q =\n          P * ρ * P + Q * ρ * Q + (2 * r * s) • (P * ρ * Q + Q * ρ * P)",
+    "statement_sha256": "7ef5b632fbaede592a3c72818f909d3cf736f27b20a487003f6b28205770d5d0"
+  },
+  "QatlibQuantumEntanglement.Papers.SeqNetwork22.coherence_factor": {
+    "file": "QatlibQuantumEntanglement/Papers/SeqNetwork22/WeakObserverBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SeqNetwork22.WeakObserverBlocks",
+    "note": "The residual off-diagonal coefficient is the positive square root of\none minus the squared measurement sharpness.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SeqNetwork22"
+      }
+    ],
+    "statement": "theorem coherence_factor : ∀ (strength : ℝ), -1 ≤ strength → strength ≤ 1 → 2 * √((1 + strength) / 2) * √((1 - strength) / 2) = √(1 - strength ^ 2)",
+    "statement_sha256": "49163e15f1591584d2c86f50292b221a41e17caa281b0f5c6cca46316663f8d1"
+  },
+  "QatlibQuantumEntanglement.Papers.SeqNetwork22.effects_complete": {
+    "file": "QatlibQuantumEntanglement/Papers/SeqNetwork22/WeakObserverBlocks.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SeqNetwork22.WeakObserverBlocks",
+    "note": "Squaring the two Kraus operators gives the soft measurement effects in\n(14). Their sum is the identity under completeness of the original projectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SeqNetwork22"
+      }
+    ],
+    "statement": "theorem effects_complete : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (strength : ℝ),\n  -1 ≤ strength →\n    strength ≤ 1 →\n      ∀ (P Q : Matrix I I ℂ),\n        P * P = P →\n          Q * Q = Q →\n            P * Q = 0 →\n              Q * P = 0 →\n                P + Q = 1 →\n                  have r := √((1 + strength) / 2);\n                  have s := √((1 - strength) / 2);\n                  QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q *\n                        QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q =\n                      ((1 + strength) / 2) • P + ((1 - strength) / 2) • Q ∧\n                    QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q *\n                          QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus r s P Q +\n                        QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r P Q *\n                          QatlibQuantumEntanglement.Papers.SeqNetwork22.kraus s r P Q =\n                      1",
+    "statement_sha256": "055e54e4fc7190898e4d408b0e46382dc3b1f0eb4db0e1a6c99dbd9aba22e412"
+  },
   "QatlibQuantumEntanglement.Papers.SicWitness20.sic_centered_second_moment_le": {
     "file": "QatlibQuantumEntanglement/Papers/SicWitness20/QubitMoments.lean",
     "module": "QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments",
@@ -11941,6 +12245,54 @@
     ],
     "statement": "theorem not_ppt_of_locally_noncommuting_stabilizers : ∀ {A : Type u_2} {B : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : DecidableEq A]\n  [inst_3 : DecidableEq B] {P Q : Matrix A A ℂ} {R S : Matrix B B ℂ},\n  P.conjTranspose * P = 1 →\n    Q.conjTranspose * Q = 1 →\n      R.conjTranspose * R = 1 →\n        S.conjTranspose * S = 1 →\n          ∀ {c : ℂ},\n            c ≠ 1 →\n              P * Q = c • (Q * P) →\n                ∀ {ρ : Matrix (A × B) (A × B) ℂ},\n                  ρ.trace = 1 →\n                    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) P R * ρ = ρ →\n                      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) Q S * ρ = ρ →\n                        ¬(Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef ρ).PosSemidef",
     "statement_sha256": "9020255b4702f09ce1a392fef38625063f5db7b83219e3b66b0d331dbdfb14c2"
+  },
+  "QatlibQuantumEntanglement.Papers.SteerSelf20.meanFidelity_le": {
+    "file": "QatlibQuantumEntanglement/Papers/SteerSelf20/AssemblageFidelityBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SteerSelf20.AssemblageFidelityBound",
+    "note": "The uniform average over a nonempty finite setting family is bounded.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SteerSelf20"
+      }
+    ],
+    "statement": "theorem meanFidelity_le : ∀ {X : Type u_1} {O : Type u_2} [inst : Fintype X] [Nonempty X] [inst_2 : Fintype O] (p q overlap : X → O → ℝ),\n  (∀ (x : X) (a : O), 0 ≤ p x a) →\n    (∀ (x : X) (a : O), 0 ≤ q x a) →\n      (∀ (x : X) (a : O), overlap x a ≤ 1) →\n        (∀ (x : X), ∑ a, p x a = 1) →\n          (∀ (x : X), ∑ a, q x a = 1) →\n            (∑ x, QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity (p x) (q x) (overlap x)) /\n                ↑(Fintype.card X) ≤\n              1",
+    "statement_sha256": "3a682b54f44eab44f0ce2b3c419d0922ade2d4c5d4bf219ce248651da27af0c6"
+  },
+  "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_le": {
+    "file": "QatlibQuantumEntanglement/Papers/SteerSelf20/AssemblageFidelityBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SteerSelf20.AssemblageFidelityBound",
+    "note": "For normalized outcome weights and overlaps in the unit interval the\nfidelity at any given setting is at most one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SteerSelf20"
+      }
+    ],
+    "statement": "theorem settingFidelity_le : ∀ {O : Type u_1} [inst : Fintype O] (p q overlap : O → ℝ),\n  (∀ (a : O), 0 ≤ p a) →\n    (∀ (a : O), 0 ≤ q a) →\n      (∀ (a : O), overlap a ≤ 1) →\n        ∑ a, p a = 1 → ∑ a, q a = 1 → QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity p q overlap ≤ 1",
+    "statement_sha256": "199b810fdaadf5aab4a2c2f6b4edc68347dccda9330d1f3c95e239801dbec646"
+  },
+  "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_self": {
+    "file": "QatlibQuantumEntanglement/Papers/SteerSelf20/AssemblageFidelityBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SteerSelf20.AssemblageFidelityBound",
+    "note": "Identical outcome weights and certain overlaps give fidelity one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SteerSelf20"
+      }
+    ],
+    "statement": "theorem settingFidelity_self : ∀ {O : Type u_1} [inst : Fintype O] (p : O → ℝ),\n  (∀ (a : O), 0 ≤ p a) →\n    ∑ a, p a = 1 → (QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity p p fun x => 1) = 1",
+    "statement_sha256": "78ba7c307ead66c466466e20929e985978dc2df9ae55ce42daf88e0dd3a0cfd7"
   },
   "QatlibQuantumEntanglement.Papers.StrengthBell09.finite_separable_abs_le": {
     "file": "QatlibQuantumEntanglement/Papers/StrengthBell09/OrthogonalProductChsh.lean",

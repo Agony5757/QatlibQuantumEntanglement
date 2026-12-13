@@ -1,0 +1,117 @@
+{
+  "authors": [
+    "Ranendu Adhikary",
+    "Souradeep Sasmal",
+    "Arup Roy"
+  ],
+  "year": "2025",
+  "cite_key": "AdhikaryEtAl2025HardySelf",
+  "summary": "Exact forbidden and success amplitudes of the tripartite Hardy coefficient table.",
+  "id": "HardySelf25",
+  "title": "Self-testing of Nonmaximal Genuine Entangled States using Tripartite Hardy Relations",
+  "arxiv_id": "2504.19491",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.19491v1",
+    "version": "v1",
+    "sha256": "d4398219557279881244525e940ec6ba9df3e1fc054f35e33e4be42319c9251b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eqs. (6), (9)–(12), real rotated reference coefficients",
+      "statement": "The Hardy state coefficient table has three pair zeros, the final rotated zero and a success amplitude given by the cosine product.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, nonmaximal self-testing and randomness",
+      "statement": "The concave-cover and isometry claims certify states and the stated randomness values.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.contraction_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Factors the coefficient table and subtracts its missing product term."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.forbidden_amplitudes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes all prescribed orthogonality constraints."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.success_amplitude",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the unnormalized success amplitude."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.normFactor_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the six squared terms to the normalization."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Hardy state, constrained statistics and self-testing.",
+      "boundary": "The real rotated amplitude table has the claimed zeros and success amplitude for the cotangent relations. The full probability table, optimization and self-testing remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.contraction_eq",
+          "coverage": "restricted",
+          "note": "Factors the coefficient table and subtracts its missing product term."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.forbidden_amplitudes",
+          "coverage": "restricted",
+          "note": "Computes all prescribed orthogonality constraints."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.normFactor_pos",
+          "coverage": "restricted",
+          "note": "Checks the six squared terms to the normalization."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HardySelf25.success_amplitude",
+          "coverage": "restricted",
+          "note": "Computes the unnormalized success amplitude."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify Hardy-certified randomness and the optimal observed probabilities.",
+      "boundary": "The success amplitude is exact before state normalization. Randomness extraction and optimal probabilistic comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

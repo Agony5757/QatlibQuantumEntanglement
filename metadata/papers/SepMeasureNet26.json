@@ -1,0 +1,96 @@
+{
+  "authors": [
+    "Emanuele Polino",
+    "Davide Poderini",
+    "Giorgio Minati",
+    "Giovanni Rodari",
+    "Rafael Chaves",
+    "Fabio Sciarrino"
+  ],
+  "year": "2026",
+  "cite_key": "PolinoEtAl2026SepMeasureNet",
+  "summary": "Positive and complete finite effects for the two-order adaptive separable measurement.",
+  "id": "SepMeasureNet26",
+  "title": "Network Nonlocality with Separable Measurements",
+  "arxiv_id": "2604.11910",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2604.11910v2",
+    "version": "v2",
+    "sha256": "dc689a8f7187e3acddce042aaac3c93fcff965020a0870592ff260a5a591a80c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (4), adaptive effects and parity",
+      "statement": "Averaging both adaptive tensor orders and taking parity gives positive operators that sum to the identity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, full network nonlocality with separable measurements",
+      "statement": "The experimental and theoretical models attain the reported network violations and resource comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SepMeasureNet26.jointEffect_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies positivity of the average of two tensor products."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityMeasurement",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies positivity and completeness of both actual central effects."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the separable measurement and full-network violation.",
+      "boundary": "The actual finite two-order tensor effects and parity grouping form a POVM for arbitrary complete local effects. The full network violation and reported data remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepMeasureNet26.jointEffect_pos",
+          "coverage": "partial_support",
+          "note": "Verifies positivity of the average of two tensor products."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepMeasureNet26.parityMeasurement",
+          "coverage": "full",
+          "note": "Verifies positivity and completeness of both actual central effects."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the optical implementation and its resource comparisons.",
+      "boundary": "The finite two-order measurement is exactly normalized. The reported delay, loss and experimental costs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147"
+  }
+}

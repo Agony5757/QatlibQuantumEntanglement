@@ -1,0 +1,55 @@
+{
+  "paper_id": "SteerSelf20",
+  "source_sha256": "316e91f5b1390d094517c5fea610fcdbcdd3b7fa688a1c5a38516642079f3f5b",
+  "library_commit": "6c51350d76227ccd2b8773b47d936770d7a8b147",
+  "dimensions": {
+    "math": {
+      "target": "Verify the assemblage fidelity construction and robust steering self-testing.",
+      "boundary": "Normalized finite terms give exact scalar upper and equality cases and the setting-averaged bound. Extractability and data-driven lower bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_le": {
+              "coverage": "restricted",
+              "note": "Uses the arithmetic-geometric mean inequality for arbitrary finite outcomes."
+            },
+            "QatlibQuantumEntanglement.Papers.SteerSelf20.settingFidelity_self": {
+              "coverage": "restricted",
+              "note": "Verifies exact identity at ideal overlap."
+            },
+            "QatlibQuantumEntanglement.Papers.SteerSelf20.meanFidelity_le": {
+              "coverage": "restricted",
+              "note": "Bounds the average over every nonempty finite setting set."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the assemblage fidelity benchmarks and steering comparison.",
+      "boundary": "Ideal alignment with identical weights gives one in the finite expression. Quantitative benchmarks from observations remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
