@@ -35,6 +35,7 @@ public import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
 public import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
 public import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
 public import QatlibQuantumEntanglement.Papers.BrightChsh24.CoincidenceUncertainty
+public import QatlibQuantumEntanglement.Papers.BroadLift19.OutcomeLiftedBellScores
 public import QatlibQuantumEntanglement.Papers.CausalChsh25.ChshGameBounds
 public import QatlibQuantumEntanglement.Papers.CausalSep20.TwoQubitMinors
 public import QatlibQuantumEntanglement.Papers.ChainTsirel12.InformationChainBudget
@@ -61,6 +62,7 @@ public import QatlibQuantumEntanglement.Papers.CpDistance25.UniformCorrection
 public import QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates
 public import QatlibQuantumEntanglement.Papers.CvBellCtx26.FiniteBinning
 public import QatlibQuantumEntanglement.Papers.CvFilter21.FilteredRealignment
+public import QatlibQuantumEntanglement.Papers.CvNetwork25.QuasiprobabilitySpectrum
 public import QatlibQuantumEntanglement.Papers.CvqnnWitness25.KerrCutoff
 public import QatlibQuantumEntanglement.Papers.CycleIndex22.SmallCopyTests
 public import QatlibQuantumEntanglement.Papers.DataTsirel11.BiasTsirelsonBound
@@ -87,6 +89,8 @@ public import QatlibQuantumEntanglement.Papers.FreqBinBell16.FrequencyBinVisibil
 public import QatlibQuantumEntanglement.Papers.FullBloch25.FullBlochCorrelations
 public import QatlibQuantumEntanglement.Papers.FullSpanWit15.SpanningFace
 public import QatlibQuantumEntanglement.Papers.GaussGme24.CovarianceBoundary
+public import QatlibQuantumEntanglement.Papers.GeneralChsh20.WeightedChshCorrelators
+public import QatlibQuantumEntanglement.Papers.GenuineSelf24.TripartiteHardyWitness
 public import QatlibQuantumEntanglement.Papers.GenuineXWit15.CutDecomposition
 public import QatlibQuantumEntanglement.Papers.GhzDeath08.DephasedGhz
 public import QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection
@@ -101,11 +105,13 @@ public import QatlibQuantumEntanglement.Papers.IntensityBell20.IntensityMajority
 public import QatlibQuantumEntanglement.Papers.InvTsirel14.SpectralBellBound
 public import QatlibQuantumEntanglement.Papers.InverseMap15.RestrictedAdjoint
 public import QatlibQuantumEntanglement.Papers.IsotropBell05.IsotropicBellProbabilities
+public import QatlibQuantumEntanglement.Papers.JointBasis24.ElegantJointWeights
 public import QatlibQuantumEntanglement.Papers.LandauerChsh18.ReversibleSequentialGame
 public import QatlibQuantumEntanglement.Papers.LhvEntangled14.FiniteLocalPolytope
 public import QatlibQuantumEntanglement.Papers.LiangBell08.BinaryMomentCoordinates
 public import QatlibQuantumEntanglement.Papers.LightLevels26.CollectiveVariance
 public import QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit
+public import QatlibQuantumEntanglement.Papers.LinearNetwork25.ConditionalStrategyMarginals
 public import QatlibQuantumEntanglement.Papers.LocalCtx24.ContextualTradeoff
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
 public import QatlibQuantumEntanglement.Papers.LocalUnitary25.AffineReductions
@@ -141,6 +147,7 @@ public import QatlibQuantumEntanglement.Papers.MultiUpb22.ComplementState
 public import QatlibQuantumEntanglement.Papers.MultiUpper16.SignedBellAverages
 public import QatlibQuantumEntanglement.Papers.MumWitness19.RescaledMeasurement
 public import QatlibQuantumEntanglement.Papers.NessBell20.XStateChshParameters
+public import QatlibQuantumEntanglement.Papers.NetworkBreak25.DepolarizingNetworkThreshold
 public import QatlibQuantumEntanglement.Papers.NptSubspace13.AntiDiagonalSubspace
 public import QatlibQuantumEntanglement.Papers.NumberSsr10.TwoCopySectorWeights
 public import QatlibQuantumEntanglement.Papers.OpticDisord25.CoincidenceCorrelations
@@ -191,6 +198,7 @@ public import QatlibQuantumEntanglement.Papers.RelativWit09.DiagonalOptimization
 public import QatlibQuantumEntanglement.Papers.RelativWit09.WignerSpin
 public import QatlibQuantumEntanglement.Papers.RelaxedBell18.MeasurementDependence
 public import QatlibQuantumEntanglement.Papers.RenyiPpt08.ReplicaPurity
+public import QatlibQuantumEntanglement.Papers.RobustSvet24.SvetlichnyThreeParty
 public import QatlibQuantumEntanglement.Papers.SicWitness20.IsotropicDetection
 public import QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments
 public import QatlibQuantumEntanglement.Papers.SimonPpt99.ReflectedCovariance
