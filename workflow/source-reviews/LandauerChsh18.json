@@ -1,0 +1,100 @@
+{
+  "paper_id": "LandauerChsh18",
+  "source_sha256": "393082764b1d03c937be2edb23f55ca898e8f386a34ea7ee834d74bb432436f4",
+  "library_commit": "0b16214612437714a733f20bd030761f9f9fc804",
+  "dimensions": {
+    "math": {
+      "target": "Verify the sequential game values by dimension and operation set.",
+      "boundary": "The reversible classical bit bound holds for every permutation and readout. The reset and reversible trit strategies win on all inputs. The partial-erase score reproduces the source quantum game probability. The all-unitary and higher-modulus quantum cases remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.reversible_bit_bound": {
+              "coverage": "full",
+              "note": "Any Boolean permutation is a toggle, so every initial state and readout is covered."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.erasedBit_wins": {
+              "coverage": "restricted",
+              "note": "The two-state output equals the conjunction on all four inputs."
+            },
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.tritShift_injective": {
+              "coverage": "restricted",
+              "note": "The controlled finite cyclic shift is reversible on each control value."
+            },
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.trit_wins": {
+              "coverage": "restricted",
+              "note": "The trit measurement tests exactly whether both shifts were applied."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.partialEraseWin_quantum_value": {
+              "coverage": "full",
+              "note": "Evaluates the exact normalized score of the probabilistic reset."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify the reversible and erasing gate constructions.",
+      "boundary": "The two-state reset and the trit cyclic shift with the stated readout are exact finite transitions. The quantum gate and Clifford constructions remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.erasedBit_wins": {
+              "coverage": "restricted",
+              "note": "The two-state output equals the conjunction on all four inputs."
+            },
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.tritShift_injective": {
+              "coverage": "restricted",
+              "note": "The controlled finite cyclic shift is reversible on each control value."
+            },
+            "QatlibQuantumEntanglement.Papers.LandauerChsh18.trit_wins": {
+              "coverage": "restricted",
+              "note": "The trit measurement tests exactly whether both shifts were applied."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the thermodynamic erasure and information-cost comparison.",
+      "boundary": "The partial erasure success value is exact in the finite strategy. A physical theory of the erasure cost and the reported general rate comparisons remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

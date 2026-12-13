@@ -1,0 +1,51 @@
+{
+  "paper_id": "BellPoly25",
+  "source_sha256": "b756d2ddb471a28991a0d16764e5837b7a0ee15b05cc5b55017e014ee0641727",
+  "library_commit": "0b16214612437714a733f20bd030761f9f9fc804",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Dicke reduction and simultaneous Bell violations.",
+      "boundary": "The reduced paired-amplitude optimization is exact for any nonnegative finite coefficients, with an explicit normalized maximizer. Deriving the coefficients from subsystem reductions and certifying simultaneous violations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BellPoly25.pairedScore_le": {
+              "coverage": "full",
+              "note": "Each product is bounded by half its squared-amplitude mass."
+            },
+            "QatlibQuantumEntanglement.Papers.BellPoly25.equalPair_attains": {
+              "coverage": "full",
+              "note": "Two equal supported amplitudes attain half the selected weight at total mass one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the existence and scaling of the hyper-polygamy construction.",
+      "boundary": "The finite maximum is exact at fixed coefficients. The asymptotic simultaneous-violation bound remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "authors": [
+    "Yu-Chun Wu",
+    "Piotr Badziag",
+    "Marek Żukowski"
+  ],
+  "year": "2008",
+  "cite_key": "WuEtAl2008FewSettingsBell",
+  "doi": "10.1103/physreva.79.022110",
+  "summary": "The exact deterministic two- and three-setting Bell slice criteria.",
+  "id": "FewSetting08",
+  "title": "CHSH type Bell inequalities involving a party with two or three local binary settings",
+  "arxiv_id": "0810.1169",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0810.1169v1",
+    "version": "v1",
+    "sha256": "2d04c3450c174478f3b11fe1720feb0a8c1c51ed52784f60c9452b6e30e5e1e6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (12)–(13)",
+      "statement": "The two-setting local bound is equivalent to the bounds of the two selected components.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (14)–(15), deterministic three-setting slices",
+      "statement": "The fourth sign case adds a linear constraint beyond the three given slices.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3–5, facet and quantum comparisons",
+      "statement": "The extensions generate the claimed tight inequalities with their stated saturating vertices and quantum behavior.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.two_local_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both deterministic selectors appear and negating both signs preserves the absolute value."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.threeValue_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "The expression in slice variables exactly reconstructs the original functional."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.remaining_slice",
+      "claims": [
+        "c002"
+      ],
+      "note": "The fourth choice gives minus the first slice plus the other two."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.three_local_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "All deterministic sign triples yield precisely the four stated constraints."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the local slice construction and the classification of tight Bell inequalities.",
+      "boundary": "The two-slice equivalence and the three-setting relation, including the fourth sign slice, are exact for all deterministic signs. Facet dimension, tensor basis independence and the listed quantum violations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.remaining_slice",
+          "coverage": "full",
+          "note": "The fourth choice gives minus the first slice plus the other two."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.threeValue_eq",
+          "coverage": "full",
+          "note": "The expression in slice variables exactly reconstructs the original functional."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.three_local_iff",
+          "coverage": "full",
+          "note": "All deterministic sign triples yield precisely the four stated constraints."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FewSetting08.two_local_iff",
+          "coverage": "full",
+          "note": "Both deterministic selectors appear and negating both signs preserves the absolute value."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}

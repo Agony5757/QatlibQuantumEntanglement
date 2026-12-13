@@ -1,0 +1,113 @@
+{
+  "authors": [
+    "Weidong Tang"
+  ],
+  "year": "2022",
+  "cite_key": "Tang2022LogicalPauliBell",
+  "summary": "The physical Pauli expressions and code-space square for the two-Bell-state logical qubit.",
+  "id": "PseudoPauli22",
+  "title": "Bell Inequalities Induced by Pseudo Pauli Operators on Single Logical Qubits",
+  "arxiv_id": "2210.10977",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.10977v1",
+    "version": "v1",
+    "sha256": "826c35cd3533bb076bcdb46ee0d1a4daeab15d1d001cfbbb81c6818dd6e70689"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(3), the two-qubit logical subspace",
+      "statement": "The pseudo-Pauli operators on the even Bell state and singlet have the stated physical Pauli decompositions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (9), Theorem and Appendices A–B",
+      "statement": "The source maps describe the general constructed Bell inequalities and their exact bounds.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalX_eq_pauli",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks every computational-basis matrix entry for logical X."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalY_eq_pauli",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the complex sign of the source logical Y."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalZ_eq_pauli",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the two physical correlations for logical Z."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalX_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "The ambient matrix square is the logical-subspace projector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the pseudo-Pauli algebra and its Bell-inequality constructions.",
+      "boundary": "All three literal two-qubit Pauli expansions are checked. The square of the logical X is the two-dimensional code projector in the ambient space. The multipartite extensions and derived Bell bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalX_eq_pauli",
+          "coverage": "partial_support",
+          "note": "Checks every computational-basis matrix entry for logical X."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalX_square",
+          "coverage": "partial_support",
+          "note": "The ambient matrix square is the logical-subspace projector."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalY_eq_pauli",
+          "coverage": "partial_support",
+          "note": "Checks the complex sign of the source logical Y."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PseudoPauli22.logicalZ_eq_pauli",
+          "coverage": "partial_support",
+          "note": "Checks the two physical correlations for logical Z."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}

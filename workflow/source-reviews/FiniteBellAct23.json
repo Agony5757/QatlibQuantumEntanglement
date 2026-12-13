@@ -1,0 +1,51 @@
+{
+  "paper_id": "FiniteBellAct23",
+  "source_sha256": "13b17fb4fa09798061115a2c0d9302a2c0d6c12ab9a1b3c56dab339391247700",
+  "library_commit": "0b16214612437714a733f20bd030761f9f9fc804",
+  "dimensions": {
+    "math": {
+      "target": "Verify the confidence-region geometric step and the Bell locality certificate.",
+      "boundary": "Finite Euclidean containment has the exact √dimension factor. Every point in the unit one-norm ball is certified by positive and negative coordinate vertices in any convex set. Statistical coverage and the source-specific local models remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FiniteBellAct23.ellipsoid_in_scaled_oneBall": {
+              "coverage": "full",
+              "note": "Cauchy–Schwarz gives the actual √dimension scale."
+            },
+            "QatlibQuantumEntanglement.Papers.FiniteBellAct23.oneBall_certified_by_vertices": {
+              "coverage": "full",
+              "note": "Constructs an exact convex signed-vertex decomposition with the remaining weight at the center."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the finite data and measurement count estimates.",
+      "boundary": "The convex geometry is exact. The experimental confidence estimates and measurement sample counts remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

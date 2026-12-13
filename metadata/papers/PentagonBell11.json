@@ -1,0 +1,127 @@
+{
+  "authors": [
+    "Muhamad Sadiq",
+    "Piotr Badziag",
+    "Mohamed Bourennane",
+    "Adan Cabello"
+  ],
+  "year": "2011",
+  "cite_key": "SadiqEtAl2011PentagonalBell",
+  "doi": "10.1103/physreva.87.012128",
+  "summary": "Deterministic local pentagonal tables and the second inequality's CHSH reduction.",
+  "id": "PentagonBell11",
+  "title": "Bell inequalities for the simplest exclusivity graph",
+  "arxiv_id": "1106.4754",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1106.4754v2",
+    "version": "v2",
+    "sha256": "001f62a3c7db6f3130014853215f3d81b68b2a6698486be2478dc4d10b369c32"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3), local deterministic events",
+      "statement": "The local scores of the first and second tables are at most two.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§VI, connection of Eq. (3) to CHSH",
+      "statement": "The second table equals three halves plus one quarter of the CHSH correlator and has the stated quantum upper bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (2)–(4), Appendices A–C and experimental sections",
+      "statement": "The maximum values and the reported observational error estimates hold for all three pentagonal tests.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.first_deterministic_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the five printed joint events on every deterministic assignment."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.second_deterministic_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the four joint events plus the one-site marginal."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.secondValue_eq_chsh",
+      "claims": [
+        "c002"
+      ],
+      "note": "Expands the actual event probabilities, and the marginals cancel."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.second_vector_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Applies the CHSH vector norm bound to the exact shifted table."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the pentagonal Bell inequalities and their relation to CHSH.",
+      "boundary": "The first and second tables obey the finite local bound. The second has the exact rescaling and the stated upper bound in the real-vector model. The third table and the claimed unique quantum optima remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.first_deterministic_bound",
+          "coverage": "full",
+          "note": "Evaluates the five printed joint events on every deterministic assignment."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.secondValue_eq_chsh",
+          "coverage": "restricted",
+          "note": "Expands the actual event probabilities, and the marginals cancel."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.second_deterministic_bound",
+          "coverage": "full",
+          "note": "Checks the four joint events plus the one-site marginal."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PentagonBell11.second_vector_bound",
+          "coverage": "restricted",
+          "note": "Applies the CHSH vector norm bound to the exact shifted table."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the experimental pentagonal tests and their statistics.",
+      "boundary": "The ideal local and correlation calculations are exact for the stated models. Reported laboratory outcomes and uncertainty estimates remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}

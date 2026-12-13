@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Hou Shun Poh",
+    "Siddarth K. Joshi",
+    "Alessandro Ceré",
+    "Adán Cabello",
+    "Christian Kurtsiefer"
+  ],
+  "year": "2015",
+  "cite_key": "PohEtAl2015PhotonPairTsirel",
+  "doi": "10.1103/physrevlett.115.180408",
+  "summary": "Exact singlet polarization fringe and ideal Tsirelson settings.",
+  "id": "PhotonPair15",
+  "title": "Approaching Tsirelson's bound in a photon pair experiment",
+  "arxiv_id": "1506.01865",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1506.01865v2",
+    "version": "v2",
+    "sha256": "38aae4c7db784fc6d1e77dc4ea5b5317d90e647516cb7eea2c57ec3aebd0b844"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2), singlet model and ideal settings",
+      "statement": "The ideal singlet with equally spaced polarization settings reaches the Tsirelson CHSH magnitude.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (3) and the reported experiment",
+      "statement": "The observed finite counts give the stated proximity and significance after the reported uncertainty analysis.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhotonPair15.correlation_eq_cos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the actual signed four-outcome Born sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhotonPair15.ideal_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the source sign convention at the four ideal settings."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PhotonPair15.ideal_abs_score",
+      "claims": [
+        "c001"
+      ],
+      "note": "The ideal magnitude is precisely 2√2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the signed combination of polarization correlations in the source.",
+      "boundary": "The ideal probabilities are the actual Born trace of the singlet. The doubled-angle fringe and the exact signed and absolute CHSH values follow. Experimental deviations and alternative physical bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhotonPair15.correlation_eq_cos",
+          "coverage": "full",
+          "note": "Derives the actual signed four-outcome Born sum."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhotonPair15.ideal_abs_score",
+          "coverage": "full",
+          "note": "The ideal magnitude is precisely 2√2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PhotonPair15.ideal_score",
+          "coverage": "full",
+          "note": "Evaluates the source sign convention at the four ideal settings."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the coincidence statistics and uncertainty comparisons.",
+      "boundary": "The evaluated settings are ideal. The paper's count totals, error decomposition and significance remain outside the proved model."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0b16214612437714a733f20bd030761f9f9fc804"
+  }
+}
