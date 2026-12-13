@@ -1,0 +1,96 @@
+{
+  "authors": [
+    "Adrian P. Flitney",
+    "Maximilian Schlosshauer",
+    "Christian Schmid",
+    "Wieslaw Laskowski",
+    "Lloyd C. L. Hollenberg"
+  ],
+  "year": "2008",
+  "cite_key": "FlitneyEtAl2008MinorityBell",
+  "doi": "10.1016/j.physleta.2008.12.003",
+  "summary": "The exact four-player minority payoff as a parity expectation.",
+  "id": "MinorityBell08",
+  "title": "Equivalence between Bell inequalities and quantum Minority game",
+  "arxiv_id": "0803.0579",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0803.0579v2",
+    "version": "v2",
+    "sha256": "43a4707281fe87c6079003e3bae372689e809d9ddf3664a3878333214e7a762a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(7), measured outcome basis",
+      "statement": "The average four-player minority payoff is one eighth times the deficit of the four-output parity moment.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, rotated observables and optimal strategies",
+      "statement": "The quantum strategy equivalence and reported state preparation and payoff comparisons follow.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MinorityBell08.payoff_eq_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the parity formula for all sixteen profiles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MinorityBell08.expected_payoff",
+      "claims": [
+        "c001"
+      ],
+      "note": "A normalized weighted average yields the exact payoff expectation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the payoff operator and the optimal-strategy equivalence with the Bell expressions.",
+      "boundary": "Each of the sixteen outcomes gives the expected parity-deficit payoff, and averaging over any normalized finite state of outcomes gives the exact payoff moment. The basis-rotated operator and optimal quantum strategies remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MinorityBell08.expected_payoff",
+          "coverage": "full",
+          "note": "A normalized weighted average yields the exact payoff expectation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MinorityBell08.payoff_eq_parity",
+          "coverage": "full",
+          "note": "Computes the parity formula for all sixteen profiles."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported payoff and entanglement-resource comparisons.",
+      "boundary": "The expected payoff can be compared directly through the normalized parity moment. The optimal state-family resource comparison remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5"
+  }
+}

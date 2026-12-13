@@ -1,0 +1,51 @@
+{
+  "paper_id": "MinorityBell08",
+  "source_sha256": "43a4707281fe87c6079003e3bae372689e809d9ddf3664a3878333214e7a762a",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the payoff operator and the optimal-strategy equivalence with the Bell expressions.",
+      "boundary": "Each of the sixteen outcomes gives the expected parity-deficit payoff, and averaging over any normalized finite state of outcomes gives the exact payoff moment. The basis-rotated operator and optimal quantum strategies remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MinorityBell08.payoff_eq_parity": {
+              "coverage": "full",
+              "note": "Computes the parity formula for all sixteen profiles."
+            },
+            "QatlibQuantumEntanglement.Papers.MinorityBell08.expected_payoff": {
+              "coverage": "full",
+              "note": "A normalized weighted average yields the exact payoff expectation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported payoff and entanglement-resource comparisons.",
+      "boundary": "The expected payoff can be compared directly through the normalized parity moment. The optimal state-family resource comparison remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

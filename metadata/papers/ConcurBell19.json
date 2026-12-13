@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Xiao-Gang Fan",
+    "Zhi-Yong Ding",
+    "Fei Ming",
+    "Huan Yang",
+    "Dong Wang",
+    "Liu Ye"
+  ],
+  "year": "2019",
+  "cite_key": "FanEtAl2019ConcurBell",
+  "summary": "The pure Schmidt-state equality of concurrence and normalized Bell nonlocality.",
+  "id": "ConcurBell19",
+  "title": "Inequality relation between entanglement and Bell nonlocality for arbitrary two-qubit states",
+  "arxiv_id": "1909.00346",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.00346v1",
+    "version": "v1",
+    "sha256": "8d099b8d5bd8b5f398b1a4f7aeefe769eaf933880a49927a5dc2e539757ef77e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (8), (9), and (12), pure-state envelope",
+      "statement": "The pure Schmidt state gives the upper envelope of normalized Bell nonlocality at its concurrence.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, fixed-concurrence mixed states and damped channels",
+      "statement": "The general mixed-state envelope and reported damped-state realizations follow for all specified parameters.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_energy",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reduces the two-largest-square energy to one plus the square of the exact pure-state concurrence."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_nonlocality",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalization and positive square root give equality of the two quantities."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_violation",
+      "claims": [
+        "c001"
+      ],
+      "note": "The candidate maximal score crosses two exactly at positive concurrence."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the attainable two-qubit nonlocality and concurrence envelopes.",
+      "boundary": "The two-largest-correlation energy gives one plus concurrence squared for the real nonnegative normalized pure Schmidt state. The source's normalized Bell diagnostic equals concurrence and its candidate score crosses two precisely at positive concurrence. The general mixed-state envelopes and channels remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_energy",
+          "coverage": "restricted",
+          "note": "Reduces the two-largest-square energy to one plus the square of the exact pure-state concurrence."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_nonlocality",
+          "coverage": "restricted",
+          "note": "The normalization and positive square root give equality of the two quantities."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcurBell19.schmidt_violation",
+          "coverage": "restricted",
+          "note": "The candidate maximal score crosses two exactly at positive concurrence."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the noise and entanglement comparisons under the stated channels.",
+      "boundary": "The exact pure-state relation is verified. The noise-channel preparation and comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5"
+  }
+}

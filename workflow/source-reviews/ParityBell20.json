@@ -1,0 +1,52 @@
+{
+  "paper_id": "ParityBell20",
+  "source_sha256": "63d32b1c7a4814e20f8d6807ddb876b10fe22049ffdfcbd5b8e0ecec5cf1a0a7",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the consequences of phase parity and the continuous hidden-configuration realizations.",
+      "boundary": "Evenness and antipodal reflection give the exact four-angle value. The cosine reaches Tsirelson and the signed cube-root function satisfies the checked symmetries and has a strictly larger value at the same settings. The full hidden-configuration transformation and physical realization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ParityBell20.quarter_score": {
+              "coverage": "restricted",
+              "note": "Substitutes the four angles and applies the two symmetry hypotheses."
+            },
+            "QatlibQuantumEntanglement.Papers.ParityBell20.cosine_score": {
+              "coverage": "restricted",
+              "note": "Evaluates the standard cosine exactly."
+            },
+            "QatlibQuantumEntanglement.Papers.ParityBell20.power_symmetries": {
+              "coverage": "restricted",
+              "note": "Checks both symmetries for positive exponent, including zero cosines."
+            },
+            "QatlibQuantumEntanglement.Papers.ParityBell20.cube_root_score_gt": {
+              "coverage": "restricted",
+              "note": "Strict monotonicity in the real exponent on a positive fraction proves the strict score comparison."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

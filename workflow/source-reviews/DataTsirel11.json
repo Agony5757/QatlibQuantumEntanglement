@@ -1,0 +1,55 @@
+{
+  "paper_id": "DataTsirel11",
+  "source_sha256": "ed9f6c4064271dd2b36e826f2dc590eda76b04af8ac2bea9e417dffb943b08d5",
+  "library_commit": "778c61d33aa7d3c1cb3e69fe092f5b8b7a8c36c5",
+  "dimensions": {
+    "math": {
+      "target": "Verify the implication from generalized data processing to Tsirelson's bound.",
+      "boundary": "The two retrieval biases combine to the exact CHSH score. A verified quadratic constraint on them implies the bound, and any excess score violates the quadratic constraint. The entropy and data-processing derivation of that constraint remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DataTsirel11.score_eq_biases": {
+              "coverage": "restricted",
+              "note": "Relates the two averaging columns to the four-term expression."
+            },
+            "QatlibQuantumEntanglement.Papers.DataTsirel11.tsirelson_of_bias_disk": {
+              "coverage": "restricted",
+              "note": "Squares the sum and uses the nonnegative square of the bias difference."
+            },
+            "QatlibQuantumEntanglement.Papers.DataTsirel11.biases_exceed_disk": {
+              "coverage": "restricted",
+              "note": "Gives the converse obstruction to the quadratic hypothesis at any excessive score."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the iterated binary retrieval argument.",
+      "boundary": "The algebraic implication holds for any finite correlator table. The concatenation and growth arguments remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}
