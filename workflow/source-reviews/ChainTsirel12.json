@@ -1,0 +1,55 @@
+{
+  "paper_id": "ChainTsirel12",
+  "source_sha256": "6162407bbb6c72d5f0f08cbad69d393476c4e3dfc2d8c4260cabf1c7e8bad9ce",
+  "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d",
+  "dimensions": {
+    "math": {
+      "target": "Verify the generalized mutual information implication for Tsirelson's bound.",
+      "boundary": "The chain identity and the no-signaling value directly bound the total information by the message budget. Successive increments telescope and bound the separate input terms when the stated increment relation holds. The generalized entropy and full Tsirelson derivation remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ChainTsirel12.message_budget": {
+              "coverage": "restricted",
+              "note": "The conditional symmetry identity transfers the message bound."
+            },
+            "QatlibQuantumEntanglement.Papers.ChainTsirel12.increments_telescope": {
+              "coverage": "restricted",
+              "note": "A finite chain of differences collapses to its endpoints."
+            },
+            "QatlibQuantumEntanglement.Papers.ChainTsirel12.independent_input_budget": {
+              "coverage": "restricted",
+              "note": "The successive conditional bounds imply the finite sum estimate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the communication-capacity and information-theoretic limits.",
+      "boundary": "The finite chain estimate holds at every length. The capacity and asymptotic statements remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Swapnil Bhowmick",
+    "Som Kanjilal",
+    "A. K. Pan",
+    "Souradeep Sasmal"
+  ],
+  "year": "2024",
+  "cite_key": "BhowmickEtAl2024MultiCondition",
+  "doi": "10.1103/physreva.110.052432",
+  "summary": "The attainable deterministic row bound for the multi-settings sign expression.",
+  "id": "MultiCond24",
+  "title": "Towards Necessary and sufficient state condition for violation of a multi-settings Bell inequality",
+  "arxiv_id": "2408.10350",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.10350v1",
+    "version": "v1",
+    "sha256": "1b86d278bcd25910066b2e3dc064833dfca2fd38bbe957ef062d0ae2d691ed87"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2), deterministic sign-row bound",
+      "statement": "The multi-setting deterministic maximum equals the sum of the absolute reindexed row values.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and state optimization sections",
+      "statement": "The optimal quantum and state-dependent conditions and dimension bounds behave as reported.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiCond24.sum_abs_rows",
+      "claims": [
+        "c001"
+      ],
+      "note": "An involutive sign reindexing removes the Bob signs from the absolute row sum."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiCond24.local_value_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Alice's selections cannot exceed the sum of row magnitudes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MultiCond24.local_value_attained",
+      "claims": [
+        "c001"
+      ],
+      "note": "Alice chooses each row's sign and attains the exact value."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the local bound and the state-specific quantum condition.",
+      "boundary": "The sign rows have an absolute sum independent of the deterministic Bob choices and Alice can attain the exact finite sum. The explicit binomial reduction and the source's singular-value and quantum conditions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiCond24.local_value_attained",
+          "coverage": "restricted",
+          "note": "Alice chooses each row's sign and attains the exact value."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiCond24.local_value_le",
+          "coverage": "restricted",
+          "note": "Alice's selections cannot exceed the sum of row magnitudes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MultiCond24.sum_abs_rows",
+          "coverage": "restricted",
+          "note": "An involutive sign reindexing removes the Bob signs from the absolute row sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify dimension and measurement requirements.",
+      "boundary": "The classical proof holds for every finite sign-row type. The anticommutation dimension and measurement comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}

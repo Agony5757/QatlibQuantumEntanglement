@@ -1,0 +1,126 @@
+{
+  "authors": [
+    "Mateus Araújo",
+    "Flavien Hirsch",
+    "Marco Túlio Quintino"
+  ],
+  "year": "2020",
+  "cite_key": "AraujoEtAl2020SingleShot",
+  "doi": "10.22331/q-2020-10-28-353",
+  "summary": "The exact independent all-win probability and its decay.",
+  "id": "SingleShot20",
+  "title": "Bell nonlocality with a single shot",
+  "arxiv_id": "2005.13418",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2005.13418v3",
+    "version": "v3",
+    "sha256": "43eeaf66bbb4533a6873d17b40d7b3f57b6d8abd16f1049581bbd82ff45c17c8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.1, independent all-win restriction",
+      "statement": "Independent identical rounds give an exact success power, and this probability decays below unit single-round success.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–6, correlated strategies and single-shot significance",
+      "statement": "The stated general parallel-repetition and single-shot efficiency conclusions hold.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds the product of nonnegative per-round successes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_const",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact identical-round power."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_tendsto",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the actual asymptotic limit of that sequence."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the single-shot Bell construction and repeated-game success bounds.",
+      "boundary": "For independent all-win events, the finite product bound and the identical-round formula are proved. The general soundness against correlated parallel strategies remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_const",
+          "coverage": "restricted",
+          "note": "Computes the exact identical-round power."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_le",
+          "coverage": "restricted",
+          "note": "Bounds the product of nonnegative per-round successes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_tendsto",
+          "coverage": "restricted",
+          "note": "Proves the actual asymptotic limit of that sequence."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify the success limit used in the repeated construction.",
+      "boundary": "The actual independent success product tends to zero below unit per-round probability. General parallel and threshold-game asymptotics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_const",
+          "coverage": "restricted",
+          "note": "Computes the exact identical-round power."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_le",
+          "coverage": "restricted",
+          "note": "Bounds the product of nonnegative per-round successes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleShot20.allWin_tendsto",
+          "coverage": "restricted",
+          "note": "Proves the actual asymptotic limit of that sequence."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the counts and physical resources for the single-shot proposal.",
+      "boundary": "The independent product uses any finite round count. Setting, system and randomized acceptance cost comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "authors": [
+    "Eyuri Wakakuwa",
+    "Mio Murao"
+  ],
+  "year": "2012",
+  "cite_key": "WakakuwaMurao2012ChainTsirel",
+  "doi": "10.1088/1367-2630/14/11/113037",
+  "summary": "The finite information-chain and message-budget implication.",
+  "id": "ChainTsirel12",
+  "title": "The chain rule implies Tsirelson's bound: an approach from generalized mutual information",
+  "arxiv_id": "1207.2286",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1207.2286v3",
+    "version": "v3",
+    "sha256": "6162407bbb6c72d5f0f08cbad69d393476c4e3dfc2d8c4260cabf1c7e8bad9ce"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 3.1 and information-causality reduction",
+      "statement": "The chain and no-signaling constraints give a message bound that also limits the sum of input information.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, full generalized theory and capacities",
+      "statement": "The generalized chain-rule requirements imply all stated nonlocality and communication constraints.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainTsirel12.message_budget",
+      "claims": [
+        "c001"
+      ],
+      "note": "The conditional symmetry identity transfers the message bound."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainTsirel12.increments_telescope",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite chain of differences collapses to its endpoints."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChainTsirel12.independent_input_budget",
+      "claims": [
+        "c001"
+      ],
+      "note": "The successive conditional bounds imply the finite sum estimate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the generalized mutual information implication for Tsirelson's bound.",
+      "boundary": "The chain identity and the no-signaling value directly bound the total information by the message budget. Successive increments telescope and bound the separate input terms when the stated increment relation holds. The generalized entropy and full Tsirelson derivation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainTsirel12.increments_telescope",
+          "coverage": "restricted",
+          "note": "A finite chain of differences collapses to its endpoints."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainTsirel12.independent_input_budget",
+          "coverage": "restricted",
+          "note": "The successive conditional bounds imply the finite sum estimate."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChainTsirel12.message_budget",
+          "coverage": "restricted",
+          "note": "The conditional symmetry identity transfers the message bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the communication-capacity and information-theoretic limits.",
+      "boundary": "The finite chain estimate holds at every length. The capacity and asymptotic statements remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "authors": [
+    "Elena R. Loubenets"
+  ],
+  "year": "2009",
+  "cite_key": "Loubenets2009OriginalBell",
+  "doi": "10.1088/1751-8113/44/3/035305",
+  "summary": "The original Bell three-setting upper bound from the finite signed moment condition.",
+  "id": "OriginalBell09",
+  "title": "Local hidden variable modelling, classicality, quantum separability, and the original Bell inequality",
+  "arxiv_id": "0903.4454",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0903.4454v3",
+    "version": "v3",
+    "sha256": "27d1e5f2ee6517ea5de6f522b597d7983b989cf2aff329e1a03ecf8a5c5292db"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (6)–(7), finite bounded response restriction",
+      "statement": "The signed moment premise suffices for the original three-setting Bell inequality.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, classical and quantum examples",
+      "statement": "The reported state families and more general measurement models obey the original Bell versions as stated.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OriginalBell09.difference_abs_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the precise scalar comparison for each bounded local response."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OriginalBell09.original_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Averages the pointwise inequality and applies the moment premise in either sign convention."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the original Bell inequality under the more general correlation premise.",
+      "boundary": "Finite normalized hidden labels with bounded local means give the exact signed original Bell bound under the source's integrated moment hypothesis. The general probability formulation and quantum and separable examples remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OriginalBell09.difference_abs_le",
+          "coverage": "restricted",
+          "note": "Proves the precise scalar comparison for each bounded local response."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OriginalBell09.original_bound",
+          "coverage": "restricted",
+          "note": "Averages the pointwise inequality and applies the moment premise in either sign convention."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1676da12345b9504f75fd439fa892bfcf5525d5d"
+  }
+}
