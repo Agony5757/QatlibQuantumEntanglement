@@ -1,0 +1,178 @@
+{
+  "authors": [
+    "Shuyuan Yang",
+    "Kan He"
+  ],
+  "year": "2022",
+  "cite_key": "YangHe2022SeparableBiloc",
+  "summary": "An explicit Born counterexample to the printed Werner factorization and an independent algebraic score bound.",
+  "id": "SepBiloc22",
+  "title": "Violating the bilocal inequality with separable mixed states in the entanglement-swapping network",
+  "arxiv_id": "2201.09481",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2201.09481v2",
+    "version": "v2",
+    "sha256": "9f659dcb23db0737c33a241ec169dfd02aaa70cfc53c77490b6292585bd9f87e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 4 Eq. (2.5), displayed Werner factorization",
+      "statement": "The displayed factorization agrees with the quantum correlator for the product of two Werner sources.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, stated optimum and Eq. (3.2)",
+      "statement": "The normalized test in the cited unnormalized correlator convention has optimal root sum 4.0642.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§II–III, Werner optimization and separable-source visibility",
+      "statement": "The Werner sources and stated measurement parameters attain the reported violations and thresholds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.displayedI_counterexample",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two ideal even Bell sources with Cartesian measurements give Born zero and displayed four."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bounds the unnormalized four-term groups independently and then sums their square roots."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "The printed constant contradicts the resulting algebraic upper bound."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "The factorization in Eq. (2.5) loses a dependence of the right correlator on Bob's measurement axis.",
+      "source": {
+        "locator": "p. 4, Eq. (2.5)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2201.09481v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With two normalized even Bell sources, A0=A1=Z, B0=Z tensor Z, and C0=C1=X, the Born correlator is zero. The displayed factorization yields four when only Bob's ZZ matrix entry is one."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.displayedI_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The printed optimal value 4.0642 exceeds the algebraic bound of the stated test.",
+      "source": {
+        "locator": "§III, reported 4.0642 and Eq. (3.2)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2201.09481v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Each four-term unnormalized correlator sum has absolute value at most four for unit bounded responses. The two square roots therefore sum to at most four."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le",
+          "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound",
+          "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the bilocal Werner calculation and reported optimization.",
+      "boundary": "A normalized two-source Cartesian counterexample refutes Eq. (2.5). The finite unnormalized correlator score cannot reach 4.0642. The corrected quantum optimization remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le",
+          "coverage": "partial_support",
+          "note": "Bounds the unnormalized four-term groups independently and then sums their square roots."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.displayedI_counterexample",
+          "coverage": "partial_support",
+          "note": "Two ideal even Bell sources with Cartesian measurements give Born zero and displayed four."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound",
+          "coverage": "partial_support",
+          "note": "The printed constant contradicts the resulting algebraic upper bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the visibility domain for the reported one-separable-source violations.",
+      "boundary": "The printed optimal constant is ruled out by the stated score normalization. The corrected visibility region remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le",
+          "coverage": "partial_support",
+          "note": "Bounds the unnormalized four-term groups independently and then sums their square roots."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SepBiloc22.printed_optimum_exceeds_bound",
+          "coverage": "partial_support",
+          "note": "The printed constant contradicts the resulting algebraic upper bound."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7da8624796a7a6b1ffbc4f8ee475833fe58651ca"
+  }
+}
