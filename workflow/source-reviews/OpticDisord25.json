@@ -1,0 +1,55 @@
+{
+  "paper_id": "OpticDisord25",
+  "source_sha256": "226c99ca9ca44372397ca8d7e70b58b42e6b802da0a804eb499d112438477d42",
+  "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb",
+  "dimensions": {
+    "math": {
+      "target": "Verify the analytical contrast and the optical Bell-violation model.",
+      "boundary": "Positive exposure cancels from the measured correlation, the correlation obeys its probability range, and the two-amplitude contrast simplifies exactly. Deriving the optical intensities and simulating the reported violation distributions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.OpticDisord25.contrast_eq": {
+              "coverage": "restricted",
+              "note": "Cancels the shared nonzero optical factor in the contrast expression."
+            },
+            "QatlibQuantumEntanglement.Papers.OpticDisord25.correlation_scale": {
+              "coverage": "restricted",
+              "note": "Proves exact invariance under positive common exposure."
+            },
+            "QatlibQuantumEntanglement.Papers.OpticDisord25.correlation_abs_le_one": {
+              "coverage": "restricted",
+              "note": "Obtains the unit interval from nonnegative coincidences and a positive total."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported detector, sampling and acquisition comparisons.",
+      "boundary": "The algebra explains exposure cancellation. Finite-sample uncertainty, resolution and observed optical performance remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

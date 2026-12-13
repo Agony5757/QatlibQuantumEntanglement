@@ -1,0 +1,63 @@
+{
+  "paper_id": "RelaxedBell18",
+  "source_sha256": "fb3c926ff6a723e02c5d6e384350b8c08fbe962f26c79465c9bd48fdda7c3fec",
+  "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb",
+  "dimensions": {
+    "math": {
+      "target": "Verify the tight relaxed CHSH bound and the hidden distributions attaining it.",
+      "boundary": "The symmetric upper bound, its row-anchored and one-sided forms, and the algebraic ceiling are exact for all finite normalized hidden distributions. Continuous labels and the attaining models remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.RelaxedBell18.score_abs_le_distances": {
+              "coverage": "restricted",
+              "note": "The anchored row distributions and changes give the intermediate estimate."
+            },
+            "QatlibQuantumEntanglement.Papers.RelaxedBell18.score_abs_le_dependence": {
+              "coverage": "restricted",
+              "note": "Each distance is bounded by its observer-specific maximum."
+            },
+            "QatlibQuantumEntanglement.Papers.RelaxedBell18.score_abs_le_alice_only": {
+              "coverage": "restricted",
+              "note": "Identical Bob-conditioned weights cancel the two Bob terms."
+            },
+            "QatlibQuantumEntanglement.Papers.RelaxedBell18.score_abs_le_four": {
+              "coverage": "restricted",
+              "note": "Each signed contribution has total mass at most one for a fixed question."
+            },
+            "QatlibQuantumEntanglement.Papers.RelaxedBell18.score_abs_le_relaxed": {
+              "coverage": "restricted",
+              "note": "The transposed estimate and algebraic ceiling give the exact capped formula."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the quantified information cost of simulation.",
+      "boundary": "The upper inequality uses the two finite unhalved distances. The optimizing hidden models and mutual information comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

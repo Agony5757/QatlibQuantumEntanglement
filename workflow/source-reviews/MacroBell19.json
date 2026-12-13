@@ -1,0 +1,62 @@
+{
+  "paper_id": "MacroBell19",
+  "source_sha256": "a5fdd66eb0c8213858cece51522173c51929f5806e9411738e526ab0fcf50274",
+  "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb",
+  "dimensions": {
+    "math": {
+      "target": "Verify the nonlinear macroscopic Bell bound and its violations.",
+      "boundary": "Finite expectations give the complete covariance decomposition, the termwise reduction under independent cross-pair moments and exact same-pair scaling. Shared randomness and additive noise inequalities remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_sums": {
+              "coverage": "restricted",
+              "note": "Expands both expectation and mean-product terms over all pairs."
+            },
+            "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_independent_pairs": {
+              "coverage": "restricted",
+              "note": "Uses equality of relevant raw moments to cancel all off-diagonal terms."
+            },
+            "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_identical_pairs": {
+              "coverage": "restricted",
+              "note": "Gives the exact finite population factor when the diagonal terms agree."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the large-population behavior of the Bell probability and error terms.",
+      "boundary": "The finite independent identical-pair covariance is linear in population size. The reported asymptotic error and violation results remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify noise and measurement-resolution requirements.",
+      "boundary": "Finite covariance identities hold with arbitrary outcome cardinality. Resolution and noise bounds for the experimental implementations remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

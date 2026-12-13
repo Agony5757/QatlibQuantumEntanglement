@@ -1,0 +1,59 @@
+{
+  "paper_id": "QftChsh24",
+  "source_sha256": "0884702a8c338f35aa68783f8d71c5585b1686534f75a650c0dbe93d34ba7c9a",
+  "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb",
+  "dimensions": {
+    "math": {
+      "target": "Verify the field and finite-state Bell-operator construction and its computed violations.",
+      "boundary": "Given the stated Gaussian vacuum law, real norm expansion gives the two signs of the inner-product correction and exact factorization on orthogonal smearing data. The field-theoretic Gaussian law, wedge locality and coupled CHSH example remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_neg": {
+              "coverage": "restricted",
+              "note": "The norm of the signed test vector is invariant under negation."
+            },
+            "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_add": {
+              "coverage": "restricted",
+              "note": "The squared norm of a sum produces the negative overlap in the exponent."
+            },
+            "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_sub": {
+              "coverage": "restricted",
+              "note": "The squared norm of a difference produces the positive overlap in the exponent."
+            },
+            "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_factor_of_orthogonal": {
+              "coverage": "restricted",
+              "note": "Both signs have the same factorized value under orthogonality."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the limiting modular spectral and parameter arguments.",
+      "boundary": "The conditional finite Gaussian identities are exact. The limiting spectral and vacuum estimates remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source claims concern operator identities and mathematical detection criteria without a separate operational resource bound.",
+      "claims": {}
+    }
+  }
+}

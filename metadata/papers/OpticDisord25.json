@@ -1,0 +1,107 @@
+{
+  "authors": [
+    "Baptiste Courme",
+    "Malo Joly",
+    "Adrian Makowski",
+    "Sylvain Gigan",
+    "Hugo Defienne"
+  ],
+  "year": "2025",
+  "cite_key": "CourmeEtAl2025OpticDisorder",
+  "summary": "The normalized optical coincidence correlation and the analytic interference contrast.",
+  "id": "OpticDisord25",
+  "title": "Harnessing optical disorder for Bell inequalities violation",
+  "arxiv_id": "2509.21052",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.21052v1",
+    "version": "v1",
+    "sha256": "226c99ca9ca44372397ca8d7e70b58b42e6b802da0a804eb499d112438477d42"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (11), (14), (15), and (17)",
+      "statement": "The two-amplitude contrast reduces to the displayed interference ratio, with the signed coincidence correlation normalized by the total intensity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–III and uncertainty discussion",
+      "statement": "The optical experiment and simulations give the measured nonlocality and reported resource comparisons.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OpticDisord25.contrast_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cancels the shared nonzero optical factor in the contrast expression."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OpticDisord25.correlation_scale",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exact invariance under positive common exposure."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OpticDisord25.correlation_abs_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Obtains the unit interval from nonnegative coincidences and a positive total."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the analytical contrast and the optical Bell-violation model.",
+      "boundary": "Positive exposure cancels from the measured correlation, the correlation obeys its probability range, and the two-amplitude contrast simplifies exactly. Deriving the optical intensities and simulating the reported violation distributions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OpticDisord25.contrast_eq",
+          "coverage": "restricted",
+          "note": "Cancels the shared nonzero optical factor in the contrast expression."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OpticDisord25.correlation_abs_le_one",
+          "coverage": "restricted",
+          "note": "Obtains the unit interval from nonnegative coincidences and a positive total."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OpticDisord25.correlation_scale",
+          "coverage": "restricted",
+          "note": "Proves exact invariance under positive common exposure."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported detector, sampling and acquisition comparisons.",
+      "boundary": "The algebra explains exposure cancellation. Finite-sample uncertainty, resolution and observed optical performance remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fe9e9add0337308a66ff33edcb6a439ce72d3cb"
+  }
+}
