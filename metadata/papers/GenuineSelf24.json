@@ -1,0 +1,91 @@
+{
+  "authors": [
+    "Ranendu Adhikary"
+  ],
+  "year": "2024",
+  "cite_key": "Adhikary2024GenuineSelf",
+  "summary": "A finite pair-partition Hardy witness with a forbidden-event error term.",
+  "id": "GenuineSelf24",
+  "title": "Self-testing of genuine multipartite non-local and non-maximally entangled states",
+  "arxiv_id": "2403.00010",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.00010v3",
+    "version": "v3",
+    "sha256": "02ff50f1eb395754c5c2f1da6971929f77c989f33717eae16be099db41160c94"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (3) and Theorem 1, finite tripartite pair boxes",
+      "statement": "A finite pair-partition mixture has nonpositive success surplus if the aggregate forbidden probabilities are zero.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, quantum maxima, state self-testing and comparative costs",
+      "statement": "The maximizing states satisfy the proposed isometry, multipartite and cost claims.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineSelf24.pair_witness_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds one cyclically chosen pair-component surplus by forbidden mass."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GenuineSelf24.mixtures_no_positive_surplus",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers the bound through nonnegative finite weights."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the genuine multipartite Hardy witness and exact self-tests.",
+      "boundary": "The tripartite finite pair-partition inequality and zero-forbidden-event consequence hold with common pair marginals. General-party self-tests and quantum maximum bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineSelf24.mixtures_no_positive_surplus",
+          "coverage": "restricted",
+          "note": "Transfers the bound through nonnegative finite weights."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GenuineSelf24.pair_witness_le",
+          "coverage": "restricted",
+          "note": "Bounds one cyclically chosen pair-component surplus by forbidden mass."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify comparative entanglement costs and noise tolerance.",
+      "boundary": "Finite forbidden-event slack is bounded by its exact mass. The reported state preparation and comparative noise estimates remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}

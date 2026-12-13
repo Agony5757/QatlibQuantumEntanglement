@@ -1,0 +1,62 @@
+{
+  "paper_id": "LinearNetwork25",
+  "source_sha256": "79de2e3eef087afea28ac3d1e49204da536279df76e4991ad87a98c5d48b80a3",
+  "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the linear program witness and its network-local constraints.",
+      "boundary": "Both conditional marginals and unit total mass are proved exactly for any finite deterministic strategy map. The remaining independence constraints and infeasibility criterion remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LinearNetwork25.outcome_marginal": {
+              "coverage": "restricted",
+              "note": "Computes the marginal along the inverse image of the event."
+            },
+            "QatlibQuantumEntanglement.Papers.LinearNetwork25.strategy_marginal": {
+              "coverage": "restricted",
+              "note": "Computes the selected strategy marginal."
+            },
+            "QatlibQuantumEntanglement.Papers.LinearNetwork25.conditioned_normalized": {
+              "coverage": "restricted",
+              "note": "Establishes normalization when the selected event has positive mass."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the witness for network families and scaling comparisons.",
+      "boundary": "Every finite strategy set is supported. The family-specific bounds and scaling evaluations remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify experimental witness robustness and comparative feasibility.",
+      "boundary": "The normalization works at every positive selected mass. Numerical robustness and experimental comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

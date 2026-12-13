@@ -1,0 +1,80 @@
+{
+  "paper_id": "NetworkBreak25",
+  "source_sha256": "7c5d3dbc618a32fb3961f26f3d6ba4dbda19024def6a922e172d72d3ee034a85",
+  "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the network-breaking sufficient conditions and channel construction.",
+      "boundary": "Single-qubit traceless scaling, iteration and algebraic cutoff inversion are exact. The independent-source sufficiency proof and other channel classes remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NetworkBreak25.depolarize_traceless": {
+              "coverage": "restricted",
+              "note": "Evaluates the actual single-qubit linear map."
+            },
+            "QatlibQuantumEntanglement.Papers.NetworkBreak25.repeated_traceless": {
+              "coverage": "restricted",
+              "note": "Iterates the map on every traceless input."
+            },
+            "QatlibQuantumEntanglement.Papers.NetworkBreak25.network_cutoff_iff": {
+              "coverage": "restricted",
+              "note": "Solves the positive-count power cutoff with an exact real exponent."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the network criteria as the number of nodes or uses grows.",
+      "boundary": "The exact scalar cutoff holds at every positive use count. Growing-network limits and comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify noise thresholds for each topology and channel.",
+      "boundary": "The scalar repeated-depolarizing cutoff is exact. Other noise thresholds and topology-dependent sufficiency remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NetworkBreak25.depolarize_traceless": {
+              "coverage": "restricted",
+              "note": "Evaluates the actual single-qubit linear map."
+            },
+            "QatlibQuantumEntanglement.Papers.NetworkBreak25.repeated_traceless": {
+              "coverage": "restricted",
+              "note": "Iterates the map on every traceless input."
+            },
+            "QatlibQuantumEntanglement.Papers.NetworkBreak25.network_cutoff_iff": {
+              "coverage": "restricted",
+              "note": "Solves the positive-count power cutoff with an exact real exponent."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

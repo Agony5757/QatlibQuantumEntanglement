@@ -1,0 +1,104 @@
+{
+  "authors": [
+    "Amit Kundu",
+    "Debasis Sarkar"
+  ],
+  "year": "2024",
+  "cite_key": "KunduSarkar2024JointBasis",
+  "summary": "The exact phase-dependent Schmidt probabilities of one elegant joint measurement vector.",
+  "id": "JointBasis24",
+  "title": "Influence of joint measurement bases on sharing network nonlocality",
+  "arxiv_id": "2406.00838",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.00838v1",
+    "version": "v1",
+    "sha256": "df72d09b7e2a787ab70ed6dacd361d6cad06444ed5e86e67add4ff8b1c2ce7b9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (1), one elegant joint measurement vector",
+      "statement": "The two Schmidt weights vary with the real part of the unit phase and coincide at the Bell-state endpoint.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, simultaneous network violations and pointer settings",
+      "statement": "The sequential measurement model realizes the reported joint witness constraints and thresholds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.JointBasis24.amplitude_probabilities",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes each squared amplitude from the complex coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.JointBasis24.amplitude_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Explicitly verifies unit total weight."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.JointBasis24.bell_endpoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "Specializes to equal probabilities at the imaginary phase."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the phase-dependent measurement and resulting nonlocality-sharing behavior.",
+      "boundary": "Exact single-vector weights and their equal-weight endpoint are proved. Joint basis completeness, swapping distributions and nonlocality-sharing bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.JointBasis24.amplitude_normalized",
+          "coverage": "restricted",
+          "note": "Explicitly verifies unit total weight."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.JointBasis24.amplitude_probabilities",
+          "coverage": "restricted",
+          "note": "Computes each squared amplitude from the complex coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.JointBasis24.bell_endpoint",
+          "coverage": "restricted",
+          "note": "Specializes to equal probabilities at the imaginary phase."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source targets for this review are finite-dimensional criteria or one-shot quantities; the paper provides no asymptotic limit or scaling theorem for them."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify pointer-quality and simultaneous violation thresholds.",
+      "boundary": "The normalized ideal phase weights are exact. Pointer-quality and simultaneous-violation comparisons remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef"
+  }
+}

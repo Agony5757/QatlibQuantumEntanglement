@@ -1,0 +1,86 @@
+{
+  "paper_id": "CvNetwork25",
+  "source_sha256": "bdac4101c8fd27b6e7c09347fe7b7ecd14742a751b3c6d1fc201edbd7e29679c",
+  "library_commit": "a6e76a356a0de2d0ee9b7f59d5b4624db16284ef",
+  "dimensions": {
+    "math": {
+      "target": "Verify the spectral construction and network inequalities.",
+      "boundary": "The relative eigenvalues, their two limiting orderings and finite normalized expectations satisfy the claimed bounds. Displaced infinite-dimensional operators and network inequalities remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvNetwork25.eigenvalue_abs_le": {
+              "coverage": "restricted",
+              "note": "Bounds the spectral ratio and every power."
+            },
+            "QatlibQuantumEntanglement.Papers.CvNetwork25.eigenvalue_wigner": {
+              "coverage": "restricted",
+              "note": "Evaluates the number-parity coefficient."
+            },
+            "QatlibQuantumEntanglement.Papers.CvNetwork25.eigenvalue_antinormal": {
+              "coverage": "restricted",
+              "note": "Only the vacuum eigenvalue survives."
+            },
+            "QatlibQuantumEntanglement.Papers.CvNetwork25.finite_expectation_abs_le": {
+              "coverage": "restricted",
+              "note": "A normalized finite occupation mixture remains bounded."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvNetwork25.positive_ordering_diverges": {
+              "coverage": "full",
+              "note": "Proves an atTop limit of the absolute sequence."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify spectral behavior along the Fock sequence and large-network claims.",
+      "boundary": "Absolute eigenvalues diverge for each positive nonsingular ordering. Large-network behavior and general infinite-dimensional constructions remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvNetwork25.positive_ordering_diverges": {
+              "coverage": "full",
+              "note": "Proves an atTop limit of the absolute sequence."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source presents operators, states, or channel testers without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported Gaussian-state and network witness comparisons.",
+      "boundary": "The finite spectral bound is exact. Noise levels and network witness optimization remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
