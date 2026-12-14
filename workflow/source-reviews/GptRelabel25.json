@@ -1,0 +1,51 @@
+{
+  "paper_id": "GptRelabel25",
+  "source_sha256": "62529711a02e5e941fad6fde5dc740e72436cccf1acfea06d88f8c98ab46a998",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the eight CHSH relabelings, GPT state/effect polytopes and adaptive CHSH bounds separating quantum theory from restricted GPTs.",
+      "boundary": "Exact local output relabeling of all eight binary CHSH predicates and uniform-input scores is proved. GPT polytope vertex enumerations, adaptive CHSH bounds and self-testing separations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GptRelabel25.chshWin_eq_standard_relabeled": {
+              "coverage": "equivalent",
+              "note": "Proves pointwise equivalence of all eight CHSH winning predicates to standard CHSH under local output relabeling."
+            },
+            "QatlibQuantumEntanglement.Papers.GptRelabel25.chshScore_eq_standard_relabeled": {
+              "coverage": "equivalent",
+              "note": "Transfers the uniform-input CHSH winning score of every variant to the standard CHSH score of the relabeled correlation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source studies finite-dimensional GPT polytopes and finite-input adaptive CHSH games without an asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source analyzes generalized probabilistic theories and nonlocal games without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the fiducial measurement dimensions, restricted relabeling symmetries and adaptive game resources needed for GPT separation.",
+      "boundary": "Only binary CHSH output relabeling is compiled; GPT state-space dimension and experimental separation resources remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

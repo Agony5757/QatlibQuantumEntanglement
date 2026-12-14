@@ -1,0 +1,62 @@
+{
+  "paper_id": "FastRnd17",
+  "source_sha256": "fbaac53be12af4ee0ea6bcee8e3341e8e1efaf33ce4ea4abd97e9ddcd9428c1b",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the centered CHSH LHV bound, empirical score statistics, EAT min-entropy lower bound and extraction security.",
+      "boundary": "The centered CHSH bound J ≤ 0 for finite LHV mixtures and the empirical interval [-3/4, 1/4] are proved. The EAT smooth min-entropy bound, completeness inequality and Toeplitz extraction security remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FastRnd17.detLocal_centeredChsh_le_zero": {
+              "coverage": "partial_support",
+              "note": "Proves J ≤ 0 for all 16 deterministic local binary CHSH strategies."
+            },
+            "QatlibQuantumEntanglement.Papers.FastRnd17.lhv_centeredChsh_le_zero": {
+              "coverage": "equivalent",
+              "note": "Extends J ≤ 0 by linearity to every finite convex mixture of deterministic local strategies."
+            },
+            "QatlibQuantumEntanglement.Papers.FastRnd17.empiricalCentered_bounds": {
+              "coverage": "equivalent",
+              "note": "Establishes the exact empirical range -3/4 ≤ J̄ ≤ 1/4 for any positive trial count n."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the multi-trial entropy accumulation yield approaching the i.i.d. rate as trial count n grows.",
+      "boundary": "The empirical range holds for every positive n; entropy accumulation scaling and asymptotic convergence remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source reports a photonic Sagnac Bell test and classical Toeplitz hashing without a gate-level quantum circuit construction.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the detection efficiency thresholds, trial counts, hashing matrix size and 114 bits/s certified randomness rate.",
+      "boundary": "Only the centered CHSH score bounds are compiled; device-efficiency thresholds and certified bit-rate guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

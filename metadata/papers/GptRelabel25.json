@@ -1,0 +1,93 @@
+{
+  "authors": [
+    "Kuntal Sengupta",
+    "Mirjam Weilenmann",
+    "Roger Colbeck"
+  ],
+  "year": "2025",
+  "cite_key": "SenguptaEtAl2025GptRelabel",
+  "summary": "Exact local output relabeling equivalence of all eight binary CHSH game variants and their uniform-input winning scores.",
+  "id": "GptRelabel25",
+  "title": "Correlation Self-Testing of Quantum Theory against Generalised Probabilistic Theories with Restricted Relabelling Symmetry",
+  "arxiv_id": "2511.02914",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.02914v1",
+    "version": "v1",
+    "sha256": "62529711a02e5e941fad6fde5dc740e72436cccf1acfea06d88f8c98ab46a998"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, p. 3, eight CHSH variants under local relabeling",
+      "statement": "Each of the eight binary CHSH winning conditions a ⊕ b = xy ⊕ γ₁ x ⊕ γ₂ y ⊕ γ₀ reduces to the standard CHSH condition via local output relabelings, preserving the uniform-input winning score.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II–§V and Appendices, adaptive CHSH bounds for GPT classes",
+      "statement": "The specified GPT classes with restricted relabeling symmetry satisfy the reported adaptive CHSH game bounds, polytope characterizations and quantum separations.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GptRelabel25.chshWin_eq_standard_relabeled",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves pointwise equivalence of all eight CHSH winning predicates to standard CHSH under local output relabeling."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GptRelabel25.chshScore_eq_standard_relabeled",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transfers the uniform-input CHSH winning score of every variant to the standard CHSH score of the relabeled correlation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the eight CHSH relabelings, GPT state/effect polytopes and adaptive CHSH bounds separating quantum theory from restricted GPTs.",
+      "boundary": "Exact local output relabeling of all eight binary CHSH predicates and uniform-input scores is proved. GPT polytope vertex enumerations, adaptive CHSH bounds and self-testing separations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GptRelabel25.chshScore_eq_standard_relabeled",
+          "coverage": "equivalent",
+          "note": "Transfers the uniform-input CHSH winning score of every variant to the standard CHSH score of the relabeled correlation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GptRelabel25.chshWin_eq_standard_relabeled",
+          "coverage": "equivalent",
+          "note": "Proves pointwise equivalence of all eight CHSH winning predicates to standard CHSH under local output relabeling."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source studies finite-dimensional GPT polytopes and finite-input adaptive CHSH games without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes generalized probabilistic theories and nonlocal games without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the fiducial measurement dimensions, restricted relabeling symmetries and adaptive game resources needed for GPT separation.",
+      "boundary": "Only binary CHSH output relabeling is compiled; GPT state-space dimension and experimental separation resources remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606"
+  }
+}

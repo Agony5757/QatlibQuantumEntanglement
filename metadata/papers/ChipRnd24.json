@@ -1,0 +1,114 @@
+{
+  "authors": [
+    "Gong Zhang",
+    "Ignatius William Primaatmaja",
+    "Yue Chen",
+    "Si Qi Ng",
+    "Hong Jie Ng",
+    "Marco Pistoia",
+    "Xiao Gong",
+    "Koon Tong Goh",
+    "Chao Wang",
+    "Charles Lim"
+  ],
+  "year": "2024",
+  "cite_key": "ZhangEtAl2024ChipRnd",
+  "summary": "Normalization and conditional test-frequency recovery for the honest score mixture p_hon = (1 - γ, γ ω^hon).",
+  "id": "ChipRnd24",
+  "title": "Self-testing quantum randomness expansion on an integrated photonic chip",
+  "arxiv_id": "2411.13712",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2411.13712v1",
+    "version": "v1",
+    "sha256": "c82afa5d412e6d0e1efe6dd2786c6f078c01c8ab36c7059feac91acf7daa07ff"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§VIII A, p. 10, honest distribution before Eqs. (7)–(8)",
+      "statement": "For any normalized conditional test-score distribution ω^hon over C', the honest distribution p_hon = (1 - γ, γ ω^hon) assigns total mass γ to test rounds, sums to 1 over {⊥} ∪ C', and recovers ω^hon upon dividing test entries by nonzero γ.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§VI Table I–II, Fig. 4 and §VIII A Eqs. (5)–(23)",
+      "statement": "The integrated photonic homodyne protocol achieves ε_com-completeness, ε_sou-soundness via QAEP and EAT, and net randomness expansion rate 5.11 × 10^{-4} at 69.1% homodyne efficiency and 6 bins.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_test_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves that test-round probabilities sum to γ when ω is normalized."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies full normalization of p_hon = (1 - γ, γ ω^hon) over generation and test outcomes."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_conditional",
+      "claims": [
+        "c001"
+      ],
+      "note": "Recovers the conditional test frequency ω c from γ ω c for nonzero γ."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the honest score mixture, binomial completeness proof and QAEP/EAT soundness proof.",
+      "boundary": "Normalization, test-round mass and conditional frequency recovery of the honest score mixture are proved. Binomial tail completeness, leftover hashing, QAEP and EAT min-entropy bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_conditional",
+          "coverage": "equivalent",
+          "note": "Recovers the conditional test frequency ω c from γ ω c for nonzero γ."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_sum_one",
+          "coverage": "equivalent",
+          "note": "Verifies full normalization of p_hon = (1 - γ, γ ω^hon) over generation and test outcomes."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_test_mass",
+          "coverage": "partial_support",
+          "note": "Proves that test-round probabilities sum to γ when ω is normalized."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the finite-size to asymptotic randomness expansion rate scaling in Fig. 4d and §VIII A.",
+      "boundary": "Only single-round honest score normalization is compiled; finite-size convergence and asymptotic rate bounds remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source reports a silicon photonic homodyne chip rather than a gate-level quantum circuit construction or circuit complexity bound."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify homodyne efficiency tolerance down to 67%, bin discretization counts, seed consumption and net expansion rate 5.11 × 10^{-4}.",
+      "boundary": "Only the honest score mixture identities are compiled; efficiency tolerance and net randomness expansion resource guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "authors": [
+    "Othmane Meskine",
+    "Ivan Šupić",
+    "Damian Markham",
+    "Félicien Appas",
+    "Fabien Boitier",
+    "Martina Morassi",
+    "Aristide Lemaître",
+    "Maria Ines Amanti",
+    "Florent Baboux",
+    "Eleni Diamanti",
+    "Sara Ducci"
+  ],
+  "year": "2024",
+  "cite_key": "MeskineEtAl2024TriPhoton",
+  "doi": "10.1103/prxquantum.6.020313",
+  "summary": "Finite Born amplitudes of the ideal Hardy triangle settings and a counterexample to the printed squared density-matrix formula in Eq. (12).",
+  "id": "TriPhoton24",
+  "title": "Experimental quantum triangle network nonlocality with an AlGaAs multiplexed entangled photon source",
+  "arxiv_id": "2410.06860",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2410.06860v1",
+    "version": "v1",
+    "sha256": "5200060d2c3229d4756a5767a56f2f220f7390e1255d186a62e13964259148fd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 3, Eqs. (10)–(12), conditional Hardy settings",
+      "statement": "For |ψ_θ⟩ and |w₀⟩ defined in Eqs. (10)–(11), the three amplitudes ⟨00|ψ_θ⟩, ⟨w₀ 1|ψ_θ⟩ and ⟨1 w₀|ψ_θ⟩ vanish and the exact Born probability |⟨w₀ w₀|ψ_θ⟩|² equals cos⁴ θ sin² θ / (1 + cos² θ).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "p. 3, Eq. (12), printed expression |⟨w₀ w₀|ρ_AB|w₀ w₀⟩|²",
+      "statement": "As printed in Eq. (12), the conditional probability p(0,0|0,0) equals |⟨w₀ w₀|ρ_AB|w₀ w₀⟩|².",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "p. 3, Eq. (12), direct contraction at θ = π/4",
+      "statement": "At θ = π/4, the exact Born probability is 1/12 whereas its square |⟨w₀ w₀|ρ_AB|w₀ w₀⟩|² equals 1/144 ≠ 1/12.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§II B Eqs. (13)–(15), §III and Appendix A",
+      "statement": "The multiplexed AlGaAs triangle network satisfies the stated robust trilocal certification guarantees and experimental statistical thresholds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.hardyNormSq_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the normalization denominator 1 + cos² θ is strictly positive for all θ."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.hardy_zero_amplitudes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves all three Hardy zero-probability amplitudes vanish identically."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the exact Born probability cos⁴ θ sin² θ / (1 + cos² θ)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.printed_eq12_counterexample",
+      "claims": [
+        "c003"
+      ],
+      "note": "Evaluates θ = π/4 to 1/12 and separates it from the printed squared expression 1/144."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "Eq. (12) prints p(0,0|0,0) = |⟨w₀ w₀|ρ_AB|w₀ w₀⟩|², which squares the Born probability ⟨w₀ w₀|ρ_AB|w₀ w₀⟩ = |⟨w₀ w₀|ψ_θ⟩|².",
+      "source": {
+        "locator": "p. 3, Eq. (12)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2410.06860v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At θ = π/4, ⟨w₀ w₀|ρ_AB|w₀ w₀⟩ = cos⁴(π/4) sin²(π/4) / (1 + cos²(π/4)) = 1/12 (consistent with the paper's p. 5 formula), while the printed squared expression gives 1/144 ≠ 1/12."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.printed_eq12_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/TriPhoton24/TriangleHardyBorn.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0_eq",
+          "file": "QatlibQuantumEntanglement/Papers/TriPhoton24/TriangleHardyBorn.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ideal Hardy triangle probabilities, the robust trilocal inequality and experimental network nonlocality certification.",
+      "boundary": "The ideal Hardy zero amplitudes, exact Born probability formula and counterexample to the printed squared Eq. (12) are proved. The robust trilocal inequality S_Δ ≤ 0, Appendix A derivation and experimental p-value bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0_eq",
+          "coverage": "equivalent",
+          "note": "Derives the exact Born probability cos⁴ θ sin² θ / (1 + cos² θ)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.hardyNormSq_pos",
+          "coverage": "partial_support",
+          "note": "Shows the normalization denominator 1 + cos² θ is strictly positive for all θ."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.hardy_zero_amplitudes",
+          "coverage": "equivalent",
+          "note": "Proves all three Hardy zero-probability amplitudes vanish identically."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TriPhoton24.printed_eq12_counterexample",
+          "coverage": "equivalent",
+          "note": "Evaluates θ = π/4 to 1/12 and separates it from the printed squared expression 1/144."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes a fixed three-party triangle network with finite experimental counts and states no asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source describes a multiplexed AlGaAs photonic setup without a gate-level quantum circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported source fidelities, PDL ratio, correlation imperfection parameter Δ and violation thresholds.",
+      "boundary": "Only the ideal two-qubit Born formula is compiled; non-ideal source fidelity and experimental resource guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606"
+  }
+}

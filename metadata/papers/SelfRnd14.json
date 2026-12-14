@@ -1,0 +1,113 @@
+{
+  "authors": [
+    "Tommaso Lunghi",
+    "Jonatan Bohr Brask",
+    "Charles Ci Wen Lim",
+    "Quentin Lavigne",
+    "Joseph Bowles",
+    "Anthony Martin",
+    "Hugo Zbinden",
+    "Nicolas Brunner"
+  ],
+  "year": "2014",
+  "cite_key": "LunghiEtAl2014SelfRnd",
+  "doi": "10.1103/physrevlett.114.150501",
+  "summary": "Exact qubit Bloch Born normalization, determinant witness reduction and ideal BB84 attainment W = 1.",
+  "id": "SelfRnd14",
+  "title": "A self-testing quantum random number generator",
+  "arxiv_id": "1410.2790",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1410.2790v2",
+    "version": "v2",
+    "sha256": "7f2e90e9b8e98dbba08da35fa87ced3d2e5a9d7c15db32eb77c40830504a4a51"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 2, Eqs. (1)–(4), ideal qubit witness",
+      "statement": "The Bloch Born formula p(b|x,y) = (1 + b S_x · T_y)/2 normalizes over b ∈ {±1}, evaluates the 2×2 determinant witness W as the Bloch inner-product determinant divided by 4, and reaches W = 1 on ideal BB84 preparations and measurement axes.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "p. 2, Eq. (5), and Supplementary Material §§A–C",
+      "statement": "The observed witness W bounds the guessing probability and certifies the reported finite-size/multi-round min-entropy and extraction rate under qubit capacity and device assumptions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies normalization p(+1|x,y) + p(-1|x,y) = 1 of the Bloch Born model."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SelfRnd14.detWitness_bloch",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reduces the Eq. (4) probability determinant W to the Bloch inner-product determinant divided by 4."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SelfRnd14.bb84_witness_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves that the ideal BB84 Bloch preparations and axes achieve W = 1."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Bloch witness model, guessing-probability bound Eq. (5) and multi-round randomness certification.",
+      "boundary": "Bloch Born normalization, determinant witness reduction and ideal BB84 value W = 1 are proved. The guessing-probability inequality Eq. (5), finite-size estimation and multi-photon robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SelfRnd14.bb84_witness_eq_one",
+          "coverage": "equivalent",
+          "note": "Proves that the ideal BB84 Bloch preparations and axes achieve W = 1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn_sum",
+          "coverage": "partial_support",
+          "note": "Verifies normalization p(+1|x,y) + p(-1|x,y) = 1 of the Bloch Born model."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SelfRnd14.detWitness_bloch",
+          "coverage": "equivalent",
+          "note": "Reduces the Eq. (4) probability determinant W to the Bloch inner-product determinant divided by 4."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the multi-round n-trial guessing probability and finite-size convergence of extracted min-entropy.",
+      "boundary": "Only single-round ideal Bloch identities are compiled; multi-round scaling and finite-size convergence remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source implements an optical prepare-and-measure polarization QRNG without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the qubit channel assumption, multiphoton ratio, detection efficiency thresholds and 23 bits/s extracted rate.",
+      "boundary": "The ideal BB84 witness calculation is compiled; operational extraction rates and device-efficiency bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606"
+  }
+}

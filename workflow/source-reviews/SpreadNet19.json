@@ -1,0 +1,73 @@
+{
+  "paper_id": "SpreadNet19",
+  "source_sha256": "dad7ddfafa2a9906eea4043776d521e786ee91984ef3ffb00e3fba1cfee41870",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the star-network Werner GHZ coherence, collaborative local measurements and CHSH/MBK/FB Bell violation conditions.",
+      "boundary": "The normalized N-arm GHZ coherence (1/2)(-p)^N and the orthogonality counterexample for printed Eq. (18) are proved. The collaborative postselected states, Bell-CHSH, MBK and functional-Bell derivations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpreadNet19.starGhzCoherence_eq": {
+              "coverage": "restricted",
+              "note": "Proves exact cancellation of the 2^{-N} normalization factor to give (1/2)(-p)^N."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_overlap": {
+              "coverage": "equivalent",
+              "note": "Computes the exact overlap ⟨+|−⟩ = cos(2θ) of the two printed vectors in Eq. (18)."
+            },
+            "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_not_orthogonal": {
+              "coverage": "equivalent",
+              "note": "Evaluates the overlap at θ = 0 (giving 1) and θ = π/2 (giving -1), refuting orthogonality."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the scaling of critical Werner visibility p_cr with network size N and superadditivity for N ≥ 7.",
+      "boundary": "The GHZ coherence formula holds for arbitrary N, while the asymptotic critical visibility thresholds remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source analyzes star-network Werner states and Bell inequalities without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the critical Werner noise thresholds p_cr and number of collaborating local measurements m required for Bell violation.",
+      "boundary": "Only the N-copy GHZ coherence factor is compiled; critical noise thresholds and collaboration resource requirements remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

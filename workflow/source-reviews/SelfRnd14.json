@@ -1,0 +1,62 @@
+{
+  "paper_id": "SelfRnd14",
+  "source_sha256": "7f2e90e9b8e98dbba08da35fa87ced3d2e5a9d7c15db32eb77c40830504a4a51",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Bloch witness model, guessing-probability bound Eq. (5) and multi-round randomness certification.",
+      "boundary": "Bloch Born normalization, determinant witness reduction and ideal BB84 value W = 1 are proved. The guessing-probability inequality Eq. (5), finite-size estimation and multi-photon robustness remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn_sum": {
+              "coverage": "partial_support",
+              "note": "Verifies normalization p(+1|x,y) + p(-1|x,y) = 1 of the Bloch Born model."
+            },
+            "QatlibQuantumEntanglement.Papers.SelfRnd14.detWitness_bloch": {
+              "coverage": "equivalent",
+              "note": "Reduces the Eq. (4) probability determinant W to the Bloch inner-product determinant divided by 4."
+            },
+            "QatlibQuantumEntanglement.Papers.SelfRnd14.bb84_witness_eq_one": {
+              "coverage": "equivalent",
+              "note": "Proves that the ideal BB84 Bloch preparations and axes achieve W = 1."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the multi-round n-trial guessing probability and finite-size convergence of extracted min-entropy.",
+      "boundary": "Only single-round ideal Bloch identities are compiled; multi-round scaling and finite-size convergence remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source implements an optical prepare-and-measure polarization QRNG without a gate-level circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the qubit channel assumption, multiphoton ratio, detection efficiency thresholds and 23 bits/s extracted rate.",
+      "boundary": "The ideal BB84 witness calculation is compiled; operational extraction rates and device-efficiency bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

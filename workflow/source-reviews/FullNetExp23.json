@@ -1,0 +1,66 @@
+{
+  "paper_id": "FullNetExp23",
+  "source_sha256": "44d003f7dc604636fa1ac58d21f2c3e26e0dce3634b8dec86a5f99114f855881",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Appendix A inflation witnesses, Appendix B visibility formulas and source family parameterization.",
+      "boundary": "Normalization of the Appendix B source vector, attainment of |Φ⁺⟩ at θ = π/8 and the counterexample at printed θ = π/4 are proved. The inflation bounds R_{C-NS} ≤ 3 and R_{NS-C} ≤ 3 and visibility formulas remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec_norm_sq": {
+              "coverage": "partial_support",
+              "note": "Proves normalization of cos(2θ)|HH⟩ + sin(2θ)|VV⟩ for all real θ."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec_at_pi_div_eight": {
+              "coverage": "equivalent",
+              "note": "Shows the Bell state |Φ⁺⟩ is attained at half-wave plate angle θ = π/8."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FullNetExp23.printed_pi_div_four_counterexample": {
+              "coverage": "equivalent",
+              "note": "Evaluates Eq. (B1) at the printed angle θ = π/4 to |VV⟩ and proves it differs from |Φ⁺⟩."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source analyzes a fixed three-party entanglement-swapping network and states no asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source describes a photonic polarization network with waveplates and beam splitters without a gate-level circuit construction or complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the visibility thresholds, strict locality separation distances and statistical certification of full network nonlocality.",
+      "boundary": "Only the ideal source vector angle check is compiled; visibility thresholds and experimental locality resource guarantees remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

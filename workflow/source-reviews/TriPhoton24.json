@@ -1,0 +1,70 @@
+{
+  "paper_id": "TriPhoton24",
+  "source_sha256": "5200060d2c3229d4756a5767a56f2f220f7390e1255d186a62e13964259148fd",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the ideal Hardy triangle probabilities, the robust trilocal inequality and experimental network nonlocality certification.",
+      "boundary": "The ideal Hardy zero amplitudes, exact Born probability formula and counterexample to the printed squared Eq. (12) are proved. The robust trilocal inequality S_Δ ≤ 0, Appendix A derivation and experimental p-value bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TriPhoton24.hardyNormSq_pos": {
+              "coverage": "partial_support",
+              "note": "Shows the normalization denominator 1 + cos² θ is strictly positive for all θ."
+            },
+            "QatlibQuantumEntanglement.Papers.TriPhoton24.hardy_zero_amplitudes": {
+              "coverage": "equivalent",
+              "note": "Proves all three Hardy zero-probability amplitudes vanish identically."
+            },
+            "QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0_eq": {
+              "coverage": "equivalent",
+              "note": "Derives the exact Born probability cos⁴ θ sin² θ / (1 + cos² θ)."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TriPhoton24.printed_eq12_counterexample": {
+              "coverage": "equivalent",
+              "note": "Evaluates θ = π/4 to 1/12 and separates it from the printed squared expression 1/144."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source analyzes a fixed three-party triangle network with finite experimental counts and states no asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source describes a multiplexed AlGaAs photonic setup without a gate-level quantum circuit construction or circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported source fidelities, PDL ratio, correlation imperfection parameter Δ and violation thresholds.",
+      "boundary": "Only the ideal two-qubit Born formula is compiled; non-ideal source fidelity and experimental resource guarantees remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
