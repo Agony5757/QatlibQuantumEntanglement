@@ -1,0 +1,74 @@
+{
+  "paper_id": "ExpActBound11",
+  "source_sha256": "828b6578a6c35b2467a9573bacf8f7ba4253e7fa80c4222e24e8a5a6148ac738",
+  "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Smolin-state activation BSM table, witness expectations, missing-factor erratum and LOCC superadditivity.",
+      "boundary": "All 16 Table I BSM activation entries, component witness value -2 and the missing 1/4 erratum in Eqs. (1) and (3) are proved. Full noisy tomography analysis, two-two cut separability proofs and experimental superadditivity certification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpActBound11.bell_norm": {
+              "coverage": "partial_support",
+              "note": "Verifies normalization of all four Bell states."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpActBound11.bsmInt_sq_tableI": {
+              "coverage": "partial_support",
+              "note": "Verifies the integer 64-case Table I contraction identity by decision."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpActBound11.tableI_exact": {
+              "coverage": "equivalent",
+              "note": "Proves exact squared BSM contraction 1/4 on Table I entries and 0 elsewhere."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpActBound11.smolin_component_witness": {
+              "coverage": "equivalent",
+              "note": "Computes exact witness expectation -2 on each paired Bell component."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpActBound11.printed_eq1_eq3_missing_quarter": {
+              "coverage": "equivalent",
+              "note": "Separates normalized trace 1 / witness -2 from the unnormalized printed Eqs. (1) and (3) giving trace 4 ≠ 1 and witness -8."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source demonstrates a fixed four-qubit plus two-qubit photonic activation experiment without an asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source describes a bulk-optics SPDC and PBS interference setup without a gate-level quantum circuit complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported three-SPDC six-photon rates, experimental witness -1.30 ± 0.02 and postselected A–D Bell fidelity.",
+      "boundary": "Only ideal BSM contractions and witness expectations are proved; experimental photon-source and tomography resource bounds remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

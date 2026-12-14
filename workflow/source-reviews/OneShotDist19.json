@@ -1,0 +1,66 @@
+{
+  "paper_id": "OneShotDist19",
+  "source_sha256": "877008f8643cf83e235b85cd090d5f5a3752770d4608da16f64dedbf8b780d6f",
+  "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff",
+  "dimensions": {
+    "math": {
+      "target": "Verify the convex gauge duality framework, m-distillation norm characterization of pure-state distillation and operational hierarchy across free operations.",
+      "boundary": "Weak duality of the m-distillation norm Eq. (44), unit pure-state fidelity upper bound and exact maximally entangled attainment for 0 < m ≤ d are proved. Strong duality of the m-distillation norm, hypothesis-testing rate equivalences and PPTP/SEPP/isotropic theorems remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.OneShotDist19.fin_cauchy_schwarz": {
+              "coverage": "partial_support",
+              "note": "Establishes finite-dimensional real Cauchy–Schwarz on Fin d."
+            },
+            "QatlibQuantumEntanglement.Papers.OneShotDist19.distillation_norm_weak_duality": {
+              "coverage": "equivalent",
+              "note": "Proves Eq. (44) weak duality |⟨x|w⟩| ≤ ‖y‖₁ + √m ‖z‖₂."
+            },
+            "QatlibQuantumEntanglement.Papers.OneShotDist19.pure_fidelity_le_one": {
+              "coverage": "equivalent",
+              "note": "Proves unit upper bound (∑ x_i w_i)² / m ≤ 1 for normalized Schmidt vectors."
+            },
+            "QatlibQuantumEntanglement.Papers.OneShotDist19.max_ent_exact_distill": {
+              "coverage": "equivalent",
+              "note": "Constructs the optimal dual witness attaining fidelity 1 for 0 < m ≤ d."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the asymptotic regularized distillation rate limits derived from one-shot hypothesis-testing relative entropies.",
+      "boundary": "Only one-shot pure-state norm duality is proved; asymptotic regularized rate theorems remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source analyzes abstract operational classes (LOCC, SEP, SEPP, PPT, PPTP) without gate-level circuit constructions.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the one-shot ε-error ebit yield and operational-class resource comparisons summarized in Table I.",
+      "boundary": "Only pure-state fidelity overlap bounds are compiled; ε-error ebit rates and free-operation resource separations remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

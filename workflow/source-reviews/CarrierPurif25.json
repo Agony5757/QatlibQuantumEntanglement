@@ -1,0 +1,77 @@
+{
+  "paper_id": "CarrierPurif25",
+  "source_sha256": "aa12ac7638768fee92336ceeb012bc74a7bf3b7d1c043e69d768fc736f48b8ea",
+  "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff",
+  "dimensions": {
+    "math": {
+      "target": "Verify the single-round CAEPP update matrix, fidelity-gain condition, noiseless two-round purification and noisy convergence F⋆.",
+      "boundary": "The transition matrix L, P_succ identity, output normalization, exact fidelity-gain equivalence Eq. (14), two-round noiseless purification to 1 and Pauli example normalization are proved. Multi-round noisy fixed-point convergence F⋆, twirling Eq. (12) and multi-carrier stabilizer proofs remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CarrierPurif25.sum_updateMat_mulVec": {
+              "coverage": "equivalent",
+              "note": "Proves 1ᵀ L q equals the printed P_succ expression of Eqs. (13)–(14)."
+            },
+            "QatlibQuantumEntanglement.Papers.CarrierPurif25.updatedBell_sum_one": {
+              "coverage": "equivalent",
+              "note": "Proves the normalized output Bell-diagonal vector q' sums to 1."
+            },
+            "QatlibQuantumEntanglement.Papers.CarrierPurif25.fidelity_gain_iff": {
+              "coverage": "equivalent",
+              "note": "Proves exact equivalence of q'₀₀ > q₀₀ with Eq. (14)."
+            },
+            "QatlibQuantumEntanglement.Papers.CarrierPurif25.noiseless_two_round_purification": {
+              "coverage": "equivalent",
+              "note": "Proves two noiseless CAEPP rounds purify to fidelity 1 (Eq. (6))."
+            },
+            "QatlibQuantumEntanglement.Papers.CarrierPurif25.pauli_channel_perm_example": {
+              "coverage": "partial_support",
+              "note": "Verifies probability normalization of the Eqs. (10)–(11) Pauli channel permutation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the multi-round limit F⋆ and multi-carrier limit F⋆ → 1 as carrier count m grows.",
+      "boundary": "Only single-round and two-round noiseless maps are compiled; asymptotic convergence limits remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify the CNOT encoding/decoding and RX(±π/2) carrier-coding circuits (Fig. 1, Eq. (9) and Algorithm 1).",
+      "boundary": "Only the classical Bell-diagonal transition map is proved; gate-level circuit unitary simulation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the single-copy quantum memory requirement and channel-use cost versus success probability tradeoffs.",
+      "boundary": "Memory and channel-use resource overhead bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

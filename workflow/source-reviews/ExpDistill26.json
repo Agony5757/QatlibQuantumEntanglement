@@ -1,0 +1,82 @@
+{
+  "paper_id": "ExpDistill26",
+  "source_sha256": "2ba5e0d3fdf08bf95cc0b14ae821a769dd0ff144c509d92f9af8a00e890b73e2",
+  "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff",
+  "dimensions": {
+    "math": {
+      "target": "Verify the Theorem 6 counterexample separating regularized Hoeffding divergences, divergence properties and distillation error exponents.",
+      "boundary": "The full real-analytic separation of Theorem 6 at r = 1 (Petz trace, Umegaki entropy > 1, second-variant upper bound 1 - (1/2) log₂ 3 and nonnegativity, and first-variant unboundedness for all n) is proved. Construction of the stable convex state sequences A_n, B_n, Petz minimization over S_n and universal distillation exponent theorems remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.petz_trace_counter": {
+              "coverage": "equivalent",
+              "note": "Computes exact Petz trace (3^α + 1)/4 for the Theorem 6 diagonal pair."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.umegaki_counter": {
+              "coverage": "equivalent",
+              "note": "Computes exact Umegaki relative entropy (3/4) log₂ 3."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.rate_one_lt_umegaki": {
+              "coverage": "equivalent",
+              "note": "Proves 1 < (3/4) log₂ 3 so r = 1 lies strictly below D∞."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.secondVariant_eq": {
+              "coverage": "partial_support",
+              "note": "Simplifies the second-variant objective to (α + 1 - log₂(3^α + 1)) / α."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.secondVariant_lt_limit": {
+              "coverage": "equivalent",
+              "note": "Proves every α ∈ (0, 1) strictly satisfies secondVariant α < 1 - (1/2) log₂ 3."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.firstVariant_eq": {
+              "coverage": "partial_support",
+              "note": "Separates firstVariant n α from n · secondVariant α by (1 - α)/α."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.secondVariant_nonneg": {
+              "coverage": "equivalent",
+              "note": "Proves secondVariant α ≥ 0 on (0, 1) via weighted linear upper bounds."
+            },
+            "QatlibQuantumEntanglement.Papers.ExpDistill26.firstVariant_unbounded": {
+              "coverage": "equivalent",
+              "note": "Proves firstVariant n is unbounded above on (0, 1) for every blocklength n."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the asymptotic reliability functions, strong converse exponents and zero-error distillation rate theorems as n → ∞.",
+      "boundary": "Only the regularized-limit separation of Theorem 6 is formalized at the objective level; full asymptotic distillation exponent proofs remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source establishes information-theoretic distillation error exponents under free operations without a gate-level quantum circuit construction.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the maximally coherent seed-resource overhead and free-operation distillation rate tradeoffs.",
+      "boundary": "Seed-assisted resource reductions and free-operation rate bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

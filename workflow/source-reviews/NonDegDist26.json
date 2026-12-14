@@ -1,0 +1,67 @@
+{
+  "paper_id": "NonDegDist26",
+  "source_sha256": "ef4819664404324c151b2e888ec256d67ef8237e43d9d8e7d9698e157f5d1b02",
+  "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff",
+  "dimensions": {
+    "math": {
+      "target": "Verify the three explicit non-degradable, non-PPT state families and their single-letter one-way distillable entanglement proofs.",
+      "boundary": "Amplitude-damping Kraus completeness, symmetry/unit-trace/PSD verification of the Eq. (5) Choi matrix and flagged-mixture normalization are proved. Less-noisy/information-dominance additivity, orthogonal-flag stability and spin-alignment entropy minimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NonDegDist26.adKraus_complete": {
+              "coverage": "equivalent",
+              "note": "Proves CPTP completeness E₀ᵀ E₀ + E₁ᵀ E₁ = I for γ ∈ [0, 1]."
+            },
+            "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_symmetric": {
+              "coverage": "equivalent",
+              "note": "Proves symmetry (Hermiticity) of the Eq. (5) Choi matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_trace": {
+              "coverage": "equivalent",
+              "note": "Proves unit trace of the Eq. (5) Choi matrix."
+            },
+            "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_quadForm_eq": {
+              "coverage": "partial_support",
+              "note": "Decomposes the quadratic form of ρ_{RB}^{(γ)} as a sum of two squares."
+            },
+            "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_quadForm_nonneg": {
+              "coverage": "equivalent",
+              "note": "Proves positive semidefiniteness vᵀ ρ_{RB}^{(γ)} v ≥ 0 for all γ ∈ [0, 1]."
+            },
+            "QatlibQuantumEntanglement.Papers.NonDegDist26.flagged_mixture_trace": {
+              "coverage": "equivalent",
+              "note": "Verifies unit trace of the Eq. (4) flagged mixture."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify collapse of the n → ∞ regularized one-way distillable entanglement D→(ρ) = lim (1/n) D→^(1)(ρ⊗n) to a single-letter formula.",
+      "boundary": "Only single-copy Choi matrix properties are proved; multi-copy regularized additivity theorems remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source establishes information-theoretic additivity for one-way LOCC distillation without gate-level circuit constructions.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source focuses on single-letter additivity of one-way distillable entanglement without quantitative hardware or gate resource targets.",
+      "claims": {}
+    }
+  }
+}
