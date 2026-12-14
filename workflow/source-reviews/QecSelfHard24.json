@@ -1,0 +1,66 @@
+{
+  "paper_id": "QecSelfHard24",
+  "source_sha256": "977887c2de974c6694952695fcb492d06cf0b32d19f8a3c7d5638cd590704092",
+  "library_commit": "da435c881ac7434af00566a731e27959f76a7abc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the stabilizer self-testing isometries, tilted logical codeword pinning and computational hardness theorems.",
+      "boundary": "The two-dimensional logical Pauli relations, tilted operator involution and unique codeword amplitude pinning are proved. Full five-qubit stabilizer extraction isometries, robustness and computational hardness reductions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.QecSelfHard24.pauli_relations": {
+              "coverage": "equivalent",
+              "note": "Verifies X̃² = Z̃² = 1 and X̃ Z̃ = -Z̃ X̃ for the logical Pauli matrices."
+            },
+            "QatlibQuantumEntanglement.Papers.QecSelfHard24.tiltedOp_sq": {
+              "coverage": "equivalent",
+              "note": "Proves that the tilted logical operator squares to the identity."
+            },
+            "QatlibQuantumEntanglement.Papers.QecSelfHard24.tilted_ratio": {
+              "coverage": "equivalent",
+              "note": "Derives a sin θ = b cos θ from the tilted fixed-point equation."
+            },
+            "QatlibQuantumEntanglement.Papers.QecSelfHard24.tilted_forces_codeword": {
+              "coverage": "equivalent",
+              "note": "Uniquely pins normalized codeword amplitudes a = cos θ and b = sin θ on (0, π/2)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the computational complexity and code-size scaling results for self-testing quantum error correcting codes.",
+      "boundary": "Only the single-logical-qubit tilted operator algebra is proved; asymptotic complexity reductions remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source analyzes stabilizer code self-testing Bell functionals and computational complexity without a gate-level circuit compilation target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the qubit, stabilizer-generator and measurement-setting resource counts for the [[5,1,3]] and general code families.",
+      "boundary": "Only the reduced logical two-level operator equations are compiled; physical qubit and setting resource bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

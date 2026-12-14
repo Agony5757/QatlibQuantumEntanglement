@@ -1,0 +1,191 @@
+{
+  "authors": [
+    "Marc-Olivier Renou",
+    "Salman Beigi"
+  ],
+  "year": "2022",
+  "cite_key": "RenouBeigi2022ColorMatch",
+  "doi": "10.1103/physreva.105.022408",
+  "summary": "Perfect Fractional Independent Set weights, ECS verification and exact three-color no-match cyclic class counts for the 1-2 network.",
+  "id": "ColorMatch22",
+  "title": "Network Nonlocality via Rigidity of Token-Counting and Color-Matching",
+  "arxiv_id": "2202.00905",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2202.00905v2",
+    "version": "v2",
+    "sha256": "9aab4c2b7e8b42c509cc8d43ae41e4766a569b83ed661dca98594506bbdb52ca"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 5 (ECS and PFIS), §III D and Figure 6",
+      "statement": "In the 1-2 network, the weights (1/2, 1/4, 1/4, 1/2) form a PFIS, every k-regular network admits the uniform PFIS 1/k, the 1-2 network is ECS, the uniform three-color state is normalized, and among 27 triples the 6 no-match triples partition into two cyclic classes of size 3 (probability 3/27 = 1/3² each, total 2/9).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–4, token-counting and color-matching rigidity in general networks",
+      "statement": "Token-counting and color-matching strategies exhibit rigidity and classical-vs-quantum nonlocality separation across general ECS networks and growing alphabet/network sizes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_pfis",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies that (1/2, 1/4, 1/4, 1/2) is a PFIS of the 1-2 network."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.regular_pfis",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves that any k-regular source hypergraph admits the PFIS x_j = 1/k."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_ecs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies that the 1-2 network satisfies the Exclusive Common-Source property."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.three_color_state_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies normalization of the uniform three-color coherent state."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatchTriples_card",
+      "claims": [
+        "c001"
+      ],
+      "note": "Counts the six all-distinct no-match color triples."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_one_card",
+      "claims": [
+        "c001"
+      ],
+      "note": "Counts three triples in the first cyclic orientation class."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_two_card",
+      "claims": [
+        "c001"
+      ],
+      "note": "Counts three triples in the second cyclic orientation class."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_two_partition",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the two cyclic classes partition the six no-match triples."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the single cyclic class probability 3/27 = 1/3²."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatch_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates the total no-match probability 6/27 = 2/9."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ECS and PFIS combinatorics, three-color 1-2 network probabilities and general token-counting/color-matching rigidity theorems.",
+      "boundary": "The 1-2 network PFIS, k-regular PFIS construction, ECS verification, state normalization and exact three-color cyclic triple counts are proved. General token-counting and color-matching rigidity theorems and quantum-vs-classical nonlocality separations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_one_card",
+          "coverage": "equivalent",
+          "note": "Counts three triples in the first cyclic orientation class."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_two_card",
+          "coverage": "equivalent",
+          "note": "Counts three triples in the second cyclic orientation class."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_probability",
+          "coverage": "equivalent",
+          "note": "Evaluates the single cyclic class probability 3/27 = 1/3²."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_two_partition",
+          "coverage": "equivalent",
+          "note": "Shows the two cyclic classes partition the six no-match triples."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatchTriples_card",
+          "coverage": "equivalent",
+          "note": "Counts the six all-distinct no-match color triples."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatch_probability",
+          "coverage": "equivalent",
+          "note": "Evaluates the total no-match probability 6/27 = 2/9."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_ecs",
+          "coverage": "equivalent",
+          "note": "Verifies that the 1-2 network satisfies the Exclusive Common-Source property."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_pfis",
+          "coverage": "equivalent",
+          "note": "Verifies that (1/2, 1/4, 1/4, 1/2) is a PFIS of the 1-2 network."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.regular_pfis",
+          "coverage": "equivalent",
+          "note": "Proves that any k-regular source hypergraph admits the PFIS x_j = 1/k."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ColorMatch22.three_color_state_norm",
+          "coverage": "partial_support",
+          "note": "Verifies normalization of the uniform three-color coherent state."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the scaling of token-counting and color-matching nonlocality across growing network and alphabet sizes.",
+      "boundary": "Only the k-regular PFIS lemma holds for arbitrary finite networks; general rigidity and multi-color scaling remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes network correlation rigidity and measurements without a gate-level quantum circuit construction."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the source dimension, token/color alphabet size and outcome-cardinality requirements of the network nonlocality constructions.",
+      "boundary": "Only the three-color 1-2 network combinatorial probabilities are compiled; general dimension and alphabet resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}

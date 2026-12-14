@@ -1,0 +1,142 @@
+{
+  "authors": [
+    "Emil Håkansson",
+    "Amélie Piveteau",
+    "Sadiq Muhammad",
+    "Mohamed Bourennane"
+  ],
+  "year": "2022",
+  "cite_key": "HakanssonEtAl2022ExpFullNet",
+  "summary": "Half-wave plate polarization Bloch observables at 22.5°, 0°, 11.25°, -11.25° and strict separation of the ideal witness value 5/√2 from the full-network bound 3.",
+  "id": "ExpFullNet22",
+  "title": "Experimental demonstration of full network nonlocality in the bilocal scenario",
+  "arxiv_id": "2201.06361",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2201.06361v2",
+    "version": "v2",
+    "sha256": "0784ceabe7cd84205c6d317fca6de63beffd3605a94d345c58dd2f6c2c112917"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Methods (half-wave plate angles) and main text ideal violation 5/√2 ≈ 3.5355",
+      "statement": "Under the polarization Bloch observable cos(2φ) σz + sin(2φ) σx with φ = 2θ, half-wave plate angles θ ∈ {22.5°, 0°, 11.25°, -11.25°} implement σx, σz, (σz + σx)/√2 and (σz - σx)/√2, and the ideal witness value 5/√2 strictly exceeds 3.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main text Eqs. (1)–(3) and experimental full network nonlocality certification",
+      "statement": "The bilocal witnesses R_{C-NS} and R_{NS-C} are bounded by 3 whenever either source is classical, and the photonic experiment violates both bounds with the reported source fidelities, visibilities and statistical significance.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_pi_div_four",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows θ = 22.5° (φ = π/4) yields σx."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows θ = 0° (φ = 0) yields σz."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.inv_sqrt_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Rationalizes (√2)⁻¹ = √2 / 2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_pi_div_eight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows θ = 11.25° (φ = π/8) yields (σz + σx)/√2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_neg_pi_div_eight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows θ = -11.25° (φ = -π/8) yields (σz - σx)/√2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.five_div_sqrt_two_gt_three",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the ideal witness value 5/√2 strictly exceeds the bound 3."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the half-wave plate measurement observables, ideal quantum value 5/√2 > 3 and full-network-nonlocality inflation bounds R_{C-NS}, R_{NS-C} ≤ 3.",
+      "boundary": "The four polarization Bloch observables and the strict inequality 3 < 5/√2 are proved. The classical-source/no-signaling inflation upper bounds R_{C-NS} ≤ 3 and R_{NS-C} ≤ 3 and noisy robustness analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.five_div_sqrt_two_gt_three",
+          "coverage": "equivalent",
+          "note": "Proves the ideal witness value 5/√2 strictly exceeds the bound 3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.inv_sqrt_two",
+          "coverage": "partial_support",
+          "note": "Rationalizes (√2)⁻¹ = √2 / 2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_neg_pi_div_eight",
+          "coverage": "equivalent",
+          "note": "Shows θ = -11.25° (φ = -π/8) yields (σz - σx)/√2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_pi_div_eight",
+          "coverage": "equivalent",
+          "note": "Shows θ = 11.25° (φ = π/8) yields (σz + σx)/√2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_pi_div_four",
+          "coverage": "equivalent",
+          "note": "Shows θ = 22.5° (φ = π/4) yields σx."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_zero",
+          "coverage": "equivalent",
+          "note": "Shows θ = 0° (φ = 0) yields σz."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source reports a fixed three-party bilocal photonic experiment without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source implements a bulk-optics BBO polarization setup without a gate-level quantum circuit or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported source fidelities, pump repetition rate, visibility thresholds and detector-efficiency requirements.",
+      "boundary": "Only the ideal polarization observable matrices and noiseless witness comparison are compiled; experimental visibility and detector resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}

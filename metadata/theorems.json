@@ -635,6 +635,54 @@
     "statement": "theorem score_smul : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (a a' b b' : E) (s t : ℝ),\n  QatlibQuantumEntanglement.Papers.AllIncompat23.score (s • a) (s • a') (t • b) (t • b') =\n    s * t * QatlibQuantumEntanglement.Papers.AllIncompat23.score a a' b b'",
     "statement_sha256": "8153e144027061e52141a1f9a51659c5c7ad6e7b7c78cd45735d9b71ad99bf89"
   },
+  "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/AllPureBiloc17/BilocPureOptimum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.BilocPureOptimum",
+    "note": "Eq. (7)–(8): equality holds at `cos α = cos γ = 1 / √(1 + k)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllPureBiloc17"
+      }
+    ],
+    "statement": "theorem bilocPure_eq : ∀ (k α γ : ℝ),\n  0 < k →\n    Real.cos α = 1 / √(1 + k) →\n      Real.sin α = √(k / (1 + k)) →\n        Real.cos γ = 1 / √(1 + k) →\n          Real.sin γ = √(k / (1 + k)) → QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure k α γ = 2 * √(1 + k)",
+    "statement_sha256": "abc3fd6576cfc683feafc15d3b4d1094b6fcef838d342cf01b3ec12f5f03503c"
+  },
+  "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_le": {
+    "file": "QatlibQuantumEntanglement/Papers/AllPureBiloc17/BilocPureOptimum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.BilocPureOptimum",
+    "note": "Eq. (8): for planar settings in the first quadrant the bilocal value is at most `2 √(1 + k)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllPureBiloc17"
+      }
+    ],
+    "statement": "theorem bilocPure_le : ∀ (k α γ : ℝ),\n  0 ≤ k →\n    0 ≤ α →\n      α ≤ Real.pi / 2 →\n        0 ≤ γ → γ ≤ Real.pi / 2 → QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure k α γ ≤ 2 * √(1 + k)",
+    "statement_sha256": "ce0e5bf63a62cfddd23761d10219db1f9cb3a4a8f5f857ceebd8ca5188142432"
+  },
+  "QatlibQuantumEntanglement.Papers.AllPureBiloc17.entangled_pure_violate": {
+    "file": "QatlibQuantumEntanglement/Papers/AllPureBiloc17/BilocPureOptimum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.BilocPureOptimum",
+    "note": "All pairs of entangled pure states (`c > 0`, `q > 0`) violate the bilocal bound `2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllPureBiloc17"
+      }
+    ],
+    "statement": "theorem entangled_pure_violate : ∀ (c q : ℝ), 0 < c → 0 < q → 2 < 2 * √(1 + c * q)",
+    "statement_sha256": "3ff3cdb392b83e72db45c3beca31576df7f3d946213b1a0addc03f385abfea1c"
+  },
   "QatlibQuantumEntanglement.Papers.AllStatesNet22.conjugated_born_pair": {
     "file": "QatlibQuantumEntanglement/Papers/AllStatesNet22/ConjugationFlag.lean",
     "module": "QatlibQuantumEntanglement.Papers.AllStatesNet22.ConjugationFlag",
@@ -2788,6 +2836,166 @@
     ],
     "statement": "theorem singlet_source_violation : (QatlibQuantumEntanglement.Papers.CollinsGisin03.value (fun x => 1 / 2) (fun x => 1 / 2) fun i j =>\n    (QatlibQuantumEntanglement.Concepts.Separability.PauliSinglet.singletProjector *\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n            (QatlibQuantumEntanglement.Papers.CollinsGisin03.spinEffect\n              (QatlibQuantumEntanglement.Papers.CollinsGisin03.aliceDirections i).1\n              (QatlibQuantumEntanglement.Papers.CollinsGisin03.aliceDirections i).2)\n            (QatlibQuantumEntanglement.Papers.CollinsGisin03.spinEffect\n              (QatlibQuantumEntanglement.Papers.CollinsGisin03.bobDirections j).1\n              (QatlibQuantumEntanglement.Papers.CollinsGisin03.bobDirections j).2)).trace.re) =\n  1 / 4",
     "statement_sha256": "55bea2b5f18d36c0ab4ef9398bcf06d01bb59ffda4f92205aec0fdd539e435d6"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_one_card": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "The first cyclic orientation class contains three triples.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem cyclicTriples_one_card : (QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples 1).card = 3",
+    "statement_sha256": "1e6efd8a0f7887d65079e2b0dd31e33e3f3b0fcbaf26cb1bcbbdcbe499ee4c3e"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_two_card": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "The second cyclic orientation class contains three triples.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem cyclicTriples_two_card : (QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples 2).card = 3",
+    "statement_sha256": "cd88ee833975c2a377e0e923207619f8403ac1666a6b8a2767c81a0d9502c3b2"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "Probability `1 / 3²` of one cyclic class under the uniform three-color distribution.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem cyclic_probability : 3 / 27 = 1 / 3 ^ 2",
+    "statement_sha256": "bea37ce254686353351535e889190d416f2d5e49343a029c1043efa5a8951483"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_two_partition": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "The two cyclic orientation classes partition the six no-match color triples.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem cyclic_two_partition : QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples 1 ∪\n    QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples 2 =\n  QatlibQuantumEntanglement.Papers.ColorMatch22.noMatchTriples",
+    "statement_sha256": "517a2306f494c0e8c2c35dbb7c6ce775041b2e9b757a97c17c66f1a884f9bfa4"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatchTriples_card": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "There are exactly six no-match color triples among the `27` equiprobable ones.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem noMatchTriples_card : QatlibQuantumEntanglement.Papers.ColorMatch22.noMatchTriples.card = 6",
+    "statement_sha256": "7f5587acd1525155c121c1ace5e40576910610f29b7855e4e84f56cfa0096021"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatch_probability": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "Probability `2 / 9` of all no-match outcomes under the uniform three-color distribution.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem noMatch_probability : 6 / 27 = 2 / 9",
+    "statement_sha256": "b4ded398e807a1faee511f7cab2714dda0c59e38726e37b4f5c486038bf84de1"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_ecs": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "The 1-2 network is an Exclusive Common-Source network: every source is the only common\nsource of two distinct parties.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem one_two_ecs : ∀ (i : Fin 3),\n  ∃ j j',\n    j ≠ j' ∧\n      QatlibQuantumEntanglement.Papers.ColorMatch22.sourceParties i j = true ∧\n        QatlibQuantumEntanglement.Papers.ColorMatch22.sourceParties i j' = true ∧\n          ∀ (i' : Fin 3),\n            i' ≠ i →\n              ¬(QatlibQuantumEntanglement.Papers.ColorMatch22.sourceParties i' j = true ∧\n                  QatlibQuantumEntanglement.Papers.ColorMatch22.sourceParties i' j' = true)",
+    "statement_sha256": "a8f000ca2dd50b3c3749a3e5949dc34a9b165da787fb868832797fffc4c53a40"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_pfis": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "The printed weights form a Perfect Fractional Independent Set of the 1-2 network.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem one_two_pfis : (∀ (j : QatlibQuantumEntanglement.Papers.ColorMatch22.Party),\n    0 < QatlibQuantumEntanglement.Papers.ColorMatch22.oneTwoWeights j ∧\n      QatlibQuantumEntanglement.Papers.ColorMatch22.oneTwoWeights j < 1) ∧\n  ∀ (i : Fin 3),\n    ∑ j,\n        (if QatlibQuantumEntanglement.Papers.ColorMatch22.sourceParties i j = true then 1 else 0) *\n          QatlibQuantumEntanglement.Papers.ColorMatch22.oneTwoWeights j =\n      1",
+    "statement_sha256": "ab4a456c36fa4ba177067fa598728694f0dea4cde463df5afeee8013ed3b93ec"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.regular_pfis": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "Every network whose sources are all `k`-partite admits the PFIS `x_j = 1 / k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem regular_pfis : ∀ {I : Type u_1} {J : Type u_2} [Fintype I] [DecidableEq I] [inst : Fintype J] [DecidableEq J] (adj : I → J → Bool)\n  (k : ℕ),\n  k ≠ 0 →\n    (∀ (i : I), (∑ j, if adj i j = true then 1 else 0) = k) →\n      ∀ (i : I), ∑ j, (if adj i j = true then 1 else 0) * (1 / ↑k) = 1",
+    "statement_sha256": "e7b6822ffe855dc3d69ddeb374a33076d60ebfd77d21c13091510a97f3b7e423"
+  },
+  "QatlibQuantumEntanglement.Papers.ColorMatch22.three_color_state_norm": {
+    "file": "QatlibQuantumEntanglement/Papers/ColorMatch22/PerfectFractionalSet.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ColorMatch22.PerfectFractionalSet",
+    "note": "The coherent uniform three-color state `(|000⟩ + |111⟩ + |222⟩) / √3` is normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ColorMatch22"
+      }
+    ],
+    "statement": "theorem three_color_state_norm : 3 * (1 / √3) ^ 2 = 1",
+    "statement_sha256": "f5efd9329a22dbea19addd6aa45be157b3452b98b97b5e0fea4d3ee6ce96e7db"
   },
   "QatlibQuantumEntanglement.Papers.CommBell19.guess_matches": {
     "file": "QatlibQuantumEntanglement/Papers/CommBell19/AdditiveCommunicationScore.lean",
@@ -5012,6 +5220,86 @@
     "statement": "theorem ideal_score : ∑ i,\n    ∑ j,\n      QatlibQuantumEntanglement.Papers.ElegantSelf17.coefficients i j *\n        QatlibQuantumEntanglement.Papers.FullBloch25.correlation\n          (QatlibQuantumEntanglement.Papers.ElegantSelf17.alice i)\n          (QatlibQuantumEntanglement.Papers.ElegantSelf17.bob j) =\n  4 * √3",
     "statement_sha256": "b388048f3019018a637ce1dbd3bde581c3dd2d9e414b9e2382845976f5037baa"
   },
+  "QatlibQuantumEntanglement.Papers.EnergyQrng19.energy_bound": {
+    "file": "QatlibQuantumEntanglement/Papers/EnergyQrng19/EnergyBoundViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnergyQrng19.EnergyBoundViolation",
+    "note": "Eq. (3): nonnegative energy bounds with `p(1|x) ≤ ω_x` imply the witness bound\n`≤ 2 (ω₀ + ω₁)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EnergyQrng19"
+      }
+    ],
+    "statement": "theorem energy_bound : ∀ (p : Fin 2 → Fin 2 → ℝ) (ω : Fin 2 → ℝ),\n  (∀ (x : Fin 2), p x 0 + p x 1 = 1) →\n    (∀ (x : Fin 2), 0 ≤ p x 1) →\n      (∀ (x : Fin 2), 0 ≤ ω x) →\n        (∀ (x : Fin 2), p x 1 ≤ ω x) → QatlibQuantumEntanglement.Papers.EnergyQrng19.witnessExpr p ≤ 2 * (ω 0 + ω 1)",
+    "statement_sha256": "b39101b8092351f3a5f8e45d17ab92909d4bc7770b7adeebba9669c61dea372e"
+  },
+  "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantumP_norm": {
+    "file": "QatlibQuantumEntanglement/Papers/EnergyQrng19/EnergyBoundViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnergyQrng19.EnergyBoundViolation",
+    "note": "The coherent-state click and no-click probabilities sum to `1` for both inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EnergyQrng19"
+      }
+    ],
+    "statement": "theorem quantumP_norm : ∀ (η t r α β : ℝ) (x : Fin 2),\n  QatlibQuantumEntanglement.Papers.EnergyQrng19.quantumP η t r α β x 0 +\n      QatlibQuantumEntanglement.Papers.EnergyQrng19.quantumP η t r α β x 1 =\n    1",
+    "statement_sha256": "273af24c5f17d0989cafdd5e0f46410d202de3a6e5697af0171fbe8c99c589c5"
+  },
+  "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantum_violation": {
+    "file": "QatlibQuantumEntanglement/Papers/EnergyQrng19/EnergyBoundViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnergyQrng19.EnergyBoundViolation",
+    "note": "For every `0 < η ≤ 1/10`, `0 < t ≤ 1` and `r > 0`, the choice `α = η t / 2`, `β = 1 / r`\nwith energy bounds `ω₀ = 0`, `ω₁ = |α|²` violates Eq. (3).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EnergyQrng19"
+      }
+    ],
+    "statement": "theorem quantum_violation : ∀ (η t r : ℝ),\n  0 < η →\n    η ≤ 1 / 10 →\n      0 < t →\n        t ≤ 1 →\n          0 < r →\n            2 * (0 + (η * t / 2) ^ 2) <\n              2 * |Real.exp (-η * (t * (η * t / 2) + r * (1 / r)) ^ 2) - Real.exp (-η * (r * (1 / r)) ^ 2)|",
+    "statement_sha256": "0bc6752a2d2118e71a61f611c6d3155e7bb6a58f7011b3437f425eca9bf6b01e"
+  },
+  "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantum_witness": {
+    "file": "QatlibQuantumEntanglement/Papers/EnergyQrng19/EnergyBoundViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnergyQrng19.EnergyBoundViolation",
+    "note": "Eq. (7): the quantum statistics turn Eq. (3) into the printed difference of no-click\nprobabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EnergyQrng19"
+      }
+    ],
+    "statement": "theorem quantum_witness : ∀ (η t r α β : ℝ),\n  QatlibQuantumEntanglement.Papers.EnergyQrng19.witnessExpr\n      (QatlibQuantumEntanglement.Papers.EnergyQrng19.quantumP η t r α β) =\n    2 * |Real.exp (-η * (t * α + r * β) ^ 2) - Real.exp (-η * (r * β) ^ 2)|",
+    "statement_sha256": "27b6e7785d9381f165dfa2475fbfee9cd76a8f08f72f6ca2ac138451c06107db"
+  },
+  "QatlibQuantumEntanglement.Papers.EnergyQrng19.witnessExpr_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/EnergyQrng19/EnergyBoundViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnergyQrng19.EnergyBoundViolation",
+    "note": "For normalized outcome probabilities the Eq. (3) expression is twice the gap between the\ntwo click probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EnergyQrng19"
+      }
+    ],
+    "statement": "theorem witnessExpr_eq : ∀ (p : Fin 2 → Fin 2 → ℝ),\n  (∀ (x : Fin 2), p x 0 + p x 1 = 1) → QatlibQuantumEntanglement.Papers.EnergyQrng19.witnessExpr p = 2 * |p 1 1 - p 0 1|",
+    "statement_sha256": "d50ce1d627b292946eed60d0067c0fe77b44c7092cecd97f2e95722cc2009fb8"
+  },
   "QatlibQuantumEntanglement.Papers.EnhRealign20.limitingWitness_scalar_min": {
     "file": "QatlibQuantumEntanglement/Papers/EnhRealign20/CorrelationComparison.lean",
     "module": "QatlibQuantumEntanglement.Papers.EnhRealign20.CorrelationComparison",
@@ -5155,6 +5443,102 @@
     ],
     "statement": "theorem partial_centered_coincidence_le : ∀ {F : Type u_3} [inst : Fintype F] (selected : Finset F) (energy : F → ℝ),\n  (∀ (i : F), 0 ≤ energy i) → ∀ (S μ : ℝ), 0 ≤ S → S * ∑ i ∈ selected, energy i + μ ≤ S * ∑ i, energy i + μ",
     "statement_sha256": "5a77fcdb45141b63d9ed1da91c63d270f32dfa7d8757fd9efdc1424517b78295"
+  },
+  "QatlibQuantumEntanglement.Papers.ExpFullNet22.five_div_sqrt_two_gt_three": {
+    "file": "QatlibQuantumEntanglement/Papers/ExpFullNet22/WaveplateObservables.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ExpFullNet22.WaveplateObservables",
+    "note": "The ideal witness value `5 / √2 ≈ 3.5355` exceeds the full-network bound `3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExpFullNet22"
+      }
+    ],
+    "statement": "theorem five_div_sqrt_two_gt_three : 3 < 5 / √2",
+    "statement_sha256": "421757b5f489c75aeff0112ae524b82340fbbc201d591a767b374ddc3163efe6"
+  },
+  "QatlibQuantumEntanglement.Papers.ExpFullNet22.inv_sqrt_two": {
+    "file": "QatlibQuantumEntanglement/Papers/ExpFullNet22/WaveplateObservables.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ExpFullNet22.WaveplateObservables",
+    "note": "Rationalization identity `(√2)⁻¹ = √2 / 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExpFullNet22"
+      }
+    ],
+    "statement": "theorem inv_sqrt_two : (√2)⁻¹ = √2 / 2",
+    "statement_sha256": "bda4d8b5b827610e7f9a63e8f9dd12277c46994cfc76051e85929711b66a51b9"
+  },
+  "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_neg_pi_div_eight": {
+    "file": "QatlibQuantumEntanglement/Papers/ExpFullNet22/WaveplateObservables.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ExpFullNet22.WaveplateObservables",
+    "note": "A half-wave plate at `θ = -11.25°` (`φ = 2θ = -π/8`) measures `(σz - σx) / √2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExpFullNet22"
+      }
+    ],
+    "statement": "theorem polObservable_neg_pi_div_eight : QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable (-(Real.pi / 8)) = (1 / √2) • !![1, -1; -1, -1]",
+    "statement_sha256": "0a61a9f28eb726656cf06a635c4679f56f5079dfd7c0b5a99f71bb2a566a0c0a"
+  },
+  "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_pi_div_eight": {
+    "file": "QatlibQuantumEntanglement/Papers/ExpFullNet22/WaveplateObservables.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ExpFullNet22.WaveplateObservables",
+    "note": "A half-wave plate at `θ = 11.25°` (`φ = 2θ = π/8`) measures `(σz + σx) / √2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExpFullNet22"
+      }
+    ],
+    "statement": "theorem polObservable_pi_div_eight : QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable (Real.pi / 8) = (1 / √2) • !![1, 1; 1, -1]",
+    "statement_sha256": "706cd9a439504eda8a26b6804dff39276f17eea8a4b0544e4fb98bf47ff20268"
+  },
+  "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_pi_div_four": {
+    "file": "QatlibQuantumEntanglement/Papers/ExpFullNet22/WaveplateObservables.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ExpFullNet22.WaveplateObservables",
+    "note": "A half-wave plate at `θ = 22.5°` (`φ = 2θ = π/4`) measures `σx`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExpFullNet22"
+      }
+    ],
+    "statement": "theorem polObservable_pi_div_four : QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable (Real.pi / 4) =\n  QatlibQuantumEntanglement.Papers.ExpFullNet22.sigmaX",
+    "statement_sha256": "0308e7376dadb02b7a1ef5e84fdda7b146033c604581b6398b0152f30017ea23"
+  },
+  "QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/ExpFullNet22/WaveplateObservables.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ExpFullNet22.WaveplateObservables",
+    "note": "A half-wave plate at `θ = 0°` (`φ = 0`) measures `σz`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExpFullNet22"
+      }
+    ],
+    "statement": "theorem polObservable_zero : QatlibQuantumEntanglement.Papers.ExpFullNet22.polObservable 0 = QatlibQuantumEntanglement.Papers.ExpFullNet22.sigmaZ",
+    "statement_sha256": "624edef16c9bdf206ef80bb56457fb1befbe69be035479b84fb429e9dd110bc9"
   },
   "QatlibQuantumEntanglement.Papers.ExpNet20.tensor_fidelity": {
     "file": "QatlibQuantumEntanglement/Papers/ExpNet20/ProductTargetFidelity.lean",
@@ -5827,6 +6211,102 @@
     ],
     "statement": "theorem error_lower_bound : ∀ (t u v : Fin 3 → ℝ),\n  |t 1| ≤ |t 0| →\n    |t 2| ≤ |t 1| →\n      ∑ i, u i ^ 2 = 1 →\n        ∑ i, v i ^ 2 = 1 →\n          ∑ i, u i * v i = 0 →\n            (2 - |t 0| - |t 1|) / 4 ≤ QatlibQuantumEntanglement.Papers.FullNetKey26.twoBasisError t u v",
     "statement_sha256": "714de61cfdd8423024ca62eb38b7e57cc82eaa374c29d19e23347a9eec4ea4a2"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetShare22.ideal_value_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetShare22/KgtMaximalViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetShare22.KgtMaximalViolation",
+    "note": "Equality in Eq. (18) at the printed optimum `θ₃ = arccos (3 / √13)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetShare22"
+      }
+    ],
+    "statement": "theorem ideal_value_eq : ∀ (θ : ℝ), Real.cos θ = 3 / √13 → Real.sin θ = 2 / √13 → 3 * Real.cos θ + 2 * Real.sin θ = √13",
+    "statement_sha256": "25dcc216ca1e2e52d946e4a5d1d756a92e386b2c03d40e63442267dda481dffc"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetShare22.kgt_ideal_settings": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetShare22/KgtMaximalViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetShare22.KgtMaximalViolation",
+    "note": "At the ideal settings `θ₁ = π/2`, `θ₂ = 0`, `θ₄ = -θ₃`, both KGT expressions\nreduce to `3 cos θ₃ + 2 sin θ₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetShare22"
+      }
+    ],
+    "statement": "theorem kgt_ideal_settings : ∀ (θ : ℝ),\n  QatlibQuantumEntanglement.Papers.FullNetShare22.kgtCns (Real.pi / 2) 0 θ (-θ) = 3 * Real.cos θ + 2 * Real.sin θ ∧\n    QatlibQuantumEntanglement.Papers.FullNetShare22.kgtNsC (Real.pi / 2) 0 θ (-θ) = 3 * Real.cos θ + 2 * Real.sin θ",
+    "statement_sha256": "0102186d87aedcc5cc20ea710a8fad0ba24e7d01350f4558cd75693a0989ba3b"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetShare22.passive_threshold": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetShare22/KgtMaximalViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetShare22.KgtMaximalViolation",
+    "note": "Passive sharing: `R₁ = √13 · G` exceeds the KGT bound exactly when `G ≥ 3 / √13`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetShare22"
+      }
+    ],
+    "statement": "theorem passive_threshold : ∀ (G : ℝ), 3 ≤ √13 * G ↔ 3 / √13 ≤ G",
+    "statement_sha256": "4dd07d16aacfb494d59cc7b98fc44cd79809d013c71be1f17c9e367e8dac1899"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetShare22.sqrt13_gt_three": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetShare22/KgtMaximalViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetShare22.KgtMaximalViolation",
+    "note": "The maximal ideal violation `√13 ≈ 3.6055` exceeds the KGT bound `3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetShare22"
+      }
+    ],
+    "statement": "theorem sqrt13_gt_three : 3 < √13",
+    "statement_sha256": "9879d7c75958bd9262a07e49dc7b088388a6474f9cf1a88edd73a46bcd37ebf3"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_le": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetShare22/KgtMaximalViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetShare22.KgtMaximalViolation",
+    "note": "Eq. (18): the ideal KGT value `3 cos θ + 2 sin θ` never exceeds `√13`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetShare22"
+      }
+    ],
+    "statement": "theorem three_cos_two_sin_le : ∀ (θ : ℝ), 3 * Real.cos θ + 2 * Real.sin θ ≤ √13",
+    "statement_sha256": "ddc1f8d648a3e50b4091dbd3c1733b1c2992eeff38e8624e59c931f753cd2117"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_sq": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetShare22/KgtMaximalViolation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetShare22.KgtMaximalViolation",
+    "note": "Exact square identity behind Eq. (18).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetShare22"
+      }
+    ],
+    "statement": "theorem three_cos_two_sin_sq : ∀ (θ : ℝ), (3 * Real.cos θ + 2 * Real.sin θ) ^ 2 = 13 - (3 * Real.sin θ - 2 * Real.cos θ) ^ 2",
+    "statement_sha256": "66e21514a839ddd88ecdcb5c51f8898d80ff6560db1de42e119446d60dcafc6e"
   },
   "QatlibQuantumEntanglement.Papers.FullNetwork21.constant_endpoints": {
     "file": "QatlibQuantumEntanglement/Papers/FullNetwork21/EndpointIndependence.lean",
@@ -11804,6 +12284,70 @@
     "statement": "theorem schmidtTerm_le_rank : ∀ {I : Type u_1} [inst : Fintype I] (weights : I → ℝ),\n  (∀ (i : I), 0 ≤ weights i) →\n    ∑ i, weights i = 1 → QatlibQuantumEntanglement.Papers.PureBipBell21.schmidtTerm weights ≤ ↑(Fintype.card I)",
     "statement_sha256": "936202051d66c74b8edeb1ea455b0a2f1e35462b3b2b474561c8216d22b74955"
   },
+  "QatlibQuantumEntanglement.Papers.QecSelfHard24.pauli_relations": {
+    "file": "QatlibQuantumEntanglement/Papers/QecSelfHard24/TiltedCodewordAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QecSelfHard24.TiltedCodewordAmplitudes",
+    "note": "Pauli relations `X̃² = Z̃² = 1` and `X̃ Z̃ = - Z̃ X̃` for the logical operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QecSelfHard24"
+      }
+    ],
+    "statement": "theorem pauli_relations : QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliX * QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliX = 1 ∧\n  QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliZ * QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliZ = 1 ∧\n    QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliX * QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliZ =\n      -(QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliZ * QatlibQuantumEntanglement.Papers.QecSelfHard24.pauliX)",
+    "statement_sha256": "1f573ab54780e82cb59cd442113f77367244e974378cc0788a607d2f394c24c0"
+  },
+  "QatlibQuantumEntanglement.Papers.QecSelfHard24.tiltedOp_sq": {
+    "file": "QatlibQuantumEntanglement/Papers/QecSelfHard24/TiltedCodewordAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QecSelfHard24.TiltedCodewordAmplitudes",
+    "note": "With `Z̃² = X̃² = 1` and `{X̃, Z̃} = 0`, the tilted operator is a projector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QecSelfHard24"
+      }
+    ],
+    "statement": "theorem tiltedOp_sq : ∀ (θ : ℝ),\n  QatlibQuantumEntanglement.Papers.QecSelfHard24.tiltedOp θ *\n      QatlibQuantumEntanglement.Papers.QecSelfHard24.tiltedOp θ =\n    1",
+    "statement_sha256": "c12be0374cc55d97fa0577572fff1e3daa23a20b655e68de53e986d0bcf54754"
+  },
+  "QatlibQuantumEntanglement.Papers.QecSelfHard24.tilted_forces_codeword": {
+    "file": "QatlibQuantumEntanglement/Papers/QecSelfHard24/TiltedCodewordAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QecSelfHard24.TiltedCodewordAmplitudes",
+    "note": "With `a² + b² = 1` and `b ≥ 0` on `θ ∈ (0, π/2)`, the tilted fixed-point equations force the\ncodeword amplitudes `a = cos θ`, `b = sin θ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QecSelfHard24"
+      }
+    ],
+    "statement": "theorem tilted_forces_codeword : ∀ (a b θ : ℝ),\n  0 < θ →\n    θ < Real.pi / 2 →\n      0 ≤ b → a ^ 2 + b ^ 2 = 1 → a * Real.sin (2 * θ) = (1 + Real.cos (2 * θ)) * b → a = Real.cos θ ∧ b = Real.sin θ",
+    "statement_sha256": "b4f0e628e7e63a61abffe57c0df7591fcb14458785eada0af6e603426bf703f3"
+  },
+  "QatlibQuantumEntanglement.Papers.QecSelfHard24.tilted_ratio": {
+    "file": "QatlibQuantumEntanglement/Papers/QecSelfHard24/TiltedCodewordAmplitudes.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QecSelfHard24.TiltedCodewordAmplitudes",
+    "note": "Fixed-point equation of the tilted projector: a nontrivial codeword amplitude pair\nsatisfies `a sin θ = b cos θ`, i.e. `a / b = cot θ` for `sin (2θ) ≠ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QecSelfHard24"
+      }
+    ],
+    "statement": "theorem tilted_ratio : ∀ (a b θ : ℝ),\n  Real.sin (2 * θ) ≠ 0 → a * Real.sin (2 * θ) = (1 + Real.cos (2 * θ)) * b → a * Real.sin θ = b * Real.cos θ",
+    "statement_sha256": "07ac2735ea8283de1d70b0fb712178d0cf1b80f3ca63b1435ecd602accb9811a"
+  },
   "QatlibQuantumEntanglement.Papers.QftChsh24.gaussian_add": {
     "file": "QatlibQuantumEntanglement/Papers/QftChsh24/GaussianWeylCorrelations.lean",
     "module": "QatlibQuantumEntanglement.Papers.QftChsh24.GaussianWeylCorrelations",
@@ -11867,6 +12411,86 @@
     ],
     "statement": "theorem gaussian_sub : ∀ {E : Type u_1} [inst : SeminormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (f g : E),\n  QatlibQuantumEntanglement.Papers.QftChsh24.gaussian (f - g) =\n    QatlibQuantumEntanglement.Papers.QftChsh24.gaussian f * QatlibQuantumEntanglement.Papers.QftChsh24.gaussian g *\n      Real.exp (inner ℝ f g)",
     "statement_sha256": "ebad54ca39828ca0e336a03c86a411f0d34dbfd5bb612d7301e508c5bf1a9ebe"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantInflat19.diag_family_ortho": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantInflat19/InflationProjectionRules.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantInflat19.InflationProjectionRules",
+    "note": "Two-outcome example: the projectors `|0⟩⟨0|` and `|1⟩⟨1|` satisfy rule (8a).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantInflat19"
+      }
+    ],
+    "statement": "theorem diag_family_ortho : ∀ (i j : Fin 2),\n  ((Matrix.diagonal fun x => if x = i then 1 else 0) * Matrix.diagonal fun x => if x = j then 1 else 0) =\n    if i = j then Matrix.diagonal fun x => if x = i then 1 else 0 else 0",
+    "statement_sha256": "c10d889dd5729df625cf15e5feff218b7d6b40645aa0dc28bcb963a51d501862"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantInflat19.diag_family_sum_one": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantInflat19/InflationProjectionRules.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantInflat19.InflationProjectionRules",
+    "note": "Projection rule (8b): the two-outcome family sums to the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantInflat19"
+      }
+    ],
+    "statement": "theorem diag_family_sum_one : (∑ i, Matrix.diagonal fun x => if x = i then 1 else 0) = 1",
+    "statement_sha256": "15febaab6a0c9c3190945bc23a32c94175dd5cfd396cc17fa18cda45d882afc7"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantInflat19.diagonal_mul_diagonal_apply": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantInflat19/InflationProjectionRules.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantInflat19.InflationProjectionRules",
+    "note": "Entrywise product of two diagonal two-by-two matrices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantInflat19"
+      }
+    ],
+    "statement": "theorem diagonal_mul_diagonal_apply : ∀ (f g : Fin 2 → ℂ) (x y : Fin 2), (Matrix.diagonal f * Matrix.diagonal g) x y = if x = y then f x * g x else 0",
+    "statement_sha256": "7e90022095ef13e4fdaefdc8e8d2cc9921ebab34d79ed1e7a8255aaff8f1bc14"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantInflat19.family_idem": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantInflat19/InflationProjectionRules.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantInflat19.InflationProjectionRules",
+    "note": "Projection rule (8a): a family `O i` with `O i * O j = δ_{ij} O i` consists of idempotents.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantInflat19"
+      }
+    ],
+    "statement": "theorem family_idem : ∀ {k : Type u_1} {n : Type u_2} [Fintype k] [inst : DecidableEq k] [inst_1 : Fintype n] [DecidableEq n]\n  (O : k → Matrix n n ℂ), (∀ (i j : k), O i * O j = if i = j then O i else 0) → ∀ (i : k), O i * O i = O i",
+    "statement_sha256": "f8341554ae0517d113c0b20c95ff97a471a3604e704fa55f822685c571f75a21"
+  },
+  "QatlibQuantumEntanglement.Papers.QuantInflat19.family_left_ortho": {
+    "file": "QatlibQuantumEntanglement/Papers/QuantInflat19/InflationProjectionRules.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QuantInflat19.InflationProjectionRules",
+    "note": "Projection rule (8a), left-handed form: Hermiticity turns right orthogonality into\nleft orthogonality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantInflat19"
+      }
+    ],
+    "statement": "theorem family_left_ortho : ∀ {k : Type u_1} {n : Type u_2} [Fintype k] [inst : DecidableEq k] [inst_1 : Fintype n] [DecidableEq n]\n  (O : k → Matrix n n ℂ),\n  (∀ (i : k), (O i).conjTranspose = O i) →\n    (∀ (i j : k), O i * O j = if i = j then O i else 0) → ∀ (i j : k), O j * O i = if i = j then O i else 0",
+    "statement_sha256": "f8d6ebdc050bb3a511163dea1612311b1da9602be54f0764aaac2495a618e27f"
   },
   "QatlibQuantumEntanglement.Papers.QuantumBell19.angle_cycle_lower": {
     "file": "QatlibQuantumEntanglement/Papers/QuantumBell19/AngularFourCycles.lean",
@@ -16065,6 +16689,182 @@
     ],
     "statement": "theorem chsh_sos : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I]\n  (A₀ A₁ B₀ B₁ : QatlibQuantumEntanglement.Papers.TiltedSos15.Op I),\n  A₀ * A₀ = 1 →\n    A₁ * A₁ = 1 →\n      B₀ * B₀ = 1 →\n        B₁ * B₁ = 1 →\n          Commute A₀ B₀ →\n            Commute A₀ B₁ →\n              Commute A₁ B₀ →\n                Commute A₁ B₁ →\n                  (2 * √2) • 1 - QatlibQuantumEntanglement.Papers.TiltedSos15.bell A₀ A₁ B₀ B₁ =\n                    (√2)⁻¹ •\n                      (QatlibQuantumEntanglement.Papers.TiltedSos15.plusResidual A₀ B₀ B₁ *\n                          QatlibQuantumEntanglement.Papers.TiltedSos15.plusResidual A₀ B₀ B₁ +\n                        QatlibQuantumEntanglement.Papers.TiltedSos15.minusResidual A₁ B₀ B₁ *\n                          QatlibQuantumEntanglement.Papers.TiltedSos15.minusResidual A₁ B₀ B₁)",
     "statement_sha256": "a97c6a345c56571ff34b929701c980ca409209e35e360592698e48c714db571e"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.bidirectional_third_exceeds_one": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Proposition II: starting from `G₁ᶜʳ = 1 / √2`, the second step `G₂ᶜʳ = 2 (√2 - 1)` exceeds\n`4 / 5`, so the third critical precision `G₃ᶜʳ` exceeds `1`, capping equal-precision bidirectional\nsharing at two observers per side.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem bidirectional_third_exceeds_one : 1 < QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (1 / √2))",
+    "statement_sha256": "9253517b02b1b517636af73fed03284b21531d1219fcac1d105a677c8b9a306f"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.four_fifth_lt_inv_sqrt_two_step": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "The bidirectional second step `2 (√2 - 1)` exceeds the threshold `4 / 5`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem four_fifth_lt_inv_sqrt_two_step : 4 / 5 < 2 * (√2 - 1)",
+    "statement_sha256": "87370a022ffd86203d181778cadbd14e93d1a955e44a8802dfa46c6ff06ba8ed"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_gt_one_iff": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "A recursion step leaves the physical range `G ≤ 1` exactly when the previous\nvalue exceeds `4 / 5`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem nextG_gt_one_iff : ∀ (G : ℝ), 0 ≤ G → G ≤ 1 → (1 < QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG G ↔ 4 / 5 < G)",
+    "statement_sha256": "255c1b48efa006a390dbca96ff64fc60a036b2c94660a7609db898d176479a1c"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_inv_sqrt_two": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Proposition II, Eqs. (30)–(31): starting from `G₁ᶜʳ = 1 / √2`, the first recursion step gives\n`G₂ᶜʳ = 2 (√2 - 1) ≈ 0.828`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem nextG_inv_sqrt_two : QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (1 / √2) = 2 * (√2 - 1)",
+    "statement_sha256": "242ee901ba057d31d68d1b3f84346a7fb01285ae0b25c0407407b78090123189"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_one_half": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Proposition I, Eqs. (26)–(27): starting from `G'₁ᶜʳ = 1 / 2`, the first recursion step gives\n`G'₂ᶜʳ = 2 (2 - √3) ≈ 0.536`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem nextG_one_half : QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (1 / 2) = 2 * (2 - √3)",
+    "statement_sha256": "b779e96ef4f4de9341261971608ca1124a7c3d0e0eff67bc69df149e9a5b7769"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.one_half_step_lt_four_fifth": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "The unidirectional second step `2 (2 - √3)` stays below the threshold `4 / 5`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem one_half_step_lt_four_fifth : 2 * (2 - √3) < 4 / 5",
+    "statement_sha256": "479aa85ad355de13a169629a01d99b98354f3b5988a3f1833a128fbb3cfcd376"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_three_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Rational lower bound `8/5 < √3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem sqrt_three_bounds : 8 / 5 < √3",
+    "statement_sha256": "96e4b672b0b23e0a4be4280a57076c81afa46504d79e5a47aa43a8752d935013"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_two_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Rational bounds `7/5 < √2 ≤ 3/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem sqrt_two_bounds : 7 / 5 < √2 ∧ √2 ≤ 3 / 2",
+    "statement_sha256": "678ccdb792df3dc5599a5f6203c487e01e3195b61cac9c987952a694fba404c9"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.two_step_le_one": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "The bidirectional second step `2 (√2 - 1)` still lies inside the physical range `≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem two_step_le_one : 2 * (√2 - 1) ≤ 1",
+    "statement_sha256": "1a71108efefc831e2d8642b8b8dec00cfc5dae2337e00713d6c254bd4c7a0d9f"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_and_bidirectional_critical_steps": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Combined summary of the critical precision steps in Propositions I and II:\nunidirectional sharing from `1 / 2` yields `2 (2 - √3) ≈ 0.536 < 4 / 5`, while equal-precision\nbidirectional sharing from `1 / √2` yields `2 (√2 - 1) > 4 / 5` and exits `≤ 1` at the third\nobserver.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem unidirectional_and_bidirectional_critical_steps : QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (1 / 2) = 2 * (2 - √3) ∧\n  |2 * (2 - √3) - 0.536| < 1 / 1000 ∧\n    2 * (2 - √3) < 4 / 5 ∧\n      QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (1 / √2) = 2 * (√2 - 1) ∧\n        4 / 5 < 2 * (√2 - 1) ∧\n          1 <\n            QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG\n              (QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG (1 / √2))",
+    "statement_sha256": "497327c693bc849d57a2b08d276a7a67b53d609e2fc342ad3e7e296feb94251a"
+  },
+  "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_second_value_approx": {
+    "file": "QatlibQuantumEntanglement/Papers/TimelikeNet22/UnsharpCriticalSteps.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TimelikeNet22.UnsharpCriticalSteps",
+    "note": "Proposition I numerical check: `2 (2 - √3)` matches the printed `G'₂ᶜʳ = 0.536` within `10⁻³`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimelikeNet22"
+      }
+    ],
+    "statement": "theorem unidirectional_second_value_approx : |2 * (2 - √3) - 0.536| < 1 / 1000",
+    "statement_sha256": "ba7737dd9d9e866944cde3597c360b197f694bc7414a9003111bc1a1d2d869a2"
   },
   "QatlibQuantumEntanglement.Papers.TopoBell24.dimer_abs_le": {
     "file": "QatlibQuantumEntanglement/Papers/TopoBell24/DimerBellWeights.lean",

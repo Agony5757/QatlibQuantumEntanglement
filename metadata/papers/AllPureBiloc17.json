@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Nicolas Gisin",
+    "Quanxin Mei",
+    "Armin Tavakoli",
+    "Marc-Olivier Renou",
+    "Nicolas Brunner"
+  ],
+  "year": "2017",
+  "cite_key": "GisinEtAl2017AllPureBiloc",
+  "doi": "10.1103/physreva.96.020304",
+  "summary": "Exact optimization of the pure-state bilocality functional Eqs. (6)–(8) showing every pair of entangled pure states attains 2√(1 + cq) > 2.",
+  "id": "AllPureBiloc17",
+  "title": "All entangled pure quantum states violate the bilocality inequality",
+  "arxiv_id": "1702.00333",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1702.00333v1",
+    "version": "v1",
+    "sha256": "232802a31fb146d600e2ab144044e56f0921caa696335c232cb6505335669630"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (6)–(8), pure Schmidt sources in the bilocality inequality",
+      "statement": "For pure Schmidt sources with product parameter k = c q ≥ 0 and first-quadrant angles α, γ ∈ [0, π/2], S = 2√(cos α cos γ) + 2√(k sin α sin γ) ≤ 2√(1 + k), equality holds at cos α = cos γ = 1/√(1 + k), and every entangled pair (c, q > 0) strictly exceeds the bilocal bound 2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (3)–(5) and general mixed-state / star-network extensions",
+      "statement": "All bilocal hidden-variable distributions satisfy √|I| + √|J| ≤ 2, and the pure-state violation extends to Bell-state measurements, mixed states and n-source star networks.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the upper bound 2√(1 + k) over first-quadrant measurement angles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves attainment of 2√(1 + k) at the printed optimal angles."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.entangled_pure_violate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows 2 < 2√(1 + c q) for all positive Schmidt parameters c, q > 0."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the bilocality LHV bound √|I| + √|J| ≤ 2, the exact pure-state optimum 2√(1 + cq) > 2 and the star-network generalization.",
+      "boundary": "The pure-state functional upper bound, optimal-angle attainment and strict violation for all entangled pure pairs are proved. The bilocal LHV bound derivation from independent sources, mixed-state bounds and multi-source star extensions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_eq",
+          "coverage": "equivalent",
+          "note": "Proves attainment of 2√(1 + k) at the printed optimal angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_le",
+          "coverage": "equivalent",
+          "note": "Proves the upper bound 2√(1 + k) over first-quadrant measurement angles."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllPureBiloc17.entangled_pure_violate",
+          "coverage": "equivalent",
+          "note": "Shows 2 < 2√(1 + c q) for all positive Schmidt parameters c, q > 0."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source establishes exact violation for entangled pure states in bilocal and finite star networks without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source uses Bell-state and local projective measurements without a gate-level circuit construction or complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source establishes a qualitative violation criterion for all entangled pure states without quantitative device-efficiency or resource-overhead targets."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}

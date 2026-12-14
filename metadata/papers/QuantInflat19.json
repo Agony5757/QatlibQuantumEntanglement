@@ -1,0 +1,135 @@
+{
+  "authors": [
+    "Elie Wolfe",
+    "Alejandro Pozas-Kerstjens",
+    "Matan Grinberg",
+    "Denis Rosset",
+    "Antonio Acín",
+    "Miguel Navascués"
+  ],
+  "year": "2019",
+  "cite_key": "WolfeEtAl2019QuantInflat",
+  "doi": "10.1103/physrevx.11.021043",
+  "summary": "Matrix-level projection rules Eqs. (8a)–(8b) of quantum inflation operators and their two-outcome diagonal realization.",
+  "id": "QuantInflat19",
+  "title": "Quantum Inflation: A General Approach to Quantum Causal Compatibility",
+  "arxiv_id": "1909.10519",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.10519v4",
+    "version": "v4",
+    "sha256": "67bd73765ce0959fd9c8e8d57424925607d524343807ceb21de4cce0e567ad2e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV Eqs. (8a)–(8b), projection rules of inflated measurement operators",
+      "statement": "Any matrix family satisfying O_i O_j = δ_{ij} O_i consists of idempotents; if each O_i is Hermitian then O_j O_i = δ_{ij} O_i as well; and the two-outcome diagonal projector family {|0⟩⟨0|, |1⟩⟨1|} satisfies both orthogonality (8a) and completeness (8b).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV–§VI and Appendices, quantum inflation NPA hierarchy convergence and causal bounds",
+      "statement": "The quantum inflation hierarchy forms a converging sequence of semidefinite programming outer approximations to quantum causal compatibility with symmetry-reduced computational resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.family_idem",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves idempotency O_i * O_i = O_i from Eq. (8a)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.family_left_ortho",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives left orthogonality O_j * O_i = δ_{ij} O_i from Hermiticity and right orthogonality."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.diagonal_mul_diagonal_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes entrywise products of two-by-two diagonal complex matrices."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.diag_family_ortho",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies Eq. (8a) for the two-outcome diagonal projector family."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.diag_family_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies completeness Eq. (8b) for the two-outcome diagonal projector family."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the quantum inflation operator algebra, moment-matrix symmetry constraints, convergence theorem and causal-compatibility separations.",
+      "boundary": "The algebraic projection rules (idempotency and left orthogonality from Hermiticity) and a two-outcome diagonal instance of Eqs. (8a)–(8b) are proved. Commutation across inflated copies, de Finetti convergence of the hierarchy and specific network SDP witnesses remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.diag_family_ortho",
+          "coverage": "equivalent",
+          "note": "Verifies Eq. (8a) for the two-outcome diagonal projector family."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.diag_family_sum_one",
+          "coverage": "equivalent",
+          "note": "Verifies completeness Eq. (8b) for the two-outcome diagonal projector family."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.diagonal_mul_diagonal_apply",
+          "coverage": "partial_support",
+          "note": "Computes entrywise products of two-by-two diagonal complex matrices."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.family_idem",
+          "coverage": "equivalent",
+          "note": "Proves idempotency O_i * O_i = O_i from Eq. (8a)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QuantInflat19.family_left_ortho",
+          "coverage": "equivalent",
+          "note": "Derives left orthogonality O_j * O_i = δ_{ij} O_i from Hermiticity and right orthogonality."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify asymptotic convergence of the quantum inflation hierarchy as the inflation order and NPA level tend to infinity.",
+      "boundary": "Only finite matrix projection rules are compiled; asymptotic hierarchy convergence remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source develops causal-network SDP hierarchies over noncommuting operators without a gate-level quantum circuit construction."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the SDP moment-matrix sizes, symmetry-reduction factors and computational resource bounds reported for network tests.",
+      "boundary": "Only basic operator identities are proved; SDP matrix-size and computational resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}
