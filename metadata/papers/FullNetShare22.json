@@ -1,0 +1,140 @@
+{
+  "authors": [
+    "Zinuo Cai",
+    "Changliang Ren"
+  ],
+  "year": "2022",
+  "cite_key": "CaiRen2022FullNetShare",
+  "summary": "Ideal bilocal KGT functionals, their √13 maximal violation and the passive weak-measurement sharing threshold.",
+  "id": "FullNetShare22",
+  "title": "Full Network nonlocality sharing in extended scenario via Optimal Weak Measurements",
+  "arxiv_id": "2211.08153",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2211.08153v1",
+    "version": "v1",
+    "sha256": "4c1fdf813721b2069a30a6cf9bbd394669da4b4643aaaa3d0d930de4fd3a76ab"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eqs. (16)–(18) and §IV passive sharing threshold",
+      "statement": "Under the ideal planar settings θ₁ = π/2, θ₂ = 0, θ₄ = -θ₃, both KGT functionals R^{C-NS} and R^{NS-C} reduce to 3 cos θ + 2 sin θ ≤ √13, attain √13 > 3 at cos θ = 3/√13, sin θ = 2/√13, and satisfy √13 · G ≥ 3 iff G ≥ 3/√13.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III–§IV sequential full network nonlocality sharing",
+      "statement": "Optimal weak measurements enable sequential sharing of full network nonlocality across multiple observers under the stated visibility and precision resource bounds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.kgt_ideal_settings",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reduces both KGT functionals to 3 cos θ + 2 sin θ at the ideal planar settings."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the exact trigonometric square identity behind Eq. (18)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bounds 3 cos θ + 2 sin θ by √13 for all θ."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.ideal_value_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows equality at cos θ = 3/√13, sin θ = 2/√13."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.sqrt13_gt_three",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the ideal maximal value √13 strictly exceeds the KGT bound 3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.passive_threshold",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the exact passive sharing threshold G ≥ 3/√13."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ideal bilocal KGT expressions, maximal quantum violation √13, passive threshold and sequential sharing bounds.",
+      "boundary": "The ideal KGT reductions, √13 upper bound and attainment, strict violation above 3 and passive threshold G ≥ 3/√13 are proved. Sequential post-measurement updates, noisy visibility thresholds and multi-observer sharing counts remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.ideal_value_eq",
+          "coverage": "equivalent",
+          "note": "Shows equality at cos θ = 3/√13, sin θ = 2/√13."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.kgt_ideal_settings",
+          "coverage": "equivalent",
+          "note": "Reduces both KGT functionals to 3 cos θ + 2 sin θ at the ideal planar settings."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.passive_threshold",
+          "coverage": "equivalent",
+          "note": "Derives the exact passive sharing threshold G ≥ 3/√13."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.sqrt13_gt_three",
+          "coverage": "equivalent",
+          "note": "Shows the ideal maximal value √13 strictly exceeds the KGT bound 3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_le",
+          "coverage": "equivalent",
+          "note": "Bounds 3 cos θ + 2 sin θ by √13 for all θ."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_sq",
+          "coverage": "partial_support",
+          "note": "Proves the exact trigonometric square identity behind Eq. (18)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes a fixed three-party bilocal network with finite sequential observers and states no asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes Bell-like functionals and weak measurements without a gate-level quantum circuit construction or complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the weak-measurement precision, noise visibility and observer-count resource bounds for full network nonlocality sharing.",
+      "boundary": "Only the ideal passive threshold 3/√13 is compiled; noisy visibility and multi-observer resource tradeoffs remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}

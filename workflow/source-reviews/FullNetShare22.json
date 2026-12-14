@@ -1,0 +1,67 @@
+{
+  "paper_id": "FullNetShare22",
+  "source_sha256": "4c1fdf813721b2069a30a6cf9bbd394669da4b4643aaaa3d0d930de4fd3a76ab",
+  "library_commit": "da435c881ac7434af00566a731e27959f76a7abc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the ideal bilocal KGT expressions, maximal quantum violation √13, passive threshold and sequential sharing bounds.",
+      "boundary": "The ideal KGT reductions, √13 upper bound and attainment, strict violation above 3 and passive threshold G ≥ 3/√13 are proved. Sequential post-measurement updates, noisy visibility thresholds and multi-observer sharing counts remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FullNetShare22.kgt_ideal_settings": {
+              "coverage": "equivalent",
+              "note": "Reduces both KGT functionals to 3 cos θ + 2 sin θ at the ideal planar settings."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_sq": {
+              "coverage": "partial_support",
+              "note": "Proves the exact trigonometric square identity behind Eq. (18)."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetShare22.three_cos_two_sin_le": {
+              "coverage": "equivalent",
+              "note": "Bounds 3 cos θ + 2 sin θ by √13 for all θ."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetShare22.ideal_value_eq": {
+              "coverage": "equivalent",
+              "note": "Shows equality at cos θ = 3/√13, sin θ = 2/√13."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetShare22.sqrt13_gt_three": {
+              "coverage": "equivalent",
+              "note": "Shows the ideal maximal value √13 strictly exceeds the KGT bound 3."
+            },
+            "QatlibQuantumEntanglement.Papers.FullNetShare22.passive_threshold": {
+              "coverage": "equivalent",
+              "note": "Derives the exact passive sharing threshold G ≥ 3/√13."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source analyzes a fixed three-party bilocal network with finite sequential observers and states no asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source analyzes Bell-like functionals and weak measurements without a gate-level quantum circuit construction or complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the weak-measurement precision, noise visibility and observer-count resource bounds for full network nonlocality sharing.",
+      "boundary": "Only the ideal passive threshold 3/√13 is compiled; noisy visibility and multi-observer resource tradeoffs remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

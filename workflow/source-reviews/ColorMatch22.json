@@ -1,0 +1,90 @@
+{
+  "paper_id": "ColorMatch22",
+  "source_sha256": "9aab4c2b7e8b42c509cc8d43ae41e4766a569b83ed661dca98594506bbdb52ca",
+  "library_commit": "da435c881ac7434af00566a731e27959f76a7abc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the ECS and PFIS combinatorics, three-color 1-2 network probabilities and general token-counting/color-matching rigidity theorems.",
+      "boundary": "The 1-2 network PFIS, k-regular PFIS construction, ECS verification, state normalization and exact three-color cyclic triple counts are proved. General token-counting and color-matching rigidity theorems and quantum-vs-classical nonlocality separations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_pfis": {
+              "coverage": "equivalent",
+              "note": "Verifies that (1/2, 1/4, 1/4, 1/2) is a PFIS of the 1-2 network."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.regular_pfis": {
+              "coverage": "equivalent",
+              "note": "Proves that any k-regular source hypergraph admits the PFIS x_j = 1/k."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.one_two_ecs": {
+              "coverage": "equivalent",
+              "note": "Verifies that the 1-2 network satisfies the Exclusive Common-Source property."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.three_color_state_norm": {
+              "coverage": "partial_support",
+              "note": "Verifies normalization of the uniform three-color coherent state."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatchTriples_card": {
+              "coverage": "equivalent",
+              "note": "Counts the six all-distinct no-match color triples."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_one_card": {
+              "coverage": "equivalent",
+              "note": "Counts three triples in the first cyclic orientation class."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclicTriples_two_card": {
+              "coverage": "equivalent",
+              "note": "Counts three triples in the second cyclic orientation class."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_two_partition": {
+              "coverage": "equivalent",
+              "note": "Shows the two cyclic classes partition the six no-match triples."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.cyclic_probability": {
+              "coverage": "equivalent",
+              "note": "Evaluates the single cyclic class probability 3/27 = 1/3²."
+            },
+            "QatlibQuantumEntanglement.Papers.ColorMatch22.noMatch_probability": {
+              "coverage": "equivalent",
+              "note": "Evaluates the total no-match probability 6/27 = 2/9."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the scaling of token-counting and color-matching nonlocality across growing network and alphabet sizes.",
+      "boundary": "Only the k-regular PFIS lemma holds for arbitrary finite networks; general rigidity and multi-color scaling remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source analyzes network correlation rigidity and measurements without a gate-level quantum circuit construction.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the source dimension, token/color alphabet size and outcome-cardinality requirements of the network nonlocality constructions.",
+      "boundary": "Only the three-color 1-2 network combinatorial probabilities are compiled; general dimension and alphabet resource bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

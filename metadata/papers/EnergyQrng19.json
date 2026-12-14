@@ -1,0 +1,137 @@
+{
+  "authors": [
+    "Davide Rusca",
+    "Thomas van Himbeeck",
+    "Anthony Martin",
+    "Jonatan Bohr Brask",
+    "Weixu Shi",
+    "Stefano Pironio",
+    "Nicolas Brunner",
+    "Hugo Zbinden"
+  ],
+  "year": "2019",
+  "cite_key": "RuscaEtAl2019EnergyQrng",
+  "doi": "10.1103/physreva.100.062338",
+  "summary": "Finite derivation of the bounded-energy witness Eq. (3), coherent-state no-click statistics Eq. (7) and explicit quantum violation.",
+  "id": "EnergyQrng19",
+  "title": "Practical self-testing quantum random number generator based on an energy bound",
+  "arxiv_id": "1904.04819",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1904.04819v2",
+    "version": "v2",
+    "sha256": "7e903fd16068320ca6ccffdded58033b0c29c4bcfde5c1860d5d82b261785f8c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3)–(7), bounded-energy witness and coherent-state violation",
+      "statement": "Normalized outcome probabilities satisfy |p(0|0) - p(1|0) - p(0|1) + p(1|1)| = 2|p(1|1) - p(0|1)| ≤ 2(ω₀ + ω₁) under p(1|x) ≤ ω_x; coherent-state displacement statistics yield Eq. (7) and strictly violate Eq. (3) at α = η t / 2, β = 1/r for 0 < η ≤ 1/10, 0 < t ≤ 1, r > 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II–§IV, SDP guessing probability, randomness rates and optical experiment",
+      "statement": "The energy-bounded semi-device-independent QRNG achieves certified min-entropy rates and experimental randomness generation under the stated energy and optical detector resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.witnessExpr_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Rewrites the Eq. (3) witness as 2|p(1|1) - p(0|1)| for normalized distributions."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.energy_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the bounded-energy classical witness bound 2(ω₀ + ω₁)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantumP_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies normalization of the coherent-state click and no-click distribution."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantum_witness",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the Eq. (7) difference of no-click exponentials."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantum_violation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves strict violation of Eq. (3) on the explicit parameter domain 0 < η ≤ 1/10, 0 < t ≤ 1, r > 0."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the energy-bounded witness inequality, coherent-state violation and SDP guessing-probability security proof.",
+      "boundary": "The finite witness bound, coherent-state Eq. (7) formula and an explicit parameter region of quantum violation are proved. The full SDP guessing-probability bound, finite-size smoothing and privacy amplification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.energy_bound",
+          "coverage": "equivalent",
+          "note": "Proves the bounded-energy classical witness bound 2(ω₀ + ω₁)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantumP_norm",
+          "coverage": "partial_support",
+          "note": "Verifies normalization of the coherent-state click and no-click distribution."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantum_violation",
+          "coverage": "restricted",
+          "note": "Proves strict violation of Eq. (3) on the explicit parameter domain 0 < η ≤ 1/10, 0 < t ≤ 1, r > 0."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.quantum_witness",
+          "coverage": "equivalent",
+          "note": "Derives the Eq. (7) difference of no-click exponentials."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnergyQrng19.witnessExpr_eq",
+          "coverage": "equivalent",
+          "note": "Rewrites the Eq. (3) witness as 2|p(1|1) - p(0|1)| for normalized distributions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the asymptotic and finite-size extractable randomness rate scaling of the energy-bounded QRNG protocol.",
+      "boundary": "Only single-round witness violation is compiled; asymptotic and finite-size randomness rates remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source implements a coherent-state optical displacement setup without a gate-level quantum circuit or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported mean-photon-number energy constraints, detector efficiency, dark-count tolerance and generation bitrate.",
+      "boundary": "Only the idealized noiseless coherent-state witness violation is proved; experimental detector and energy-budget resource guarantees remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}

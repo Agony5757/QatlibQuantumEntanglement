@@ -1,0 +1,203 @@
+{
+  "authors": [
+    "Pritam Halder",
+    "Ratul Banerjee",
+    "Shiladitya Mal",
+    "Aditi Sen(De)"
+  ],
+  "year": "2022",
+  "cite_key": "HalderEtAl2022TimelikeNet",
+  "doi": "10.1103/physreva.106.052413",
+  "summary": "Exact critical-precision recursion steps for unidirectional (Proposition I) and equal-precision bidirectional (Proposition II) sequential bi-nonlocality sharing.",
+  "id": "TimelikeNet22",
+  "title": "Limits of network nonlocality probed by time-like separated observers",
+  "arxiv_id": "2203.05353",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2203.05353v1",
+    "version": "v1",
+    "sha256": "b3d268c119e3c8068a29b0d02faf8aec9182d48a34f4d9131d1fcb1c757e622e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III B Eqs. (26)–(27) (Proposition I) and §III C Eqs. (30)–(31) (Proposition II)",
+      "statement": "Under the critical precision recursion G_{i+1} = 2 G_i / (1 + √(1 - G_i²)), a step exceeds 1 iff G_i > 4/5; starting from G'₁ᶜʳ = 1/2 yields G'₂ᶜʳ = 2(2 - √3) ≈ 0.536 < 4/5, while starting from G₁ᶜʳ = 1/√2 yields G₂ᶜʳ = 2(√2 - 1) ∈ (4/5, 1] and G₃ᶜʳ > 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III–§IV, Propositions I–II full counts, asymmetric sharing and noisy NME states",
+      "statement": "Unidirectional sharing reaches six Charus, asymmetric bidirectional sharing reaches (2, 3) observers, and noisy or non-maximally entangled states obey the reported entanglement and visibility thresholds.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_two_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Establishes rational bounds 7/5 < √2 ≤ 3/2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_three_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Establishes rational lower bound 8/5 < √3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_one_half",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes exact Proposition I step nextG (1/2) = 2(2 - √3)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_second_value_approx",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies |2(2 - √3) - 0.536| < 10⁻³ matching Proposition I."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.one_half_step_lt_four_fifth",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the unidirectional second step stays below the exit threshold 4/5."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_inv_sqrt_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes exact Proposition II step nextG (1/√2) = 2(√2 - 1)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.four_fifth_lt_inv_sqrt_two_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the bidirectional second step exceeds 4/5."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.two_step_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the bidirectional second step stays within ≤ 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_gt_one_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Characterizes physical exit 1 < nextG G ↔ 4/5 < G on [0, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.bidirectional_third_exceeds_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the third equal-precision bidirectional step exceeds 1, capping Proposition II at two observers per side."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_and_bidirectional_critical_steps",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combines the verified critical-step summary for Propositions I and II."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the sequential BRGP recursion, unidirectional and bidirectional observer counts, asymmetric bounds and noisy NME regimes.",
+      "boundary": "The exact critical recursion threshold 4/5, Proposition I first step (0.536 < 4/5) and Proposition II two-observer cap (G₃ᶜʳ > 1) are proved. Full six-step unidirectional tracking, asymmetric (2, 3) sharing and noisy/NME derivations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.bidirectional_third_exceeds_one",
+          "coverage": "equivalent",
+          "note": "Proves the third equal-precision bidirectional step exceeds 1, capping Proposition II at two observers per side."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.four_fifth_lt_inv_sqrt_two_step",
+          "coverage": "equivalent",
+          "note": "Shows the bidirectional second step exceeds 4/5."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_gt_one_iff",
+          "coverage": "equivalent",
+          "note": "Characterizes physical exit 1 < nextG G ↔ 4/5 < G on [0, 1]."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_inv_sqrt_two",
+          "coverage": "equivalent",
+          "note": "Computes exact Proposition II step nextG (1/√2) = 2(√2 - 1)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_one_half",
+          "coverage": "equivalent",
+          "note": "Computes exact Proposition I step nextG (1/2) = 2(2 - √3)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.one_half_step_lt_four_fifth",
+          "coverage": "equivalent",
+          "note": "Shows the unidirectional second step stays below the exit threshold 4/5."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_three_bounds",
+          "coverage": "partial_support",
+          "note": "Establishes rational lower bound 8/5 < √3."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_two_bounds",
+          "coverage": "partial_support",
+          "note": "Establishes rational bounds 7/5 < √2 ≤ 3/2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.two_step_le_one",
+          "coverage": "equivalent",
+          "note": "Shows the bidirectional second step stays within ≤ 1."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_and_bidirectional_critical_steps",
+          "coverage": "equivalent",
+          "note": "Combines the verified critical-step summary for Propositions I and II."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_second_value_approx",
+          "coverage": "equivalent",
+          "note": "Verifies |2(2 - √3) - 0.536| < 10⁻³ matching Proposition I."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source bounds finite numbers of time-like separated observers in a bilocal network without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source studies weak measurement sequences and Bell-basis measurements without a gate-level quantum circuit construction."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported entanglement entropy thresholds, Werner visibility limits and unsharpness precision requirements.",
+      "boundary": "Only the noiseless maximally entangled recursion steps are compiled; noisy visibility and entanglement resource thresholds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "da435c881ac7434af00566a731e27959f76a7abc"
+  }
+}

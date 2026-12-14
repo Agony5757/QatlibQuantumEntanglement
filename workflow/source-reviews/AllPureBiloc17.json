@@ -1,0 +1,48 @@
+{
+  "paper_id": "AllPureBiloc17",
+  "source_sha256": "232802a31fb146d600e2ab144044e56f0921caa696335c232cb6505335669630",
+  "library_commit": "da435c881ac7434af00566a731e27959f76a7abc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the bilocality LHV bound √|I| + √|J| ≤ 2, the exact pure-state optimum 2√(1 + cq) > 2 and the star-network generalization.",
+      "boundary": "The pure-state functional upper bound, optimal-angle attainment and strict violation for all entangled pure pairs are proved. The bilocal LHV bound derivation from independent sources, mixed-state bounds and multi-source star extensions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_le": {
+              "coverage": "equivalent",
+              "note": "Proves the upper bound 2√(1 + k) over first-quadrant measurement angles."
+            },
+            "QatlibQuantumEntanglement.Papers.AllPureBiloc17.bilocPure_eq": {
+              "coverage": "equivalent",
+              "note": "Proves attainment of 2√(1 + k) at the printed optimal angles."
+            },
+            "QatlibQuantumEntanglement.Papers.AllPureBiloc17.entangled_pure_violate": {
+              "coverage": "equivalent",
+              "note": "Shows 2 < 2√(1 + c q) for all positive Schmidt parameters c, q > 0."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source establishes exact violation for entangled pure states in bilocal and finite star networks without an asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source uses Bell-state and local projective measurements without a gate-level circuit construction or complexity target.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The source establishes a qualitative violation criterion for all entangled pure states without quantitative device-efficiency or resource-overhead targets.",
+      "claims": {}
+    }
+  }
+}

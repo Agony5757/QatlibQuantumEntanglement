@@ -1,0 +1,87 @@
+{
+  "paper_id": "TimelikeNet22",
+  "source_sha256": "b3d268c119e3c8068a29b0d02faf8aec9182d48a34f4d9131d1fcb1c757e622e",
+  "library_commit": "da435c881ac7434af00566a731e27959f76a7abc",
+  "dimensions": {
+    "math": {
+      "target": "Verify the sequential BRGP recursion, unidirectional and bidirectional observer counts, asymmetric bounds and noisy NME regimes.",
+      "boundary": "The exact critical recursion threshold 4/5, Proposition I first step (0.536 < 4/5) and Proposition II two-observer cap (G₃ᶜʳ > 1) are proved. Full six-step unidirectional tracking, asymmetric (2, 3) sharing and noisy/NME derivations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_two_bounds": {
+              "coverage": "partial_support",
+              "note": "Establishes rational bounds 7/5 < √2 ≤ 3/2."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.sqrt_three_bounds": {
+              "coverage": "partial_support",
+              "note": "Establishes rational lower bound 8/5 < √3."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_one_half": {
+              "coverage": "equivalent",
+              "note": "Computes exact Proposition I step nextG (1/2) = 2(2 - √3)."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_second_value_approx": {
+              "coverage": "equivalent",
+              "note": "Verifies |2(2 - √3) - 0.536| < 10⁻³ matching Proposition I."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.one_half_step_lt_four_fifth": {
+              "coverage": "equivalent",
+              "note": "Shows the unidirectional second step stays below the exit threshold 4/5."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_inv_sqrt_two": {
+              "coverage": "equivalent",
+              "note": "Computes exact Proposition II step nextG (1/√2) = 2(√2 - 1)."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.four_fifth_lt_inv_sqrt_two_step": {
+              "coverage": "equivalent",
+              "note": "Shows the bidirectional second step exceeds 4/5."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.two_step_le_one": {
+              "coverage": "equivalent",
+              "note": "Shows the bidirectional second step stays within ≤ 1."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.nextG_gt_one_iff": {
+              "coverage": "equivalent",
+              "note": "Characterizes physical exit 1 < nextG G ↔ 4/5 < G on [0, 1]."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.bidirectional_third_exceeds_one": {
+              "coverage": "equivalent",
+              "note": "Proves the third equal-precision bidirectional step exceeds 1, capping Proposition II at two observers per side."
+            },
+            "QatlibQuantumEntanglement.Papers.TimelikeNet22.unidirectional_and_bidirectional_critical_steps": {
+              "coverage": "equivalent",
+              "note": "Combines the verified critical-step summary for Propositions I and II."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source bounds finite numbers of time-like separated observers in a bilocal network without an asymptotic scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source studies weak measurement sequences and Bell-basis measurements without a gate-level quantum circuit construction.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the reported entanglement entropy thresholds, Werner visibility limits and unsharpness precision requirements.",
+      "boundary": "Only the noiseless maximally entangled recursion steps are compiled; noisy visibility and entanglement resource thresholds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
