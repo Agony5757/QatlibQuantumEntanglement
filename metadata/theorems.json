@@ -2181,6 +2181,54 @@
     "statement": "theorem polygonal_product_bound : ∀ (ax ay az bx bY bz cx cy cz : ℝ),\n  ax ^ 2 + ay ^ 2 + az ^ 2 ≤ 1 →\n    bx ^ 2 + bY ^ 2 + bz ^ 2 ≤ 1 →\n      cx ^ 2 + cy ^ 2 + cz ^ 2 ≤ 1 → |az * bz * cz| + |ax * (bx * cx + bY * cy)| + |ay * (bx * cy - bY * cx)| ≤ 1",
     "statement_sha256": "0f9b41117c08068361442616986c69564cf276e62ec8a6e145c686dbc95b7e9a"
   },
+  "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_conditional": {
+    "file": "QatlibQuantumEntanglement/Papers/ChipRnd24/TestScoreMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChipRnd24.TestScoreMixture",
+    "note": "Conditioning a test-round score probability on the nonzero test probability `γ`\nrecovers the conditional score frequency `ω c`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ChipRnd24"
+      }
+    ],
+    "statement": "theorem honestScore_conditional : ∀ {α : Type u_1} (γ : ℝ),\n  γ ≠ 0 → ∀ (ω : α → ℝ) (c : α), QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore γ ω (some c) / γ = ω c",
+    "statement_sha256": "209228b75ee0274235ac2b99861d1fd01327ce41220f18af74bd3dd0e0adf796"
+  },
+  "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_sum_one": {
+    "file": "QatlibQuantumEntanglement/Papers/ChipRnd24/TestScoreMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChipRnd24.TestScoreMixture",
+    "note": "The honest score distribution `p_hon = (1 - γ, γ ω^hon)` sums to `1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ChipRnd24"
+      }
+    ],
+    "statement": "theorem honestScore_sum_one : ∀ {α : Type u_1} [inst : Fintype α] (γ : ℝ) (ω : α → ℝ),\n  ∑ c, ω c = 1 →\n    QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore γ ω none +\n        ∑ c, QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore γ ω (some c) =\n      1",
+    "statement_sha256": "2ff21b6a86e4c69d82dc122c7fcbfc914535e72bf3a316b80349863d2b9c0bd4"
+  },
+  "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_test_mass": {
+    "file": "QatlibQuantumEntanglement/Papers/ChipRnd24/TestScoreMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChipRnd24.TestScoreMixture",
+    "note": "Total probability mass of the test-round scores equals `γ` when `ω` is normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ChipRnd24"
+      }
+    ],
+    "statement": "theorem honestScore_test_mass : ∀ {α : Type u_1} [inst : Fintype α] (γ : ℝ) (ω : α → ℝ),\n  ∑ c, ω c = 1 → ∑ c, QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore γ ω (some c) = γ",
+    "statement_sha256": "2c3b0dc88943216cdbc68fb66f6c9f8c45cf5f69d5f61cea74d0775ab5074a53"
+  },
   "QatlibQuantumEntanglement.Papers.ChoiExtremal11.biquadraticExtremal_rescale_iff": {
     "file": "QatlibQuantumEntanglement/Papers/ChoiExtremal11/BiquadraticRescaling.lean",
     "module": "QatlibQuantumEntanglement.Papers.ChoiExtremal11.BiquadraticRescaling",
@@ -5348,6 +5396,54 @@
     "statement": "theorem sameSite_bounds : ∀ {I : Type u_1} [inst : Fintype I] (a b : I → Bool),\n  -↑(Fintype.card I) +\n        |QatlibQuantumEntanglement.Papers.FacetBell25.collective a +\n            QatlibQuantumEntanglement.Papers.FacetBell25.collective b| ≤\n      QatlibQuantumEntanglement.Papers.FacetBell25.sameSite a b ∧\n    QatlibQuantumEntanglement.Papers.FacetBell25.sameSite a b ≤\n      ↑(Fintype.card I) -\n        |QatlibQuantumEntanglement.Papers.FacetBell25.collective a -\n            QatlibQuantumEntanglement.Papers.FacetBell25.collective b|",
     "statement_sha256": "f196d7561768ce9a050c98fee298808e7c0e3d3459e8367c55f4d047dee2da97"
   },
+  "QatlibQuantumEntanglement.Papers.FastRnd17.detLocal_centeredChsh_le_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/FastRnd17/EmpiricalChshScores.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FastRnd17.EmpiricalChshScores",
+    "note": "Every deterministic local strategy satisfies `J ≤ 0` (Eq. (1)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FastRnd17"
+      }
+    ],
+    "statement": "theorem detLocal_centeredChsh_le_zero : ∀ (fA fB : Bool → Bool),\n  QatlibQuantumEntanglement.Papers.FastRnd17.centeredChsh (QatlibQuantumEntanglement.Papers.FastRnd17.detLocal fA fB) ≤\n    0",
+    "statement_sha256": "55a6524e9ca67daa3c510f5b89289320600897377625bb0c87afc838156c6386"
+  },
+  "QatlibQuantumEntanglement.Papers.FastRnd17.empiricalCentered_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/FastRnd17/EmpiricalChshScores.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FastRnd17.EmpiricalChshScores",
+    "note": "For any positive number of trials, the empirical centered CHSH statistic lies\nin `[-3/4, 1/4]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FastRnd17"
+      }
+    ],
+    "statement": "theorem empiricalCentered_bounds : ∀ {n : ℕ},\n  n ≠ 0 →\n    ∀ (wins : Fin n → Bool),\n      -(3 / 4) ≤ QatlibQuantumEntanglement.Papers.FastRnd17.empiricalCentered wins ∧\n        QatlibQuantumEntanglement.Papers.FastRnd17.empiricalCentered wins ≤ 1 / 4",
+    "statement_sha256": "acc3f8233c83916e443d352cfcaa2d8f38890b28d54219c9fab17a9224d110e4"
+  },
+  "QatlibQuantumEntanglement.Papers.FastRnd17.lhv_centeredChsh_le_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/FastRnd17/EmpiricalChshScores.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FastRnd17.EmpiricalChshScores",
+    "note": "Every finite convex mixture of deterministic local strategies satisfies `J ≤ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FastRnd17"
+      }
+    ],
+    "statement": "theorem lhv_centeredChsh_le_zero : ∀ {ι : Type u_1} [inst : Fintype ι] (w : ι → ℝ),\n  (∀ (i : ι), 0 ≤ w i) →\n    ∑ i, w i = 1 →\n      ∀ (fA fB : ι → Bool → Bool),\n        (QatlibQuantumEntanglement.Papers.FastRnd17.centeredChsh fun x y a b =>\n            ∑ i, w i * QatlibQuantumEntanglement.Papers.FastRnd17.detLocal (fA i) (fB i) x y a b) ≤\n          0",
+    "statement_sha256": "79e28628e72a5c60bc7282afa63e9d165abc6fa6658d3ac54b6a4c4358cbf180"
+  },
   "QatlibQuantumEntanglement.Papers.FewSetting08.remaining_slice": {
     "file": "QatlibQuantumEntanglement/Papers/FewSetting08/FewSettingSlices.lean",
     "module": "QatlibQuantumEntanglement.Papers.FewSetting08.FewSettingSlices",
@@ -5635,6 +5731,54 @@
     ],
     "statement": "theorem score_great_circle : QatlibQuantumEntanglement.Papers.FullBloch25.score ![0, 0, 1] ![1, 0, 0] ![√2 / 2, 0, √2 / 2] ![-√2 / 2, 0, √2 / 2] =\n  2 * √2",
     "statement_sha256": "41a64544ca5686baf0836681e8f83ef8f0846f4e5d8d98978eff3a5118efee6c"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetExp23.printed_pi_div_four_counterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetExp23/SourceWaveplateAngles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetExp23.SourceWaveplateAngles",
+    "note": "Direct substitution at the printed reference angle `θ = π / 4` gives the product\nstate `|VV⟩` rather than `|Φ⁺⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "FullNetExp23"
+      }
+    ],
+    "statement": "theorem printed_pi_div_four_counterexample : QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec (Real.pi / 4) 0 = 0 ∧\n  QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec (Real.pi / 4) 3 = 1 ∧\n    QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec (Real.pi / 4) ≠\n      QatlibQuantumEntanglement.Papers.FullNetExp23.bellPhiPlus",
+    "statement_sha256": "a4432a4a46f94e501930b7add3e1eedca5d19a1dc18692dfb552d1206179b79a"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec_at_pi_div_eight": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetExp23/SourceWaveplateAngles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetExp23.SourceWaveplateAngles",
+    "note": "The Bell state `|Φ⁺⟩` is attained at half-wave plate angle `θ = π / 8`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetExp23"
+      }
+    ],
+    "statement": "theorem sourceVec_at_pi_div_eight : QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec (Real.pi / 8) =\n  QatlibQuantumEntanglement.Papers.FullNetExp23.bellPhiPlus",
+    "statement_sha256": "4b506f453b8231907f6f915b5c6a2508048e327a09da0b886405612127ce1765"
+  },
+  "QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec_norm_sq": {
+    "file": "QatlibQuantumEntanglement/Papers/FullNetExp23/SourceWaveplateAngles.lean",
+    "module": "QatlibQuantumEntanglement.Papers.FullNetExp23.SourceWaveplateAngles",
+    "note": "Every source vector in Eq. (B1) is normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullNetExp23"
+      }
+    ],
+    "statement": "theorem sourceVec_norm_sq : ∀ (θ : ℝ),\n  QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec θ 0 ^ 2 +\n          QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec θ 1 ^ 2 +\n        QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec θ 2 ^ 2 +\n      QatlibQuantumEntanglement.Papers.FullNetExp23.sourceVec θ 3 ^ 2 =\n    1",
+    "statement_sha256": "fc640d65c3cccd0e6d2b93ccda08ee7f5392da94e16ef78af1a29da808755ab6"
   },
   "QatlibQuantumEntanglement.Papers.FullNetKey26.cartesian_error": {
     "file": "QatlibQuantumEntanglement/Papers/FullNetKey26/TwoBasisErrorRate.lean",
@@ -6403,6 +6547,38 @@
     "statement": "theorem modular_sum : ∀ {d : ℕ} {omega : ℂ},\n  IsPrimitiveRoot omega d → ∀ (k : ℕ), ∑ j ∈ Finset.range d, (omega ^ k) ^ j = if d ∣ k then ↑d else 0",
     "statement_sha256": "b449864978f87d292d5044b5d0fdb354235506aafe3f1de0e8f9ae4cd0db2964"
   },
+  "QatlibQuantumEntanglement.Papers.GptRelabel25.chshScore_eq_standard_relabeled": {
+    "file": "QatlibQuantumEntanglement/Papers/GptRelabel25/ChshRelabelings.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GptRelabel25.ChshRelabelings",
+    "note": "The winning probability of any of the eight CHSH variants on `p` equals the\nstandard CHSH winning probability of the locally output-relabeled correlation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GptRelabel25"
+      }
+    ],
+    "statement": "theorem chshScore_eq_standard_relabeled : ∀ (γ₀ γ₁ γ₂ : Bool) (p : Bool → Bool → Bool → Bool → ℝ),\n  QatlibQuantumEntanglement.Papers.GptRelabel25.chshScore γ₀ γ₁ γ₂ p =\n    QatlibQuantumEntanglement.Papers.GptRelabel25.chshScore false false false\n      (QatlibQuantumEntanglement.Papers.GptRelabel25.relabelCorr γ₀ γ₁ γ₂ p)",
+    "statement_sha256": "044e14c3339be808f4999f76eb5edf4b1d75e89fdb02ba999a152ed099fbe5bb"
+  },
+  "QatlibQuantumEntanglement.Papers.GptRelabel25.chshWin_eq_standard_relabeled": {
+    "file": "QatlibQuantumEntanglement/Papers/GptRelabel25/ChshRelabelings.lean",
+    "module": "QatlibQuantumEntanglement.Papers.GptRelabel25.ChshRelabelings",
+    "note": "Every one of the eight CHSH variants coincides with the standard CHSH\npredicate composed with the corresponding local output relabeling.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GptRelabel25"
+      }
+    ],
+    "statement": "theorem chshWin_eq_standard_relabeled : ∀ (γ₀ γ₁ γ₂ x y a b : Bool),\n  QatlibQuantumEntanglement.Papers.GptRelabel25.chshWin γ₀ γ₁ γ₂ x y a b =\n    QatlibQuantumEntanglement.Papers.GptRelabel25.chshWin false false false x y\n      (QatlibQuantumEntanglement.Papers.GptRelabel25.relabelA γ₀ γ₁ x a)\n      (QatlibQuantumEntanglement.Papers.GptRelabel25.relabelB γ₂ y b)",
+    "statement_sha256": "373e9bf7725f30c9f985968dba0f663ce00b0035fd76c81de025ee9c1ba996a8"
+  },
   "QatlibQuantumEntanglement.Papers.GraphBell21.bellAction_starKet": {
     "file": "QatlibQuantumEntanglement/Papers/GraphBell21/StarStabilizerBell.lean",
     "module": "QatlibQuantumEntanglement.Papers.GraphBell21.StarStabilizerBell",
@@ -6754,6 +6930,54 @@
     ],
     "statement": "theorem noncoplanar_example : ∃ a b c,\n  ∑ i, a i ^ 2 = 1 ∧\n    ∑ i, b i ^ 2 = 1 ∧\n      ∑ i, c i ^ 2 = 1 ∧\n        (∀ (r t : ℝ), a ≠ r • b + t • c) ∧\n          |QatlibQuantumEntanglement.Papers.HepBell09.correlation a b -\n                  QatlibQuantumEntanglement.Papers.HepBell09.correlation a c| -\n              QatlibQuantumEntanglement.Papers.HepBell09.correlation b c =\n            31 / 25",
     "statement_sha256": "cea659ef85a8f5431be13de64e20980e73327df91b0050834b83f24633e6ea6b"
+  },
+  "QatlibQuantumEntanglement.Papers.HighDimChsh18.block_weight_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/HighDimChsh18/EvenBlockBornWeights.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HighDimChsh18.EvenBlockBornWeights",
+    "note": "Each paired computational block `{2m, 2m + 1} × {2m, 2m + 1}` has exact\nBorn weight `1 / k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HighDimChsh18"
+      }
+    ],
+    "statement": "theorem block_weight_eq : ∀ (k : ℕ), k ≠ 0 → ∀ (m : Fin k), QatlibQuantumEntanglement.Papers.HighDimChsh18.blockWeight k m = 1 / ↑k",
+    "statement_sha256": "393d6ea4dfa9c306f4a22cb63e8ff4fc24e9a75802062e435cf9c7f0511c2ed5"
+  },
+  "QatlibQuantumEntanglement.Papers.HighDimChsh18.cross_weight_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/HighDimChsh18/EvenBlockBornWeights.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HighDimChsh18.EvenBlockBornWeights",
+    "note": "Off-block computational-basis outcomes carry zero Born weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HighDimChsh18"
+      }
+    ],
+    "statement": "theorem cross_weight_zero : ∀ (k : ℕ) (a b : Fin (2 * k)), ↑a / 2 ≠ ↑b / 2 → QatlibQuantumEntanglement.Papers.HighDimChsh18.compBornWeight k a b = 0",
+    "statement_sha256": "e23a94626540ea730157eb6cf9385331b52434d6b683613c103f728572c3dcbe"
+  },
+  "QatlibQuantumEntanglement.Papers.HighDimChsh18.total_block_weight_eq_one": {
+    "file": "QatlibQuantumEntanglement/Papers/HighDimChsh18/EvenBlockBornWeights.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HighDimChsh18.EvenBlockBornWeights",
+    "note": "The `k` paired computational block weights sum to `1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HighDimChsh18"
+      }
+    ],
+    "statement": "theorem total_block_weight_eq_one : ∀ (k : ℕ), k ≠ 0 → ∑ m, QatlibQuantumEntanglement.Papers.HighDimChsh18.blockWeight k m = 1",
+    "statement_sha256": "cd79507ec806e232a9995f2e1a40fdf4472d7666d164d2389cb403b60405afe4"
   },
   "QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous_abs_le": {
     "file": "QatlibQuantumEntanglement/Papers/HomogBell11/AffineHomogenization.lean",
@@ -13223,6 +13447,54 @@
     "statement": "theorem trace_isometric_embedding : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : DecidableEq I] (U : Matrix J I ℂ)\n  (ρ E : Matrix I I ℂ),\n  U.conjTranspose * U = 1 → (U * ρ * U.conjTranspose * (U * E * U.conjTranspose)).trace = (ρ * E).trace",
     "statement_sha256": "f32061122f3763732dbc4e294ec739ae6e4e221a7e42438cd369efacf90d5f14"
   },
+  "QatlibQuantumEntanglement.Papers.SelfRnd14.bb84_witness_eq_one": {
+    "file": "QatlibQuantumEntanglement/Papers/SelfRnd14/BlochDeterminantWitness.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SelfRnd14.BlochDeterminantWitness",
+    "note": "The ideal BB84 preparations and measurements attain the maximal witness value `W = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelfRnd14"
+      }
+    ],
+    "statement": "theorem bb84_witness_eq_one : (QatlibQuantumEntanglement.Papers.SelfRnd14.detWitness fun x y =>\n    QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn (QatlibQuantumEntanglement.Papers.SelfRnd14.bb84State x)\n      (QatlibQuantumEntanglement.Papers.SelfRnd14.bb84Axis y) true) =\n  1",
+    "statement_sha256": "c14465d374261be90d044ff3b96eab7bbb9323cae835e0cabd82608adeba1d00"
+  },
+  "QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/SelfRnd14/BlochDeterminantWitness.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SelfRnd14.BlochDeterminantWitness",
+    "note": "Outcome probabilities for `b = +1` and `b = -1` sum to `1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelfRnd14"
+      }
+    ],
+    "statement": "theorem blochBorn_sum : ∀ (S T : Fin 3 → ℝ),\n  QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn S T true +\n      QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn S T false =\n    1",
+    "statement_sha256": "9278ffa1452a179562a0a736790ca273fa0a744d2a3266701bf74f9fb32f6890"
+  },
+  "QatlibQuantumEntanglement.Papers.SelfRnd14.detWitness_bloch": {
+    "file": "QatlibQuantumEntanglement/Papers/SelfRnd14/BlochDeterminantWitness.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SelfRnd14.BlochDeterminantWitness",
+    "note": "Evaluating `W` on Bloch-model probabilities yields the determinant of\n`(S₀ - S₁, S₂ - S₃)` paired with `(T₀, T₁)` divided by `4`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelfRnd14"
+      }
+    ],
+    "statement": "theorem detWitness_bloch : ∀ (S : Fin 4 → Fin 3 → ℝ) (T : Fin 2 → Fin 3 → ℝ),\n  (QatlibQuantumEntanglement.Papers.SelfRnd14.detWitness fun x y =>\n      QatlibQuantumEntanglement.Papers.SelfRnd14.blochBorn (S x) (T y) true) =\n    ((QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 0) (T 0) -\n            QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 1) (T 0)) *\n          (QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 2) (T 1) -\n            QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 3) (T 1)) -\n        (QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 2) (T 0) -\n            QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 3) (T 0)) *\n          (QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 0) (T 1) -\n            QatlibQuantumEntanglement.Papers.SelfRnd14.blochDot (S 1) (T 1))) /\n      4",
+    "statement_sha256": "ac7e4d7c0fc1970ec2669e7ab60559ddb7e2a692bec1a7115e5310bb135e0314"
+  },
   "QatlibQuantumEntanglement.Papers.SepBiloc22.algebraic_score_le": {
     "file": "QatlibQuantumEntanglement/Papers/SepBiloc22/WernerCorrelationNormalization.lean",
     "module": "QatlibQuantumEntanglement.Papers.SepBiloc22.WernerCorrelationNormalization",
@@ -14309,6 +14581,54 @@
     ],
     "statement": "theorem observable_hermitian : ∀ (x y z : ℝ), (QatlibQuantumEntanglement.Papers.SpinOneChsh25.observable x y z).IsHermitian",
     "statement_sha256": "9c2e04864bebfefc9abaed6c04e731153b2eaf91d02e241d0ad435763fa6179d"
+  },
+  "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_not_orthogonal": {
+    "file": "QatlibQuantumEntanglement/Papers/SpreadNet19/WernerStarCoherence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SpreadNet19.WernerStarCoherence",
+    "note": "At `θ = 0` (and `θ = π / 2`), the printed vectors in Eq. (18) are not orthogonal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SpreadNet19"
+      }
+    ],
+    "statement": "theorem printed_eq18_not_orthogonal : QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec true 0 0 *\n        QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec false 0 0 +\n      QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec true 0 1 *\n        QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec false 0 1 =\n    1 ∧\n  QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec true (Real.pi / 2) 0 *\n        QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec false (Real.pi / 2) 0 +\n      QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec true (Real.pi / 2) 1 *\n        QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec false (Real.pi / 2) 1 =\n    -1",
+    "statement_sha256": "a289dd97a04ae3f13ac94f6e0b01eb98a5b9dc00c146e6e61765e9fe5245b278"
+  },
+  "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_overlap": {
+    "file": "QatlibQuantumEntanglement/Papers/SpreadNet19/WernerStarCoherence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SpreadNet19.WernerStarCoherence",
+    "note": "Real inner product `⟨+|−⟩` of the two printed vectors in Eq. (18) equals `cos(2θ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SpreadNet19"
+      }
+    ],
+    "statement": "theorem printed_eq18_overlap : ∀ (θ : ℝ),\n  QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec true θ 0 *\n        QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec false θ 0 +\n      QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec true θ 1 *\n        QatlibQuantumEntanglement.Papers.SpreadNet19.printedLocalVec false θ 1 =\n    Real.cos (2 * θ)",
+    "statement_sha256": "5556f1b23f5e49d1f04cc34ad5796e10e1b7568ea1133cd332badcf90d1fcaa5"
+  },
+  "QatlibQuantumEntanglement.Papers.SpreadNet19.starGhzCoherence_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/SpreadNet19/WernerStarCoherence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SpreadNet19.WernerStarCoherence",
+    "note": "The `N`-arm star GHZ off-diagonal coherence simplifies to `(1/2) (-p)^N`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpreadNet19"
+      }
+    ],
+    "statement": "theorem starGhzCoherence_eq : ∀ (N : ℕ) (p : ℝ), QatlibQuantumEntanglement.Papers.SpreadNet19.starGhzCoherence N p = 1 / 2 * (-p) ^ N",
+    "statement_sha256": "cf76abbd3c2c898831dfe9235eefdacc59ad3eafc81e0061a25e12168eb0adac"
   },
   "QatlibQuantumEntanglement.Papers.StabBell20.localScore_abs": {
     "file": "QatlibQuantumEntanglement/Papers/StabBell20/PairedStabilizerBell.lean",
@@ -16065,6 +16385,70 @@
     ],
     "statement": "theorem translated_pair : ∀ {G : Type u_1} [inst : AddCommGroup G] (F : G → G → ℝ),\n  (∀ (i j d : G), F (i + d) (j + d) = F i j) → ∀ (i d : G), F i (i + d) = F (i + d) (i + d + d)",
     "statement_sha256": "5b73cf49dc469ec7ce573a299a52beaac9fe1bbcf2e96fd0d00bf2bfa2d74a02"
+  },
+  "QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/TriPhoton24/TriangleHardyBorn.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TriPhoton24.TriangleHardyBorn",
+    "note": "Exact closed form `cos⁴ θ sin² θ / (1 + cos² θ)` for `p(0,0 | 0,0)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriPhoton24"
+      }
+    ],
+    "statement": "theorem bornProbW0W0_eq : ∀ (θ : ℝ),\n  QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0 θ = Real.cos θ ^ 4 * Real.sin θ ^ 2 / (1 + Real.cos θ ^ 2)",
+    "statement_sha256": "75f7e3861d9d390c9eb762365fc7f8534d3acb61884139ad429590a46979e699"
+  },
+  "QatlibQuantumEntanglement.Papers.TriPhoton24.hardyNormSq_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/TriPhoton24/TriangleHardyBorn.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TriPhoton24.TriangleHardyBorn",
+    "note": "Normalization denominator `1 + cos² θ` is strictly positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriPhoton24"
+      }
+    ],
+    "statement": "theorem hardyNormSq_pos : ∀ (θ : ℝ), 0 < QatlibQuantumEntanglement.Papers.TriPhoton24.hardyNormSq θ",
+    "statement_sha256": "16e0c334869e0c88a4279b5eee525fa0cd447f043b21159bd69a95d50c0deb5d"
+  },
+  "QatlibQuantumEntanglement.Papers.TriPhoton24.hardy_zero_amplitudes": {
+    "file": "QatlibQuantumEntanglement/Papers/TriPhoton24/TriangleHardyBorn.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TriPhoton24.TriangleHardyBorn",
+    "note": "The three Hardy zero-probability amplitudes in Eq. (12) vanish identically.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriPhoton24"
+      }
+    ],
+    "statement": "theorem hardy_zero_amplitudes : ∀ (θ : ℝ),\n  QatlibQuantumEntanglement.Papers.TriPhoton24.hardyUnnorm θ 0 = 0 ∧\n    QatlibQuantumEntanglement.Papers.TriPhoton24.inner4 (QatlibQuantumEntanglement.Papers.TriPhoton24.vecW0One θ)\n          (QatlibQuantumEntanglement.Papers.TriPhoton24.hardyUnnorm θ) =\n        0 ∧\n      QatlibQuantumEntanglement.Papers.TriPhoton24.inner4 (QatlibQuantumEntanglement.Papers.TriPhoton24.vecOneW0 θ)\n          (QatlibQuantumEntanglement.Papers.TriPhoton24.hardyUnnorm θ) =\n        0",
+    "statement_sha256": "e7e7c258d2565961342fbc7a08795e995693b405cf653dc7263c0db93d5a639d"
+  },
+  "QatlibQuantumEntanglement.Papers.TriPhoton24.printed_eq12_counterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/TriPhoton24/TriangleHardyBorn.lean",
+    "module": "QatlibQuantumEntanglement.Papers.TriPhoton24.TriangleHardyBorn",
+    "note": "At `θ = π / 4`, the true Born probability is `1 / 12`, whereas the printed\nexpression `|⟨w₀ w₀ | ρ_AB | w₀ w₀⟩|²` in Eq. (12) evaluates to `1 / 144 ≠ 1 / 12`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TriPhoton24"
+      }
+    ],
+    "statement": "theorem printed_eq12_counterexample : QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0 (Real.pi / 4) = 1 / 12 ∧\n  QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0 (Real.pi / 4) ^ 2 ≠\n    QatlibQuantumEntanglement.Papers.TriPhoton24.bornProbW0W0 (Real.pi / 4)",
+    "statement_sha256": "4aaed011942fc3ca2ed9af67296ad6c7c586915cad01cbcfdc9cf05d0d74719b"
   },
   "QatlibQuantumEntanglement.Papers.TropicalBell24.mean_attained_of_zero": {
     "file": "QatlibQuantumEntanglement/Papers/TropicalBell24/ClosedWalkPotential.lean",

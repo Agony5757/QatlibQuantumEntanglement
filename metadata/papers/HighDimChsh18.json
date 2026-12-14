@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Andrea Coladangelo"
+  ],
+  "year": "2018",
+  "cite_key": "Coladangelo2018HighDimChsh",
+  "doi": "10.1103/physreva.98.052115",
+  "summary": "Paired computational-basis block Born weights for the even-dimensional maximally entangled reference state in Lemma 1.",
+  "id": "HighDimChsh18",
+  "title": "A generalization of the CHSH inequality self-testing maximally entangled states of any local dimension",
+  "arxiv_id": "1803.05904",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1803.05904v2",
+    "version": "v2",
+    "sha256": "a56bcfe9a4deaf4c24763813bcfd6cfb431304b84de526b844574eb7ddadc641"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, even-dimensional computational reference blocks",
+      "statement": "In even local dimension 2k, the ideal maximally entangled computational-basis correlation puts zero weight on off-block outcomes, weight 1/k on each 2×2 paired block {2m, 2m+1}×{2m, 2m+1}, and total block weight 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Definition 2, Theorems 1–3 and Appendix A Theorem 4",
+      "statement": "The generalized Bell functional attains the stated quantum bound and robustly self-tests the maximally entangled state of any local dimension d ≥ 2 with the reported question/answer resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HighDimChsh18.cross_weight_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves that computational-basis outcomes in distinct 2×2 blocks have zero Born weight."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HighDimChsh18.block_weight_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact 1/k Born weight of each paired block {2m, 2m+1}×{2m, 2m+1} for k ≠ 0."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HighDimChsh18.total_block_weight_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sums the k paired computational block weights to 1."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the generalized CHSH quantum bound, Lemma 1 reference blocks and exact/robust self-testing for all local dimensions d ≥ 2.",
+      "boundary": "The even-dimensional computational block weights, vanishing off-block weights and normalization are proved. The full Bell bound, odd-dimension terms, self-testing isometry and robustness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HighDimChsh18.block_weight_eq",
+          "coverage": "restricted",
+          "note": "Computes the exact 1/k Born weight of each paired block {2m, 2m+1}×{2m, 2m+1} for k ≠ 0."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HighDimChsh18.cross_weight_zero",
+          "coverage": "restricted",
+          "note": "Proves that computational-basis outcomes in distinct 2×2 blocks have zero Born weight."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HighDimChsh18.total_block_weight_eq_one",
+          "coverage": "restricted",
+          "note": "Sums the k paired computational block weights to 1."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the dimension-dependent robustness scaling in Appendix A across growing local dimension d.",
+      "boundary": "The block-weight identities hold uniformly for all even dimensions 2k. The dimension-dependent robustness scaling bounds remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source presents Bell functionals, states and projective observables without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the stated 3×4 question and d×d answer alphabet resources and maximally entangled state certification.",
+      "boundary": "Only the computational block probabilities are compiled; full resource certification under the Bell functional remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606"
+  }
+}

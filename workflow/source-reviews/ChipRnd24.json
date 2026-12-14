@@ -1,0 +1,62 @@
+{
+  "paper_id": "ChipRnd24",
+  "source_sha256": "c82afa5d412e6d0e1efe6dd2786c6f078c01c8ab36c7059feac91acf7daa07ff",
+  "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606",
+  "dimensions": {
+    "math": {
+      "target": "Verify the honest score mixture, binomial completeness proof and QAEP/EAT soundness proof.",
+      "boundary": "Normalization, test-round mass and conditional frequency recovery of the honest score mixture are proved. Binomial tail completeness, leftover hashing, QAEP and EAT min-entropy bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_test_mass": {
+              "coverage": "partial_support",
+              "note": "Proves that test-round probabilities sum to γ when ω is normalized."
+            },
+            "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_sum_one": {
+              "coverage": "equivalent",
+              "note": "Verifies full normalization of p_hon = (1 - γ, γ ω^hon) over generation and test outcomes."
+            },
+            "QatlibQuantumEntanglement.Papers.ChipRnd24.honestScore_conditional": {
+              "coverage": "equivalent",
+              "note": "Recovers the conditional test frequency ω c from γ ω c for nonzero γ."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the finite-size to asymptotic randomness expansion rate scaling in Fig. 4d and §VIII A.",
+      "boundary": "Only single-round honest score normalization is compiled; finite-size convergence and asymptotic rate bounds remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source reports a silicon photonic homodyne chip rather than a gate-level quantum circuit construction or circuit complexity bound.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify homodyne efficiency tolerance down to 67%, bin discretization counts, seed consumption and net expansion rate 5.11 × 10^{-4}.",
+      "boundary": "Only the honest score mixture identities are compiled; efficiency tolerance and net randomness expansion resource guarantees remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

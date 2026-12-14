@@ -1,0 +1,154 @@
+{
+  "authors": [
+    "Ratul Banerjee",
+    "Srijon Ghosh",
+    "Shiladitya Mal",
+    "Aditi Sen De"
+  ],
+  "year": "2019",
+  "cite_key": "BanerjeeEtAl2019SpreadNet",
+  "doi": "10.1103/physrevresearch.2.043355",
+  "summary": "Normalized N-arm Werner star GHZ coherence attenuation and a counterexample to orthogonality of the printed local measurement basis in Eq. (18).",
+  "id": "SpreadNet19",
+  "title": "Spreading Nonlocality in Quantum Network",
+  "arxiv_id": "1912.08874",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1912.08874v1",
+    "version": "v1",
+    "sha256": "dad7ddfafa2a9906eea4043776d521e786ee91984ef3ffb00e3fba1cfee41870"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III Eq. (16) and §IV A, central GHZ branch coherence",
+      "statement": "Dividing the N-arm Werner star unnormalized GHZ off-diagonal amplitude (1/2)(-p/2)^N by the uniform GHZ outcome probability 2^{-N} yields the exact normalized off-diagonal coherence (1/2)(-p)^N.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "p. 4, §IV A Eq. (18), printed local basis |±⟩_l = cos θ_l |0⟩ ± e^{-iφ_l} sin θ_l |1⟩",
+      "statement": "As printed in Eq. (18), the vectors |±⟩_l = cos θ_l |0⟩ ± e^{-iφ_l} sin θ_l |1⟩ form an orthonormal local measurement basis for arbitrary θ_l.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "p. 4, Eq. (18), direct real overlap of the two printed vectors",
+      "statement": "For the printed vectors in Eq. (18), the inner product ⟨+|−⟩ equals cos(2θ), which evaluates to 1 at θ = 0 and -1 at θ = π/2, refuting orthogonality.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV A–C, Eqs. (19)–(38), collaborative Bell-CHSH, MBK and FB thresholds",
+      "statement": "The collaborative star-network protocol achieves the reported critical Werner visibility thresholds p_cr, scaling with N and m, and functional-Bell superadditivity for N ≥ 7.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.starGhzCoherence_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exact cancellation of the 2^{-N} normalization factor to give (1/2)(-p)^N."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_overlap",
+      "claims": [
+        "c003"
+      ],
+      "note": "Computes the exact overlap ⟨+|−⟩ = cos(2θ) of the two printed vectors in Eq. (18)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_not_orthogonal",
+      "claims": [
+        "c003"
+      ],
+      "note": "Evaluates the overlap at θ = 0 (giving 1) and θ = π/2 (giving -1), refuting orthogonality."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "Eq. (18) prints |±⟩_l = cos θ_l |0⟩ ± e^{-iφ_l} sin θ_l |1⟩ as an orthonormal basis, but ⟨+|−⟩ = cos(2θ_l), which is nonzero whenever cos(2θ_l) ≠ 0 (including θ_l = 0 and the paper's optimal angle θ_l = π/2).",
+      "source": {
+        "locator": "p. 4, §IV A Eq. (18)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1912.08874v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inner product of cos θ |0⟩ + sin θ |1⟩ and cos θ |0⟩ - sin θ |1⟩ equals cos² θ - sin² θ = cos(2θ), giving 1 at θ = 0 and -1 at θ = π/2."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_overlap",
+          "file": "QatlibQuantumEntanglement/Papers/SpreadNet19/WernerStarCoherence.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_not_orthogonal",
+          "file": "QatlibQuantumEntanglement/Papers/SpreadNet19/WernerStarCoherence.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the star-network Werner GHZ coherence, collaborative local measurements and CHSH/MBK/FB Bell violation conditions.",
+      "boundary": "The normalized N-arm GHZ coherence (1/2)(-p)^N and the orthogonality counterexample for printed Eq. (18) are proved. The collaborative postselected states, Bell-CHSH, MBK and functional-Bell derivations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_not_orthogonal",
+          "coverage": "equivalent",
+          "note": "Evaluates the overlap at θ = 0 (giving 1) and θ = π/2 (giving -1), refuting orthogonality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.printed_eq18_overlap",
+          "coverage": "equivalent",
+          "note": "Computes the exact overlap ⟨+|−⟩ = cos(2θ) of the two printed vectors in Eq. (18)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpreadNet19.starGhzCoherence_eq",
+          "coverage": "restricted",
+          "note": "Proves exact cancellation of the 2^{-N} normalization factor to give (1/2)(-p)^N."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the scaling of critical Werner visibility p_cr with network size N and superadditivity for N ≥ 7.",
+      "boundary": "The GHZ coherence formula holds for arbitrary N, while the asymptotic critical visibility thresholds remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes star-network Werner states and Bell inequalities without a gate-level circuit construction or circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the critical Werner noise thresholds p_cr and number of collaborating local measurements m required for Bell violation.",
+      "boundary": "Only the N-copy GHZ coherence factor is compiled; critical noise thresholds and collaboration resource requirements remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d88b8df14a0136dd772e35b317276eb07446e606"
+  }
+}
