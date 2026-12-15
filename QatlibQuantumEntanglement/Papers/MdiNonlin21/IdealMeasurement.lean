@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome
-public import Qatlib.Foundations.PureStateMath.BornBridge.RepresentationBridge
+public import Qatlib.Foundations.Information.States.PureStateMath.BornBridge.RepresentationBridge
 import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 
 /-!

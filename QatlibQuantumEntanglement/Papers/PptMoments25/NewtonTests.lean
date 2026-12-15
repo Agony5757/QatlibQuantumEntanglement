@@ -2,7 +2,7 @@ module
 
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Defs
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Defs
 import Mathlib.RingTheory.Polynomial.Vieta
 import Mathlib.Tactic.Linarith
 

@@ -1,7 +1,7 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.QubitBlocks
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Lift
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.QubitBlocks
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Lift
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 

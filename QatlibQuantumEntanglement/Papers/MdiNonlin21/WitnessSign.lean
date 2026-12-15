@@ -1,8 +1,8 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.EntanglementDefs
-public import Qatlib.Foundations.PureStateMath.BornBridge.RepresentationBridge
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.EntanglementDefs
+public import Qatlib.Foundations.Information.States.PureStateMath.BornBridge.RepresentationBridge
 public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!

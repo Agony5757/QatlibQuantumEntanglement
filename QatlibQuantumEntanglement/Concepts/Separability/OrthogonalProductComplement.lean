@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.PPTSubtraction
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.PPTSubtraction
 public import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.Positivity

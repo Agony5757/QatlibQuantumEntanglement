@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.Payoff
-public import Qatlib.Foundations.PureStateMath.BornBridge.PartialTraceCovariance
+public import Qatlib.Foundations.Information.States.PureStateMath.BornBridge.PartialTraceCovariance
 public import Mathlib.Analysis.Matrix.Order
 import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 

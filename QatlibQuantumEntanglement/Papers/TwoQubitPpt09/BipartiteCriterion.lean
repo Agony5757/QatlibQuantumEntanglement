@@ -2,7 +2,7 @@ module
 
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.LocalBound
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.EntanglementDefs
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.EntanglementDefs
 
 /-!
 # Bipartite extended Bloch criterion

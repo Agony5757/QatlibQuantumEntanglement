@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Defs
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Defs
 public import QuantumInfo.ForMathlib.Matrix
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Tactic.FinCases

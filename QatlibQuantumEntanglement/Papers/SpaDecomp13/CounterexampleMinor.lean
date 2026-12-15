@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.PPTSubtraction
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.PPTSubtraction
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Tactic.FinCases

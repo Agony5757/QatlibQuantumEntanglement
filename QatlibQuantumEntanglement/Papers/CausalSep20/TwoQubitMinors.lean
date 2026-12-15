@@ -1,10 +1,10 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Defs
-public import Qatlib.Foundations.PureStateMath.Reflection.ReflectionLaws
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Defs
+public import Qatlib.Foundations.Information.States.PureStateMath.Reflection.ReflectionLaws
 import Mathlib.Analysis.Matrix.PosDef
 import Mathlib.Tactic.NormNum
-import Qatlib.Foundations.PureStateMath.BornBridge.RepresentationBridge
+import Qatlib.Foundations.Information.States.PureStateMath.BornBridge.RepresentationBridge
 
 /-!
 # Two principal minors of a two-qubit partial transpose

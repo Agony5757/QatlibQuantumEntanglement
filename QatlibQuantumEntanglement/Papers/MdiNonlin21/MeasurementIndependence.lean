@@ -2,7 +2,7 @@ module
 
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.LocalOutcome
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.WitnessSign
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.Entanglement
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.Entanglement
 public import QatlibQuantumEntanglement.Concepts.Separability.SeparableNormalization
 
 /-!

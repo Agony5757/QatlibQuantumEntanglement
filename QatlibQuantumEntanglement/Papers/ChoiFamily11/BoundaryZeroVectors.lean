@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.ChoiOptimal12.ChoiMatrix
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Lift
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Lift
 public import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

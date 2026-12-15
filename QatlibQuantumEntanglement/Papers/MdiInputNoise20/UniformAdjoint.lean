@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Separable
 public import QatlibQuantumEntanglement.Concepts.Separability.MdiMeasurement
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 

@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.PPTSubtraction
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.PPTSubtraction
 import QatlibQuantumEntanglement.Concepts.Separability.OrthogonalProductComplement
 
 /-!

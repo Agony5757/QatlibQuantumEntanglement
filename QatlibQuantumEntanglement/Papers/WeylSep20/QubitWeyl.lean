@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.AugBloch23.AugmentedCorrelation
-public import Qatlib.Concepts.ChannelTheory.Stinespring.ShadowEstimator
+public import Qatlib.Concepts.Information.Channels.ChannelTheory.Stinespring.ShadowEstimator
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Separable
 import Mathlib.Analysis.Matrix.Order
 
 /-!

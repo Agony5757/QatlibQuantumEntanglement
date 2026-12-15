@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.ChannelTheory.Stinespring.ChannelStructureDefs
+public import Qatlib.Concepts.Information.Channels.ChannelTheory.Stinespring.ChannelStructureDefs
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FinCases

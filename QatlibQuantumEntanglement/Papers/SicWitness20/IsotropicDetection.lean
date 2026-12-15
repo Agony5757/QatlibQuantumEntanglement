@@ -4,7 +4,7 @@ public import QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import QatlibQuantumEntanglement.Papers.SicWitness20.QubitMoments
-public import Qatlib.Concepts.ChannelTheory.Stinespring.ShadowEstimator
+public import Qatlib.Concepts.Information.Channels.ChannelTheory.Stinespring.ShadowEstimator
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum

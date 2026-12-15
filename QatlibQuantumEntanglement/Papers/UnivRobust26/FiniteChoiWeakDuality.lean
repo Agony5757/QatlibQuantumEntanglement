@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
-public import Qatlib.Foundations.PureStateMath.BornBridge.PartialTraceCovariance
+public import Qatlib.Foundations.Information.States.PureStateMath.BornBridge.PartialTraceCovariance
 
 /-!
 # The finite Choi objective bound from a dual slack

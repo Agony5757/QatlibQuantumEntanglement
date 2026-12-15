@@ -2,7 +2,7 @@ module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
-import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Separable
 import Qatlib.Papers.PPTCompose26.Composition.NonTrivial
 
 /-!
