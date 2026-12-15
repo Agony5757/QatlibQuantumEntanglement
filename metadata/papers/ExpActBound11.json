@@ -1,0 +1,178 @@
+{
+  "authors": [
+    "Fumihiro Kaneda",
+    "Ryosuke Shimizu",
+    "Satoshi Ishizaka",
+    "Yasuyoshi Mitsumori",
+    "Hideo Kosaka",
+    "Keiichi Edamatsu"
+  ],
+  "year": "2011",
+  "cite_key": "KanedaEtAl2011ExpActBound",
+  "summary": "Exact verification of all 16 Table I Bell-state measurement activation outcomes for the four-qubit Smolin state, witness value -2 and counterexample to missing 1/4 factors in Eqs. (1) and (3).",
+  "id": "ExpActBound11",
+  "title": "Experimental Activation of Bound Entanglement",
+  "arxiv_id": "1111.6170",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1111.6170v1",
+    "version": "v1",
+    "sha256": "828b6578a6c35b2467a9573bacf8f7ba4253e7fa80c4222e24e8a5a6148ac738"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), Table I (16 BSM outcome combinations), and p. 3 four-qubit witness W",
+      "statement": "Every one of the four Bell states is normalized; for every BSM outcome pair (a, b) on (BB', CC') the contraction amplitude squared with |φ_i⟩_{BC} ⊗ |ψ⁺⟩_{B'C'} equals 1/4 when i equals the printed Table I entry and 0 otherwise; and each paired Bell component has witness expectation -2 under W = I⊗4 - X⊗4 - Y⊗4 - Z⊗4.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "p. 1 Eq. (1) and p. 2 Eq. (3), printed Smolin and initial state formulas",
+      "statement": "As printed in Eqs. (1) and (3), ρ_s = ∑_{i=1}^4 |φ_i⟩⟨φ_i|_{AD} ⊗ |φ_i⟩⟨φ_i|_{BC} without the 1/4 normalization factor.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "p. 1 Eq. (1), p. 2 Eq. (3), and p. 3 witness comparison",
+      "statement": "Normalized with 1/4, ρ_s has trace 1 and Tr(W ρ_s) = -2 (matching p. 3), whereas the unnormalized printed sum has trace 4 ≠ 1 and witness expectation -8 ≠ -2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eq. (4) and pp. 2–4, experimental SPDC activation and tomography",
+      "statement": "The six-photon SPDC experiment prepares the noisy Smolin state and activates distillable A–D entanglement via four-party LOCC with the reported experimental witness and fidelity resources.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.bell_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies normalization of all four Bell states."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.bsmInt_sq_tableI",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies the integer 64-case Table I contraction identity by decision."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.tableI_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exact squared BSM contraction 1/4 on Table I entries and 0 elsewhere."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.smolin_component_witness",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes exact witness expectation -2 on each paired Bell component."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.printed_eq1_eq3_missing_quarter",
+      "claims": [
+        "c003"
+      ],
+      "note": "Separates normalized trace 1 / witness -2 from the unnormalized printed Eqs. (1) and (3) giving trace 4 ≠ 1 and witness -8."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "Eqs. (1) and (3) print ρ_s = ∑_{i=1}^4 |φ_i⟩⟨φ_i| ⊗ |φ_i⟩⟨φ_i| without the 1/4 normalization factor, giving Tr(ρ_s) = 4 and Tr(W ρ_s) = -8 instead of Tr(ρ_s) = 1 and Tr(W ρ_s) = -2 as used on p. 3.",
+      "source": {
+        "locator": "p. 1 Eq. (1) and p. 2 Eq. (3)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1111.6170v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Each term |φ_i⟩⟨φ_i| ⊗ |φ_i⟩⟨φ_i| is a rank-1 projector of trace 1 and witness value -2, so summing four terms without 1/4 gives trace 4 ≠ 1 and witness -8 ≠ -2; inserting 1/4 restores unit trace and the reported witness value -2."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.printed_eq1_eq3_missing_quarter",
+          "file": "QatlibQuantumEntanglement/Papers/ExpActBound11/SmolinActivationTable.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.smolin_component_witness",
+          "file": "QatlibQuantumEntanglement/Papers/ExpActBound11/SmolinActivationTable.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the Smolin-state activation BSM table, witness expectations, missing-factor erratum and LOCC superadditivity.",
+      "boundary": "All 16 Table I BSM activation entries, component witness value -2 and the missing 1/4 erratum in Eqs. (1) and (3) are proved. Full noisy tomography analysis, two-two cut separability proofs and experimental superadditivity certification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.bell_norm",
+          "coverage": "partial_support",
+          "note": "Verifies normalization of all four Bell states."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.bsmInt_sq_tableI",
+          "coverage": "partial_support",
+          "note": "Verifies the integer 64-case Table I contraction identity by decision."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.printed_eq1_eq3_missing_quarter",
+          "coverage": "equivalent",
+          "note": "Separates normalized trace 1 / witness -2 from the unnormalized printed Eqs. (1) and (3) giving trace 4 ≠ 1 and witness -8."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.smolin_component_witness",
+          "coverage": "equivalent",
+          "note": "Computes exact witness expectation -2 on each paired Bell component."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpActBound11.tableI_exact",
+          "coverage": "equivalent",
+          "note": "Proves exact squared BSM contraction 1/4 on Table I entries and 0 elsewhere."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source demonstrates a fixed four-qubit plus two-qubit photonic activation experiment without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source describes a bulk-optics SPDC and PBS interference setup without a gate-level quantum circuit complexity target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported three-SPDC six-photon rates, experimental witness -1.30 ± 0.02 and postselected A–D Bell fidelity.",
+      "boundary": "Only ideal BSM contractions and witness expectations are proved; experimental photon-source and tomography resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff"
+  },
+  "doi": "10.1103/physrevlett.109.040501"
+}

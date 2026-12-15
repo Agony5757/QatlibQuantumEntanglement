@@ -1,0 +1,134 @@
+{
+  "authors": [
+    "Hao Zhang",
+    "Xusheng Xu",
+    "Chen Zhang",
+    "Man-Hong Yung",
+    "Tao Huang",
+    "Yunjie Liu"
+  ],
+  "year": "2022",
+  "cite_key": "ZhangEtAl2022VqcPurif",
+  "summary": "Hyperentanglement polarization-spatial purification fidelity update, exact threshold f_in^s > 1/2, PSBZ specialization and Li four-branch objective.",
+  "id": "VqcPurif22",
+  "title": "Variational quantum circuit learning of entanglement purification in multiple degrees of freedom",
+  "arxiv_id": "2209.08306",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2209.08306v2",
+    "version": "v2",
+    "sha256": "3f4b13897bc2ba6c6bcb9a0c4e6728e2a74128e930ef5b6c78b7705f38f793e9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (4) (PSBZ), §III p. 5 (Li objective), and Appendix B (HHSZ+ / Simon–Pan)",
+      "statement": "For input fidelities f_in^p, f_in^s ∈ (0, 1), the purified fidelity f_out^p = f_in^p f_in^s / (f_in^p f_in^s + (1 - f_in^p)(1 - f_in^s)) stays in (0, 1) and strictly exceeds f_in^p iff f_in^s > 1/2; the PSBZ specialization f² / (f² + (1 - f)²) improves f iff f > 1/2; and the Li product objective a b c d on [0, 1]^4 equals 1 iff all four branch fidelities equal 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II–§IV, VQC ansatz learning and multi-DoF gate/optical implementations",
+      "statement": "The parameterized VQC ansatz learns equivalent and improved multi-degree-of-freedom entanglement purification circuits with the reported CNOT gate and photonic resource budgets.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.purifDenom_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves positivity of the postselection denominator on (0, 1) × (0, 1)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.purifFidelity_mem_Ioo",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows the purified fidelity remains strictly inside (0, 1)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.purifFidelity_gt_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves strict polarization fidelity gain iff f_in^s > 1/2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.psbz_gain_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the Eq. (4) PSBZ threshold f > 1/2."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.li_objective_eq_one_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Characterizes perfection of the Li four-branch product objective on [0, 1]^4."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the hyperentanglement purification fidelity updates, gain thresholds, four-branch objective and variational optimization guarantees.",
+      "boundary": "The exact Appendix B fidelity update, strict gain criterion f_in^s > 1/2, Eq. (4) PSBZ specialization and Li product-equals-one characterization are proved. Full VQC training convergence and noisy phase-plus-bit-flip circuit analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.li_objective_eq_one_iff",
+          "coverage": "equivalent",
+          "note": "Characterizes perfection of the Li four-branch product objective on [0, 1]^4."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.psbz_gain_iff",
+          "coverage": "equivalent",
+          "note": "Derives the Eq. (4) PSBZ threshold f > 1/2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.purifDenom_pos",
+          "coverage": "partial_support",
+          "note": "Proves positivity of the postselection denominator on (0, 1) × (0, 1)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.purifFidelity_gt_iff",
+          "coverage": "equivalent",
+          "note": "Proves strict polarization fidelity gain iff f_in^s > 1/2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.VqcPurif22.purifFidelity_mem_Ioo",
+          "coverage": "equivalent",
+          "note": "Shows the purified fidelity remains strictly inside (0, 1)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source optimizes finite multi-DoF purification circuits for fixed photon-pair layouts without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify the parameterized VQC ansatz, bilateral CNOT realizations and discovered equivalent purification circuits.",
+      "boundary": "Only the output fidelity algebra is compiled; gate-level circuit unitary simulation and equivalence proofs remain open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the reported CNOT gate counts, qubit/DoF resources and postselection yield tradeoffs.",
+      "boundary": "Only ideal fidelity update formulas are proved; gate-count and yield resource bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff"
+  }
+}

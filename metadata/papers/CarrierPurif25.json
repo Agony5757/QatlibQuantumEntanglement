@@ -1,0 +1,135 @@
+{
+  "authors": [
+    "Jaemin Kim",
+    "Karthik Mohan",
+    "Sung Won Yun",
+    "Joonwoo Bae"
+  ],
+  "year": "2025",
+  "cite_key": "KimEtAl2025CarrierPurif",
+  "summary": "Exact CAEPP Bell-diagonal transition matrix L, success probability and output normalization, fidelity-gain inequality Eq. (14), and two-round noiseless purification to F = 1.",
+  "id": "CarrierPurif25",
+  "title": "Carrier-Assisted Entanglement Purification",
+  "arxiv_id": "2509.07514",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.07514v5",
+    "version": "v5",
+    "sha256": "aa12ac7638768fee92336ceeb012bc74a7bf3b7d1c043e69d768fc736f48b8ea"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (6)–(7), (10)–(11), and (13)–(14), CAEPP Bell-diagonal update and fidelity gain",
+      "statement": "For the single-round CAEPP transition matrix L of Eq. (13), 1ᵀ L q equals the printed success probability P_succ, the normalized output q' = (1 / P_succ) L q sums to 1, strict fidelity gain q'₀₀ > q₀₀ holds iff q₀₀ P_succ < q₀₀ p₀₀ + q₁₁ p₀₁ (Eq. (14)), two noiseless rounds with pre-processing purify any q₀₀ > 0 state to fidelity 1 (Eq. (6)), and the Pauli permutation Eqs. (10)–(11) preserves normalization.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III–§V, Fig. 1 CNOT carrier circuits, noisy convergent fidelity F⋆ and multi-carrier stabilizer extensions",
+      "statement": "Repeated single-carrier CAEPP over noisy Pauli channels converges to F⋆ < 1, while m-qubit stabilizer carrier circuits achieve F⋆ → 1 using single-copy quantum memory.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.sum_updateMat_mulVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves 1ᵀ L q equals the printed P_succ expression of Eqs. (13)–(14)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.updatedBell_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the normalized output Bell-diagonal vector q' sums to 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.fidelity_gain_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exact equivalence of q'₀₀ > q₀₀ with Eq. (14)."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.noiseless_two_round_purification",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves two noiseless CAEPP rounds purify to fidelity 1 (Eq. (6))."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.pauli_channel_perm_example",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies probability normalization of the Eqs. (10)–(11) Pauli channel permutation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the single-round CAEPP update matrix, fidelity-gain condition, noiseless two-round purification and noisy convergence F⋆.",
+      "boundary": "The transition matrix L, P_succ identity, output normalization, exact fidelity-gain equivalence Eq. (14), two-round noiseless purification to 1 and Pauli example normalization are proved. Multi-round noisy fixed-point convergence F⋆, twirling Eq. (12) and multi-carrier stabilizer proofs remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.fidelity_gain_iff",
+          "coverage": "equivalent",
+          "note": "Proves exact equivalence of q'₀₀ > q₀₀ with Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.noiseless_two_round_purification",
+          "coverage": "equivalent",
+          "note": "Proves two noiseless CAEPP rounds purify to fidelity 1 (Eq. (6))."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.pauli_channel_perm_example",
+          "coverage": "partial_support",
+          "note": "Verifies probability normalization of the Eqs. (10)–(11) Pauli channel permutation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.sum_updateMat_mulVec",
+          "coverage": "equivalent",
+          "note": "Proves 1ᵀ L q equals the printed P_succ expression of Eqs. (13)–(14)."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CarrierPurif25.updatedBell_sum_one",
+          "coverage": "equivalent",
+          "note": "Proves the normalized output Bell-diagonal vector q' sums to 1."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the multi-round limit F⋆ and multi-carrier limit F⋆ → 1 as carrier count m grows.",
+      "boundary": "Only single-round and two-round noiseless maps are compiled; asymptotic convergence limits remain open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify the CNOT encoding/decoding and RX(±π/2) carrier-coding circuits (Fig. 1, Eq. (9) and Algorithm 1).",
+      "boundary": "Only the classical Bell-diagonal transition map is proved; gate-level circuit unitary simulation remains open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the single-copy quantum memory requirement and channel-use cost versus success probability tradeoffs.",
+      "boundary": "Memory and channel-use resource overhead bounds remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff"
+  },
+  "doi": "10.1109/jsac.2026.3710152"
+}
