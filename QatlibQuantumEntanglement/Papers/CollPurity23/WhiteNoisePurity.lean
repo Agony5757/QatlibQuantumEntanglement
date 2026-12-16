@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair
-public import Qatlib.Papers.PPTCompose26.Composition.SpecialFamilies
+public import QatlibQuantumEntanglement.Papers.PPTCompose26.Composition.SpecialFamilies
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

@@ -4,7 +4,7 @@ public import QatlibQuantumEntanglement.Concepts.Separability.RectangularTraceNo
 public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 public import Mathlib.Analysis.Real.Sqrt
 public import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
-public import Qatlib.Papers.PPTCompose26.Composition.SpecialFamilies
+public import QatlibQuantumEntanglement.Papers.PPTCompose26.Composition.SpecialFamilies
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

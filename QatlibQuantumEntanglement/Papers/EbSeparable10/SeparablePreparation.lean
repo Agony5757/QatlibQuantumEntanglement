@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Papers.PPTCompose26.Composition.SpecialFamilies
+public import QatlibQuantumEntanglement.Papers.PPTCompose26.Composition.SpecialFamilies
 public import QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair
 import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 import QuantumInfo.ForMathlib.Matrix
