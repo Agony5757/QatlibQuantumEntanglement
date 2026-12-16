@@ -1,47 +1,60 @@
-# Quantum entanglement and nonlocality
+<div align="center">
 
-[简体中文](README.zh.md) · [Plan #77](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/77) · [Ledger #78](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · Quantum entanglement and nonlocality
 
-This library covers separability criteria, entanglement witnesses and nonlocality. The [paper index](metadata/papers.json) contains 318 records. Some cover selected results only. Each record describes its scope and open obligations.
+[简体中文](README.zh.md) · [Papers](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumEntanglement) · [Findings](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumEntanglement&tab=errata) · [Dependencies & builds](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+</div>
 
-Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
+Which properties of a quantum state certify entanglement? The library studies separability criteria, entanglement witnesses and nonlocal correlations.
 
-The [version lock](workflow/baseline.json) pairs Qatlib v2026.12.10 with Metadata v2026.12.10 (schema v4).
+The [paper index](metadata/papers.json) links each record to its source edition, Lean declarations and proof coverage. Check the hypotheses and remaining gaps before reusing a result.
 
-## Using a result
+## Using this library
 
-Install [elan](https://github.com/leanprover/elan) and work in the repository root. Use the pinned [Lean toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json). The only direct package dependency is [Qatlib](https://github.com/quantum-atlas-ai/qatlib).
+Install [elan](https://github.com/leanprover/elan) and run the commands from the repository root. The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
 
-```sh
-python3 -B scripts/check.py plan --target QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
-python3 -B scripts/check.py cache --target QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
-lake build +QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
-```
+For a normalized two-qubit pure state with concurrence C, the determinant of the partially transposed density matrix is −(C/2)⁴.
 
 ```lean
-import QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
+import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
+
+#check QatlibQuantumEntanglement.Papers.BlochSep25.partialTranspose_det_eq_neg_concurrence_pow
 ```
 
-[Consumer example](verification/B21Batch01Consumer.lean) · For a normalized two-qubit pure state, the determinant after partial transposition is minus the fourth power of half the concurrence.
+[Theorem source](QatlibQuantumEntanglement/Papers/BlochSep25/PureSpectrum.lean) · [Worked example](verification/B21Batch01Consumer.lean)
 
-## Pinned papers
+To build just this module, inspect its dependencies, fetch the required cache entries and then run Lake.
 
-The [source roster](workflow/batch-roster.json) records the selected editions. From the repository root, use Python 3.11 or later to list and download the same selection. The downloader verifies SHA-256 digests.
+```sh
+python3 -B scripts/check.py plan --target QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
+python3 -B scripts/check.py cache --target QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
+lake build +QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
+```
+
+## Papers and findings
+
+We formalize results from original research papers. Reviews, surveys, tutorials, lecture notes and textbooks serve as background and help locate primary sources.
+
+Each [paper record](metadata/papers) stores findings in `errata`. The record distinguishes confirmed defects, documented observations and cases where review found no defect. [Open an issue](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/new) with the source edition, page or equation, and supporting evidence.
+
+### Source editions
+
+With Python 3.11 or later, list the default selection from the [source list](workflow/batch-roster.json) before downloading. The downloader verifies each file against its recorded SHA-256 digest.
 
 ```sh
 python3 -m venv ../QatlibQuantumEntanglement-paper-tools
 . ../QatlibQuantumEntanglement-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --check
-python -B scripts/fetch_papers.py --list --batch 40
-python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers --batch 40
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers
 ```
 
-## Full verification
+## Verification
 
-The first build also prepares locked upstream dependencies. For library-wide verification, use the commands below. The full set of checks is in [GitHub Actions](.github/workflows/verify.yml).
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10). The [Lake manifest](lake-manifest.json) fixes transitive dependencies. The [verification workflow](.github/workflows/verify.yml) lists all checks.
+
+For a full build, check the library and its axioms, then run the example above.
 
 ```sh
 python3 -B scripts/check.py lint
@@ -51,4 +64,4 @@ python3 -B scripts/check.py audit
 lake --no-build lean verification/B21Batch01Consumer.lean
 ```
 
-[Upstream pins](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates)
