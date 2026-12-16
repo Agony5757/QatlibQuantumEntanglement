@@ -1,6 +1,6 @@
 # 量子纠缠与非定域性
 
-[English](README.md) · [规划 #77](../../issues/77) · [台账 #78](../../issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[English](README.md) · [规划 #77](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/77) · [台账 #78](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 本仓研究可分性判据、纠缠见证和非定域性。 [论文索引](metadata/papers.json)有 310 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
 

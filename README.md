@@ -1,6 +1,6 @@
 # Quantum entanglement and nonlocality
 
-[简体中文](README.zh.md) · [Plan #77](../../issues/77) · [Ledger #78](../../issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[简体中文](README.zh.md) · [Plan #77](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/77) · [Ledger #78](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 This library covers separability criteria, entanglement witnesses and nonlocality. The [paper index](metadata/papers.json) contains 310 records. Some cover selected results only. Each record describes its scope and open obligations.
 
