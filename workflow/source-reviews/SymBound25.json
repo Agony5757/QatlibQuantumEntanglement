@@ -1,0 +1,74 @@
+{
+  "paper_id": "SymBound25",
+  "source_sha256": "b295a462246729c1ccf375678837d16d6fa982f2543f04541af209261bbb50c9",
+  "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff",
+  "dimensions": {
+    "math": {
+      "target": "Verify the symmetric-subspace bipartition reduction, N > 3 threshold for symmetric PPT bound entanglement and Fubini–Study probability results.",
+      "boundary": "The Dicke subspace dimension, binomial multiplicity sum, N ≤ 3 dimension-product bound ≤ 6 and N ≥ 4 existence of cuts > 6 are proved. Fubini–Study random induced state probability concentration and truncated-moment SDP separability certificates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SymBound25.dicke_multiplicities_sum": {
+              "coverage": "equivalent",
+              "note": "Proves the binomial multiplicities of the N + 1 Dicke states sum to 2^N."
+            },
+            "QatlibQuantumEntanglement.Papers.SymBound25.n2_only_two_by_two": {
+              "coverage": "equivalent",
+              "note": "Shows every nontrivial cut of N = 2 qubits gives 2 × 2 symmetric local dimensions."
+            },
+            "QatlibQuantumEntanglement.Papers.SymBound25.n3_only_two_by_three": {
+              "coverage": "equivalent",
+              "note": "Shows every nontrivial cut of N = 3 qubits gives 2 × 3 or 3 × 2 local dimensions."
+            },
+            "QatlibQuantumEntanglement.Papers.SymBound25.n_le_three_ppt_complete": {
+              "coverage": "equivalent",
+              "note": "Proves all nontrivial bipartitions for N ≤ 3 have local dimension product ≤ 6."
+            },
+            "QatlibQuantumEntanglement.Papers.SymBound25.n4_first_beyond_six": {
+              "coverage": "equivalent",
+              "note": "Shows N = 4 with cut 2 | 2 yields 3 × 3 (product 9 > 6)."
+            },
+            "QatlibQuantumEntanglement.Papers.SymBound25.n_ge_four_has_large_cut": {
+              "coverage": "equivalent",
+              "note": "Shows every N ≥ 4 admits a nontrivial cut with product strictly exceeding 6."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the scaling of NPT/PPT-BE/SEP phase boundaries and PPT-BE occurrence probability as qubit count N grows.",
+      "boundary": "Only exact finite-N bipartition dimension inequalities are compiled; large-N probability and ancilla-dimension scaling remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source studies random induced states via partial tracing of symmetric pure states without a gate-level circuit construction.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the ancilla qubit count N_a, qudit ancilla dimension d_a and Monte Carlo sample-size resources.",
+      "boundary": "Ancilla-dimension resource tradeoffs between Methods MI and MII remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

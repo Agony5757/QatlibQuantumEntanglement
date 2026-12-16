@@ -2,7 +2,7 @@
 
 [简体中文](README.zh.md) · [Plan #77](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/77) · [Ledger #78](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-This library covers separability criteria, entanglement witnesses and nonlocality. The [paper index](metadata/papers.json) contains 310 records. Some cover selected results only. Each record describes its scope and open obligations.
+This library covers separability criteria, entanglement witnesses and nonlocality. The [paper index](metadata/papers.json) contains 318 records. Some cover selected results only. Each record describes its scope and open obligations.
 
 Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
 
@@ -31,8 +31,8 @@ python3 -m venv ../QatlibQuantumEntanglement-paper-tools
 . ../QatlibQuantumEntanglement-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
 python -B scripts/fetch_papers.py --check
-python -B scripts/fetch_papers.py --list --batch 39
-python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers --batch 39
+python -B scripts/fetch_papers.py --list --batch 40
+python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers --batch 40
 ```
 
 ## Full verification

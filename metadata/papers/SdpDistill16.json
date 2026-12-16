@@ -1,0 +1,131 @@
+{
+  "authors": [
+    "Xin Wang",
+    "Runyao Duan"
+  ],
+  "year": "2016",
+  "cite_key": "WangDuan2016SdpDistill",
+  "summary": "General finite-dimensional weak duality between the primal and dual PPT SDPs for W(ρ), Slater dual point and Proposition 5 separation 3/2 < 5/3.",
+  "id": "SdpDistill16",
+  "title": "Improved Semidefinite Programming Upper Bound on Distillable Entanglement",
+  "arxiv_id": "1601.07940",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1601.07940v4",
+    "version": "v4",
+    "sha256": "ca37ed9de5f53af27b8747eff7acebaa9352ffe3d3ce636f4938637b80cc4f03"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (7)–(8) (primal/dual PPT SDP and Slater point) and Proposition 5 Eq. (11)",
+      "statement": "Every primal feasible R (-1 ≤ R ≤ 1, R^{TB} ≥ 0) and dual feasible pair (U, V) (U, V ≥ 0, (U - V)^{TB} ≥ ρ) satisfy Tr(ρ^{TB} R) ≤ Tr(U + V); the Slater point U = 3·1, V = 1 satisfies (U - V)^{TB} = 2·1; and at α = 1/2 the partial-transpose trace norm formula 1 + (4/3)√(α(1 - α)) equals 5/3 > 3/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–4 and Proposition 5, additivity, monotonicity and E_Γ ≤ E_W ≤ E_N",
+      "statement": "E_W(ρ) = log₂ W(ρ) is additive under tensor products, an entanglement monotone under PPT/LOCC operations, faithfully detects PPT distillability, and strictly improves upon logarithmic negativity as an upper bound on asymptotic distillable entanglement.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.sdp_weak_duality",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves general finite-dimensional weak duality Tr(ρ^{TB} R) ≤ Tr(U + V) via Concepts.Separability.PptPairing."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.partialTransposeRef_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows partial transpose fixes the identity operator."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.partialTransposeRef_smul_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Shows linearity of partial transpose on c • X - Y."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.slater_dual_difference",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies (3·1 - 1)^{TB} = 2·1 for the Slater strictly feasible point."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.prop5_strict_separation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluates Eq. (11) at α = 1/2 to 5/3 and separates it from 3/2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the primal/dual PPT SDP formulation, strong duality, additivity, monotonicity and strict improvement E_W < E_N.",
+      "boundary": "General finite-dimensional weak duality, the Slater dual identity (3·1 - 1)^{TB} = 2·1 and the Proposition 5 separation 3/2 < 5/3 are proved. Strong duality, tensor-product multiplicativity, LOCC/PPT monotonicity and explicit dual certificate construction for ρ(α) remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.partialTransposeRef_one",
+          "coverage": "partial_support",
+          "note": "Shows partial transpose fixes the identity operator."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.partialTransposeRef_smul_sub",
+          "coverage": "partial_support",
+          "note": "Shows linearity of partial transpose on c • X - Y."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.prop5_strict_separation",
+          "coverage": "equivalent",
+          "note": "Evaluates Eq. (11) at α = 1/2 to 5/3 and separates it from 3/2."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.sdp_weak_duality",
+          "coverage": "equivalent",
+          "note": "Proves general finite-dimensional weak duality Tr(ρ^{TB} R) ≤ Tr(U + V) via Concepts.Separability.PptPairing."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SdpDistill16.slater_dual_difference",
+          "coverage": "equivalent",
+          "note": "Verifies (3·1 - 1)^{TB} = 2·1 for the Slater strictly feasible point."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the asymptotic distillable entanglement upper bound E_D(ρ) ≤ E_Γ(ρ) ≤ E_W(ρ) as copy count n → ∞.",
+      "boundary": "Only single-copy SDP weak duality is proved; regularized asymptotic distillation upper bounds remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source studies SDP bounds on bipartite entanglement distillation without a gate-level quantum circuit construction."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify the SDP computability complexity and one-copy PPT deterministic distillable ebit rate characterization.",
+      "boundary": "Only matrix-level SDP weak duality is compiled; polynomial-time SDP runtime and deterministic distillation resource rates remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff"
+  },
+  "doi": "10.1103/physreva.94.050301"
+}

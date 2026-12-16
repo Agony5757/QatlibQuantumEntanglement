@@ -1,0 +1,141 @@
+{
+  "authors": [
+    "Rabsan Galib Ahmed",
+    "Graeme Smith",
+    "Peixue Wu"
+  ],
+  "year": "2026",
+  "cite_key": "AhmedSmithWu2026NonDegDist",
+  "summary": "Completeness of qubit amplitude-damping Kraus operators, symmetry, unit trace and positive semidefiniteness of the Eq. (5) Choi state, and flagged mixture normalization.",
+  "id": "NonDegDist26",
+  "title": "Single-letter one-way distillable entanglement for non-degradable states",
+  "arxiv_id": "2603.23417",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.23417v1",
+    "version": "v1",
+    "sha256": "ef4819664404324c151b2e888ec256d67ef8237e43d9d8e7d9698e157f5d1b02"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§I Eqs. (4)–(5), qubit amplitude-damping Kraus operators and flagged Choi state",
+      "statement": "For γ ∈ [0, 1], the amplitude-damping Kraus operators E₀, E₁ satisfy E₀ᵀ E₀ + E₁ᵀ E₁ = I; the Eq. (5) Choi matrix ρ_{RB}^{(γ)} is symmetric, unit-trace and positive semidefinite; and the flagged mixture Eq. (4) has unit trace.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Propositions III.2, III.8 and Theorem III.4, single-letter one-way distillable entanglement beyond degradability",
+      "statement": "Flagged amplitude-damping mixtures, orthogonal-flag mixtures with a useless block and generalized direct-sum states satisfy D→(ρ) = D→^(1)(ρ) despite being non-degradable and non-PPT.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adKraus_complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves CPTP completeness E₀ᵀ E₀ + E₁ᵀ E₁ = I for γ ∈ [0, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_symmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves symmetry (Hermiticity) of the Eq. (5) Choi matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves unit trace of the Eq. (5) Choi matrix."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_quadForm_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Decomposes the quadratic form of ρ_{RB}^{(γ)} as a sum of two squares."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_quadForm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves positive semidefiniteness vᵀ ρ_{RB}^{(γ)} v ≥ 0 for all γ ∈ [0, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.flagged_mixture_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies unit trace of the Eq. (4) flagged mixture."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the three explicit non-degradable, non-PPT state families and their single-letter one-way distillable entanglement proofs.",
+      "boundary": "Amplitude-damping Kraus completeness, symmetry/unit-trace/PSD verification of the Eq. (5) Choi matrix and flagged-mixture normalization are proved. Less-noisy/information-dominance additivity, orthogonal-flag stability and spin-alignment entropy minimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_quadForm_eq",
+          "coverage": "partial_support",
+          "note": "Decomposes the quadratic form of ρ_{RB}^{(γ)} as a sum of two squares."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_quadForm_nonneg",
+          "coverage": "equivalent",
+          "note": "Proves positive semidefiniteness vᵀ ρ_{RB}^{(γ)} v ≥ 0 for all γ ∈ [0, 1]."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_symmetric",
+          "coverage": "equivalent",
+          "note": "Proves symmetry (Hermiticity) of the Eq. (5) Choi matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi_trace",
+          "coverage": "equivalent",
+          "note": "Proves unit trace of the Eq. (5) Choi matrix."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.adKraus_complete",
+          "coverage": "equivalent",
+          "note": "Proves CPTP completeness E₀ᵀ E₀ + E₁ᵀ E₁ = I for γ ∈ [0, 1]."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonDegDist26.flagged_mixture_trace",
+          "coverage": "equivalent",
+          "note": "Verifies unit trace of the Eq. (4) flagged mixture."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify collapse of the n → ∞ regularized one-way distillable entanglement D→(ρ) = lim (1/n) D→^(1)(ρ⊗n) to a single-letter formula.",
+      "boundary": "Only single-copy Choi matrix properties are proved; multi-copy regularized additivity theorems remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The source establishes information-theoretic additivity for one-way LOCC distillation without gate-level circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source focuses on single-letter additivity of one-way distillable entanglement without quantitative hardware or gate resource targets."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5841c23577f2fdf7c11721135acc0271769e9cff"
+  }
+}
