@@ -2,7 +2,7 @@
 
 [English](README.md) · [规划 #77](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/77) · [台账 #78](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-本仓研究可分性判据、纠缠见证和非定域性。 [论文索引](metadata/papers.json)有 310 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
+本仓研究可分性判据、纠缠见证和非定域性。 [论文索引](metadata/papers.json)有 318 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
 
 各领域仓独立构建。Qatlib 提供通用定义、算法接口与 Zoo 论文。这里保留领域论文的原文主张和证明。跨论文引用可在 Metadata 查询，其他领域仓无需安装。[可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)按需领取。
 
@@ -31,8 +31,8 @@ python3 -m venv ../QatlibQuantumEntanglement-paper-tools
 . ../QatlibQuantumEntanglement-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
 python -B scripts/fetch_papers.py --check
-python -B scripts/fetch_papers.py --list --batch 39
-python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers --batch 39
+python -B scripts/fetch_papers.py --list --batch 40
+python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers --batch 40
 ```
 
 ## 完整验收
