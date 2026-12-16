@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PureStateMath.MixedState
+public import Qatlib.Foundations.Information.States.PureStateMath.MixedState
 public import QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair
 public import QatlibQuantumEntanglement.Papers.FullBloch25.FullBlochCorrelations
 public import Mathlib.LinearAlgebra.Matrix.Kronecker

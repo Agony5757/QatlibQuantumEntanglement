@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Separable
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

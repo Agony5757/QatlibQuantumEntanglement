@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.Entanglement
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.Entanglement
 
 /-!
 # Pure two-qubit spectra in Azuma and Ban

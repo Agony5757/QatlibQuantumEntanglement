@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Lift
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Lift
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

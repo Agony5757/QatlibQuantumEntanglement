@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.ForMathlib.PseudoInverse
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.ForMathlib.PseudoInverse
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Tactic.Abel

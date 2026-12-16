@@ -1,7 +1,7 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.Entanglement
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Separable
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.Entanglement
 
 /-!
 # Normalization of separable effects

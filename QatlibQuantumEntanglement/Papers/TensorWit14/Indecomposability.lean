@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Defs
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Defs
 
 /-!
 # Indecomposability after tensor extension

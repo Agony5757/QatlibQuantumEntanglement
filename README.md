@@ -1,40 +1,50 @@
-# Quantum Entanglement
+# Quantum entanglement and nonlocality
 
-An independent Lean 4 library for separability criteria, entanglement witnesses, and nonlocal correlations.
+[简体中文](README.zh.md) · [Plan #77](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/77) · [Ledger #78](https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement/issues/78) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-The initial concept and ordinary consumer exercise the pinned Qatlib interfaces. Paper implementation records are added after formal verification.
+This library covers separability criteria, entanglement witnesses and nonlocality. The [paper index](metadata/papers.json) contains 310 records. Some cover selected results only. Each record describes its scope and open obligations.
 
-## Paper intake
+Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
 
-The [intake](workflow/intake.json) assigns 929 works to 117 paper batches.
-Batch 118 checks the completed inventory. Field and paper ordinals follow
-the original corpus. The [source roster](workflow/batch-roster.json)
-records each frozen batch's reading order, versioned originals, SHA-256
-digests, and proof targets.
+## Using a result
 
-Use the [repository issues](https://github.com/Agony5757/QatlibQuantumEntanglement/issues) for the full plan,
-active batch, and verification receipts.
+Install [elan](https://github.com/leanprover/elan) and work in the repository root. Use the pinned [Lean toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json). The only direct package dependency is [Qatlib](https://github.com/quantum-atlas-ai/qatlib).
 
-```bash
-batch=39
-python3 -B scripts/fetch_papers.py --check
-python3 -B scripts/fetch_papers.py --list --batch "$batch"
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --download paper-cache --batch "$batch"
+```sh
+python3 -B scripts/check.py plan --target QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
+python3 -B scripts/check.py cache --target QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
+lake build +QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
 ```
 
-Set `batch` to the desired batch number. The downloader uses
-`qatlas parser <version> -o <directory>` and can retrieve the same PDF
-from its fixed arXiv URL. Each successful download must match the recorded
-SHA-256. Raw PDFs belong in the local cache. The source receipts are kept in
-[`workflow/source-receipts/`](workflow/source-receipts/).
+```lean
+import QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
+```
 
-## Verification
+[Consumer example](verification/B21Batch01Consumer.lean) · For a normalized two-qubit pure state, the determinant after partial transposition is minus the fourth power of half the concurrence.
 
-Lean 4.35.0 and the Qatlib revision are recorded in
-[`workflow/baseline.json`](workflow/baseline.json). The read-only GitHub Actions
-workflow builds the library, audits its axiom closure, evaluates the ordinary
-consumer and compares generated Metadata v4. The source and proof checks run
-independently.
+## Pinned papers
+
+The [source roster](workflow/batch-roster.json) records the selected editions. From the repository root, use Python 3.11 or later to list and download the same selection. The downloader verifies SHA-256 digests.
+
+```sh
+python3 -m venv ../QatlibQuantumEntanglement-paper-tools
+. ../QatlibQuantumEntanglement-paper-tools/bin/activate
+python -m pip install 'qatlas-cli==0.34.0'
+python -B scripts/fetch_papers.py --check
+python -B scripts/fetch_papers.py --list --batch 39
+python -B scripts/fetch_papers.py --download ../QatlibQuantumEntanglement-papers --batch 39
+```
+
+## Full verification
+
+The first build also prepares locked upstream dependencies. For library-wide verification, use the commands below. The full set of checks is in [GitHub Actions](.github/workflows/verify.yml).
+
+```sh
+python3 -B scripts/check.py lint
+python3 -B scripts/check.py cache
+lake build
+python3 -B scripts/check.py audit
+lake --no-build lean verification/B21Batch01Consumer.lean
+```
+
+[Upstream pins](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)

@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.ChannelTheory.Stinespring.ShadowEstimator
+public import Qatlib.Concepts.Information.Channels.ChannelTheory.Stinespring.ShadowEstimator
 public import QatlibQuantumEntanglement.Concepts.Separability.PptPairing
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Tactic.FinCases

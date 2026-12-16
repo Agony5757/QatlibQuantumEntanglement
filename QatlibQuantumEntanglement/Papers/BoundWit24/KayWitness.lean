@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
-public import Qatlib.Foundations.PureStateMath.Qubit
+public import Qatlib.Foundations.Information.States.PureStateMath.Qubit
 
 /-!
 # The Kay witness expectation

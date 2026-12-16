@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.Decomposable
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.PPTSubtraction
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.PPTSubtraction
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Linarith

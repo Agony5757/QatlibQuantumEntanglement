@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.EntanglementDefs
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.EntanglementDefs
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

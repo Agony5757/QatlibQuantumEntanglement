@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Defs
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Defs
 public import Mathlib.Logic.Embedding.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

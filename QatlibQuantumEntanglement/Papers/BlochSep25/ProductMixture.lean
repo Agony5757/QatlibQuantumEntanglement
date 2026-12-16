@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
-public import Qatlib.Concepts.FiniteLocc.LOCCProgram.LocalUnitaryDiscard
+public import Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.LocalUnitaryDiscard
 
 /-!
 # Mixtures with a pure product state

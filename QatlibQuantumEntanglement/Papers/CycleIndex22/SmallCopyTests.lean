@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.MonteCarloMean.FinDistBounds.ProjectiveMoment
+public import Qatlib.Concepts.Search.Amplitude.MonteCarloMean.FinDistBounds.ProjectiveMoment
 import Mathlib.Tactic.Ring
 
 /-!

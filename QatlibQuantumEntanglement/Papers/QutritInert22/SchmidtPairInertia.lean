@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Lift
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Lift
 public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum

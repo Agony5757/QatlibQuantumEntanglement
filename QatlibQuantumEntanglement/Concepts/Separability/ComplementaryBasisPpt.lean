@@ -1,8 +1,8 @@
 module
 
 public import QatlibQuantumEntanglement.Concepts.Separability.ComplementaryBasis
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Defs
-public import Qatlib.Foundations.PureStateMath.BornBridge.RepresentationBridge
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Defs
+public import Qatlib.Foundations.Information.States.PureStateMath.BornBridge.RepresentationBridge
 
 /-!
 # Partial transposes of complementary-pair mixtures

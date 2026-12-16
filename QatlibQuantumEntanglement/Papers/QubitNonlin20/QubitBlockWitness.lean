@@ -1,7 +1,7 @@
 module
 
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Lift
-public import Qatlib.Foundations.PPTMatrix.OperatorCones.Separable
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Lift
+public import Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Separable
 import QatlibQuantumEntanglement.Concepts.Separability.XBlocks
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith

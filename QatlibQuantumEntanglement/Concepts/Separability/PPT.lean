@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.Entanglement.Separability.EntanglementSeparability
+public import Qatlib.Concepts.Information.Entropy.Entanglement.Separability.EntanglementSeparability
 
 /-!
 # Separability
