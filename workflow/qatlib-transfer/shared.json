@@ -1,0 +1,154 @@
+{
+  "Qatlib.Concepts.Entanglement.Separability.EntanglementLOCC.loccBits_stepA": {
+    "module": "Qatlib.Concepts.Information.Entropy.Entanglement.Separability.EntanglementLOCC",
+    "file": "Qatlib/Concepts/Information/Entropy/Entanglement/Separability/EntanglementLOCC.lean",
+    "statement": "theorem loccBits_stepA : ∀ (D E n : ℕ) (ks : Fin n → Qatlib.Foundations.PureStateMath.Operator D)\n  (next : Fin n → Qatlib.Concepts.FiniteLocc.LOCCProgram.LoccProtocol D E),\n  Qatlib.Concepts.FiniteLocc.LOCCProgram.LoccBits\n      (Qatlib.Concepts.FiniteLocc.LOCCProgram.LoccProtocol.stepA n ks next) =\n    Qatlib.Concepts.Entanglement.Separability.EntanglementLOCCDefs.outcomeCostBits n +\n      Finset.univ.sup fun i => Qatlib.Concepts.FiniteLocc.LOCCProgram.LoccBits (next i)",
+    "statement_sha256": "e419fe2c294228d1d6da5551634b238dd68a83dff41c3da471b20e1ffd059193",
+    "note": "The bit cost of a left-local protocol step is its outcome cost plus the largest bit cost\namong its continuations.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.FiniteLocc.LOCCProgram.g1": {
+    "module": "Qatlib.Concepts.Information.Entropy.FiniteLocc.LOCCProgram.Entanglement",
+    "file": "Qatlib/Concepts/Information/Entropy/FiniteLocc/LOCCProgram/Entanglement.lean",
+    "statement": "theorem g1 : (∀ (D E : ℕ) (ψ : Qatlib.Foundations.PureStateMath.QState (Fin D × Fin E)),\n    Qatlib.Foundations.PureStateMath.Normalized ψ →\n      ∃ r c u v,\n        (∀ (i : Fin r), 0 ≤ c i) ∧\n          (∀ (i j : Fin r), Qatlib.Foundations.PureStateMath.Inner (u i) (u j) = if i = j then 1 else 0) ∧\n            (∀ (i j : Fin r), Qatlib.Foundations.PureStateMath.Inner (v i) (v j) = if i = j then 1 else 0) ∧\n              ψ = ∑ i, ↑(c i) • Qatlib.Foundations.PureStateMath.TensorState (u i) (v i) ∧\n                ∑ i, c i * c i = 1 ∧\n                  Qatlib.Foundations.PureStateMath.PartialTrace\n                        (Qatlib.Foundations.PureStateMath.Reflection.outerProduct ψ) =\n                      ∑ i, ↑(c i * c i) • Qatlib.Foundations.PureStateMath.Reflection.outerProduct (u i) ∧\n                    Qatlib.Concepts.FiniteLocc.LOCCProgram.schmidtRank ψ = {i | c i ≠ 0}.ncard) ∧\n  (∀ (D E : ℕ) (ψ : Qatlib.Foundations.PureStateMath.QState (Fin D × Fin E)),\n      Qatlib.Concepts.FiniteLocc.LOCCProgram.IsProductState ψ ↔\n        Qatlib.Concepts.FiniteLocc.LOCCProgram.schmidtRank ψ ≤ 1) ∧\n    (∀ (s : Bool × Bool),\n        Qatlib.Foundations.PureStateMath.Normalized (Qatlib.Concepts.FiniteLocc.LOCCProgram.bell s) ∧\n          Qatlib.Concepts.FiniteLocc.LOCCProgram.IsEntangled (Qatlib.Concepts.FiniteLocc.LOCCProgram.bell s) ∧\n            Qatlib.Foundations.PureStateMath.PartialTrace\n                (Qatlib.Foundations.PureStateMath.Reflection.outerProduct\n                  (Qatlib.Concepts.FiniteLocc.LOCCProgram.bell s)) =\n              (1 / 2) • 1) ∧\n      (∀ (D E : ℕ),\n          D = 0 ∨ E = 0 →\n            ∀ (ψ : Qatlib.Foundations.PureStateMath.QState (Fin D × Fin E)),\n              ¬Qatlib.Foundations.PureStateMath.Normalized ψ) ∧\n        ∀ (ψ : Qatlib.Foundations.PureStateMath.QState (Fin 1 × Fin 1)),\n          Qatlib.Foundations.PureStateMath.Normalized ψ → Qatlib.Concepts.FiniteLocc.LOCCProgram.IsProductState ψ",
+    "statement_sha256": "86d17f18558c17db76368e1558e4678cc12278b3f2d53d6b3f98ba791070291b",
+    "note": "Normalized bipartite vectors possess Schmidt decompositions with normalized squared\ncoefficients, the stated marginal, and the stated rank count, as in [Wilde, Theorem\n3.8.1][Wilde2017]. This also establishes the product-state rank criterion, the Bell-state\nproperties, and the zero- and one-dimensional boundary cases; see [Nielsen1999].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.HasSchmidtNumberLE.sum": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.SchmidtNumber",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/SchmidtNumber.lean",
+    "statement": "theorem sum : ∀ {κ : Type u_1} {n : Type u_3} [inst : Fintype n] {ι : Type u_5} (s : Finset ι) {k : ℕ}\n  {X : ι → Matrix (κ × n) (κ × n) ℂ},\n  (∀ i ∈ s, Qatlib.Foundations.PPTMatrix.OperatorCones.HasSchmidtNumberLE k (X i)) →\n    Qatlib.Foundations.PPTMatrix.OperatorCones.HasSchmidtNumberLE k (∑ i ∈ s, X i)",
+    "statement_sha256": "5c7990ef43de8eda522b5045018ca74e20a0d2e311d2da2a088e7349fbea15d8",
+    "note": "Establishes `HasSchmidtNumberLE.sum`: `HasSchmidtNumberLE k (∑ i ∈ s, X i)`, for the stated parameters.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable.of_schmidtNumber_eq_one": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.SchmidtFacts",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/SchmidtFacts.lean",
+    "statement": "theorem of_schmidtNumber_eq_one : ∀ {κ : Type u_1} {n : Type u_2} [Fintype κ] [inst : Fintype n] {X : Matrix (κ × n) (κ × n) ℂ},\n  Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtNumber X = 1 →\n    Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable X",
+    "statement_sha256": "c081ff7600172edc420e988dcdf882d723fa8dde6d6c1d7f1f59078079a512d3",
+    "note": "`SN(X) = 1` implies that `X` is separable.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.ManuscriptGB.isSeparable_equal_diagonal_by_svd_and_eigenbasis": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.GurvitsBarnumSVD",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/GurvitsBarnumSVD.lean",
+    "statement": "theorem isSeparable_equal_diagonal_by_svd_and_eigenbasis : ∀ {n : Type u_1} [Fintype n] [DecidableEq n] (D Y : Matrix n n ℂ),\n  (Qatlib.Foundations.PPTMatrix.OperatorCones.qubitBlocks D Y Y.conjTranspose D).PosSemidef →\n    Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n      (Qatlib.Foundations.PPTMatrix.OperatorCones.qubitBlocks D Y Y.conjTranspose D)",
+    "statement_sha256": "44d4eaac19dd3347ccf9e989fa4912fcb9685fddff6707cbf5382fc48c01b4be",
+    "note": "Lemma2 with its actual Eq.(5) and Eq.(6) proof dependencies.\nSingular D is handled by support normalization and extension on the kernel;\nno invertibility, positive dimension, or normalization hypothesis is added.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.coeffMatrix_kronecker_mulVec": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.SchmidtNumber",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/SchmidtNumber.lean",
+    "statement": "theorem coeffMatrix_kronecker_mulVec : ∀ {κ : Type u_1} {κ' : Type u_2} {n : Type u_3} {n' : Type u_4} [inst : Fintype κ] [inst_1 : Fintype n]\n  (L : Matrix κ' κ ℂ) (K : Matrix n' n ℂ) (v : κ × n → ℂ),\n  Qatlib.Foundations.PPTMatrix.OperatorCones.coeffMatrix ((Matrix.kroneckerMap (fun x1 x2 => x1 * x2) L K).mulVec v) =\n    L * Qatlib.Foundations.PPTMatrix.OperatorCones.coeffMatrix v * K.transpose",
+    "statement_sha256": "9ea36002b129d76bf275b673cf067186c69cb19c1c7b4516270a43d204c67522",
+    "note": "The coefficient matrix of `(L ⊗ K) v` is `L V Kᵀ`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.hasSchmidtNumberLE_of_compression": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.Lift",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/Lift.lean",
+    "statement": "theorem hasSchmidtNumberLE_of_compression : ∀ {κ : Type u_1} {n : Type u_2} [inst : Fintype κ] [DecidableEq κ] [inst_2 : Fintype n] [inst_3 : DecidableEq n]\n  {S : Matrix (κ × n) (κ × n) ℂ} {V : Matrix κ (Fin 2) ℂ},\n  S.PosSemidef →\n    V.conjTranspose * V = 1 →\n      (∃ N a b,\n          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) V 1).conjTranspose * S *\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) V 1 =\n            ∑ i,\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Qatlib.Foundations.PPTMatrix.OperatorCones.pureState (a i))\n                (Qatlib.Foundations.PPTMatrix.OperatorCones.pureState (b i))) →\n        Qatlib.Foundations.PPTMatrix.OperatorCones.HasSchmidtNumberLE (Fintype.card κ - 1) S",
+    "statement_sha256": "ade8ab53b30e7ecd4e2239c198d71930c0bfda11b7096c6d8dbd901851119b3f",
+    "note": "**Lifting lemma, isometry form.** If the compression of a positive operator `S` on\n`ℂ^κ ⊗ ℂ^n` by an isometry `V ⊗ 1`, `V : ℂ² → ℂ^κ`, is a sum of pure product operators, then `S`\nis a sum of pure operators of Schmidt rank at most `|κ| - 1`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.isSeparable_qubitBlocks_of_posSemidef": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.GurvitsBarnum",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/GurvitsBarnum.lean",
+    "statement": "theorem isSeparable_qubitBlocks_of_posSemidef : ∀ {n : Type u_1} [Fintype n] [DecidableEq n] (D Y : Matrix n n ℂ),\n  (Qatlib.Foundations.PPTMatrix.OperatorCones.qubitBlocks D Y Y.conjTranspose D).PosSemidef →\n    Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n      (Qatlib.Foundations.PPTMatrix.OperatorCones.qubitBlocks D Y Y.conjTranspose D)",
+    "statement_sha256": "4dc3b4bad26a6ed13bb15e3bb674793fa10ce2964192a5390b480615a0d824a7",
+    "note": "**Lemma 2** (Gurvits–Barnum 2002, Proposition 1).",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.mulVec_eq_zero_of_posSemidef_fromBlocks": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.ForMathlib.PseudoInverse",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/ForMathlib/PseudoInverse.lean",
+    "statement": "theorem mulVec_eq_zero_of_posSemidef_fromBlocks : ∀ {m : Type u_1} {n : Type u_2} [Fintype m] [DecidableEq m] [inst : Fintype n] [DecidableEq n] {A : Matrix m m ℂ}\n  {B : Matrix m n ℂ} {C : Matrix n n ℂ},\n  (Matrix.fromBlocks A B B.conjTranspose C).PosSemidef → ∀ (z : n → ℂ), C.mulVec z = 0 → B.mulVec z = 0",
+    "statement_sha256": "8d15f0e283a5a1596637704d3c12719c9333b30a2d0384cb78fade0e4d2495b4",
+    "note": "In a positive semidefinite block matrix, the kernel of the corner `C` is contained in the\nkernel of the off-diagonal block `B`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.posSemidef_fromBlocks_pinv": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.ForMathlib.PseudoInverse",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/ForMathlib/PseudoInverse.lean",
+    "statement": "theorem posSemidef_fromBlocks_pinv : ∀ {m : Type u_1} {n : Type u_2} [Fintype m] [DecidableEq m] [inst : Fintype n] [inst_1 : DecidableEq n]\n  {A : Matrix m m ℂ} {B : Matrix m n ℂ} {C : Matrix n n ℂ},\n  (Matrix.fromBlocks A B B.conjTranspose C).PosSemidef →\n    C.PosSemidef ∧\n      B * (C * Qatlib.Foundations.PPTMatrix.OperatorCones.pinv C) = B ∧\n        (A - B * Qatlib.Foundations.PPTMatrix.OperatorCones.pinv C * B.conjTranspose).PosSemidef",
+    "statement_sha256": "49fc5367580ed4d3498df59d7f2a2f26c380eb952a8f17528ed9772f37058715",
+    "note": "**Albert's lemma**: a positive semidefinite block matrix has a positive semidefinite corner\n`C`, its off-diagonal block is supported on the range of `C`, and the generalized Schur\ncomplement of `C` is positive semidefinite.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtNumber_le_min_card": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.SchmidtFacts",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/SchmidtFacts.lean",
+    "statement": "theorem schmidtNumber_le_min_card : ∀ {κ : Type u_1} {n : Type u_2} [inst : Fintype κ] [inst_1 : Fintype n] {X : Matrix (κ × n) (κ × n) ℂ},\n  X.PosSemidef → Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtNumber X ≤ min (Fintype.card κ) (Fintype.card n)",
+    "statement_sha256": "90e9b8e4230ceca6b8e85dd1f62b520ab1e9e8578ba72cd993f139044bb5037d",
+    "note": "Establishes `schmidtNumber_le_min_card`: `schmidtNumber X ≤ min (Fintype.card κ) (Fintype.card n)`, for the stated parameters.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtNumber_zero": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.SchmidtNumber",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/SchmidtNumber.lean",
+    "statement": "theorem schmidtNumber_zero : ∀ {κ : Type u_1} {n : Type u_3} [inst : Fintype n], Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtNumber 0 = 0",
+    "statement_sha256": "260883a5a7511f3d552b3c854e9b2f098a056a9108f0d850c9ce8de2aab49455",
+    "note": "The convention `SN(0) = 0`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtRank_kronecker_mulVec_le": {
+    "module": "Qatlib.Foundations.Information.Entropy.PPTMatrix.OperatorCones.SchmidtNumber",
+    "file": "Qatlib/Foundations/Information/Entropy/PPTMatrix/OperatorCones/SchmidtNumber.lean",
+    "statement": "theorem schmidtRank_kronecker_mulVec_le : ∀ {κ : Type u_1} {κ' : Type u_2} {n : Type u_3} {n' : Type u_4} [inst : Fintype κ] [inst_1 : Fintype n]\n  [inst_2 : Fintype n'] (L : Matrix κ' κ ℂ) (K : Matrix n' n ℂ) (v : κ × n → ℂ),\n  Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtRank ((Matrix.kroneckerMap (fun x1 x2 => x1 * x2) L K).mulVec v) ≤\n    Qatlib.Foundations.PPTMatrix.OperatorCones.schmidtRank v",
+    "statement_sha256": "2620ec63faa3a573fac4acba77fa2a7f1c8f86d074c033429e7ee90e89deec57",
+    "note": "Local linear maps cannot increase Schmidt rank.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.PPTCompose26.Composition.IsSeparable.posSemidef_partialTransposeRef": {
+    "module": "Qatlib.Papers.PPTCompose26.Composition.NonTrivial",
+    "file": "Qatlib/Papers/PPTCompose26/Composition/NonTrivial.lean",
+    "statement": "theorem posSemidef_partialTransposeRef : ∀ {κ : Type u_1} {n : Type u_2} [Finite κ] [Finite n] {X : Matrix (κ × n) (κ × n) ℂ},\n  Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable X →\n    (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef X).PosSemidef",
+    "statement_sha256": "458c388fa467410f65bb416170c116d47b249e92264362b85edec2c87fe13e6f",
+    "note": "Separable operators have positive partial transpose.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.PPTCompose26.Composition.exists_short_composition_not_isEntanglementBreaking": {
+    "module": "Qatlib.Papers.PPTCompose26.Composition.NonTrivial",
+    "file": "Qatlib/Papers/PPTCompose26/Composition/NonTrivial.lean",
+    "statement": "theorem exists_short_composition_not_isEntanglementBreaking : ∀ (d : ℕ),\n  2 ≤ d →\n    ∃ L,\n      L.length ≤ 2 * (d - 1) ∧\n        (∀ φ ∈ L, Qatlib.Foundations.PPTMatrix.OperatorCones.IsPPTMap φ) ∧\n          ¬Qatlib.Foundations.PPTMatrix.OperatorCones.IsEntanglementBreaking\n              (Qatlib.Foundations.PPTMatrix.OperatorCones.compList L)",
+    "statement_sha256": "5772620bffbfb64e7b3c66857eba45910de334d4958b3676828e186adc4e6f88",
+    "note": "For `d ≥ 2`, some composition of at most `2(d-1)` PPT maps on `M_d` (the empty composition) is\nnot entanglement breaking.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.PPTCompose26.Composition.not_isEntanglementBreaking_id": {
+    "module": "Qatlib.Papers.PPTCompose26.Composition.NonTrivial",
+    "file": "Qatlib/Papers/PPTCompose26/Composition/NonTrivial.lean",
+    "statement": "theorem not_isEntanglementBreaking_id : ∀ (d : ℕ), 2 ≤ d → ¬Qatlib.Foundations.PPTMatrix.OperatorCones.IsEntanglementBreaking LinearMap.id",
+    "statement_sha256": "3e9e9c3d28581f4841eacd7c3bd83ee3f2fab67f29b54b52bd75fa24e1281c78",
+    "note": "The identity map on `M_d`, `d ≥ 2`, is not entanglement breaking.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.PPTCompose26.Composition.not_isSeparable_bell": {
+    "module": "Qatlib.Papers.PPTCompose26.Composition.NonTrivial",
+    "file": "Qatlib/Papers/PPTCompose26/Composition/NonTrivial.lean",
+    "statement": "theorem not_isSeparable_bell : ∀ (d : ℕ),\n  2 ≤ d →\n    ¬Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n        (Qatlib.Foundations.PPTMatrix.OperatorCones.pureState (Qatlib.Papers.PPTCompose26.Composition.bellVec d))",
+    "statement_sha256": "92b42c8b1bef134960bccfdcff0acdca75b4f74e724d9bca87d880ea61110310",
+    "note": "The maximally entangled operator on `ℂ² ⊗ ℂ^d`, `d ≥ 2`, is not separable.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.PPTCompose26.Composition.partialTransposeRef_kronecker": {
+    "module": "Qatlib.Papers.PPTCompose26.Composition.NonTrivial",
+    "file": "Qatlib/Papers/PPTCompose26/Composition/NonTrivial.lean",
+    "statement": "theorem partialTransposeRef_kronecker : ∀ {κ : Type u_1} {n : Type u_2} (A : Matrix κ κ ℂ) (B : Matrix n n ℂ),\n  Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B) =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A.transpose B",
+    "statement_sha256": "11003e932835798a51c014fbcf85ec319c47f209f52917bd0a512fda66a3c7b3",
+    "note": "Establishes `partialTransposeRef_kronecker`: `partialTransposeRef (A ⊗ₖ B) = Aᵀ ⊗ₖ B`, for the stated parameters.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.PPTCompose26.Composition.partialTransposeRef_sum": {
+    "module": "Qatlib.Papers.PPTCompose26.Composition.NonTrivial",
+    "file": "Qatlib/Papers/PPTCompose26/Composition/NonTrivial.lean",
+    "statement": "theorem partialTransposeRef_sum : ∀ {κ : Type u_1} {n : Type u_2} {ι : Type u_3} (s : Finset ι) (X : ι → Matrix (κ × n) (κ × n) ℂ),\n  Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef (∑ i ∈ s, X i) =\n    ∑ i ∈ s, Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef (X i)",
+    "statement_sha256": "f95447ee0e74c24223118a51641c08fca30dee3660ec02a91f0ee968679bfc9a",
+    "note": "Establishes `partialTransposeRef_sum`: `partialTransposeRef (∑ i ∈ s, X i) = ∑ i ∈ s, partialTransposeRef (X i)`, for the stated parameters.",
+    "note_source": "docstring"
+  }
+}
