@@ -105,6 +105,7 @@ public import QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates
 public import QatlibQuantumEntanglement.Papers.CvBellCtx26.FiniteBinning
 public import QatlibQuantumEntanglement.Papers.CvFilter21.FilteredRealignment
 public import QatlibQuantumEntanglement.Papers.CvNetwork25.QuasiprobabilitySpectrum
+public import QatlibQuantumEntanglement.Papers.CvScissors18.ScissorsUpdate
 public import QatlibQuantumEntanglement.Papers.CvqnnWitness25.KerrCutoff
 public import QatlibQuantumEntanglement.Papers.CycleIndex22.SmallCopyTests
 public import QatlibQuantumEntanglement.Papers.DataTsirel11.BiasTsirelsonBound
@@ -293,7 +294,6 @@ public import QatlibQuantumEntanglement.Papers.QecSelfHard24.TiltedCodewordAmpli
 public import QatlibQuantumEntanglement.Papers.QftChsh24.GaussianWeylCorrelations
 public import QatlibQuantumEntanglement.Papers.QuantInflat19.InflationProjectionRules
 public import QatlibQuantumEntanglement.Papers.QuantumBell19.AngularFourCycles
-public import QatlibQuantumEntanglement.Papers.CvScissors18.ScissorsUpdate
 public import QatlibQuantumEntanglement.Papers.QubitGraph18.GraphPhaseStabilizer
 public import QatlibQuantumEntanglement.Papers.QubitNonlin20.QubitBlockWitness
 public import QatlibQuantumEntanglement.Papers.QuditGraph22.FiniteWeylPhase
