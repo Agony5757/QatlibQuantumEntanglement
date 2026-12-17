@@ -1,0 +1,58 @@
+{
+  "paper_id": "DualNonEnt23",
+  "source_sha256": "70496d9e6fac7b6884a34199217230b3da0b6dbf6f888e5ea45155f0e7104c37",
+  "library_commit": "0ced082632143d7c9547338bd464a274a7051899",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Theorem 1 Eqs. (7)–(8), DNE/ADNE distillable entanglement": ["c001"],
+      "Eqs. (9)–(12), one-shot bounds and separable hypothesis testing": ["c002"],
+      "Theorem 2 Eqs. (13)–(14), entanglement cost": ["c003"],
+      "Theorem 3 Eqs. (15)–(17), antisymmetric-state entropic separation": ["c004"],
+      "Eqs. (18)–(19), irreversibility and operational measurement separation": ["c005"]
+    },
+    "checks": {
+      "c001": {"test": "The finite trace-adjoint identity checks the Heisenberg definition, but the regularized Piani formula and faithful positive rate require the supplementary asymptotic argument and remain open.", "errata": []},
+      "c002": {"test": "Eq. (10) retains the one-shot error ε, generated-entanglement budget η and the asymmetric +η+1 correction. No missing quantifier was identified; the operational sandwich is not proved by the adjoint identity.", "errata": []},
+      "c003": {"test": "The DNE equality is with NE cost, whereas the regularized relative-entropy formula is for ADNE/ANE. These classes are kept distinct in the open obligation.", "errata": []},
+      "c004": {"test": "The upper bound tends to zero while the lower bound is constant; d≥13 is a sufficient printed separation threshold, not a claim about every smaller dimension. No finite-dimensional instance is promoted to the asymptotic theorem.", "errata": []},
+      "c005": {"test": "Eq. (18) concerns cost exceeding distillable entanglement and Eq. (19) concerns NE exceeding DNE. The directions and the sufficiently-large-d quantifier were preserved; neither is formalized.", "errata": []}
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify the DNE adjoint, entropic formulas and antisymmetric-state separation.",
+      "boundary": "Only the finite-dimensional one- and two-Kraus trace adjoints are proved. Every operational and entropic main theorem remains open.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.DualNonEnt23.trace_kraus_adjoint": {"coverage": "partial_support", "note": "Proves the trace-pairing definition used by DNE, not the rate formula."},
+          "QatlibQuantumEntanglement.Papers.DualNonEnt23.trace_two_kraus_adjoint": {"coverage": "partial_support", "note": "Checks additivity of the finite trace adjoint."}
+        }},
+        "c002": {"core": false, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c005": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "asymptotic": {
+      "target": "Verify regularized distillation, dilution and antisymmetric-state asymptotics.",
+      "boundary": "No regularization, limit or asymptotic operational result is formalized.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c005": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "circuit": {"reason": "The paper is an operational resource-theory analysis without a gate-level circuit target.", "claims": {}},
+    "resource": {
+      "target": "Verify operational distillation rates, entanglement costs and measurement advantages.",
+      "boundary": "The finite adjoint is mathematical support only; all operational resource claims remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c002": {"core": false, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c005": {"core": true, "extent": "open", "evidence": {}}
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "paper_id": "TwoStageQkd24",
+  "source_sha256": "a713a11108e9978a40ba20d0fdb74f7ed5e87c573683155c018a5c209c3005ff",
+  "library_commit": "0ced082632143d7c9547338bd464a274a7051899",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§II C and Fig. 3, repetition-code AD and CNOT equivalence": ["c001"],
+      "§III Protocols 3–4, §IV A–B and Appendix C, ED+AD enumeration and key rates": ["c002"],
+      "§IV C, six-state and BB84 critical QBER bounds": ["c003"],
+      "§IV C.3 and Fig. 7, finite-round mutual information and resources": ["c004"]
+    },
+    "checks": {
+      "c001": {"test": "Independent N-bit blocks accept on the all-correct/all-flipped branches with probability p^N+(1-p)^N. For N=2 and 1/2<p<1 the conditional error strictly decreases. These identities support but do not replace the CNOT/measurement commutation proof.", "errata": []},
+      "c002": {"test": "Eq. (2) retains the pED pAD/(mn) efficiency prefactor and max{·,0}. The finite acceptance normalization is checked; enumeration optimality, asymptotic key rates and DEJMPS comparisons remain open.", "errata": []},
+      "c003": {"test": "The AD-only and ED+AD QBER bounds have different noise and attack assumptions. No numerical improvement is treated as a general security proof; all critical-QBER claims remain open.", "errata": []},
+      "c004": {"test": "Finite repeat-until-success normalization is consistent with independent rounds. It does not compute the mutual-information curves or establish an asymptotic limit, so the finite key-rate/resource analysis remains open.", "errata": []}
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify repetition-code statistics, ED+AD key-rate formulas and QBER bounds.",
+      "boundary": "Acceptance, conditional error and finite-round normalization are proved. CNOT equivalence, enumeration, key rates and QBER bounds remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptanceProbability_two": {"coverage": "equivalent", "note": "Derives the exact two-bit acceptance formula."},
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.conditionalError_mem": {"coverage": "partial_support", "note": "Proves the conditional error lies in [0,1)."},
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.conditionalError_two_lt": {"coverage": "restricted", "note": "Proves two-bit error reduction, not the CNOT equivalence."},
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptance_add_failure": {"coverage": "partial_support", "note": "Checks per-round normalization."}
+        }},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": false, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptance_add_failure": {"coverage": "partial_support", "note": "Checks per-round normalization."}
+        }}
+      }
+    },
+    "asymptotic": {
+      "target": "Verify asymptotic ED+AD key rates and critical-QBER improvements.",
+      "boundary": "Finite acceptance identities are not asymptotic key-rate or security proofs.",
+      "claims": {
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "circuit": {
+      "target": "Verify CNOT-only ED+AD equivalence and Clifford enumeration.",
+      "boundary": "Repetition statistics are proved without a gate-level CNOT or Clifford model; enumeration remains open.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptanceProbability_pos": {"coverage": "partial_support", "note": "Checks the acceptance branch is nonzero."},
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.conditionalError_two_lt": {"coverage": "restricted", "note": "Proves the statistical repetition-code improvement only."}
+        }},
+        "c002": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "resource": {
+      "target": "Verify finite and asymptotic distillation resource requirements and key rates.",
+      "boundary": "Nonzero acceptance and per-round normalization are checked; copy counts, mutual information, QBER and key-rate resource bounds remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptanceProbability_pos": {"coverage": "partial_support", "note": "Proves positive acceptance but no quantum-memory bound."},
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptance_add_failure": {"coverage": "partial_support", "note": "Checks per-round probability normalization."}
+        }},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": false, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.TwoStageQkd24.acceptance_add_failure": {"coverage": "partial_support", "note": "Checks per-round probability normalization."}
+        }}
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "paper_id": "MubBound13",
+  "source_sha256": "436c61b6f039c118b33db84318694efcbee5b8d42128680d81373885da37883c",
+  "library_commit": "0ced082632143d7c9547338bd464a274a7051899",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§4 Eqs. (10)–(11) and Fig. 1, MUB detection in the magic-simplex family": ["c001"]
+    },
+    "checks": {
+      "c001": {"test": "The Fourier overlap is exactly 1/d in every finite nonzero dimension. The necessity of a complete MUB set is stated only for tested prime and prime-power dimensions through d=9, and d=6 has only three known MUBs in the cited construction; no universal necessity theorem is inferred. The general MUB separability bound and multipartite geometry are cited prior work and excluded from the original Claim denominator.", "errata": []}
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify MUB detection of PPT-bound entanglement in the printed magic-simplex family.",
+      "boundary": "The general Fourier overlap and its d=2,3 instances are proved. Positivity, PPT regions, magic-simplex detection and the tested complete-set necessity remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap": {"coverage": "partial_support", "note": "Proves the MUB definition used by the criterion, not the entanglement classification."},
+          "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap_two": {"coverage": "partial_support", "note": "Checks the d=2 overlap."},
+          "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap_three": {"coverage": "partial_support", "note": "Checks the d=3 overlap relevant to the experiment."}
+        }}
+      }
+    },
+    "asymptotic": {"reason": "The paper compares finite dimensions and particle numbers without an asymptotic rate claim.", "claims": {}},
+    "circuit": {"reason": "MUB measurements are observables in the theoretical criterion, with no gate-level circuit result claimed.", "claims": {}},
+    "resource": {"reason": "No independent distillation rate or resource-cost bound is contributed; cited multipartite distillation results are outside the original Claim population.", "claims": {}}
+  }
+}

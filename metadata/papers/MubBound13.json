@@ -1,0 +1,95 @@
+{
+  "authors": [
+    "Beatrix C. Hiesmayr",
+    "Wolfgang Löffler"
+  ],
+  "year": "2014",
+  "cite_key": "HiesmayrLoffler2014MubBound",
+  "summary": "Application of the mutually-unbiased-bases correlation criterion to PPT-bound entanglement in bipartite and multipartite magic simplices.",
+  "id": "MubBound13",
+  "title": "Mutually Unbiased Bases and Bound Entanglement",
+  "arxiv_id": "1309.2271",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1309.2271v1",
+    "version": "v1",
+    "sha256": "436c61b6f039c118b33db84318694efcbee5b8d42128680d81373885da37883c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4 Eqs. (10)–(11) and Fig. 1, magic-simplex MUB detection",
+      "statement": "Within the printed magic-simplex family, the complete MUB criterion I_(d+1) > 2 detects PPT-bound entangled states; for the tested prime and prime-power dimensions through d = 9 the authors find such detections only with a complete set of d+1 MUBs, while three known MUBs in d = 6 give no detection.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the general computational/Fourier MUB overlap identity used by the criterion."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the qubit instance."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap_three",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks the qutrit instance used in the reported bound-entanglement experiment."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1088/0031-8949/2014/t160/014017",
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify MUB detection of PPT-bound entanglement in the printed magic-simplex family.",
+      "boundary": "The general Fourier overlap and its d=2,3 instances are proved. Positivity, PPT regions, magic-simplex detection and the tested complete-set necessity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap",
+          "coverage": "partial_support",
+          "note": "Proves the MUB definition used by the criterion, not the entanglement classification."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap_three",
+          "coverage": "partial_support",
+          "note": "Checks the d=3 overlap relevant to the experiment."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MubBound13.mub_overlap_two",
+          "coverage": "partial_support",
+          "note": "Checks the d=2 overlap."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper compares finite dimensions and particle numbers without an asymptotic rate claim."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "MUB measurements are observables in the theoretical criterion, with no gate-level circuit result claimed."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent distillation rate or resource-cost bound is contributed; cited multipartite distillation results are outside the original Claim population."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0ced082632143d7c9547338bd464a274a7051899"
+  }
+}

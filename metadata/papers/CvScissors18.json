@@ -1,0 +1,158 @@
+{
+  "authors": [
+    "Kaushik P. Seshadreesan",
+    "Hari Krovi",
+    "Saikat Guha"
+  ],
+  "year": "2019",
+  "cite_key": "SeshadreesanEtAl2019QuantumScissors",
+  "summary": "Finite quantum-scissors output and success probabilities, Gaussian RCI lower bounds and loss-channel distillation tradeoffs.",
+  "id": "CvScissors18",
+  "title": "Continuous-variable entanglement distillation over a pure loss channel with multiple quantum scissors",
+  "arxiv_id": "1812.00355",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1812.00355v2",
+    "version": "v2",
+    "sha256": "4cfc1a6bea4832b2ac3e494cd698b278480c5f231c7575a765b885662e9efbf6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eq. (2), §III A–B Eqs. (3)–(6) and Appendices A–C",
+      "statement": "A quantum scissors truncates and amplifies an arbitrary input as α0|0⟩+α1|1⟩+⋯ ↦ (α0|0⟩+gα1|1⟩)/√(1+g²); the ON–OFF implementation gives the derived heralded non-Gaussian state and success probability, with the N-scissors probability renormalized by (μaux/(μaux+1))^N.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III C–D Eqs. (7)–(9), Figs. 4–7",
+      "statement": "The covariance matrix of the heralded state gives a Gaussian lower bound on its reverse coherent information; in the plotted regimes this RCI exceeds direct-transmission capacity, two scissors improve on one, and the improvement trades off against an exponentially decreasing heralding success probability.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV B, Fig. 8 and Appendix D",
+      "statement": "For the teleportation-based pure-loss scheme, the paper evaluates Gaussian lower bounds on entanglement of formation and reverse coherent information and identifies the one- and two-scissors parameter regimes that outperform direct transmission.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.printedNormSq_sub_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Computes the exact norm change of the printed scissors operator on normalized truncated input."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.printedNormSq_vacuum_gain_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Checks that the operator prefactor is not a universal normalized-state factor."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalNormSq_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves normalization with the correct input-dependent conditional scale."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.heraldProbability_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves positivity of the weak-TMSV single-photon heralding probability."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalSuccess_mul_heralds",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Proves the exact N-herald success-probability conditioning identity; RCI bounds remain separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1103/physreva.100.022315",
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the ON–OFF scissors state, success probability and Gaussian information bounds.",
+      "boundary": "The scalar output norm, conditional normalization and heralding identity are proved. The five-mode non-Gaussian state, RCI and EOF formulas remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalNormSq_eq_one",
+          "coverage": "restricted",
+          "note": "Proves the corrected conditional normalization, not the full heralded state."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.heraldProbability_pos",
+          "coverage": "partial_support",
+          "note": "Checks positivity of the auxiliary heralding probability."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.printedNormSq_sub_one",
+          "coverage": "restricted",
+          "note": "Computes the exact operator-induced norm change."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.printedNormSq_vacuum_gain_two",
+          "coverage": "partial_support",
+          "note": "Checks the vacuum/gain-two boundary example."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The new results concern finite scissors and finite parameter optimizations, not an independent asymptotic rate theorem."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify the ON–OFF measurement circuit and teleportation-based error-correction scheme.",
+      "boundary": "Only scalar heralding and output-normalization identities are checked; bosonic modes and measurement maps are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalNormSq_eq_one",
+          "coverage": "partial_support",
+          "note": "Checks conditional output normalization."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalSuccess_mul_heralds",
+          "coverage": "restricted",
+          "note": "Proves the N-herald success conditioning identity without the optical circuit."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify RCI/capacity comparisons and the success-probability tradeoff.",
+      "boundary": "The independent-herald conditioning identity is proved; RCI, EOF, capacity and optimal-resource tradeoffs remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalSuccess_mul_heralds",
+          "coverage": "partial_support",
+          "note": "Supports the success-probability normalization only, not RCI or capacity."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0ced082632143d7c9547338bd464a274a7051899"
+  }
+}

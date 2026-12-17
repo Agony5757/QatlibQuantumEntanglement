@@ -1,0 +1,57 @@
+{
+  "paper_id": "CvScissors18",
+  "source_sha256": "4cfc1a6bea4832b2ac3e494cd698b278480c5f231c7575a765b885662e9efbf6",
+  "library_commit": "0ced082632143d7c9547338bd464a274a7051899",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§III A–B Eqs. (3)–(6) and Appendices A–C, ON–OFF scissors output and success probability": ["c001"],
+      "§III C–D and Figs. 4–7, Gaussian RCI bounds and resource tradeoffs": ["c002"],
+      "§IV B and Appendix D, teleportation-scheme EOF and RCI bounds": ["c003"]
+    },
+    "checks": {
+      "c001": {"test": "For normalized vacuum input and gain two, the printed operator gives squared norm 1/5, so its prefactor is an operator normalization rather than a universal state normalization. The conditional scale restores unit norm and the N-herald identity checks Eq. (6). The basic Eq. (2) scissors map is cited background; the new ON–OFF analysis remains the target.", "errata": []},
+      "c002": {"test": "Gaussian extremality supplies a lower bound and the numerical comparisons are restricted to plotted parameter regimes. The conditioning identity says nothing about RCI or capacity, so those claims remain open.", "errata": []},
+      "c003": {"test": "The EOF and RCI statements use optimized finite-parameter calculations and Appendix D. No analytical claim is inferred from the plots, and no part of this teleportation-scheme bound is formalized.", "errata": []}
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify the ON–OFF scissors state, success probability and Gaussian information bounds.",
+      "boundary": "The scalar output norm, conditional normalization and heralding identity are proved. The five-mode non-Gaussian state, RCI and EOF formulas remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.CvScissors18.printedNormSq_sub_one": {"coverage": "restricted", "note": "Computes the exact operator-induced norm change."},
+          "QatlibQuantumEntanglement.Papers.CvScissors18.printedNormSq_vacuum_gain_two": {"coverage": "partial_support", "note": "Checks the vacuum/gain-two boundary example."},
+          "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalNormSq_eq_one": {"coverage": "restricted", "note": "Proves the corrected conditional normalization, not the full heralded state."},
+          "QatlibQuantumEntanglement.Papers.CvScissors18.heraldProbability_pos": {"coverage": "partial_support", "note": "Checks positivity of the auxiliary heralding probability."}
+        }},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "asymptotic": {"reason": "The new results concern finite scissors and finite parameter optimizations, not an independent asymptotic rate theorem.", "claims": {}},
+    "circuit": {
+      "target": "Verify the ON–OFF measurement circuit and teleportation-based error-correction scheme.",
+      "boundary": "Only scalar heralding and output-normalization identities are checked; bosonic modes and measurement maps are not formalized.",
+      "claims": {
+        "c001": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalNormSq_eq_one": {"coverage": "partial_support", "note": "Checks conditional output normalization."},
+          "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalSuccess_mul_heralds": {"coverage": "restricted", "note": "Proves the N-herald success conditioning identity without the optical circuit."}
+        }},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "resource": {
+      "target": "Verify RCI/capacity comparisons and the success-probability tradeoff.",
+      "boundary": "The independent-herald conditioning identity is proved; RCI, EOF, capacity and optimal-resource tradeoffs remain open.",
+      "claims": {
+        "c002": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.CvScissors18.conditionalSuccess_mul_heralds": {"coverage": "partial_support", "note": "Supports the success-probability normalization only, not RCI or capacity."}
+        }},
+        "c003": {"core": true, "extent": "open", "evidence": {}}
+      }
+    }
+  }
+}

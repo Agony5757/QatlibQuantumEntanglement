@@ -1,0 +1,39 @@
+{
+  "paper_id": "ExpBound10",
+  "source_sha256": "c5a9d7c7f5bf8d12e1f4763eb08e108c8db0cde2e83b4072cecdb3baefcc8a76",
+  "library_commit": "0ced082632143d7c9547338bd464a274a7051899",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Appendix A Eq. (A1), analytic optimal Smolin witness": ["c002"],
+      "Entanglement unlocking discussion and Fig. 1b, noisy Werner output": ["c003"]
+    },
+    "checks": {
+      "c002": {"test": "The four Bell components each give -2 and white noise gives +1, hence the noisy expectation is -2+3p and vanishes at p=2/3. The nearest-separable-state and optimality argument remains unformalized. The earlier basic Smolin classification is cited background and is not counted as an original Claim.", "errata": []},
+      "c003": {"test": "The sign threshold p<2/3 is consistent with the printed Werner-output threshold, but the witness calculation does not derive the Bell-measurement output map. That map and its normalized conditional state remain open.", "errata": []}
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify the optimal Smolin witness and the noisy unlocking output state.",
+      "boundary": "The ideal and noisy witness values and their threshold are proved. Optimality and the unlocking map remain open.",
+      "claims": {
+        "c002": {"core": true, "extent": "restricted", "evidence": {
+          "QatlibQuantumEntanglement.Papers.ExpBound10.idealWitness_eq": {"coverage": "restricted", "note": "Proves the ideal expectation, not witness optimality."},
+          "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_eq": {"coverage": "restricted", "note": "Derives the exact noisy expectation."},
+          "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_neg_iff": {"coverage": "restricted", "note": "Proves the sign threshold for this witness."},
+          "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_boundary": {"coverage": "partial_support", "note": "Checks the zero boundary."},
+          "QatlibQuantumEntanglement.Papers.ExpBound10.noisySmolin_trace": {"coverage": "partial_support", "note": "Checks normalization of the model."}
+        }},
+        "c003": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "asymptotic": {"reason": "The paper presents finite-state and experimental results, with no independent asymptotic rate target.", "claims": {}},
+    "circuit": {
+      "target": "Verify the Bell-measurement unlocking circuit and conditional Werner output.",
+      "boundary": "Only a matching numerical threshold is checked; the quantum measurement circuit is not formalized.",
+      "claims": {"c003": {"core": true, "extent": "open", "evidence": {}}}
+    },
+    "resource": {"reason": "Experimental count rates and tomography are data, not a separate theoretical resource bound selected for this library.", "claims": {}}
+  }
+}

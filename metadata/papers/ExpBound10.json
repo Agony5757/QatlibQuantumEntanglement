@@ -1,0 +1,153 @@
+{
+  "authors": [
+    "Jonathan Lavoie",
+    "Rainer Kaltenbaek",
+    "Marco Piani",
+    "Kevin J. Resch"
+  ],
+  "year": "2010",
+  "cite_key": "LavoieEtAl2010ExpBound",
+  "summary": "Noisy four-qubit Smolin states, their separability and PPT boundaries, an optimal witness and entanglement unlocking.",
+  "id": "ExpBound10",
+  "title": "Experimental bound entanglement in a four-photon state",
+  "arxiv_id": "1005.1258",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1005.1258v2",
+    "version": "v2",
+    "sha256": "c5a9d7c7f5bf8d12e1f4763eb08e108c8db0cde2e83b4072cecdb3baefcc8a76"
+  },
+  "claims": [
+    {
+      "id": "c002",
+      "locator": "Appendix A Eq. (A1), optimal Smolin entanglement witness",
+      "statement": "The witness W = I - Σᵢ σᵢ^⊗4 has nonnegative expectation on every state separable with one party disentangled, detects the ideal Smolin state, and is optimal because ρS(2/3) is the nearest such separable state to ρS with full rank.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Entanglement unlocking discussion and Fig. 1b Bell measurement",
+      "statement": "A Bell measurement on any two parties of the ideal Smolin state leaves the other two parties in a maximally entangled Bell state; for the noisy family it leaves a Werner state that remains entangled exactly when p < 2/3.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisySmolin_trace",
+      "claims": [
+        "c002"
+      ],
+      "note": "Checks normalization of the noisy four-component model used for the witness calculation."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.abCdWeight_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Checks nonnegativity of the product-mixture weights for p ≤ 1."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.abCdWeight_at_boundary",
+      "claims": [
+        "c002"
+      ],
+      "note": "Checks that each Bell-pair component has weight 1/12 at p = 2/3."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.product_cut_weights",
+      "claims": [
+        "c003"
+      ],
+      "note": "Checks the shared four-component weights used by the three two-two cuts; the unlocking map remains separate."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.idealWitness_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Derives the ideal Smolin witness expectation -2 from all four Bell components."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Derives the exact noisy witness expectation -2+3p."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_neg_iff",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Checks the p < 2/3 sign threshold; this alone does not prove the unlocking channel."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_boundary",
+      "claims": [
+        "c002"
+      ],
+      "note": "Checks that the witness expectation vanishes at p = 2/3."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1103/physrevlett.105.130501",
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the optimal Smolin witness and the noisy unlocking output state.",
+      "boundary": "The ideal and noisy witness values and their threshold are proved. Optimality and the unlocking map remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.idealWitness_eq",
+          "coverage": "restricted",
+          "note": "Proves the ideal expectation, not witness optimality."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisySmolin_trace",
+          "coverage": "partial_support",
+          "note": "Checks normalization of the model."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_boundary",
+          "coverage": "partial_support",
+          "note": "Checks the zero boundary."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_eq",
+          "coverage": "restricted",
+          "note": "Derives the exact noisy expectation."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExpBound10.noisyWitness_neg_iff",
+          "coverage": "restricted",
+          "note": "Proves the sign threshold for this witness."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper presents finite-state and experimental results, with no independent asymptotic rate target."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify the Bell-measurement unlocking circuit and conditional Werner output.",
+      "boundary": "Only a matching numerical threshold is checked; the quantum measurement circuit is not formalized."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "Experimental count rates and tomography are data, not a separate theoretical resource bound selected for this library."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0ced082632143d7c9547338bd464a274a7051899"
+  }
+}

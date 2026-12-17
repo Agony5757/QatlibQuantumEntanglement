@@ -1,0 +1,126 @@
+{
+  "authors": [
+    "Ludovico Lami",
+    "Bartosz Regula"
+  ],
+  "year": "2024",
+  "cite_key": "LamiRegula2024DualNonEnt",
+  "summary": "Exact asymptotic distillation and dilution rates under dually non-entangling operations and an antisymmetric-state separation.",
+  "id": "DualNonEnt23",
+  "title": "Distillable entanglement under dually non-entangling operations",
+  "arxiv_id": "2307.11008",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2307.11008v2",
+    "version": "v2",
+    "sha256": "70496d9e6fac7b6884a34199217230b3da0b6dbf6f888e5ea45155f0e7104c37"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 Eqs. (7)–(8) and Supplementary Note II",
+      "statement": "For every bipartite state, the distillable entanglement under DNE and ADNE operations equals the regularized Piani relative entropy of entanglement; the single-letter Piani relative entropy is a faithful lower bound, so every entangled state is distillable under DNE operations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (9)–(12), one-shot DNE distillation and separable hypothesis testing",
+      "statement": "One-shot DNE distillation is sandwiched between separably measured hypothesis-testing relative entropies with the printed η+1 correction, yielding the regularized formula and a one-to-one correspondence between DNE distillation protocols and separable entanglement tests.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 2 Eqs. (13)–(14)",
+      "statement": "DNE entanglement cost equals NE entanglement cost, while ADNE entanglement cost equals ANE entanglement cost and therefore the regularized relative entropy of entanglement.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 3 Eqs. (15)–(17) and Supplementary Note III",
+      "statement": "For the antisymmetric state αd, the regularized Piani relative entropy is at most log₂(1+2/d) and tends to zero, whereas the regularized relative entropy of entanglement remains at least (1/2)log₂(4/3), with a strict separation for all d ≥ 13.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Eqs. (18)–(19), irreversibility and operational measurement separation",
+      "statement": "For sufficiently large d, ADNE manipulation is irreversible for αd and DNE distillation is strictly below NE distillation; global entanglement testing outperforms separable testing asymptotically for this state.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DualNonEnt23.trace_kraus_adjoint",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Proves the finite-dimensional trace adjoint used in Eq. (6); the asymptotic rate formulas remain open."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DualNonEnt23.trace_two_kraus_adjoint",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Extends the exact trace-pairing identity to a sum of two Kraus actions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1038/s41467-024-54201-5",
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the DNE adjoint, entropic formulas and antisymmetric-state separation.",
+      "boundary": "Only the finite-dimensional one- and two-Kraus trace adjoints are proved. Every operational and entropic main theorem remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DualNonEnt23.trace_kraus_adjoint",
+          "coverage": "partial_support",
+          "note": "Proves the trace-pairing definition used by DNE, not the rate formula."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DualNonEnt23.trace_two_kraus_adjoint",
+          "coverage": "partial_support",
+          "note": "Checks additivity of the finite trace adjoint."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify regularized distillation, dilution and antisymmetric-state asymptotics.",
+      "boundary": "No regularization, limit or asymptotic operational result is formalized."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper is an operational resource-theory analysis without a gate-level circuit target."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify operational distillation rates, entanglement costs and measurement advantages.",
+      "boundary": "The finite adjoint is mathematical support only; all operational resource claims remain open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0ced082632143d7c9547338bd464a274a7051899"
+  }
+}
