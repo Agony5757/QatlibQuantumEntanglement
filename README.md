@@ -22,7 +22,7 @@ git clone https://github.com/quantum-atlas-ai/QatlibQuantumEntanglement.git
 cd QatlibQuantumEntanglement
 ```
 
-The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.11](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.11) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
+The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.12](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.12) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
 
 For a normalized two-qubit pure state with concurrence C, the determinant of the partially transposed density matrix is −(C/2)⁴.
 
@@ -74,7 +74,7 @@ Transferred modules preserve existing declaration names where possible. Import t
 
 ## Verification
 
-The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.11](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.11) with [Metadata v2026.12.11](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.11). The [Lake manifest](lake-manifest.json) fixes transitive dependencies.
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.12](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.12) with [Metadata v2026.12.12](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.12). The [Lake manifest](lake-manifest.json) fixes transitive dependencies.
 
 Two independent workflows run on relevant changes to `main` or on manual dispatch. [Metadata validation](.github/workflows/verify.yml) checks records against the pinned schemas and verifies indexes and browser data. Metadata-only changes require no compilation. [Lean verification](.github/workflows/lean.yml) builds the theorem library once and reuses its artifacts to audit transitive axioms. The allowed axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
