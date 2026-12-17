@@ -19,7 +19,7 @@ conditioned on `N` independent single-photon heralding events.
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.QuantumScissors18
+namespace QatlibQuantumEntanglement.Papers.CvScissors18
 
 /-- Squared norm after applying the printed prefactor `1 / √(1+g²)` to real truncated amplitudes. -/
 noncomputable def printedNormSq (a0 a1 g : ℝ) : ℝ :=
@@ -72,4 +72,4 @@ theorem conditionalSuccess_mul_heralds (N : ℕ) (joint μ : ℝ) (hμ : 0 < μ)
   unfold conditionalSuccess
   exact div_mul_cancel₀ joint (pow_ne_zero N (ne_of_gt (heraldProbability_pos hμ)))
 
-end QatlibQuantumEntanglement.Papers.QuantumScissors18
+end QatlibQuantumEntanglement.Papers.CvScissors18
