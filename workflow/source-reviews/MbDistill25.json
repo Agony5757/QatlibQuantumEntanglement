@@ -1,0 +1,332 @@
+{
+  "paper_id": "MbDistill25",
+  "source_sha256": "754d1aae7f7af64e24643c50121a82c161c6bc1764980e832bffdab4decf9dd8",
+  "library_commit": "ae810dac46f278b68eb5a555b970b3c18db1d28f",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Measurement-based distillation, Eqs. (1)–(5), Fig. 1 and Appendix A": [
+        "c001"
+      ],
+      "Distillation protocol and error analysis": [
+        "c002"
+      ],
+      "Error analysis, Eqs. (6)–(7)": [
+        "c003"
+      ],
+      "Constant-yield repeaters and Fig. 3": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Measurement-based distillation, Eqs. (1)–(5), Fig. 1 and Appendix A. The composition formula expands into nonnegative probability terms on [0,1]. The input-Bell quadratic is 1/4+4(p-3/4)^2/3, with exact minimum 1/4. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Distillation protocol and error analysis. The composition formula expands into nonnegative probability terms on [0,1]. The input-Bell quadratic is 1/4+4(p-3/4)^2/3, with exact minimum 1/4. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Error analysis, Eqs. (6)–(7). The composition formula expands into nonnegative probability terms on [0,1]. The input-Bell quadratic is 1/4+4(p-3/4)^2/3, with exact minimum 1/4. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Constant-yield repeaters and Fig. 3. The composition formula expands into nonnegative probability terms on [0,1]. The input-Bell quadratic is 1/4+4(p-3/4)^2/3, with exact minimum 1/4. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify stabilizer measurement recovery, one/two-way distillation, depolarizing errors and constant-yield HGP repeaters.",
+      "boundary": "Pauli-frame cancellation, exact depolarizing scalar identities and error-budget signs are compiled. Arbitrary stabilizer recovery, deterministic/postselected protocols, HGP asymptotics and numerical thresholds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.pauli_frame_roundtrip": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.pauli_frame_roundtrip": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_comm": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_zero_left": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_self": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_eq_nonneg_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_square": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_lower": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_vertex": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.combinedErrorThreshold_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify stabilizer measurement recovery, one/two-way distillation, depolarizing errors and constant-yield HGP repeaters.",
+      "boundary": "Pauli-frame cancellation, exact depolarizing scalar identities and error-budget signs are compiled. Arbitrary stabilizer recovery, deterministic/postselected protocols, HGP asymptotics and numerical thresholds remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_comm": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_zero_left": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_self": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_eq_nonneg_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_square": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_lower": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_vertex": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.combinedErrorThreshold_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify stabilizer measurement recovery, one/two-way distillation, depolarizing errors and constant-yield HGP repeaters.",
+      "boundary": "Pauli-frame cancellation, exact depolarizing scalar identities and error-budget signs are compiled. Arbitrary stabilizer recovery, deterministic/postselected protocols, HGP asymptotics and numerical thresholds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.pauli_frame_roundtrip": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.pauli_frame_roundtrip": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.combinedErrorThreshold_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify stabilizer measurement recovery, one/two-way distillation, depolarizing errors and constant-yield HGP repeaters.",
+      "boundary": "Pauli-frame cancellation, exact depolarizing scalar identities and error-budget signs are compiled. Arbitrary stabilizer recovery, deterministic/postselected protocols, HGP asymptotics and numerical thresholds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.pauli_frame_roundtrip": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.pauli_frame_roundtrip": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_comm": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_zero_left": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_self": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_eq_nonneg_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.depCompose_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_square": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_lower": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.inputBellFidelity_vertex": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MbDistill25.accumulatedInfidelity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MbDistill25.combinedErrorThreshold_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}

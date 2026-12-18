@@ -68,7 +68,66 @@
       ]
     }
   ],
-  "theorem_bindings": [],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.first_weights_normalized",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_sub_pp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_gt_pp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.secondPhase_eq_neg_printed",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled erratum evidence for the printed source expression; excluded from positive coverage."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.secondPhasePrinted_negative_example",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled erratum evidence for the printed source expression; excluded from positive coverage."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.efficiencyRatio_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.failure_weights_normalized",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    }
+  ],
   "supplemental_results": [],
   "errata": [
     {
@@ -96,10 +155,6 @@
         {
           "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.secondPhasePrinted_negative_example",
           "file": "QatlibQuantumEntanglement/Papers/TwoStepHyper21/TwoStageFormulas.lean"
-        },
-        {
-          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
-          "file": "QatlibQuantumEntanglement/Papers/TwoStepHyper21/TwoStageFormulas.lean"
         }
       ],
       "repair": {
@@ -107,5 +162,139 @@
       }
     }
   ],
-  "relations": []
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ae810dac46f278b68eb5a555b970b3c18db1d28f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify ideal and generally noisy two-stage hyperentanglement purification, efficiency ratios and reusable failure branches.",
+      "boundary": "Finite weights, gain conditions, efficiency positivity and failure weights are compiled. Eq. (29) F2n is corrected and the original sign error is refuted separately. Optical protocols, complete threshold regions and reuse dynamics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.efficiencyRatio_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.failure_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.first_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify ideal and generally noisy two-stage hyperentanglement purification, efficiency ratios and reusable failure branches.",
+      "boundary": "Finite weights, gain conditions, efficiency positivity and failure weights are compiled. Eq. (29) F2n is corrected and the original sign error is refuted separately. Optical protocols, complete threshold regions and reuse dynamics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_gt_pp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_sub_pp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.first_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify ideal and generally noisy two-stage hyperentanglement purification, efficiency ratios and reusable failure branches.",
+      "boundary": "Finite weights, gain conditions, efficiency positivity and failure weights are compiled. Eq. (29) F2n is corrected and the original sign error is refuted separately. Optical protocols, complete threshold regions and reuse dynamics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.efficiencyRatio_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.failure_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_gt_pp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_sub_pp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.first_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify ideal and generally noisy two-stage hyperentanglement purification, efficiency ratios and reusable failure branches.",
+      "boundary": "Finite weights, gain conditions, efficiency positivity and failure weights are compiled. Eq. (29) F2n is corrected and the original sign error is refuted separately. Optical protocols, complete threshold regions and reuse dynamics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.efficiencyRatio_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.failure_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_gt_pp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.firstGood_sub_pp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.first_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
 }

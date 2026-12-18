@@ -1,0 +1,309 @@
+{
+  "paper_id": "Gaussifier13",
+  "source_sha256": "1e55d14900562647a0eedf756c848be167ee897ae8afa7f131d5427fd15e6632",
+  "library_commit": "ae810dac46f278b68eb5a555b970b3c18db1d28f",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§IV.A–B, Eqs. (29)–(36)": [
+        "c001"
+      ],
+      "§IV.C and phase-space analysis": [
+        "c002"
+      ],
+      "§V.A, Definition 1 and Theorem 1, Eqs. (40)–(48)": [
+        "c003"
+      ],
+      "§V.B–C, Theorems 2–3 and Corollary 1": [
+        "c004"
+      ],
+      "§VI, Theorems 4–5, Lemma 1 and reference-state construction": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§IV.A–B, Eqs. (29)–(36). The pumping weight is 1/(N+1), including N=0. Zero propagation requires a positive exponent; moment monotonicity is checked for nonnegative ordered bases. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§IV.C and phase-space analysis. The pumping weight is 1/(N+1), including N=0. Zero propagation requires a positive exponent; moment monotonicity is checked for nonnegative ordered bases. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§V.A, Definition 1 and Theorem 1, Eqs. (40)–(48). The pumping weight is 1/(N+1), including N=0. Zero propagation requires a positive exponent; moment monotonicity is checked for nonnegative ordered bases. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§V.B–C, Theorems 2–3 and Corollary 1. The pumping weight is 1/(N+1), including N=0. Zero propagation requires a positive exponent; moment monotonicity is checked for nonnegative ordered bases. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "§VI, Theorems 4–5, Lemma 1 and reference-state construction. The pumping weight is 1/(N+1), including N=0. Zero propagation requires a positive exponent; moment monotonicity is checked for nonnegative ordered bases. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify recursive/pumping Gaussifiers, compact distillation, non-commutative central limits and reference-state fidelity convergence.",
+      "boundary": "Finite pumping weights, depth arithmetic, zero/moment propagation and trace-ratio signs are compiled. Characteristic-function equivalence, local-uniform/moment convergence and physical fidelity limits remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.pumpingR_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.pumpingR_weight": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.binaryDepth_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.binaryDepth_succ": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.compact_zero_propagates": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.centralFactor_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.twirl_odd_even": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.twirl_odd_even": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.trace_ratio_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify recursive/pumping Gaussifiers, compact distillation, non-commutative central limits and reference-state fidelity convergence.",
+      "boundary": "Finite pumping weights, depth arithmetic, zero/moment propagation and trace-ratio signs are compiled. Characteristic-function equivalence, local-uniform/moment convergence and physical fidelity limits remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.centralFactor_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.twirl_odd_even": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.twirl_odd_even": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.trace_ratio_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify recursive/pumping Gaussifiers, compact distillation, non-commutative central limits and reference-state fidelity convergence.",
+      "boundary": "Finite pumping weights, depth arithmetic, zero/moment propagation and trace-ratio signs are compiled. Characteristic-function equivalence, local-uniform/moment convergence and physical fidelity limits remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.pumpingR_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.pumpingR_weight": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.binaryDepth_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.binaryDepth_succ": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.compact_zero_propagates": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.trace_ratio_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify recursive/pumping Gaussifiers, compact distillation, non-commutative central limits and reference-state fidelity convergence.",
+      "boundary": "Finite pumping weights, depth arithmetic, zero/moment propagation and trace-ratio signs are compiled. Characteristic-function equivalence, local-uniform/moment convergence and physical fidelity limits remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.pumpingR_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.pumpingR_weight": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.binaryDepth_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.binaryDepth_succ": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.compact_zero_propagates": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.centralFactor_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.twirl_odd_even": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.twirl_odd_even": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.reference_moment_persist": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.Gaussifier13.trace_ratio_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}
