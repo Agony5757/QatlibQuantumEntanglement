@@ -1,0 +1,174 @@
+{
+  "authors": [
+    "Filip Rozpędek",
+    "Thomas Schiet",
+    "Le Phuc Thinh",
+    "David Elkouss",
+    "Andrew C. Doherty",
+    "Stephanie Wehner"
+  ],
+  "year": "2018",
+  "cite_key": "RozpedekEtAl2018PracticalDist",
+  "summary": "Semidefinite relaxations and seesaw optimization for practical distillation, with analytical optimality proofs for DEJMPS and EPL-D.",
+  "id": "PracticalDist18",
+  "title": "Optimizing practical entanglement distillation",
+  "arxiv_id": "1803.10111",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1803.10111v2",
+    "version": "v2",
+    "sha256": "10d51383ceae4ed148f4955583b8490ba8a5a19431af784d62757d57134225d0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III A–B, Optimisation Programs 1–3",
+      "statement": "The MX/MXS Choi formulation has the stated positivity, unit-trace/marginal and success/fidelity constraints for local and nonlocal classical flags.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III D and Appendix B",
+      "statement": "The seesaw iteration optimizes each local Choi map by an SDP while preserving feasibility, and the stated interpolation/extrapolation constructions give achievable distillation protocols.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem IV.1 and Appendix G",
+      "statement": "For every Bell-diagonal state of rank at most three, DEJMPS maximizes both output fidelity and success probability among all LOCC protocols distilling two copies to one qubit pair.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem IV.2 and Appendix H",
+      "statement": "For every correlated-phase R state, EPL-D maximizes both output fidelity and success probability among all LOCC protocols.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§IV A–E and Appendices B,F",
+      "statement": "The printed finite-copy bounds and achievable protocols for isotropic, Bell-diagonal, R, correlated-phase and S states have the stated fidelity/success tradeoffs, including the exact EPL-D success p^2/2.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Theorem IV.3 and Appendix H",
+      "statement": "No protocol with EPL-D's success probability outputs greater distillable entanglement, and no protocol with the same output distillable entanglement succeeds with greater probability; equality in Eq. (50) establishes the asymptotic EPL statement.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§III C and Appendices A,C–E",
+      "statement": "The PPT and Bose-symmetric-extension Choi relaxations contain the MX/MXS feasible set and upper-bound the practical distillation optimum, with the stated dual certificates.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_inputMarginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_outputMarginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1103/physreva.97.062333",
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Choi constraints, SDP relaxations and optimality of practical distillation protocols.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_inputMarginal",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_outputMarginal",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_posSemidef",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_trace",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify Choi constraints, SDP relaxations and optimality of practical distillation protocols.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify Choi constraints, SDP relaxations and optimality of practical distillation protocols.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify Choi constraints, SDP relaxations and optimality of practical distillation protocols.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    }
+  }
+}

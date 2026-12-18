@@ -1,0 +1,170 @@
+{
+  "authors": [
+    "Christopher A. Pattison",
+    "Gefen Baranes",
+    "J. Pablo Bonilla Ataides",
+    "Mikhail D. Lukin",
+    "Hengyun Zhou"
+  ],
+  "year": "2024",
+  "cite_key": "PattisonEtAl2024ConstantRate",
+  "summary": "Concatenated error-detecting entanglement distillation with constant expected communication overhead and finite-size optimizations.",
+  "id": "ConstantRate24",
+  "title": "Fast quantum interconnects via constant-rate entanglement distillation",
+  "arxiv_id": "2408.15936",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.15936v1",
+    "version": "v1",
+    "sha256": "e29b6836cfbe2c639a0eee561d84183c23af02311b68baf970341d12f1a1d03f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Propositions 4–5 and Appendix B",
+      "statement": "The error-detecting distillation circuit is correct for zero error, and the exchanged syndrome equals the Pauli-error syndrome with the stated post-recovery support.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 7 and Appendix B Eqs. (37)–(43)",
+      "statement": "For n at least 4 and p below 1/(2n), conditioned on acceptance the output error is bounded by n (p/(1-p))^2 for the parity code.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 9 and Definition 8",
+      "statement": "Independent repeat-until-success has mean attempt count 1/(1-p_fail) and the stated logarithmic tail bound.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Proposition 10 and Appendix B",
+      "statement": "For n at least 4 and p at most 1/n, the expected input/output ratio for parity-code repeat-until-success is at most (3np+1)n/(n-2).",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Theorem 15 and Corollary 16",
+      "statement": "The quadratic parity-code concatenation gives the stated error recurrence, constant expected rate and quasi-polylogarithmic memory for p at most 1/2000, extending to every p below 1/2 after constant preprocessing.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§§5–6, Table 1 and Appendices E–J",
+      "statement": "The finite-code optimization and fault-tolerant resource model give the printed code sequences, memory/time bounds and numerical overhead comparisons for distributed quantum computation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleError_div_noError",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_at_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify error-detecting distillation, conditional errors, retry cost and constant-rate concatenation.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_at_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleError_div_noError",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify error-detecting distillation, conditional errors, retry cost and constant-rate concatenation.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify error-detecting distillation, conditional errors, retry cost and constant-rate concatenation.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify error-detecting distillation, conditional errors, retry cost and constant-rate concatenation.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_at_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleError_div_noError",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

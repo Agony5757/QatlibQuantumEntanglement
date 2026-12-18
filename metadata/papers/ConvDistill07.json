@@ -1,0 +1,227 @@
+{
+  "authors": [
+    "Mark M. Wilde",
+    "Hari Krovi",
+    "Todd A. Brun"
+  ],
+  "year": "2010",
+  "cite_key": "WildeKroviBrun2010ConvDistill",
+  "summary": "Convolutional entanglement distillation from arbitrary quantum codes and classical binary or quaternary convolutional codes.",
+  "id": "ConvDistill07",
+  "title": "Convolutional Entanglement Distillation",
+  "arxiv_id": "0708.3699",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0708.3699v2",
+    "version": "v2",
+    "sha256": "7955a538e1ef650646e7613ebeb2c3c5bccddef72436aeee1d4223c1c55a1b45"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III and Fig. 5",
+      "statement": "Every quantum convolutional code gives an online entanglement distillation protocol whose error correction and yield are inherited from the code.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV A Eqs. (20)–(61)",
+      "statement": "The shifted symplectic product exactly records commutation phases of all shifted Pauli sequences, and its positive/negative parts determine commuting augmentations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV B Eqs. (62)–(65)",
+      "statement": "One arbitrary Pauli generator augmented by one noiseless catalytic ebit per frame yields an online protocol of net yield (n-1)/n with the original error-correcting capability.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV C–D Eqs. (66)–(94)",
+      "statement": "The general and CSS-like augmentations import arbitrary classical binary or quaternary convolutional codes, with stated net yields and inherited error correction.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Appendix encoding-circuit algorithm",
+      "statement": "The authors' original block-code algorithm constructs an encoding circuit and minimizes the number of ancillas and shared ebits for an entanglement-assisted stabilizer code.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.symplecticEntry_self",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_cons",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_self",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_left_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_left_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1109/isit.2010.5513666",
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify convolutional-code distillation, shifted Pauli commutation, online decoding and inherited yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_left_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_left_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_cons",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_self",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.symplecticEntry_self",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify convolutional-code distillation, shifted Pauli commutation, online decoding and inherited yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify convolutional-code distillation, shifted Pauli commutation, online decoding and inherited yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_left_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_left_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_cons",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_self",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConvDistill07.symplecticEntry_self",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify convolutional-code distillation, shifted Pauli commutation, online decoding and inherited yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    }
+  }
+}

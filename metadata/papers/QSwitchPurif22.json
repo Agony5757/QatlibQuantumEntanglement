@@ -1,0 +1,209 @@
+{
+  "authors": [
+    "Nitish K. Panigrahy",
+    "Thirupathaiah Vasantam",
+    "Don Towsley",
+    "Leandros Tassiulas"
+  ],
+  "year": "2022",
+  "cite_key": "PanigrahyEtAl2022QSwitch",
+  "summary": "Capacity regions and max-weight scheduling for quantum switches using nested purification before or after swapping.",
+  "id": "QSwitchPurif22",
+  "title": "On the Capacity Region of a Quantum Switch with Entanglement Purification",
+  "arxiv_id": "2212.01463",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.01463v1",
+    "version": "v1",
+    "sha256": "e1bcf78c6427243ef250952a0ba40448d49630a05b8804ff3a6317b5913ebaa7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Appendix VIII A",
+      "statement": "Under the stated single-slot memory and request model, the purify-and-swap capacity region has the printed time-sharing characterization in terms of the conditional yield distribution.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 3 and Appendix VIII B",
+      "statement": "The swap-and-purify capacity region has the printed characterization using conditional expected yield and the binomial swap distribution.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorems 2 and 4 and Appendix VIII A,C",
+      "statement": "With finite second moments of arrivals, the MW-PS and MW-SP policies stabilize precisely all request vectors in their respective capacity regions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV Eqs. (8)–(13)",
+      "statement": "The symmetric-recurrence and entanglement-pumping protocols have the stated conditional yield distributions and expected-yield recursions from their success and fidelity update functions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_half",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurification_add_error",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity_gt",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify purify/swap capacity regions, max-weight stability and conditional purification yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurification_add_error",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity_gt",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_half",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify purify/swap capacity regions, max-weight stability and conditional purification yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify purify/swap capacity regions, max-weight stability and conditional purification yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurification_add_error",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity_gt",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_half",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify purify/swap capacity regions, max-weight stability and conditional purification yields.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurification_add_error",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity_gt",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_half",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "authors": [
+    "Tao Li",
+    "Guo-Jian Yang",
+    "Fu-Guo Deng"
+  ],
+  "year": "2014",
+  "cite_key": "LiYangDeng2014EnsembleDist",
+  "summary": "Nondestructive atomic-ensemble parity detection and three distillation protocols for concentration and purification.",
+  "id": "EnsembleDist14",
+  "title": "Entanglement distillation for quantum communication network with atomic-ensemble memories",
+  "arxiv_id": "1403.4660",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1403.4660v2",
+    "version": "v2",
+    "sha256": "b73f548bc75a4612ea2d461282966fc63657a35d8a8a36fd76a9f69d53a0b6ca"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II Eqs. (8)–(12)",
+      "statement": "The cavity input-output model gives the stated reflection coefficients and ideal parity-check evolution, with normalized even and odd conditional ensemble states.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III A Eqs. (13)–(17)",
+      "statement": "For known Schmidt coefficients with |alpha| below |beta|, the optimal concentration protocol produces a maximally entangled state with probability 2|alpha|^2, including the multipartite generalization.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III B Eqs. (18)–(19)",
+      "statement": "For two identical unknown pure states, odd parity succeeds with probability 2|alpha beta|^2 and permits the stated Bell-state correction.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV Eqs. (20)–(21)",
+      "statement": "Same-parity postselection transforms the stated bit-flip mixture to the normalized squared-weight mixture and strictly increases fidelity above 1/2.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§V Eqs. (22)–(30)",
+      "statement": "The practical reflection model gives the printed efficiencies and conditional fidelities for all three protocols, reducing to the stated ideal formulas and supporting the reported parameter comparisons.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§III B repeated-concentration discussion",
+      "statement": "The even-parity residual states and repeated concentration rounds have the stated updated coefficients, round probabilities and total efficiency in the ideal lossless model.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.parity_probabilities_add_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability_eq_twice_sub",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.odd_branch_weights_add_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity_gt",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purification_weights_add_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1364/oe.22.023897",
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify atomic-ensemble parity detection, concentration, purification and practical efficiencies.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability_eq_twice_sub",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.odd_branch_weights_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.parity_probabilities_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity_gt",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purification_weights_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify atomic-ensemble parity detection, concentration, purification and practical efficiencies.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify atomic-ensemble parity detection, concentration, purification and practical efficiencies.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability_eq_twice_sub",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.odd_branch_weights_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.parity_probabilities_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity_gt",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purification_weights_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify atomic-ensemble parity detection, concentration, purification and practical efficiencies.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability_eq_twice_sub",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.odd_branch_weights_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.parity_probabilities_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity_gt",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EnsembleDist14.purification_weights_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

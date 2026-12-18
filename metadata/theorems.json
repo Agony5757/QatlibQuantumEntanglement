@@ -8732,6 +8732,86 @@
     "statement": "theorem productRows_unextendible : ∀ (u v : Fin 2 × Fin 2 → ℂ),\n  (QatlibQuantumEntanglement.Concepts.Separability.OrthogonalProductComplement.productColumns\n              QatlibQuantumEntanglement.Papers.CoarseUpb18.leftKet\n              QatlibQuantumEntanglement.Papers.CoarseUpb18.rightKet).conjTranspose.mulVec\n        (Qatlib.Foundations.PPTMatrix.OperatorCones.prodVec u v) =\n      0 →\n    Qatlib.Foundations.PPTMatrix.OperatorCones.prodVec u v = 0",
     "statement_sha256": "5a2504631d90c9bc4c453833be2a50a182cc569dd3c8e73cfca733282c353ec0"
   },
+  "QatlibQuantumEntanglement.Papers.CoherentRoles24.acceptedProbability_eq_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/CoherentRoles24/CoherentReadout.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CoherentRoles24.CoherentReadout",
+    "note": "If every accepted weight vanishes, the acceptance probability vanishes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentRoles24"
+      }
+    ],
+    "statement": "theorem acceptedProbability_eq_zero : ∀ {ι : Type u_1} [inst : Fintype ι] {p : ι → Fin 2 → ℝ},\n  (∀ (i : ι), p i 0 = 0) →\n    (∀ (i : ι), p i 1 = 0) → QatlibQuantumEntanglement.Papers.CoherentRoles24.acceptedProbability p = 0",
+    "statement_sha256": "05bef37dc32fd121205221fd5133259c9899f4064dd1a27ab35c76c87c0b193a"
+  },
+  "QatlibQuantumEntanglement.Papers.CoherentRoles24.outputFidelity_mem": {
+    "file": "QatlibQuantumEntanglement/Papers/CoherentRoles24/CoherentReadout.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CoherentRoles24.CoherentReadout",
+    "note": "Conditional output fidelity is a probability whenever acceptance has positive probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentRoles24"
+      }
+    ],
+    "statement": "theorem outputFidelity_mem : ∀ {ι : Type u_1} [inst : Fintype ι] {p : ι → Fin 2 → ℝ},\n  0 < QatlibQuantumEntanglement.Papers.CoherentRoles24.acceptedProbability p →\n    0 ≤ QatlibQuantumEntanglement.Papers.CoherentRoles24.outputFidelity p ∧\n      QatlibQuantumEntanglement.Papers.CoherentRoles24.outputFidelity p ≤ 1",
+    "statement_sha256": "79ec9758d3f8001c4250299814573c410779cfdae3464ec63456e35510a2962e"
+  },
+  "QatlibQuantumEntanglement.Papers.CoherentRoles24.output_add_phase": {
+    "file": "QatlibQuantumEntanglement/Papers/CoherentRoles24/CoherentReadout.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CoherentRoles24.CoherentReadout",
+    "note": "Target and residual-error weights account for all accepted probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentRoles24"
+      }
+    ],
+    "statement": "theorem output_add_phase : ∀ {ι : Type u_1} [inst : Fintype ι] {p : ι → Fin 2 → ℝ},\n  QatlibQuantumEntanglement.Papers.CoherentRoles24.acceptedProbability p ≠ 0 →\n    QatlibQuantumEntanglement.Papers.CoherentRoles24.outputFidelity p +\n        QatlibQuantumEntanglement.Papers.CoherentRoles24.phaseWeight p /\n          QatlibQuantumEntanglement.Papers.CoherentRoles24.acceptedProbability p =\n      1",
+    "statement_sha256": "a5619c1fcddfcf733e01b2b80549516587b0138f1e4812e09d916d43669ea8b1"
+  },
+  "QatlibQuantumEntanglement.Papers.CoherentRoles24.phaseWeight_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/CoherentRoles24/CoherentReadout.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CoherentRoles24.CoherentReadout",
+    "note": "Residual phase-error weights are nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentRoles24"
+      }
+    ],
+    "statement": "theorem phaseWeight_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] (p : ι → Fin 2 → ℝ),\n  0 ≤ QatlibQuantumEntanglement.Papers.CoherentRoles24.phaseWeight p",
+    "statement_sha256": "fa18a85b611bae692fc1b7c6f9abdff6e9f6d02b6a578268b839e9165cbdf032"
+  },
+  "QatlibQuantumEntanglement.Papers.CoherentRoles24.targetWeight_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/CoherentRoles24/CoherentReadout.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CoherentRoles24.CoherentReadout",
+    "note": "Squared Bell weights are nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentRoles24"
+      }
+    ],
+    "statement": "theorem targetWeight_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] (p : ι → Fin 2 → ℝ),\n  0 ≤ QatlibQuantumEntanglement.Papers.CoherentRoles24.targetWeight p",
+    "statement_sha256": "83ae65f1e49d109cd05652d6cc1dce370c4698053c7254255e0ee7e0a6481a1d"
+  },
   "QatlibQuantumEntanglement.Papers.CollPurity23.depolarizing_bell_two_sides": {
     "file": "QatlibQuantumEntanglement/Papers/CollPurity23/WhiteNoisePurity.lean",
     "module": "QatlibQuantumEntanglement.Papers.CollPurity23.WhiteNoisePurity",
@@ -9532,6 +9612,54 @@
     "statement": "theorem uniform_margins : ∀ (μ : ℝ) (a b x y : Bool),\n  ∑ b', QatlibQuantumEntanglement.Papers.ConstRobust19.probability μ a b' x y = 1 / 2 ∧\n    ∑ a', QatlibQuantumEntanglement.Papers.ConstRobust19.probability μ a' b x y = 1 / 2",
     "statement_sha256": "5d9df4690f01c8d3fcd84dc5179ed4dbf5dcaac46986794aaf2781b1f45c9fd6"
   },
+  "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_at_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/ConstantRate24/DoubleErrorRatio.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConstantRate24.DoubleErrorRatio",
+    "note": "No noise gives zero double-error ratio.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConstantRate24"
+      }
+    ],
+    "statement": "theorem doubleErrorRatio_at_zero : ∀ (n : ℕ), QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio n 0 = 0",
+    "statement_sha256": "f69dfab64f1be76a46aa0f03da9fd5d76dbb42409c6c2a359371b3bf96eed8a0"
+  },
+  "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/ConstantRate24/DoubleErrorRatio.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConstantRate24.DoubleErrorRatio",
+    "note": "The closed ratio is nonnegative for nontrivial noise below one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConstantRate24"
+      }
+    ],
+    "statement": "theorem doubleErrorRatio_nonneg : ∀ {n : ℕ} {p : ℝ}, 0 ≤ p → p < 1 → 0 ≤ QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio n p",
+    "statement_sha256": "aeb76bbed2cc20b99300f6ae5dcd5350ef719c9b58c83fdec4ce64f610350cce"
+  },
+  "QatlibQuantumEntanglement.Papers.ConstantRate24.doubleError_div_noError": {
+    "file": "QatlibQuantumEntanglement/Papers/ConstantRate24/DoubleErrorRatio.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConstantRate24.DoubleErrorRatio",
+    "note": "Independent exactly-two-error weight normalized by zero-error weight has the closed ratio.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConstantRate24"
+      }
+    ],
+    "statement": "theorem doubleError_div_noError : ∀ {n : ℕ},\n  2 ≤ n →\n    ∀ {p : ℝ},\n      p ≠ 1 →\n        QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorProbability n p /\n            QatlibQuantumEntanglement.Papers.ConstantRate24.noErrorProbability n p =\n          QatlibQuantumEntanglement.Papers.ConstantRate24.doubleErrorRatio n p",
+    "statement_sha256": "690c9b4626f1f8a3147cccfb27bc163beacc81c634c941bbeddc06705301b4de"
+  },
   "QatlibQuantumEntanglement.Papers.ConstantSize23.born_trace": {
     "file": "QatlibQuantumEntanglement/Papers/ConstantSize23/MaxEntTraceReference.lean",
     "module": "QatlibQuantumEntanglement.Papers.ConstantSize23.MaxEntTraceReference",
@@ -9707,6 +9835,118 @@
     ],
     "statement": "theorem sum_orders_trace : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I]\n  (A B ρ : QatlibQuantumEntanglement.Papers.ContextSos20.Op I),\n  (ρ * QatlibQuantumEntanglement.Papers.ContextSos20.ordered A B).trace +\n      (ρ * QatlibQuantumEntanglement.Papers.ContextSos20.ordered B A).trace =\n    (ρ * (A * B + B * A)).trace",
     "statement_sha256": "846214f1222169f98d0e86fbe840a5d02cfb893e85e37f76f15e7e23d799b7c4"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_left_one": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "The first generator anticommutes with the second generator shifted by one frame.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem example4_cross_left_one : QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₁ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₂)\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleV₂ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleI) =\n  true",
+    "statement_sha256": "5ff59cf7de25a21c2950b350ecacc3f0d0890ee505401509eee5c6c92b130f5e"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_cross_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "The two generators commute at shift zero in Example 4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem example4_cross_zero : QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₁ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₂)\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleV₁ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleV₂) =\n  false",
+    "statement_sha256": "22cdf50a44d6d9ca05b66bd03e3f013f6b547ac7d1c4f479b7ff49d2fbb52275"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_left_one": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "The first generator anticommutes with its one-frame shift in Example 4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem example4_u_left_one : QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₁ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₂)\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₂ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleI) =\n  true",
+    "statement_sha256": "8ab854ba9313380f6d692df4f2cf5536ed8c33dd90ec55f5c29690eb4bc4fd4a"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.example4_u_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "The first generator commutes with itself at shift zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem example4_u_zero : QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₁ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₂)\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₁ ++\n      QatlibQuantumEntanglement.Papers.ConvDistill07.exampleU₂) =\n  false",
+    "statement_sha256": "104c982b58e3ceb06d6d46af199d64f3c81f0486074b3d6795ac9ad6c6d533aa"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_cons": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "Commutation parity exposes one leading pair.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem shiftParity_cons : ∀ (a : Bool × Bool) (u : List (Bool × Bool)),\n  QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity (a :: u) (a :: u) =\n    (QatlibQuantumEntanglement.Papers.ConvDistill07.symplecticEntry a a ^^\n      QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity u u)",
+    "statement_sha256": "f8e5f32410a08277c6b9e21b2ee42c310b003362cb690124d9491211c2f2a8f0"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity_self": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "Every Pauli sequence has zero symplectic parity with itself at shift zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem shiftParity_self : ∀ (u : List (Bool × Bool)), QatlibQuantumEntanglement.Papers.ConvDistill07.shiftParity u u = false",
+    "statement_sha256": "3d1734c1b68b64fbf2b73a71e47e097d3f4cbc08f394d349c49961b69162fc6c"
+  },
+  "QatlibQuantumEntanglement.Papers.ConvDistill07.symplecticEntry_self": {
+    "file": "QatlibQuantumEntanglement/Papers/ConvDistill07/PauliShiftPhase.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ConvDistill07.PauliShiftPhase",
+    "note": "Symplectic parity vanishes for equal Pauli operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ConvDistill07"
+      }
+    ],
+    "statement": "theorem symplecticEntry_self : ∀ (u : Bool × Bool), QatlibQuantumEntanglement.Papers.ConvDistill07.symplecticEntry u u = false",
+    "statement_sha256": "b7996925a1f66c9fa5b62a18f49b19e4a5c5a11b042e2a4924cce4ce2533af60"
   },
   "QatlibQuantumEntanglement.Papers.ConvexAlgo09.exists_signedPauliScore_eq_one": {
     "file": "QatlibQuantumEntanglement/Papers/ConvexAlgo09/PauliFacets.lean",
@@ -11485,6 +11725,102 @@
     ],
     "statement": "theorem weightedCorrelation_traceNorm_le_of_enhanced : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] [DecidableEq I] [DecidableEq J] {dA dB : ℝ},\n  0 < dA →\n    0 < dB →\n      ∀ (x y : ℝ) (r : I → ℂ) (s : J → ℂ) (C : Matrix I J ℂ),\n        0 ≤ 1 - 1 / dA - QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm r ^ 2 →\n          0 ≤ 1 - 1 / dB - QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm s ^ 2 →\n            (C - Matrix.vecMulVec r s).traceNorm ≤\n                √(1 - 1 / dA -\n                      QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm r ^ 2) *\n                  √(1 - 1 / dB -\n                      QatlibQuantumEntanglement.Concepts.Separability.CorrelationTraceNorm.coefficientNorm s ^ 2) →\n              (QatlibQuantumEntanglement.Papers.EnhRealign20.weightedCorrelation dA dB x y r s C).traceNorm ≤\n                √((dA - 1 + x ^ 2) / dA) * √((dB - 1 + y ^ 2) / dB)",
     "statement_sha256": "43134c424a78eaaa81beaa505855177eedd5b1f8e0f89a8ef3e920a8c408608d"
+  },
+  "QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability_eq_twice_sub": {
+    "file": "QatlibQuantumEntanglement/Papers/EnsembleDist14/OddParityBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch",
+    "note": "Eq. (27) is the odd-parity probability after substituting `a²+b²=1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "EnsembleDist14"
+      }
+    ],
+    "statement": "theorem oddParityProbability_eq_twice_sub : ∀ {a b : ℝ},\n  a ^ 2 + b ^ 2 = 1 → QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability a b = 2 * (a ^ 2 - a ^ 4)",
+    "statement_sha256": "1732cc3d57331178e9d95ead6b480d387985e1013ec2029e5a46e950e79c11b7"
+  },
+  "QatlibQuantumEntanglement.Papers.EnsembleDist14.odd_branch_weights_add_one": {
+    "file": "QatlibQuantumEntanglement/Papers/EnsembleDist14/OddParityBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch",
+    "note": "Equal odd-parity branch weights normalize by the ideal success probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "EnsembleDist14"
+      }
+    ],
+    "statement": "theorem odd_branch_weights_add_one : ∀ {a b : ℝ},\n  QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability a b ≠ 0 →\n    a ^ 2 * b ^ 2 / QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability a b +\n        a ^ 2 * b ^ 2 / QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability a b =\n      1",
+    "statement_sha256": "7aadf492ec6d23dca2ba1cc61c9dde30697ed616c83e4b625a252272dce6010d"
+  },
+  "QatlibQuantumEntanglement.Papers.EnsembleDist14.parity_probabilities_add_one": {
+    "file": "QatlibQuantumEntanglement/Papers/EnsembleDist14/OddParityBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch",
+    "note": "Odd and even outcomes exhaust a normalized pair of identical Schmidt states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "EnsembleDist14"
+      }
+    ],
+    "statement": "theorem parity_probabilities_add_one : ∀ {a b : ℝ},\n  a ^ 2 + b ^ 2 = 1 →\n    QatlibQuantumEntanglement.Papers.EnsembleDist14.oddParityProbability a b +\n        QatlibQuantumEntanglement.Papers.EnsembleDist14.evenParityProbability a b =\n      1",
+    "statement_sha256": "54a0a405c372b480650789e21922cae533eec67f096241399156c2a7084bb9f7"
+  },
+  "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/EnsembleDist14/OddParityBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch",
+    "note": "The purification denominator is positive away from the two extreme noise endpoints.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "EnsembleDist14"
+      }
+    ],
+    "statement": "theorem purificationDenominator_pos : ∀ {f : ℝ}, 0 < f → f < 1 → 0 < QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator f",
+    "statement_sha256": "4572af19c72bca275fff0e34dc1858e45b2185ba0cacc3698012f9e26c9ac2cb"
+  },
+  "QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity_gt": {
+    "file": "QatlibQuantumEntanglement/Papers/EnsembleDist14/OddParityBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch",
+    "note": "Same-parity purification strictly increases fidelity for `1/2 < f < 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "EnsembleDist14"
+      }
+    ],
+    "statement": "theorem purificationFidelity_gt : ∀ {f : ℝ}, 1 / 2 < f → f < 1 → f < QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity f",
+    "statement_sha256": "9359059ad6959c38d7d857624d5c8c5feabcf861afe4ce657388156c66e018f2"
+  },
+  "QatlibQuantumEntanglement.Papers.EnsembleDist14.purification_weights_add_one": {
+    "file": "QatlibQuantumEntanglement/Papers/EnsembleDist14/OddParityBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch",
+    "note": "The accepted target and error weights account for all accepted probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "EnsembleDist14"
+      }
+    ],
+    "statement": "theorem purification_weights_add_one : ∀ {f : ℝ},\n  QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator f ≠ 0 →\n    QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationFidelity f +\n        (1 - f) ^ 2 / QatlibQuantumEntanglement.Papers.EnsembleDist14.purificationDenominator f =\n      1",
+    "statement_sha256": "64a5ba9edb023e19375a2679cb6aad94bb5985b501b086974390badf13ab126c"
   },
   "QatlibQuantumEntanglement.Papers.EntropicBell14.conditionalEntropy_eq_joint_sub": {
     "file": "QatlibQuantumEntanglement/Papers/EntropicBell14/FiniteConditionalEntropy.lean",
@@ -18759,6 +19095,134 @@
     "statement": "theorem no_unambiguous_ppt_effect : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  2 ≤ Fintype.card I →\n    ∀ (n : ℕ) (E : Matrix ((Fin n → I) × (Fin n → I)) ((Fin n → I) × (Fin n → I)) ℂ),\n      (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef E).PosSemidef →\n        (QatlibQuantumEntanglement.Concepts.Separability.GroupedPowers.tensorPower\n                  QatlibQuantumEntanglement.Papers.PptPovm12.complementDensity n *\n                E).trace =\n            0 →\n          (QatlibQuantumEntanglement.Concepts.Separability.GroupedPowers.tensorPower\n                  QatlibQuantumEntanglement.Concepts.Separability.MaxEntPair.maximallyEntangledProjector n *\n                E).trace =\n            0",
     "statement_sha256": "c1c59d77da6669e685101870d1be1367ad873ac4e4073d6a9dcb8e8b9c781c79"
   },
+  "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_inputMarginal": {
+    "file": "QatlibQuantumEntanglement/Papers/PracticalDist18/ChoiMargins.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PracticalDist18.ChoiMargins",
+    "note": "The input marginal is half the identity, the Choi channel condition in Eq. (15).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PracticalDist18"
+      }
+    ],
+    "statement": "theorem normalizedChoi_inputMarginal : QatlibQuantumEntanglement.Papers.PracticalDist18.inputMarginal\n    QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi =\n  (1 / 2) • 1",
+    "statement_sha256": "c9e3c718217bddea744f43bf1c8970b376186e982a5f2df24f37cc7736edf7bc"
+  },
+  "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_outputMarginal": {
+    "file": "QatlibQuantumEntanglement/Papers/PracticalDist18/ChoiMargins.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PracticalDist18.ChoiMargins",
+    "note": "The output marginal is also half the identity for the identity channel.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PracticalDist18"
+      }
+    ],
+    "statement": "theorem normalizedChoi_outputMarginal : QatlibQuantumEntanglement.Papers.PracticalDist18.outputMarginal\n    QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi =\n  (1 / 2) • 1",
+    "statement_sha256": "f902d98f3dc2a5d6a3e43c51f29d7aa211712a204447062c71525856ce2f662d"
+  },
+  "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_posSemidef": {
+    "file": "QatlibQuantumEntanglement/Papers/PracticalDist18/ChoiMargins.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PracticalDist18.ChoiMargins",
+    "note": "The normalized Choi matrix is positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PracticalDist18"
+      }
+    ],
+    "statement": "theorem normalizedChoi_posSemidef : Matrix.PosSemidef QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi",
+    "statement_sha256": "d5f2b7e29fae7a00e852ca5204da87f9c406b8b353cd704f8a8ea5e1110f7303"
+  },
+  "QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/PracticalDist18/ChoiMargins.lean",
+    "module": "QatlibQuantumEntanglement.Papers.PracticalDist18.ChoiMargins",
+    "note": "The normalized Choi matrix has trace one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PracticalDist18"
+      }
+    ],
+    "statement": "theorem normalizedChoi_trace : Matrix.trace QatlibQuantumEntanglement.Papers.PracticalDist18.normalizedChoi = 1",
+    "statement_sha256": "ab115abc1b1bd6f2e9f5e655e4513b54bb0f17cb62eb1c489572f6c7c72d58a5"
+  },
+  "QatlibQuantumEntanglement.Papers.ProbDistill26.conditional_errors_add_one": {
+    "file": "QatlibQuantumEntanglement/Papers/ProbDistill26/DiagonalProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ProbDistill26.DiagonalProjection",
+    "note": "The two conditional deciding outcomes form a probability distribution.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "ProbDistill26"
+      }
+    ],
+    "statement": "theorem conditional_errors_add_one : ∀ {a b : ℝ},\n  QatlibQuantumEntanglement.Papers.ProbDistill26.decidingProbability a b ≠ 0 →\n    QatlibQuantumEntanglement.Papers.ProbDistill26.conditionalFirst a b +\n        QatlibQuantumEntanglement.Papers.ProbDistill26.conditionalSecond a b =\n      1",
+    "statement_sha256": "8977e4e5e7127e828b3d963610b7e7fcdac86f9ef93cdea8836a59c9bf73ff32"
+  },
+  "QatlibQuantumEntanglement.Papers.ProbDistill26.deciding_add_abstention": {
+    "file": "QatlibQuantumEntanglement/Papers/ProbDistill26/DiagonalProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ProbDistill26.DiagonalProjection",
+    "note": "The unnormalized deciding weights and the abstention weight account for unit probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "ProbDistill26"
+      }
+    ],
+    "statement": "theorem deciding_add_abstention : ∀ (a b c : ℝ), QatlibQuantumEntanglement.Papers.ProbDistill26.decidingProbability a b + c = 1 ↔ a + b + c = 1",
+    "statement_sha256": "23e7ce5533c3cb482d77cdbda716addfe5d72d3d7d3fad97c1c9060f0cc14783"
+  },
+  "QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor_at_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/ProbDistill26/DiagonalProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ProbDistill26.DiagonalProjection",
+    "note": "Zero conditional error gives the trivial multiplicative factor one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "ProbDistill26"
+      }
+    ],
+    "statement": "theorem reversedTestingFactor_at_zero : ∀ (Ω : ℝ), QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor 0 Ω = 1",
+    "statement_sha256": "d9a30207eb68be48fa1078495e8982b9c920963a2c56a1d6f2f22fe1b79cd940"
+  },
+  "QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/ProbDistill26/DiagonalProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ProbDistill26.DiagonalProjection",
+    "note": "The reversed-testing factor is positive throughout the stated error range.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "ProbDistill26"
+      }
+    ],
+    "statement": "theorem reversedTestingFactor_pos : ∀ {ε Ω : ℝ}, 0 ≤ ε → ε < 1 → 0 < Ω → 0 < QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor ε Ω",
+    "statement_sha256": "f89dec9abd5009ca55a42709022c9b87b6f3e58dfdcf7ad349d3a71e090caeab"
+  },
   "QatlibQuantumEntanglement.Papers.ProjectGhz17.all_plus_eq": {
     "file": "QatlibQuantumEntanglement/Papers/ProjectGhz17/ProjectedGhzPair.lean",
     "module": "QatlibQuantumEntanglement.Papers.ProjectGhz17.ProjectedGhzPair",
@@ -18950,6 +19414,86 @@
     ],
     "statement": "theorem schmidtTerm_le_rank : ∀ {I : Type u_1} [inst : Fintype I] (weights : I → ℝ),\n  (∀ (i : I), 0 ≤ weights i) →\n    ∑ i, weights i = 1 → QatlibQuantumEntanglement.Papers.PureBipBell21.schmidtTerm weights ≤ ↑(Fintype.card I)",
     "statement_sha256": "936202051d66c74b8edeb1ea455b0a2f1e35462b3b2b474561c8216d22b74955"
+  },
+  "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurification_add_error": {
+    "file": "QatlibQuantumEntanglement/Papers/QSwitchPurif22/WernerExchange.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.WernerExchange",
+    "note": "The target and error branches have normalized conditional weights.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QSwitchPurif22"
+      }
+    ],
+    "statement": "theorem binaryPurification_add_error : ∀ {F : ℝ},\n  QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess F ≠ 0 →\n    QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity F +\n        (1 - F) ^ 2 / QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess F =\n      1",
+    "statement_sha256": "b22741fcc42e83e13b29331884bb85548b5ed2331f093864aae97c4090bf51d6"
+  },
+  "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity_gt": {
+    "file": "QatlibQuantumEntanglement/Papers/QSwitchPurif22/WernerExchange.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.WernerExchange",
+    "note": "Same-outcome purification strictly improves binary-input fidelity above one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QSwitchPurif22"
+      }
+    ],
+    "statement": "theorem binaryPurifiedFidelity_gt : ∀ {F : ℝ}, 1 / 2 < F → F < 1 → F < QatlibQuantumEntanglement.Papers.QSwitchPurif22.binaryPurifiedFidelity F",
+    "statement_sha256": "b44b9b7400b9d7dffeec25f9f9fc59af50a2bd2ab842d3e723edf9f8cef78b92"
+  },
+  "QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/QSwitchPurif22/WernerExchange.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.WernerExchange",
+    "note": "The binary purification success probability is positive away from the endpoints.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QSwitchPurif22"
+      }
+    ],
+    "statement": "theorem binarySuccess_pos : ∀ {F : ℝ}, 0 < F → F < 1 → 0 < QatlibQuantumEntanglement.Papers.QSwitchPurif22.binarySuccess F",
+    "statement_sha256": "b50fd271e28776e2f71a77a04d24fb4b38f5d33a9430951d857abec3358ec8fb"
+  },
+  "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_half": {
+    "file": "QatlibQuantumEntanglement/Papers/QSwitchPurif22/WernerExchange.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.WernerExchange",
+    "note": "The midpoint Werner input has swapped fidelity one third.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QSwitchPurif22"
+      }
+    ],
+    "statement": "theorem wernerSwap_half : QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap (1 / 2) = 1 / 3",
+    "statement_sha256": "56d1caded130b7f823bbe8373c1e597f03311f4468bed665b2865738d7ddf05c"
+  },
+  "QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap_one": {
+    "file": "QatlibQuantumEntanglement/Papers/QSwitchPurif22/WernerExchange.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QSwitchPurif22.WernerExchange",
+    "note": "Noiseless Werner inputs swap to unit fidelity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QSwitchPurif22"
+      }
+    ],
+    "statement": "theorem wernerSwap_one : QatlibQuantumEntanglement.Papers.QSwitchPurif22.wernerSwap 1 = 1",
+    "statement_sha256": "248f28d6f3272f6dba454c4d01161dac8faa483f94debac3f5bf4c7624ae8481"
   },
   "QatlibQuantumEntanglement.Papers.QecSelfHard24.pauli_relations": {
     "file": "QatlibQuantumEntanglement/Papers/QecSelfHard24/TiltedCodewordAmplitudes.lean",
@@ -20465,6 +21009,70 @@
     ],
     "statement": "theorem born_connector : ∀ {S : Type u_1} {I : Type u_2} {J : Type u_3} [inst : Fintype S] [inst_1 : Fintype I] [inst_2 : Fintype J] (c : S → ℂ)\n  (M : S → Matrix I I ℂ) (N : Matrix J J ℂ) (ρ : Matrix (I × J) (I × J) ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumEntanglement.Papers.RgBell25.connectorRow c M) N *\n        ρ).trace =\n    ∑ s, c s * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (M s) N * ρ).trace",
     "statement_sha256": "c56da88c37f2462e77ad7e1539a2aa068872072651b08c03db9a39b88b7a1687"
+  },
+  "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_at_one": {
+    "file": "QatlibQuantumEntanglement/Papers/RigorousDist98/IsotropicProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RigorousDist98.IsotropicProjection",
+    "note": "Partial tracing preserves a pure maximally entangled input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RigorousDist98"
+      }
+    ],
+    "statement": "theorem partialTraceFidelity_at_one : ∀ (K k : ℝ), QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity K k 1 = 1",
+    "statement_sha256": "b7e8b3d41b5c2090ecdee3b10298257203cb95d53353f571223962b7f05f3c80"
+  },
+  "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_ge": {
+    "file": "QatlibQuantumEntanglement/Papers/RigorousDist98/IsotropicProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RigorousDist98.IsotropicProjection",
+    "note": "Partial tracing does not reduce the fidelity lower bound in the stated dimension range.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RigorousDist98"
+      }
+    ],
+    "statement": "theorem partialTraceFidelity_ge : ∀ {K k F : ℝ},\n  1 < K → 0 < k → k ≤ K → 0 ≤ F → F ≤ 1 → F ≤ QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity K k F",
+    "statement_sha256": "56b18eb2115f959ac2c22b51f00bda50757f863aa1c240d8f69264f3d3632722"
+  },
+  "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_at_one": {
+    "file": "QatlibQuantumEntanglement/Papers/RigorousDist98/IsotropicProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RigorousDist98.IsotropicProjection",
+    "note": "A pure maximally entangled input gives the success-plus-white-noise fidelity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RigorousDist98"
+      }
+    ],
+    "statement": "theorem projectionFidelity_at_one : ∀ {K k : ℝ},\n  1 < K → 0 < k → QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity K k 1 = k / K + (1 - k / K) / k ^ 2",
+    "statement_sha256": "76585ebd7708673b44be24f5a7d369e82136e80a50c2c6201337f3b8fb5ea2cc"
+  },
+  "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_eq_direct": {
+    "file": "QatlibQuantumEntanglement/Papers/RigorousDist98/IsotropicProjection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RigorousDist98.IsotropicProjection",
+    "note": "The printed formula is exactly the direct projection/white-noise calculation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RigorousDist98"
+      }
+    ],
+    "statement": "theorem projectionFidelity_eq_direct : ∀ {K k F : ℝ},\n  1 < K →\n    0 < k →\n      QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity K k F =\n        QatlibQuantumEntanglement.Papers.RigorousDist98.directProjectionFidelity K k\n          (QatlibQuantumEntanglement.Papers.RigorousDist98.isotropicWeight K F)",
+    "statement_sha256": "924aa42fc4df9a6a52a03f3c241adb0eee89aee932ab33cf2ed1eab2b971a392"
   },
   "QatlibQuantumEntanglement.Papers.RobustGame24.perfect_iff_zero_losing": {
     "file": "QatlibQuantumEntanglement/Papers/RobustGame24/PerfectGameSupport.lean",

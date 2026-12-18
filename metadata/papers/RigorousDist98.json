@@ -1,0 +1,172 @@
+{
+  "authors": [
+    "E. M. Rains"
+  ],
+  "year": "1999",
+  "cite_key": "Rains1999RigorousDistill",
+  "summary": "Equivalence of fixed-dimension, variable-output and fidelity-weighted definitions of distillable entanglement.",
+  "id": "RigorousDist98",
+  "title": "A rigorous treatment of distillable entanglement",
+  "arxiv_id": "quant-ph/9809078",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/9809078v2",
+    "version": "v2",
+    "sha256": "ad9d87cf534cde1d367b0bce05d3ceb14ac6de57ead19c6b4ab3cede6f2a2b60"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Lemma 1",
+      "statement": "Definitions 2 and 2' are equivalent for every operation class, using the stated upper and lower bounds on entanglement of formation of isotropic states.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 2 and the two basic protocols",
+      "statement": "For K' below K, the projection and factor-tracing local protocols produce isotropic outputs with the printed exact fidelities and imply the stated dimension-reduction lower bound.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 2",
+      "statement": "Definitions 1 and 1' are equivalent for every class containing local operations, with output dimensions reducible to powers of two without changing asymptotic rate or unit-fidelity convergence.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Lemma 3",
+      "statement": "For K a power of two, one-way distillable entanglement of the isotropic state satisfies the hashing lower bound (2F-1)log2 K - H2(F), and hence the bound minus one.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Theorem 3 and following remark",
+      "statement": "For every class containing one-way LOCC, Definitions 1, 1', 2 and 2' are equivalent, and arbitrary input sizes can be replaced by ni=i without changing distillable entanglement.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_eq_direct",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_at_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_ge",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_at_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "doi": "10.1103/physreva.60.173",
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify isotropic dimension reduction and equivalence of rigorous distillable-entanglement definitions.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_ge",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_eq_direct",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify isotropic dimension reduction and equivalence of rigorous distillable-entanglement definitions.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify isotropic dimension reduction and equivalence of rigorous distillable-entanglement definitions.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.partialTraceFidelity_ge",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RigorousDist98.projectionFidelity_eq_direct",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify isotropic dimension reduction and equivalence of rigorous distillable-entanglement definitions.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    }
+  }
+}

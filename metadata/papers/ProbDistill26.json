@@ -1,0 +1,165 @@
+{
+  "authors": [
+    "Xian Shi"
+  ],
+  "year": "2026",
+  "cite_key": "Shi2026ProbDistill",
+  "summary": "Probabilistic entanglement distillation and dilution through reversed postselected hypothesis testing against separable states.",
+  "id": "ProbDistill26",
+  "title": "Probabilistic Entanglement Distillation: Error Exponents via Postselected Quantum Hypothesis Testing Against Separable States",
+  "arxiv_id": "2601.00383",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.00383v2",
+    "version": "v2",
+    "sha256": "00688930c4219476a586d6c1c05ba74109d1fda6300626058393fc577e7e8c72"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Appendix VI E",
+      "statement": "For every finite-dimensional bipartite state, the asymptotic probabilistic distillation error exponent under delta-approximately nonentangling instruments equals the regularized reversed postselected Hilbert-projective exponent against separable states.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2 and Appendix VI E",
+      "statement": "For delta at least zero, the corresponding exponent under delta-approximately dually nonentangling instruments equals the regularized reversed postselected exponent with separable-measurement restriction.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Corollaries 3–4 and Appendix VI C",
+      "statement": "The reversed composite postselected testing optimum and its separable-measurement analogue have the stated log(1 + epsilon/(1-epsilon) Omega) formulas.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Example 1 and its Appendix VI E proof",
+      "statement": "For the stated Werner family, the regularized reversed exponent equals log((1-p)/p) for p below 1/2 and zero otherwise.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Corollary 1 and Appendix VI F",
+      "statement": "One-shot probabilistic entanglement costs under approximate NE and DNE differ by at most one ebit, and their asymptotic approximate and exact forms agree.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Corollary 2 and Appendix VI F",
+      "statement": "The one-shot probabilistic NE cost is bounded below by the smooth max-relative entropy against separable states minus 2 phi, yielding the stated asymptotic bound.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Corollaries 3–4 regularized statements and Appendix VI C",
+      "statement": "For convex compact hypothesis and measurement families closed under tensor products, the finite postselected formulas have the stated regularized Hilbert-projective limits.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.conditional_errors_add_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.deciding_add_abstention",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor_pos",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor_at_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3d3fb22a3d2cc83698a2670f72bd301023766fa5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify reversed postselected testing, probabilistic distillation exponents and entanglement-cost bounds.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.conditional_errors_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.deciding_add_abstention",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor_at_zero",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ProbDistill26.reversedTestingFactor_pos",
+          "coverage": "partial_support",
+          "note": "Compiled definition or finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify reversed postselected testing, probabilistic distillation exponents and entanglement-cost bounds.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper uses instrument-level operations without a gate-level circuit theorem."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify reversed postselected testing, probabilistic distillation exponents and entanglement-cost bounds.",
+      "boundary": "Only the finite identities named in the review evidence are proved. All other original conclusions, including full operational maps, optimality, regularized limits and resource rates, retain their original quantifiers as open obligations."
+    }
+  }
+}
