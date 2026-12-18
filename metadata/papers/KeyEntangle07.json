@@ -1,0 +1,456 @@
+{
+  "authors": [
+    "Masato Koashi"
+  ],
+  "year": "2007",
+  "cite_key": "Koashi2007ComplementarityDistillation",
+  "summary": "Operational complementarity converting between secret-key or entanglement distillation and control of conjugate observables.",
+  "id": "KeyEntangle07",
+  "title": "Complementarity, distillable secret key, and distillable entanglement",
+  "arxiv_id": "0704.3661",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0704.3661v1",
+    "version": "v1",
+    "sha256": "e473bbd6bbb4f3099e87ecacb0f4f50d3258005075ad9d69c26b79b9b34617fd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (4)–(5)",
+      "statement": "Nondisturbing complementary control using an extra quantum channel yields a key with imperfection at most 2δZ+2√δX.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2",
+      "statement": "Key distillation against an unrestricted eavesdropper implements quantum-channel complementary control with δZ≤δkey/2 and δX≤δkey−(δkey/2)².",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (6) and the definition of YQ",
+      "statement": "The one-shot quantum-channel conversions imply equality of distillable key and the asymptotic complementary-control yield, KD=YQ.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 3, Eqs. (7)–(14)",
+      "statement": "Nondisturbing complementary control using an extra classical channel yields entanglement with imperfection at most 4√(δZ(1−δZ))+2√δX.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Theorem 4",
+      "statement": "Entanglement distillation implements classical-channel complementary control with δZ≤δent/2 and δX≤δent−(δent/2)².",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Eq. (15) and the definition of YC",
+      "statement": "The one-shot classical-channel conversions imply equality of distillable entanglement and the corresponding asymptotic yield, ED=YC.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_nonneg",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_zero",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_nonneg",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantum_zero",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_eq_square",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ_le_key",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_nonneg",
+      "claims": [
+        "c004",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_zero",
+      "claims": [
+        "c004",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_nonneg",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassical_zero",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_eq_square",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ_le_ent",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f88f7aca045742407374411453fef261a3dde99e"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Operational complementarity converting between secret-key or entanglement distillation and control of conjugate observables.",
+      "boundary": "Only scalar key/entanglement error bounds, converse error formulas and endpoints are compiled. Channel constructions, trace-norm/fidelity proofs and the asymptotic KD=YQ and ED=YC identities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ_le_ent",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassical_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ_le_key",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantum_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Operational complementarity converting between secret-key or entanglement distillation and control of conjugate observables.",
+      "boundary": "Only scalar key/entanglement error bounds, converse error formulas and endpoints are compiled. Channel constructions, trace-norm/fidelity proofs and the asymptotic KD=YQ and ED=YC identities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ_le_ent",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassical_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ_le_key",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantum_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Operational complementarity converting between secret-key or entanglement distillation and control of conjugate observables.",
+      "boundary": "Only scalar key/entanglement error bounds, converse error formulas and endpoints are compiled. Channel constructions, trace-norm/fidelity proofs and the asymptotic KD=YQ and ED=YC identities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ_le_ent",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassical_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ_le_key",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantum_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Operational complementarity converting between secret-key or entanglement distillation and control of conjugate observables.",
+      "boundary": "Only scalar key/entanglement error bounds, converse error formulas and endpoints are compiled. Channel constructions, trace-norm/fidelity proofs and the asymptotic KD=YQ and ED=YC identities remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ_le_ent",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassical_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_eq_square",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ_le_key",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantum_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

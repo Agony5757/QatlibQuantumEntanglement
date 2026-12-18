@@ -1,0 +1,665 @@
+{
+  "authors": [
+    "Francesco Preti",
+    "Tommaso Calarco",
+    "Juan Mauricio Torres",
+    "József Zsolt Bernád"
+  ],
+  "year": "2022",
+  "cite_key": "Preti2022OptimalTwoQubitGates",
+  "summary": "SU(4) and circuit-constrained optimization of recurrence purification, with analytic CNOT comparisons and success probabilities.",
+  "id": "OptimalGates22",
+  "title": "Optimal two-qubit gates in recurrence protocols of entanglement purification",
+  "arxiv_id": "2205.12091",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2205.12091v3",
+    "version": "v3",
+    "sha256": "26cc48d4a07b63a53024f318bc1e75cf73a8cd5bc6154a45eccc6a9adcdeb985"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.A–B, Eqs. (1)–(10) and Algorithm 1",
+      "statement": "The bilateral SU(4) recurrence and sampled ensemble cost define an adaptive optimization method for average concurrence, with the stated local-optimum and error-model limitations.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.C, Examples II.1–II.3, Eqs. (11)–(14)",
+      "statement": "The three analytic input families have the displayed input/output concurrences and CNOT success probabilities, including one-step optimality and a family on which bilateral CNOT never improves concurrence.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III, Figs. 2–3",
+      "statement": "Numerical optimization over three recurrence rounds gives the reported average-cost and overall-success behavior for the rotated Werner and Werner families.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§III, Eqs. (15)–(16) and the three nonuniform PDFs",
+      "statement": "For the locally transformed one-step-purifiable family, bare CNOT is suboptimal, while optimized and suitably transformed gates attain the reported near-zero costs under four input distributions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§III, Eqs. (17)–(21) and Fig. 4",
+      "statement": "The two-parameter repeater family has the displayed first- and second-round CNOT concurrence/success formulas, and unrestricted numerical gates outperform the CNOT-based protocols on average.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§III, Eqs. (22)–(29)",
+      "statement": "State-dependent nonsymmetric local transformations followed by CNOT give the displayed concurrence and success probability and improve the input concurrence throughout x²+y²≤1.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§III, Eq. (30), Table I and Fig. 6; §IV",
+      "statement": "The twelve-angle four-local-gate/CNOT circuit is compared numerically with general SU(4), with the reported average concurrences and gate-realization qualifications.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_half",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_nonneg",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_one",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.bareBellConc_le",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedConc_le",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_eq",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_one",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.abs_le_repeaterFirst",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecond_iterate",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecondSuccess_conditional",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterOverallSuccess_eq_product",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights_normalized",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_ge",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_zero",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_one",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_one",
+      "claims": [
+        "c001",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_two",
+      "claims": [
+        "c001",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_three",
+      "claims": [
+        "c001",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedRotatedCost",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f88f7aca045742407374411453fef261a3dde99e"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "SU(4) and circuit-constrained optimization of recurrence purification, with analytic CNOT comparisons and success probabilities.",
+      "boundary": "Only finite concurrence/success algebra, state-dependent weight normalization and printed numerical comparisons are compiled. SU(4) optimization, complete POVM maps, global optimality, integrations and numerical search remain open. Eq. (21) is treated as conditional second-round probability, with the overall probability multiplied separately.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.abs_le_repeaterFirst",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.bareBellConc_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_ge",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterOverallSuccess_eq_product",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecondSuccess_conditional",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecond_iterate",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedRotatedCost",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedConc_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "SU(4) and circuit-constrained optimization of recurrence purification, with analytic CNOT comparisons and success probabilities.",
+      "boundary": "Only finite concurrence/success algebra, state-dependent weight normalization and printed numerical comparisons are compiled. SU(4) optimization, complete POVM maps, global optimality, integrations and numerical search remain open. Eq. (21) is treated as conditional second-round probability, with the overall probability multiplied separately.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.abs_le_repeaterFirst",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.bareBellConc_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_ge",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterOverallSuccess_eq_product",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecondSuccess_conditional",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecond_iterate",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedRotatedCost",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedConc_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "SU(4) and circuit-constrained optimization of recurrence purification, with analytic CNOT comparisons and success probabilities.",
+      "boundary": "Only finite concurrence/success algebra, state-dependent weight normalization and printed numerical comparisons are compiled. SU(4) optimization, complete POVM maps, global optimality, integrations and numerical search remain open. Eq. (21) is treated as conditional second-round probability, with the overall probability multiplied separately.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.abs_le_repeaterFirst",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.bareBellConc_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_ge",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterOverallSuccess_eq_product",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecondSuccess_conditional",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecond_iterate",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedRotatedCost",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedConc_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "authors": [
+    "Zai Zuo",
+    "Michael Hanks",
+    "M. S. Kim"
+  ],
+  "year": "2023",
+  "cite_key": "Zuo2023CausalOrderDistillation",
+  "summary": "Coherently controlled DEJMPS ordering with explicit Kraus/output formulas, finite fidelity advantages and a pure-teleportation no-go check.",
+  "id": "CausalOrder23",
+  "title": "Coherent control of the causal order of entanglement distillation",
+  "arxiv_id": "2302.13990",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2302.13990v3",
+    "version": "v3",
+    "sha256": "99e0a6f0b34b40d71c21f39c9cfacf3cc38ef82c673d6106b32366ec447c5eff"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Eqs. (10)–(14); §V.A",
+      "statement": "Routing the fourth pair and swapping the middle pairs are inequivalent under the full two-outcome DEJMPS CP map because their parity-outcome correlations differ.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§V.B, Theorem 1 and Eqs. (23)–(37)",
+      "statement": "For Bell-diagonal inputs, the simplified circuit admits single-Kraus Q1,Q2 representations in opposite orders and the stated quantum-switch form.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§V.C, Eqs. (38)–(44)",
+      "statement": "The postselected output has the displayed N1,N2,M,T,L components, with M expressing the noncommuting-Kraus contribution to fidelity advantage.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§VI.A.1, the discrete Werner example",
+      "statement": "At the reported four input fidelities, protocol S improves both fidelity and success probability over the best reported G,J protocols, and only M exceeds the definite-order component fidelity.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§VI.A.2–B and Figs. 6–8",
+      "statement": "Noise-bias and Werner-parameter searches identify the reported advantage regions, permutation symmetry and control-pair assignment features.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Appendix, Eqs. (A1)–(A11)",
+      "statement": "For identical pure nonmaximally entangled teleportation resources, the causal-superposition output equals the definite-order composition, so the examined proposal gives no noise reduction.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_eq_zero_of_commute",
+      "claims": [
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_self",
+      "claims": [
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_mul",
+      "claims": [
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_ne_zero_of_ne",
+      "claims": [
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1_length",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2_length",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellM_length",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellOutputs_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedFidelity_advantage",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedSuccess_advantage",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_exact",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_advantage",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.advantageousRegion_lowerEndpoint",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_normalized",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_depolarizing",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.simplifiedProtocolCount",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.memoryUnits_comparison",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureCross_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureSwitch_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f88f7aca045742407374411453fef261a3dde99e"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Coherently controlled DEJMPS ordering with explicit Kraus/output formulas, finite fidelity advantages and a pure-teleportation no-go check.",
+      "boundary": "Only finite Bell components, commutator algebra, exact printed comparisons and the identical-pure-resource teleportation identity are compiled. Full controlled circuits, M/T/L normalization, numerical parameter regions and operational advantage remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.advantageousRegion_lowerEndpoint",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellM_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellOutputs_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_eq_zero_of_commute",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_mul",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_ne_zero_of_ne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_self",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureCross_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureSwitch_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.memoryUnits_comparison",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedFidelity_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedSuccess_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.simplifiedProtocolCount",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_depolarizing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Coherently controlled DEJMPS ordering with explicit Kraus/output formulas, finite fidelity advantages and a pure-teleportation no-go check.",
+      "boundary": "Only finite Bell components, commutator algebra, exact printed comparisons and the identical-pure-resource teleportation identity are compiled. Full controlled circuits, M/T/L normalization, numerical parameter regions and operational advantage remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.advantageousRegion_lowerEndpoint",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellM_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellOutputs_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_eq_zero_of_commute",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_mul",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_ne_zero_of_ne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_self",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureCross_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureSwitch_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.memoryUnits_comparison",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedFidelity_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedSuccess_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.simplifiedProtocolCount",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_depolarizing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Coherently controlled DEJMPS ordering with explicit Kraus/output formulas, finite fidelity advantages and a pure-teleportation no-go check.",
+      "boundary": "Only finite Bell components, commutator algebra, exact printed comparisons and the identical-pure-resource teleportation identity are compiled. Full controlled circuits, M/T/L normalization, numerical parameter regions and operational advantage remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.advantageousRegion_lowerEndpoint",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellM_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2_length",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.bellOutputs_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_eq_zero_of_commute",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_mul",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_ne_zero_of_ne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_self",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureCross_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureSwitch_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.memoryUnits_comparison",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedFidelity_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedSuccess_advantage",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.simplifiedProtocolCount",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_depolarizing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

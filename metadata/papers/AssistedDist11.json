@@ -1,0 +1,693 @@
+{
+  "authors": [
+    "Nicolas Dutil",
+    "Patrick Hayden"
+  ],
+  "year": "2010",
+  "cite_key": "Dutil2010AssistedEntanglementDistillation",
+  "summary": "Broadcast-assisted mixed-state distillation with one-shot regularization, random-coding rates, min-cut bounds and hierarchical comparisons.",
+  "id": "AssistedDist11",
+  "title": "Assisted Entanglement Distillation",
+  "arxiv_id": "1011.1972",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1011.1972v2",
+    "version": "v2",
+    "sha256": "26a5894d589c8f13d8b064bf1ebfcc307a419acbc51555a810329bff846d352a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Problem 1; §3.1, Definition 2 and Proposition 3",
+      "statement": "The broadcast protocol and rank-one POVM restriction define one-shot assisted entanglement, equivalently expressed as optimization over pure-state ensembles.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.2, Theorem 4",
+      "statement": "The asymptotic broadcast-assisted distillation rate equals the regularization of one-shot assisted entanglement.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§3.2, Proposition 5 and Example 1",
+      "statement": "One-shot assisted entanglement is bounded by the pure-ensemble entanglement-of-assistance infimum, attained by the displayed classical-quantum family.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§3.2, Proposition 6",
+      "statement": "One-shot assisted entanglement is at most ordinary entanglement of assistance, with equality for pure tripartite states.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§4, Lemma 7, Theorem 8, Corollary 9 and Appendix A.3",
+      "statement": "Random typical-subspace measurements achieve the maximum of hashing and the minimum of the two coherent informations, with the instrument-regularized strengthening.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§4, Eqs. (37)–(42)",
+      "statement": "The explicit product-state example has L≈0.40, demonstrates the stated nonzero rate without merging C to Alice, and shows the CNOT-induced collapse of the hierarchical rate while preserving the random-coding rate.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§4, Proposition 10",
+      "statement": "Positive I(C⟩AB) and strict S(A|BC)<S(A|B) imply L is positive and strictly exceeds I(A⟩B).",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§5, Definition 11 and Proposition 12",
+      "statement": "Multipartite one-shot assistance and its regularization are bounded above by the minimum distillable entanglement over helper bipartite cuts.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "§5, Definition 13, Lemma 15, Theorem 14 and Eqs. (61)–(63)",
+      "statement": "Recursive helper measurements achieve the maximum of hashing and minimum-cut coherent information, with the stated chain-strategy comparison.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_nonneg",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_half",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_pos",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_normalized",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_balancedSpectra",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC_eq_zero",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37L_eq_zero",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37PrintedRate_ne",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICA_eq",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB_eq",
+      "claims": [
+        "c006",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37Conditional_improvement",
+      "claims": [
+        "c006",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo_invariant",
+      "claims": [
+        "c001",
+        "c002",
+        "c003",
+        "c004",
+        "c005",
+        "c006",
+        "c009"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedL_gt_hashing",
+      "claims": [
+        "c005",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedStrict_notPositive",
+      "claims": [
+        "c005",
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_first",
+      "claims": [
+        "c008"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_second",
+      "claims": [
+        "c008"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate_le",
+      "claims": [
+        "c009"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For the exact Eq. (37) input, L=0 and the printed 2/5 differs; I(C⟩A)=-1 remains a merging obstruction. No nontrivial random-coding rate is demonstrated.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ],
+      "basis": {
+        "locator": "§4, Eqs. (37)–(38), p. 13",
+        "note": "Exact corrected evaluation of the printed example, separate from general achievability."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "The explicit Eq. (37) example has L=0, not the printed approximate value 0.40, so it does not demonstrate a nontrivial random-coding rate without helper-to-Alice merging.",
+      "source": {
+        "locator": "§4, Eqs. (37)–(38), p. 13, the explicit ψBC2R and following L evaluation",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1011.1972v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The amplitudes 1/√2,1/2,1/2 are normalized. The B and BC2 spectra give S(B)=S(BC2)=1, hence I(C2⟩B)=0, and purity of ψAC1 in Eq. (38) gives I(AC⟩B)=0. Directly S(ABC)=1, S(BC)=S(AB)=H₂(1/4)+1, so I(A⟩BC)=H₂(1/4), I(A⟩B)=-H₂(1/4), and L=0. The printed 2/5 differs from this exact value. I(C⟩A)=-1 remains a merging obstruction and I(C⟩AB)=H₂(1/4)>0, but the nontrivial-rate interpretation is unsupported."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37L_eq_zero",
+          "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37PrintedRate_ne",
+          "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICA_eq",
+          "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f88f7aca045742407374411453fef261a3dde99e"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Broadcast-assisted mixed-state distillation with one-shot regularization, random-coding rates, min-cut bounds and hierarchical comparisons.",
+      "boundary": "The exact Eq. (37) evaluation refutes the printed L≈0.40 and scalar cut/strict-hashing implications are compiled. One-shot regularization, random-coding achievability, full LOCC protocols and positivity of both cut rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedL_gt_hashing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedStrict_notPositive",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo_invariant",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37Conditional_improvement",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC_eq_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_balancedSpectra",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_first",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_second",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Broadcast-assisted mixed-state distillation with one-shot regularization, random-coding rates, min-cut bounds and hierarchical comparisons.",
+      "boundary": "The exact Eq. (37) evaluation refutes the printed L≈0.40 and scalar cut/strict-hashing implications are compiled. One-shot regularization, random-coding achievability, full LOCC protocols and positivity of both cut rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedL_gt_hashing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedStrict_notPositive",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo_invariant",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37Conditional_improvement",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC_eq_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_balancedSpectra",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_first",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_second",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Broadcast-assisted mixed-state distillation with one-shot regularization, random-coding rates, min-cut bounds and hierarchical comparisons.",
+      "boundary": "The exact Eq. (37) evaluation refutes the printed L≈0.40 and scalar cut/strict-hashing implications are compiled. One-shot regularization, random-coding achievability, full LOCC protocols and positivity of both cut rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedL_gt_hashing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedStrict_notPositive",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo_invariant",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37Conditional_improvement",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC_eq_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_balancedSpectra",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_first",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_second",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Broadcast-assisted mixed-state distillation with one-shot regularization, random-coding rates, min-cut bounds and hierarchical comparisons.",
+      "boundary": "The exact Eq. (37) evaluation refutes the printed L≈0.40 and scalar cut/strict-hashing implications are compiled. One-shot regularization, random-coding achievability, full LOCC protocols and positivity of both cut rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedL_gt_hashing",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedStrict_notPositive",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo_invariant",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37Conditional_improvement",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC_eq_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_balancedSpectra",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_first",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_second",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

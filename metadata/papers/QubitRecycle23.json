@@ -1,0 +1,382 @@
+{
+  "authors": [
+    "Stuart Pelletier",
+    "Ruozhou Yu",
+    "George Rouskas",
+    "Jianqing Liu"
+  ],
+  "year": "2023",
+  "cite_key": "Pelletier2023QubitRecycling",
+  "summary": "Second-tier Gisin filtering for reflected amplitude-damped photons, with a PPT certificate and survival-rate simulations.",
+  "id": "QubitRecycle23",
+  "title": "Qubit Recycling in Entanglement Distillation",
+  "arxiv_id": "2307.05702",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2307.05702v1",
+    "version": "v1",
+    "sha256": "7a4fb70c840f2081d148e0329a4a6dda02e560a18b407e01eee7666cbc2faecd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.A.2, Proposition 1 and Eq. (6)",
+      "statement": "For nonzero filter parameters and γ≠1, the reflected two-photon state has the displayed partial-transpose eigenvalues, including a negative eigenvalue, and is therefore entangled.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV.A.1–3, Eqs. (3)–(7) and Fig. 2",
+      "statement": "Full filtering followed by second-tier filtering gives the stated four accepted outcome probabilities and fidelity-constrained survival optimization.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV.B, Eqs. (8)–(10)",
+      "statement": "Partial filtering followed by second-tier filtering gives the stated two accepted outcome probabilities and corresponding optimization.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§V.B and Fig. 3(a–c)",
+      "statement": "Simulated full-filter recycling adds the reported survival-rate gains in the stated γ ranges and attains the reported maxima.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§V.C and Fig. 3(d–f)",
+      "statement": "Simulated partial-filter recycling adds the reported gains in narrower γ ranges and attains higher reported survival-rate maxima than full filtering.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§V.D and Fig. 3(c)",
+      "statement": "Path-distance/timing information can synchronize recycled photons, and retaining only the doubly reflected full-filter branch still gives the reported positive gains.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue23_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue4_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedMinorDeterminant_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.partialSurvival_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedFullGain_range",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedPartialGain_range",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedSurvivalMaxima",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.doublyReflectedGain",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f88f7aca045742407374411453fef261a3dde99e"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Second-tier Gisin filtering for reflected amplitude-damped photons, with a PPT certificate and survival-rate simulations.",
+      "boundary": "Only partial-transpose eigenvalue signs, branch-sum identities and exact reported numerical comparisons are compiled. Full reflected matrices, POVM filtering, survival optimization, simulations and synchronization construction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.doublyReflectedGain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.partialSurvival_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue23_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue4_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedMinorDeterminant_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedFullGain_range",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedPartialGain_range",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedSurvivalMaxima",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Second-tier Gisin filtering for reflected amplitude-damped photons, with a PPT certificate and survival-rate simulations.",
+      "boundary": "Only partial-transpose eigenvalue signs, branch-sum identities and exact reported numerical comparisons are compiled. Full reflected matrices, POVM filtering, survival optimization, simulations and synchronization construction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.doublyReflectedGain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.partialSurvival_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue23_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue4_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedMinorDeterminant_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedFullGain_range",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedPartialGain_range",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedSurvivalMaxima",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Second-tier Gisin filtering for reflected amplitude-damped photons, with a PPT certificate and survival-rate simulations.",
+      "boundary": "Only partial-transpose eigenvalue signs, branch-sum identities and exact reported numerical comparisons are compiled. Full reflected matrices, POVM filtering, survival optimization, simulations and synchronization construction remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.doublyReflectedGain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.partialSurvival_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue23_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue4_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedMinorDeterminant_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedFullGain_range",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedPartialGain_range",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedSurvivalMaxima",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

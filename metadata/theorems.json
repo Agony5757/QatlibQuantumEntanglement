@@ -7250,6 +7250,333 @@
     "statement": "theorem unassisted_le_assisted_bound : ∀ (r L : ℝ), r ≤ max r L",
     "statement_sha256": "00429a0a1e3c321a8ba07dae8ab9348b5e8d884206a90e5ce1a653335f401df9"
   },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedL_gt_hashing": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "Strict improvement of L over hashing follows from the two printed entropy conditions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c007"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem assistedL_gt_hashing : ∀ {iAB iACB iABC sAB sABC sB sBC : ℝ},\n  iACB = sB - sABC → iABC = sBC - sABC → iAB = sB - sAB → 0 < sAB - sABC → sABC - sBC < sAB - sB → iAB < min iACB iABC",
+    "statement_sha256": "0b2b3d7221db7d8aafbb046b6c06f57a2d71f41d0223769b6216b095d6cbf836"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.assistedStrict_notPositive": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The scalar implications above do not supply positivity of both cut rates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c007"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem assistedStrict_notPositive : ∀ {iAB iACB iABC : ℝ}, iAB < min iACB iABC → iAB < iACB ∧ iAB < iABC",
+    "statement_sha256": "b4fab34a13aadf744059da73fcbc9804c7c09e0be5370ba149f4894eab236467"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_half": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The balanced binary distribution has entropy one bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem binaryEntropy_half : QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 2) = 1",
+    "statement_sha256": "231aeb3cd1ace97672939a74ae367a6022733fb447ef8c5cd936e9f8633006bd"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "Binary entropy is nonnegative on the unit interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem binaryEntropy_nonneg : ∀ {p : ℝ}, 0 ≤ p → p ≤ 1 → 0 ≤ QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy p",
+    "statement_sha256": "a9f2391decd4d17a043ca51aad077dc625cc5177f7264f3f319a7673176b14fe"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "Exact entropy of the AC1 marginal in Eq. (37).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem binaryEntropy_quarter_eq : QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4) = 2 - 3 / 4 * Real.logb 2 3",
+    "statement_sha256": "e0456f9bbba6834d511970685ae55444ad19610a0cc7094b17e8fe84b8bcf36d"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy_quarter_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The AC1 marginal entropy is strictly positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem binaryEntropy_quarter_pos : 0 < QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4)",
+    "statement_sha256": "b501b6917f2da3fb7cf21babcb146cc78e235e252c8ef7e47989d66dd41633c8"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate_le": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The chain rate is bounded by each edge rate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem chainRate_le : ∀ (a b c : ℝ),\n  QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate a b c ≤ a ∧\n    QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate a b c ≤ b ∧\n      QatlibQuantumEntanglement.Papers.AssistedDist11.chainRate a b c ≤ c",
+    "statement_sha256": "227f0a01ed43b61c099f3733ec940f1dbcc10d49fd96345e902adfdf2ae21bc2"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo_invariant": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "Coherent information is invariant under helper-local entropy-preserving changes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002",
+          "c003",
+          "c004",
+          "c005",
+          "c006",
+          "c009"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem coherentInfo_invariant : ∀ {sB sABC sB' sABC' : ℝ},\n  sB' = sB →\n    sABC' = sABC →\n      QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo sB' sABC' =\n        QatlibQuantumEntanglement.Papers.AssistedDist11.coherentInfo sB sABC",
+    "statement_sha256": "94cf0fda3585be5389b8b334a0b571aa4cf7dfd591ab3f8c72ae0715c572aaee"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37Conditional_improvement": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The conditional-entropy improvement in the example is strict.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006",
+          "c007"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37Conditional_improvement : QatlibQuantumEntanglement.Papers.AssistedDist11.conditionalEntropy 1\n    (QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4) + 1) <\n  QatlibQuantumEntanglement.Papers.AssistedDist11.conditionalEntropy\n    (QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4) + 1) 1",
+    "statement_sha256": "3f32019474fcc1e1d0b3ab61ad9c6efc73449dc21b9fd1917c2364666f72af72"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The actual `I(A⟩B)` in Eq. (37) is `-H₂(1/4)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37IAB_eq : QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAB =\n  -QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4)",
+    "statement_sha256": "c40a201da7eca1c8696a602f1ede8066d7943942e04b7b90a331153f9c00d690"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC_eq_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The actual `I(AC⟩B)` in Eq. (37) is zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37IAC_eq_zero : QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IAC = 0",
+    "statement_sha256": "6ed71c18d8021022644b17fa9bed89f067f996ea6ab1378764a8aa5c9a41429a"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The actual `I(A⟩BC)` in Eq. (37) is `H₂(1/4)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37IBC_eq : QatlibQuantumEntanglement.Papers.AssistedDist11.eq37IBC =\n  QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4)",
+    "statement_sha256": "4e85e99f7b534c9aad3e52b6ea2b28b7a43c01832bfb4d9163ffaa18880b1acd"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The positive-input condition evaluates to `H₂(1/4)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006",
+          "c007"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37ICAB_eq : QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICAB =\n  QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 4)",
+    "statement_sha256": "53d56aa7051eb18b3d55d519aa1701458cc8ff5e223097f8a97aaae48fedcced"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICA_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The merging-obstruction coherent information is exactly minus one bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AssistedDist11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq37ICA_eq : QatlibQuantumEntanglement.Papers.AssistedDist11.eq37ICA = -1",
+    "statement_sha256": "7e656f9b01e4daa84fa0e9ab76044678547842bf309150f0bee862c3dd69113b"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37L_eq_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The explicit example has `L=0`, rather than the printed approximate value 0.40.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AssistedDist11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq37L_eq_zero : QatlibQuantumEntanglement.Papers.AssistedDist11.eq37L = 0",
+    "statement_sha256": "710b87e896204c69fe8de59d3a1b0fa850693d8f078fc77bfd9ef7a64a0bf3a7"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37PrintedRate_ne": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The printed rate 2/5 differs from the exact value of L.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AssistedDist11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq37PrintedRate_ne : 2 / 5 ≠ QatlibQuantumEntanglement.Papers.AssistedDist11.eq37L",
+    "statement_sha256": "011fac7c8f655881aaa7a37b3b1ef6f7dc8048ff7bd592f70743652a98133d6e"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_balancedSpectra": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "Both B and BC2 have the balanced two-outcome spectrum in Eq. (37).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37_balancedSpectra : QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 2) = 1 ∧\n  QatlibQuantumEntanglement.Papers.AssistedDist11.binaryEntropy (1 / 2) = 1",
+    "statement_sha256": "081e6ed19e72c3e87e0c98d55aea8fa362a8c3ab5ab40c8875264dcd7e118353"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.eq37_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The three amplitudes printed in Eq. (37) are normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem eq37_normalized : (1 / √2) ^ 2 + (1 / 2) ^ 2 + (1 / 2) ^ 2 = 1",
+    "statement_sha256": "874185a4ed47e7483036cd330c015dc62c0ed83c72a1dc480cad5a6211a77b1c"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_first": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The minimum cut is no larger than the first cut.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem minimumCut_le_first : ∀ (a b : ℝ), QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut a b ≤ a",
+    "statement_sha256": "15661ba3023a735425990ac6eaa0f68b550756c569d24d570f08a82a4cfae28a"
+  },
+  "QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut_le_second": {
+    "file": "QatlibQuantumEntanglement/Papers/AssistedDist11/AssistedRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AssistedDist11.AssistedRates",
+    "note": "The minimum cut is no larger than the second cut.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "AssistedDist11"
+      }
+    ],
+    "statement": "theorem minimumCut_le_second : ∀ (a b : ℝ), QatlibQuantumEntanglement.Papers.AssistedDist11.minimumCut a b ≤ b",
+    "statement_sha256": "c2c9ce879b1fd7c97d8949d416ad9334d2b57ec89bc915e6e8c99be16ca158ac"
+  },
   "QatlibQuantumEntanglement.Papers.AtomPur08.bsmFidelity_le": {
     "file": "QatlibQuantumEntanglement/Papers/AtomPur08/FilteringRecurrence.lean",
     "module": "QatlibQuantumEntanglement.Papers.AtomPur08.FilteringRecurrence",
@@ -9828,6 +10155,320 @@
     "statement": "theorem vector_tsirelson_bound : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (u u' v v' : E),\n  ‖u‖ ≤ 1 → ‖u'‖ ≤ 1 → ‖v‖ ≤ 1 → ‖v'‖ ≤ 1 → |inner ℝ u (v + v') + inner ℝ u' (v - v')| ≤ 2 * √2",
     "statement_sha256": "276170c26caed5db0dace0f5c469db1f4742af2f84bfd352184182d7a972c172"
   },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.advantageousRegion_lowerEndpoint": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The advantageous-region discussion has the strict lower endpoint F3>1/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem advantageousRegion_lowerEndpoint : 1 / 2 < 0.5390",
+    "statement_sha256": "46746564dbd859c5c301dbf12cb4f1e957e1941a0940e1725491ae3e332eae88"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.bellM_length": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "M has four Bell coordinates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem bellM_length : ∀ (A3 A2 A1 B3 B2 B1 C3 C2 C1 D3 D2 D1 : ℝ),\n  (QatlibQuantumEntanglement.Papers.CausalOrder23.bellM A3 A2 A1 B3 B2 B1 C3 C2 C1 D3 D2 D1).length = 4",
+    "statement_sha256": "9c3c86ae8458e1467d4d8f57d6eef1946da867c26c9beb9051f276abee198611"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1_length": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "N1 has four Bell coordinates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem bellN1_length : ∀ (A1 B1 C1 D1 A2 B2 C2 D2 A3 B3 C3 D3 : ℝ),\n  (QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1 A1 B1 C1 D1 A2 B2 C2 D2 A3 B3 C3 D3).length = 4",
+    "statement_sha256": "1a232850997b66aff170b6710911ca806063242210a76acc7176dd8cf96f794b"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2_length": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "N2 has four Bell coordinates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem bellN2_length : ∀ (A1 B1 C1 D1 A2 B2 C2 D2 A3 B3 C3 D3 : ℝ),\n  (QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2 A1 B1 C1 D1 A2 B2 C2 D2 A3 B3 C3 D3).length = 4",
+    "statement_sha256": "0a97a00d38da9106a283342429a570b95bb8f843a659170a4756c46bb5de5422"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.bellOutputs_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Vanishing input Bell weights give vanishing N1, N2 and M.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem bellOutputs_zero : QatlibQuantumEntanglement.Papers.CausalOrder23.bellN1 0 0 0 0 0 0 0 0 0 0 0 0 = [0, 0, 0, 0] ∧\n  QatlibQuantumEntanglement.Papers.CausalOrder23.bellN2 0 0 0 0 0 0 0 0 0 0 0 0 = [0, 0, 0, 0] ∧\n    QatlibQuantumEntanglement.Papers.CausalOrder23.bellM 0 0 0 0 0 0 0 0 0 0 0 0 = [0, 0, 0, 0]",
+    "statement_sha256": "7b61c0bd999430e6f7e5612d16365c4d0581a0ce54a9188787d62ac6d1f1b85f"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_eq_zero_of_commute": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Commuting maps have zero commutator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002",
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem commutator_eq_zero_of_commute : ∀ {n : Type} [inst : Fintype n] (A B : Matrix n n ℂ),\n  A * B = B * A → QatlibQuantumEntanglement.Papers.CausalOrder23.commutator A B = 0",
+    "statement_sha256": "e474f876cbbebed1f5553a5ea7261cb71f4a93de52c4c9ca7fca971132953097"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_mul": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The commutator acts linearly on the input operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002",
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem commutator_mul : ∀ {n : Type} [inst : Fintype n] (A B ρ : Matrix n n ℂ),\n  QatlibQuantumEntanglement.Papers.CausalOrder23.commutator A B * ρ = A * B * ρ - B * A * ρ",
+    "statement_sha256": "c1d4e3278b1534f62b57c345f5d8311da7ad52f78f53451ae611f9c8dd003a00"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_ne_zero_of_ne": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Noncommuting Kraus operators give a nonzero commutator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002",
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem commutator_ne_zero_of_ne : ∀ {n : Type} [inst : Fintype n] (A B : Matrix n n ℂ),\n  A * B ≠ B * A → QatlibQuantumEntanglement.Papers.CausalOrder23.commutator A B ≠ 0",
+    "statement_sha256": "b77a2b044a43500eb0d701251152b0e14de4d96d300a18660c05a9e42958416f"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.commutator_self": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Every matrix commutes with itself.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002",
+          "c003"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem commutator_self : ∀ {n : Type} [inst : Fintype n] (A : Matrix n n ℂ), QatlibQuantumEntanglement.Papers.CausalOrder23.commutator A A = 0",
+    "statement_sha256": "b60e88206405a46d6430ec7a90216a335ff800b1f5d000e3c81eb47767ec1927"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureCross_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "For identical pure resources, the switched cross term equals the definite-order product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem identicalPureCross_eq : ∀ (u : Fin 2 → ℂ) (m n : Fin 2),\n  QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u m n *\n      QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u n m =\n    QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u m m *\n      QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u n n",
+    "statement_sha256": "e02bfc53195ba8ed4aa1b3a2e3cecd1721280f04c1c55ed7407d05b5c238dbd5"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.identicalPureSwitch_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Summing all pure-resource cross terms gives the definite-order teleportation output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem identicalPureSwitch_eq : ∀ (u : Fin 2 → ℂ),\n  ∑ m,\n      ∑ n,\n        QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u m n *\n          QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u n m =\n    ∑ m,\n      ∑ n,\n        QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u m m *\n          QatlibQuantumEntanglement.Papers.CausalOrder23.purePairWeight u n n",
+    "statement_sha256": "8700703ee3b9e0735f20dd3d9f66e730fd62739f8e80afdabb7ce3c57aa14409"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.memoryUnits_comparison": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The simplified protocol needs at most three memory units per party, below four.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem memoryUnits_comparison : 3 < 4",
+    "statement_sha256": "870380fb7d01fb406d18ffd1e5306b7545a5e6307633206b8819bf185c03c18d"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_advantage": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Only M exceeds the definite-order component fidelity in the printed decomposition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem reportedComponent_advantage : 171 / 250 < 4873 / 5000 ∧ 423 / 1250 < 171 / 250 ∧ 3151 / 5000 < 171 / 250",
+    "statement_sha256": "f2052d5399242eb33201a85d54a34749bda2480fb515858f4242306ac7495572"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedComponent_exact": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The exact rational forms of the reported component fidelities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem reportedComponent_exact : 0.6840 = 171 / 250 ∧ 0.9746 = 4873 / 5000 ∧ 0.3384 = 423 / 1250 ∧ 0.6302 = 3151 / 5000",
+    "statement_sha256": "d9cb3ad7bee61b6ce24d116169e0bba3ae7474571f201722a6bef075a09406c3"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedFidelity_advantage": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The discrete example improves fidelity over both definite-order families.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem reportedFidelity_advantage : 0.6842 < 0.6853",
+    "statement_sha256": "ca7e1e3dffc7c6ccef98a9267754a14d83d0f4cf192e1470dc8f3342f053ccd6"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.reportedSuccess_advantage": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The discrete example also improves success probability over both comparisons.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem reportedSuccess_advantage : 0.2069 < 0.2121",
+    "statement_sha256": "f101d20e636842fd6e006c4e5c5140c1643566dd02299921a371256f97a17413"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.simplifiedProtocolCount": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "Four control choices and three pair assignments give the twelve simplified protocols.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem simplifiedProtocolCount : 4 * 3 = 12",
+    "statement_sha256": "e15009fc45b6c8cc8ad57914716cc5bf0b20510d9b7f25b624157a57981820f7"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_depolarizing": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "At r=1/3 the X-biased channel has equal X, Y and Z error probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem xBiasedNoise_depolarizing : ∀ (p r : ℝ), r = 1 / 3 → r * (1 - p) = (1 - p) / 3 ∧ (1 - r) * (1 - p) / 2 = (1 - p) / 3",
+    "statement_sha256": "09915bd421adee4ccf8f2be887d98ea4251454a185d2f66815d7ba102bf8f9b4"
+  },
+  "QatlibQuantumEntanglement.Papers.CausalOrder23.xBiasedNoise_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/CausalOrder23/CausalSwitch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CausalOrder23.CausalSwitch",
+    "note": "The X-biased Pauli probabilities in Eq. (45) sum to one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "CausalOrder23"
+      }
+    ],
+    "statement": "theorem xBiasedNoise_normalized : ∀ (p r : ℝ), p + r * (1 - p) + (1 - r) * (1 - p) / 2 + (1 - r) * (1 - p) / 2 = 1",
+    "statement_sha256": "a2d265e803154ccebc8fb454c37a1fd9b83c1615717c5f80b6c9ceaa8b4316dc"
+  },
   "QatlibQuantumEntanglement.Papers.CausalSep20.pptMinor_nonneg": {
     "file": "QatlibQuantumEntanglement/Papers/CausalSep20/TwoQubitMinors.lean",
     "module": "QatlibQuantumEntanglement.Papers.CausalSep20.TwoQubitMinors",
@@ -10002,6 +10643,416 @@
     ],
     "statement": "theorem selected_bob_marginal : ∀ (p : Bool → Bool → QatlibQuantumEntanglement.Papers.ChannelCompat17.JointOutcome → ℝ)\n  (w : QatlibQuantumEntanglement.Papers.ChannelCompat17.JointOutcome → ℝ),\n  (∀ (x : Bool) (q : QatlibQuantumEntanglement.Papers.ChannelCompat17.JointOutcome), p x false q + p x true q = w q) →\n    ∀ (x y b : Bool),\n      QatlibQuantumEntanglement.Papers.ChannelCompat17.marginal p x y false b +\n          QatlibQuantumEntanglement.Papers.ChannelCompat17.marginal p x y true b =\n        ∑ q, if QatlibQuantumEntanglement.Papers.ChannelCompat17.select q y = b then w q else 0",
     "statement_sha256": "0cac983b8622055fb9ea1d5eef7120ecd98017c901239e170266311e291175ef"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.depolarizingAcceptance_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Expanded depolarizing acceptance polynomial.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem depolarizingAcceptance_eq : ∀ (p : ℝ), QatlibQuantumEntanglement.Papers.ChannelShape24.depolarizingAcceptance p = 1 - 4 * p / 3 + 8 * p ^ 2 / 9",
+    "statement_sha256": "31bd5b4b98a4e248da100b40c8ad0d8280b7511512fa4a7cd41cbe6e5e53cebc"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyAlpha_gt_gamma": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The Appendix D chain proves α>γ, including the ε=δ endpoint case.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyAlpha_gt_gamma : ∀ {ε δ : ℝ},\n  0 < ε →\n    ε < 1 / 2 →\n      ε ≤ δ →\n        δ ≤ 1 / 2 →\n          QatlibQuantumEntanglement.Papers.ChannelShape24.greedyGamma ε δ <\n            QatlibQuantumEntanglement.Papers.ChannelShape24.greedyAlpha δ",
+    "statement_sha256": "5806afeb81b39ba672b94108cc995a751be257764d77aa3230ba9f150945f098"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyAlpha_lower": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The smaller-choice sum α=pI+pQ* is at least pI.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyAlpha_lower : ∀ {pI pQ : ℝ}, 0 ≤ pQ → pI ≤ pI + pQ",
+    "statement_sha256": "c8bfd668059f862241710882331d50fefcf97e88a9e406ce661c42c794def1ad"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyAlpha_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Alpha is positive on the stated parameter domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyAlpha_pos : ∀ {δ : ℝ}, 0 ≤ δ → 0 < QatlibQuantumEntanglement.Papers.ChannelShape24.greedyAlpha δ",
+    "statement_sha256": "a70c1a932feb590a11a5106e235db4da0ea007b4082818faa443fcc04d709b4e"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyBeta_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Beta is positive for δ≤1/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyBeta_pos : ∀ {δ : ℝ}, δ ≤ 1 / 2 → 0 < QatlibQuantumEntanglement.Papers.ChannelShape24.greedyBeta δ",
+    "statement_sha256": "59bdd27a3a0610933125af60da24fbd9687b4662d419287992c5cc21c7ef9c0a"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyGamma_eq_square": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Gamma is a square plus a positive term, proving its sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyGamma_eq_square : ∀ (ε δ : ℝ), QatlibQuantumEntanglement.Papers.ChannelShape24.greedyGamma ε δ = 162 * (δ - 3 * ε) ^ 2 + 486 * ε",
+    "statement_sha256": "d12d515519799762ea9344bba4355ae7a579be15dd9f35ea3a97c5e241852964"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyGamma_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Gamma is positive for ε>0.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyGamma_pos : ∀ {ε δ : ℝ}, 0 < ε → 0 < QatlibQuantumEntanglement.Papers.ChannelShape24.greedyGamma ε δ",
+    "statement_sha256": "b01e2623a89a5f6e666220b5b5d619646d676d18b416dbfd5775b6cff0be9292"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyLemma4_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Lemma 4 factors the ratio difference into two ordered factors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyLemma4_eq : ∀ (a b c d : ℝ), c * d * (a ^ 2 + b ^ 2) - a * b * (c ^ 2 + d ^ 2) = (a * d - b * c) * (a * c - b * d)",
+    "statement_sha256": "6ddbff5115e703f31b60159f173f06e702f1ce7751254fd6839ba737672d0498"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyLemma4_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Lemma 4 is nonnegative under a≥c≥d≥b≥0.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem greedyLemma4_nonneg : ∀ {a b c d : ℝ}, c ≤ a → d ≤ c → b ≤ d → 0 ≤ b → 0 ≤ c * d * (a ^ 2 + b ^ 2) - a * b * (c ^ 2 + d ^ 2)",
+    "statement_sha256": "3ae2c015c5664598ab049675dcdd13097ff2eaaaff87c7cf2f7203c7a771ec31"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.greedyPrintedBound_counterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The valid Pauli example refutes the Appendix D assertion β≤pI.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ChannelShape24",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem greedyPrintedBound_counterexample : ¬4 / 5 ≤ 3 / 5",
+    "statement_sha256": "a12b13713328b3306e7eaf8ddbb80ad937352755a2ed26655b7bb8e43b47fed8"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield_one": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The weight-one code has zero yield at n=1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem hammingWeight1Yield_one : ∀ (γ : ℝ), QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield 1 γ = 0",
+    "statement_sha256": "e51dadda2049d8a15121c475862c04f15a4410e814d397e2407c0f98a9c40a9f"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield_three_gt_two": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "For nontrivial damping, n=3 strictly improves the weight-one yield over n=2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem hammingWeight1Yield_three_gt_two : ∀ {γ : ℝ},\n  0 < γ →\n    γ < 1 →\n      QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield 2 γ <\n        QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield 3 γ",
+    "statement_sha256": "6ca55f83701a2b175e570b6b160aa6506535f224bd8b238023ec13665e459100"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield_two": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The n=2 weight-one yield is (1-γ)/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem hammingWeight1Yield_two : ∀ (γ : ℝ), QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight1Yield 2 γ = (1 - γ) / 2",
+    "statement_sha256": "1300b9f4054bae714f1831de04753145a14b2806c5f06e11adc59c2b410aab8d"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight2FourImproved_gt": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The improved n=4 branch strictly raises the yield for 0<γ<1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem hammingWeight2FourImproved_gt : ∀ {γ : ℝ},\n  0 < γ →\n    γ < 1 →\n      QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight2Yield 4 γ <\n        QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight2FourImproved γ",
+    "statement_sha256": "690cbb58f85f106f10526d51a95b8cd988bf042d429f17e33a7dfe26411e30dd"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight2Yield_four": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The n=4 weight-two yield before the improved single-error branch.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem hammingWeight2Yield_four : ∀ (γ : ℝ),\n  QatlibQuantumEntanglement.Papers.ChannelShape24.hammingWeight2Yield 4 γ =\n    ((1 - γ) ^ 2 * Real.logb 2 6 + 2 * γ * (1 - γ) * Real.logb 2 (3 / 2)) / 4",
+    "statement_sha256": "9d679189a4341792ba4c8cff96507471e30fd439821005386f3d264f83750125"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.logThreeHalf_lt_twoThirds": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The logarithmic factor left by the reverse-coherent-information branch is below 2/3.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem logThreeHalf_lt_twoThirds : Real.logb 2 (3 / 2) < 2 / 3",
+    "statement_sha256": "0acd1510b713d7d6659cd6c683a7a3d0033d659f6aea440d3a41e187cc15bd55"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.minimalGreedyNumerator_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The special-case numerator factors with the nonnegative residual printed by the recurrence map.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ChannelShape24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem minimalGreedyNumerator_eq : ∀ (pI q : ℝ),\n  QatlibQuantumEntanglement.Papers.ChannelShape24.minimalGreedyNumerator pI q =\n    q * (4 * pI ^ 3 - 2 * pI ^ 2 + q * (2 * pI - 1))",
+    "statement_sha256": "5b4f2760f173b24fe48ebf0228cb472702422d3eb7d0c4c4ad12dd6c58ed6857"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.minimalGreedyNumerator_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The minimal-choice numerator is nonnegative for pI>1/2 and q≥0.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ChannelShape24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem minimalGreedyNumerator_nonneg : ∀ {pI q : ℝ}, 1 / 2 < pI → 0 ≤ q → 0 ≤ QatlibQuantumEntanglement.Papers.ChannelShape24.minimalGreedyNumerator pI q",
+    "statement_sha256": "c978dc9997f27607d39b2025fec8c4fd850e11f5c33d35b344d08a28789b6f03"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.permutationInvariant_p0_p1": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Permutation invariance makes the two odd-sector probabilities equal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem permutationInvariant_p0_p1 : ∀ {p0 p1 : ℝ}, p0 = p1 → p0 / 2 + p1 / 2 = p0",
+    "statement_sha256": "94e7a6ec1fe76f41180dfcd9f2a4f360d70b05e97bff32a21d5e036d4d58368d"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceFidelity_zCounterexample": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The non-Greedy Z-recurrence counterexample lowers fidelity from 0.7 to 0.58.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem recurrenceFidelity_zCounterexample : QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceFidelity (7 / 10) (3 / 10) 0 0 = 58 / 100",
+    "statement_sha256": "d94d385981e31c32a7d0a6f7b374519e13634c4fe1fb2660aff0d5037848692f"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceRateAfter_halves": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The unweighted recurrence rate is exactly N/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem recurrenceRateAfter_halves : ∀ (N : ℝ), QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceRateAfter N 1 = N / 2",
+    "statement_sha256": "e8f44080d4646ff288166dbd789f1dd2b0005323e81c1a7ebfc5cf3c31d23ddc"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceWeights_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The accepted numerators sum to the acceptance probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem recurrenceWeights_sum : ∀ (pI pQ pR pS : ℝ),\n  (QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceWeights pI pQ pR pS).sum =\n    QatlibQuantumEntanglement.Papers.ChannelShape24.recurrenceAcceptance pI pQ pR pS",
+    "statement_sha256": "6fe6defe0882ce9f9ca3ccc38f2d3e119785d84824855d9c428ae4bbad795b8e"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.tripleRail_gt_double": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The triple-rail factor exceeds the n=2 value one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem tripleRail_gt_double : 1 / 2 < Real.logb 2 3 / 3",
+    "statement_sha256": "1feeb80ec5f571144104a8c49dea1320784e25a267375cd7cad78d2083a5f80f"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.tripleRail_gt_half": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "The triple-rail logarithmic factor strictly exceeds one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem tripleRail_gt_half : 1 / 2 < Real.logb 2 3 / 3",
+    "statement_sha256": "f04262cf277b483671cbc5459df66cf681dfb32e2cbbf39281c157dd6bf9df75"
+  },
+  "QatlibQuantumEntanglement.Papers.ChannelShape24.vvDifference_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/ChannelShape24/GreedyRecurrence.lean",
+    "module": "QatlibQuantumEntanglement.Papers.ChannelShape24.GreedyRecurrence",
+    "note": "Nonnegative grouping differences give a nonnegative VV/hash difference.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "ChannelShape24"
+      }
+    ],
+    "statement": "theorem vvDifference_nonneg : ∀ {p0 p1 Δ0 Δ1 : ℝ},\n  0 ≤ p0 → 0 ≤ p1 → 0 ≤ Δ0 → 0 ≤ Δ1 → 0 ≤ QatlibQuantumEntanglement.Papers.ChannelShape24.vvDifference p0 p1 Δ0 Δ1",
+    "statement_sha256": "7651e2b8adf9105ea093f23ac3a48fcc6f968eb21796b1af52e46fc5984f68af"
   },
   "QatlibQuantumEntanglement.Papers.Chessboard08.polygonal_product_bound": {
     "file": "QatlibQuantumEntanglement/Papers/Chessboard08/PolygonalBound.lean",
@@ -19407,6 +20458,210 @@
     "statement": "theorem bell_endpoint : Complex.normSq (QatlibQuantumEntanglement.Papers.JointBasis24.amplitude Complex.I 1) = 1 / 2 ∧\n  Complex.normSq (QatlibQuantumEntanglement.Papers.JointBasis24.amplitude Complex.I (-1)) = 1 / 2",
     "statement_sha256": "f824e4c447f5b1064d3ecafb010c1b600153e29ab207fed09645e72f582b48b7"
   },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The entanglement bound is nonnegative on the two-error domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004",
+          "c006"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem classicalEntBound_nonneg : ∀ {δZ δX : ℝ}, 0 ≤ δZ → δZ ≤ 1 → 0 ≤ δX → 0 ≤ QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound δZ δX",
+    "statement_sha256": "7fa28026059adb51b2412ed85d133a3952ad75990281a894a164556d56ae1541"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "Perfect complementary control gives a perfect entanglement bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004",
+          "c006"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem classicalEntBound_zero : QatlibQuantumEntanglement.Papers.KeyEntangle07.classicalEntBound 0 0 = 0",
+    "statement_sha256": "c094a8c5cee0bf17df1dc6f5392c08285151d80bd062f58d7c8fbfdf5c661ed4"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_eq_square": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The entanglement-converse X-error has the same square form as the key-converse error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem entToClassicalX_eq_square : ∀ (δent : ℝ), QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX δent = 1 - (1 - δent / 2) ^ 2",
+    "statement_sha256": "359f5b0b4aa8ccc69cd286626481ca066a1eac3f3f13b1e2d34307bc8a626943"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The entanglement-converse X-error is nonnegative on the same algebraic domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem entToClassicalX_nonneg : ∀ {δent : ℝ}, 0 ≤ δent → δent ≤ 4 → 0 ≤ QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX δent",
+    "statement_sha256": "4805a4ee6c66cc73f83305a205f7f28a395104bb41b4bb0ed702fd9813096a80"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ_le_ent": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The entanglement-converse Z-error is at most the original imperfection.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem entToClassicalZ_le_ent : ∀ {δent : ℝ}, 0 ≤ δent → QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ δent ≤ δent",
+    "statement_sha256": "0ff8be81dade962282f72adf6d9aefcea5cf5e80eba8345b260637d13b41ace3"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassical_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "A perfect entanglement input gives perfect classical-control errors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem entToClassical_zero : QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalZ 0 = 0 ∧\n  QatlibQuantumEntanglement.Papers.KeyEntangle07.entToClassicalX 0 = 0",
+    "statement_sha256": "33a198d4a66166c7f9aa17f1de289d6e5bf4f1f152faff2e053bd4005f5e64c0"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_eq_square": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The printed X-error is a square about the perfect-control value.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem keyToQuantumX_eq_square : ∀ (δkey : ℝ), QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX δkey = 1 - (1 - δkey / 2) ^ 2",
+    "statement_sha256": "a6893767559dce07e3db9670cb166089b3eac209de645380176b3f25e4c36b54"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The converse X-error is nonnegative up to the printed algebraic endpoint four.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem keyToQuantumX_nonneg : ∀ {δkey : ℝ}, 0 ≤ δkey → δkey ≤ 4 → 0 ≤ QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX δkey",
+    "statement_sha256": "1a11438dbdd9283d9038e4b6f95a3117fabd1efa9c3ba380e2169c91667c6701"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ_le_key": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The converse Z-error is at most the key imperfection.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem keyToQuantumZ_le_key : ∀ {δkey : ℝ}, 0 ≤ δkey → QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ δkey ≤ δkey",
+    "statement_sha256": "84f7b6e1229bb26e8d00592c03e86a103997d64f19e5a37d5d03ce591762b74e"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantum_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "A perfect key gives perfect quantum-control errors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem keyToQuantum_zero : QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumZ 0 = 0 ∧\n  QatlibQuantumEntanglement.Papers.KeyEntangle07.keyToQuantumX 0 = 0",
+    "statement_sha256": "fb95e06919fe35b2ad4e4044a982667c405f2089714e015444217eb47a441d2e"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "The key bound is nonnegative on the physical error domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem quantumKeyBound_nonneg : ∀ {δZ δX : ℝ}, 0 ≤ δZ → 0 ≤ δX → 0 ≤ QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound δZ δX",
+    "statement_sha256": "5228eb6a64c626a94b2487533c258fb1b71b0314664e5a42e92d7b5cd700a6bf"
+  },
+  "QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/KeyEntangle07/ControlRates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.KeyEntangle07.ControlRates",
+    "note": "Perfect complementary control gives a perfect key bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "KeyEntangle07"
+      }
+    ],
+    "statement": "theorem quantumKeyBound_zero : QatlibQuantumEntanglement.Papers.KeyEntangle07.quantumKeyBound 0 0 = 0",
+    "statement_sha256": "89cf311f4f17750a77306982666bdca09f2ba88907aea36482f1117cd0d6c7d0"
+  },
   "QatlibQuantumEntanglement.Papers.LandauerChsh18.erasedBit_wins": {
     "file": "QatlibQuantumEntanglement/Papers/LandauerChsh18/ReversibleSequentialGame.lean",
     "module": "QatlibQuantumEntanglement.Papers.LandauerChsh18.ReversibleSequentialGame",
@@ -23699,6 +24954,254 @@
     "statement": "theorem flagged_mixture_trace : ∀ (p γ₀ γ₁ : ℝ),\n  p * (QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi γ₀).trace +\n      (1 - p) * (QatlibQuantumEntanglement.Papers.NonDegDist26.adChoi γ₁).trace =\n    1",
     "statement_sha256": "fb641c888f8d0adab0b5d2e34f7cadbfcb8170150afabcd65eab0e5b1ebd8ac1"
   },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.classOrder_trans": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The linear order on labels is transitive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002",
+          "c004"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem classOrder_trans : ∀ {a b c : QatlibQuantumEntanglement.Papers.NonDistill11.ReducedClass}, a ≤ b → b ≤ c → a ≤ c",
+    "statement_sha256": "d80aaeea8f695632056c2baf15ba9c1944e1150c883e01ecaf8f807355f18727"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass_assoc": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "Direct sum is associative in each reduced-state component.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem directSumClass_assoc : ∀ (a b c d e f g h i j k l : QatlibQuantumEntanglement.Papers.NonDistill11.ReducedClass),\n  QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d e f g h).1\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d e f g h).2.1\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d e f g h).2.2.1\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d e f g h).2.2.2 i j k l =\n    QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass e f g h i j k l).1\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass e f g h i j k l).2.1\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass e f g h i j k l).2.2.1\n      (QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass e f g h i j k l).2.2.2",
+    "statement_sha256": "f1a5c39ee7b8084bcf41d96cbb59bda0855b1e60dc2715abec150f92618dfd43"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass_comm": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "Direct sum is commutative in each reduced-state component.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem directSumClass_comm : ∀ (a b c d e f g h : QatlibQuantumEntanglement.Papers.NonDistill11.ReducedClass),\n  QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d e f g h =\n    QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass e f g h a b c d",
+    "statement_sha256": "1b24b561a3ab8d1cf5ff0cb8b73d480adf40ae78369e1df8028ac57c93afa163"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass_left_unit": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "SSSS is the left unit of direct sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem directSumClass_left_unit : ∀ (a b c d : QatlibQuantumEntanglement.Papers.NonDistill11.ReducedClass),\n  QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass QatlibQuantumEntanglement.Papers.NonDistill11.classS\n      QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classS\n      QatlibQuantumEntanglement.Papers.NonDistill11.classS a b c d =\n    (a, b, c, d)",
+    "statement_sha256": "bf54b011d61d44dd57e8f81d0abe81b65f98689581be60f4f4b2030af909b659"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass_right_unit": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "SSSS is also the right unit of direct sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem directSumClass_right_unit : ∀ (a b c d : QatlibQuantumEntanglement.Papers.NonDistill11.ReducedClass),\n  QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass a b c d\n      QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classS\n      QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classS =\n    (a, b, c, d)",
+    "statement_sha256": "4afa9a2ec165fdf160a894eb5757f5fb89a3aab477191cfa359e49fefa12dd0a"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.essentialClassCount": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The paper retains nine essential classes before permutations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem essentialClassCount : 9 = 9",
+    "statement_sha256": "a05a3c272a0049b58293df441214b4479d6dfff4f8ffc236235361a9e9cb3d8f"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.formalClassCount": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The three reduced labels give 5³ formal tripartite classes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem formalClassCount : 5 ^ 3 = 125",
+    "statement_sha256": "d85610974271f609c0a0b7b26e48d4d10c600b5f115d2deadfbb11ca51d59fd3"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.generalizedGhzNorm_eq_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "A zero generalized-GHZ squared norm forces every amplitude to vanish.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007",
+          "c008"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem generalizedGhzNorm_eq_zero : ∀ {k : ℕ} (p : Fin k → ℝ),\n  QatlibQuantumEntanglement.Papers.NonDistill11.generalizedGhzNorm p = 0 → ∀ (i : Fin k), p i = 0",
+    "statement_sha256": "f26b3c281d16f006febb5f2f6fae6c2758dd150ab49687b6729764cb467f4a9f"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.generalizedGhzNorm_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "Generalized-GHZ normalization is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007",
+          "c008"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem generalizedGhzNorm_nonneg : ∀ {k : ℕ} (p : Fin k → ℝ), 0 ≤ QatlibQuantumEntanglement.Papers.NonDistill11.generalizedGhzNorm p",
+    "statement_sha256": "ab451de8ed130a83206f2f6eaec3709498f7528e39a2936b3ea6249b77854631"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.monoid_SDDD_SSMM": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The printed product SDDD·SSMM=SDMM.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem monoid_SDDD_SSMM : QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classD QatlibQuantumEntanglement.Papers.NonDistill11.classD\n    QatlibQuantumEntanglement.Papers.NonDistill11.classD QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classM\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM =\n  (QatlibQuantumEntanglement.Papers.NonDistill11.classS, QatlibQuantumEntanglement.Papers.NonDistill11.classD,\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM, QatlibQuantumEntanglement.Papers.NonDistill11.classM)",
+    "statement_sha256": "313cd7e6059733b6104f85762ac00c7e495b08b33ae93f06c8be35e1d5951ce0"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.monoid_SDDD_SSSM": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The printed product SDDD·SSSM=SDDM.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem monoid_SDDD_SSSM : QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classD QatlibQuantumEntanglement.Papers.NonDistill11.classD\n    QatlibQuantumEntanglement.Papers.NonDistill11.classD QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM =\n  (QatlibQuantumEntanglement.Papers.NonDistill11.classS, QatlibQuantumEntanglement.Papers.NonDistill11.classD,\n    QatlibQuantumEntanglement.Papers.NonDistill11.classD, QatlibQuantumEntanglement.Papers.NonDistill11.classM)",
+    "statement_sha256": "3be27a6f2cb58241d7745e6405e092ecac694afbea6c8e0c1541acc080f72785"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.monoid_SPMM_SMSS": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The printed product SPMM·SMSS=SMMM.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem monoid_SPMM_SMSS : QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classP QatlibQuantumEntanglement.Papers.NonDistill11.classM\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classS =\n  (QatlibQuantumEntanglement.Papers.NonDistill11.classS, QatlibQuantumEntanglement.Papers.NonDistill11.classM,\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM, QatlibQuantumEntanglement.Papers.NonDistill11.classM)",
+    "statement_sha256": "e2b8b1c08e536ab2544f28ac52c0d527beeacc1be677010673fd763ca6a0e8ea"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.monoid_SSSM_SSMS": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The first printed monoid product: SSSM·SSMS=SSMM.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem monoid_SSSM_SSMS : QatlibQuantumEntanglement.Papers.NonDistill11.directSumClass QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM QatlibQuantumEntanglement.Papers.NonDistill11.classS\n    QatlibQuantumEntanglement.Papers.NonDistill11.classS QatlibQuantumEntanglement.Papers.NonDistill11.classM\n    QatlibQuantumEntanglement.Papers.NonDistill11.classS =\n  (QatlibQuantumEntanglement.Papers.NonDistill11.classS, QatlibQuantumEntanglement.Papers.NonDistill11.classS,\n    QatlibQuantumEntanglement.Papers.NonDistill11.classM, QatlibQuantumEntanglement.Papers.NonDistill11.classM)",
+    "statement_sha256": "303e0fa5d6f2b7e67ae4ee9251b32a634c720a1cc6b806ec1de0f12150c717e2"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.nonSNMMClassCount": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "Excluding SNMM leaves eighteen of the 21 permuted classes to be exemplified.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem nonSNMMClassCount : 21 - 3 = 18",
+    "statement_sha256": "147f1ed7b358f991c78c754c7bbcf68921a9915794b25aed1f32badb07a5b012"
+  },
+  "QatlibQuantumEntanglement.Papers.NonDistill11.permutationClassBound": {
+    "file": "QatlibQuantumEntanglement/Papers/NonDistill11/ClassificationMonoid.lean",
+    "module": "QatlibQuantumEntanglement.Papers.NonDistill11.ClassificationMonoid",
+    "note": "The permutation count printed in §II: 1·3+3·6=21.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NonDistill11"
+      }
+    ],
+    "statement": "theorem permutationClassBound : 1 * 3 + 3 * 6 = 21",
+    "statement_sha256": "92db1f0d447a0dd45d734f24da0fb4d39fbef0f16d63e6a70b3bbe6ff5fdeca6"
+  },
   "QatlibQuantumEntanglement.Papers.NonGaussCV10.epr_gain_of_variance": {
     "file": "QatlibQuantumEntanglement/Papers/NonGaussCV10/PhotonSubtraction.lean",
     "module": "QatlibQuantumEntanglement.Papers.NonGaussCV10.PhotonSubtraction",
@@ -24738,6 +26241,399 @@
     ],
     "statement": "theorem logPartition_second_deriv_nonneg : ∀ {S : Type u_1} [inst : Fintype S] [Nonempty S] (energy observable : S → ℝ) (t : ℝ),\n  0 ≤ deriv (deriv (QatlibQuantumEntanglement.Papers.OptimalData21.logPartition energy observable)) t",
     "statement_sha256": "8376be36a468912ddcf500e9a760b25f99fa33fb7fcf6361dac37b2a4bd2959d"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.abs_le_repeaterFirst": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The first-round map improves |x| once |x|≤1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem abs_le_repeaterFirst : ∀ {x : ℝ}, |x| ≤ 1 → |x| ≤ QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterFirst x",
+    "statement_sha256": "d226afdcb37f54082318636ff37da2f256e1743e3093fb267d718ff28a8eafaf"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.bareBellConc_le": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "Bare CNOT cannot improve Example II.3 on the unit interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem bareBellConc_le : ∀ {x : ℝ}, 0 ≤ x → x ≤ 1 → QatlibQuantumEntanglement.Papers.OptimalGates22.bareBellConc x ≤ |1 - 2 * x|",
+    "statement_sha256": "e645a8153d008d40be8b320d8fb4c845acb8d6ace14f6994fa394a51c83577a9"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_half": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The first CNOT map gives zero concurrence at x=1/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem cnotConc11_half : QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11 (1 / 2) = 0",
+    "statement_sha256": "bca10f86914dc77795f7495d21caa1ade4997c1e3fe4309873788c186549ed4d"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The first CNOT map reaches unit concurrence at x=1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem cnotConc11_one : QatlibQuantumEntanglement.Papers.OptimalGates22.cnotConc11 1 = 1",
+    "statement_sha256": "6b393d18904544b02a231c6aaa180e37d6ac29305fc35b686428af1e09e4d917"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "At the pure endpoint the denominator is nine.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem cnotDen_one : QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen 1 = 9",
+    "statement_sha256": "361f2f19d9017baf94cb0e2098a25bff35b3e7c422e8b64d57b6eda1c06d6796"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The denominator is strictly positive for every real parameter.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem cnotDen_pos : ∀ (x : ℝ), 0 < QatlibQuantumEntanglement.Papers.OptimalGates22.cnotDen x",
+    "statement_sha256": "65454f4da7e1963c362cc2b9d2a7279bc220fc50454defe56740c0029b0b6e5d"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The printed success probability is the common denominator over nine.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem cnotSuccess11_eq : ∀ (x : ℝ), QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11 x = (5 - 4 * x + 8 * x ^ 2) / 9",
+    "statement_sha256": "94803495adb895f40401b908077bb848941113cf33bdb58c10b4ad4697082c4d"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The first CNOT map succeeds with probability one at the pure endpoint.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem cnotSuccess11_one : QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccess11 1 = 1",
+    "statement_sha256": "8d822a8ea2f2764341c8e63f176249184158254e656c4921a561f9dc50dc99d1"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_ge": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The state-dependent protocol improves, rather than impairs, the input concurrence.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem localImprovedConc_ge : ∀ {x y : ℝ},\n  √(x ^ 2 + y ^ 2) ≤ 1 → √(x ^ 2 + y ^ 2) ≤ QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc x y",
+    "statement_sha256": "82b61675fffd86c9b294fa43349de96c1936cebb779f7e573d4f5e754e6c11f5"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "At the pure endpoint the state-dependent output concurrence is one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem localImprovedConc_one : QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc 1 0 = 1",
+    "statement_sha256": "40e2b6e96c2e9c53d62c346f231af1efafe5593670855b62e46e0c74ff6e0f1a"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "At the product endpoint the state-dependent output concurrence is zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem localImprovedConc_zero : QatlibQuantumEntanglement.Papers.OptimalGates22.localImprovedConc 0 0 = 0",
+    "statement_sha256": "a960df98a140974a13c8bb58ce5a5f747bfb9e03f8e609dc3f53046f2a46351b"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The local-preparation weights normalize for every r.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem localPreparedWeights_normalized : ∀ (r : ℝ),\n  (QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights r).1 +\n      (QatlibQuantumEntanglement.Papers.OptimalGates22.localPreparedWeights r).2 =\n    1",
+    "statement_sha256": "84eabf1da6484495b5badeff561c633ca4a91e5d8c51a58b12e50f0e2ffc29f6"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The success probability of the perfect family is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem perfectSuccess_nonneg : ∀ (x : ℝ), 0 ≤ QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess x",
+    "statement_sha256": "3dfcf19d3ab38bd764e8499b0625bbcde45447500023a6daa8c72b4f1f75c89f"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The pure endpoint of Example II.2 succeeds with probability one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem perfectSuccess_one : QatlibQuantumEntanglement.Papers.OptimalGates22.perfectSuccess 1 = 1 / 2",
+    "statement_sha256": "991d59c8ba64a0663e3ecdb454f56324f293e5074afa00e88488c695731829b4"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterOverallSuccess_eq_product": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The total probability expands to the product of the two one-round formulas.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem repeaterOverallSuccess_eq_product : ∀ (x : ℝ),\n  QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterOverallSuccess x =\n    QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccessXY x *\n      QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccessXY\n        (QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterFirst x)",
+    "statement_sha256": "c97b4c895d5092e29a92f1f0f677ea50c89bd0051508766d8bc1b94ef3577a69"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecondSuccess_conditional": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "Eq. (21) is the conditional second-round probability, not the two-round total.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem repeaterSecondSuccess_conditional : ∀ (x : ℝ),\n  QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecondSuccess x =\n    QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccessXY\n      (QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterFirst x)",
+    "statement_sha256": "014224ac02a4f1bf754633542fc052925d422c44d10e120deb4612c9cccb224a"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecond_iterate": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The second-round concurrence is the iterated first-round map.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem repeaterSecond_iterate : ∀ (x : ℝ),\n  QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterSecond x =\n    QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterFirst\n      (QatlibQuantumEntanglement.Papers.OptimalGates22.repeaterFirst x)",
+    "statement_sha256": "9cfdbb2960a8a68ff3b8ead132b9c4e7ebd8bf38be5543e15e358e69aa0bdb3e"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "Table I reports a slight general-SU(4) advantage after the first recurrence round.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c007"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem reportedGeneral_advantage_one : 0.751 < 0.753",
+    "statement_sha256": "d5320483d0526c1f4c54f9d363e40f86c47ebe0bd771fd3d7d902601a45326bc"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_three": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "Table I reports a general-SU(4) advantage after the third recurrence round.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c007"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem reportedGeneral_advantage_three : 0.937 < 0.968",
+    "statement_sha256": "96a38991593cbd8dec02c352dba556b05231d0e11818e7a879c5a98e7e96c039"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedGeneral_advantage_two": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "Table I reports a general-SU(4) advantage after the second recurrence round.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c007"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem reportedGeneral_advantage_two : 0.798 < 0.897",
+    "statement_sha256": "b29511c3c4a09d233669a05955305b7bd6f3d3dbfc42f7cadd3a2af0b959800e"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.reportedRotatedCost": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The first example's reported CNOT cost is below the input average cost 1/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem reportedRotatedCost : 0.450103 < 1 / 2",
+    "statement_sha256": "8003c9e35e90a51d457b058476368569e5227187a0320bb661481d160f39ff51"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedConc_le": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The bare CNOT map cannot improve the input concurrence in Eq. (16).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem transformedConc_le : ∀ {x : ℝ}, 0 ≤ x → x ≤ 1 → QatlibQuantumEntanglement.Papers.OptimalGates22.transformedConc x ≤ x",
+    "statement_sha256": "6ed50d0ea33c7d38204ec491a203718824a04f9eb7698baed7942e78eab05837"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "Eq. (16) has the printed success probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem transformedSuccess_eq : ∀ (x : ℝ), QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccessXY x = (1 + x ^ 2) / 2",
+    "statement_sha256": "b9725e765fdae4523348c52dada4003711b0b7a5e0465a51be2b6d237463eaf9"
+  },
+  "QatlibQuantumEntanglement.Papers.OptimalGates22.transformedSuccess_one": {
+    "file": "QatlibQuantumEntanglement/Papers/OptimalGates22/CnotFamilies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OptimalGates22.CnotFamilies",
+    "note": "The success probability is one at x=1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "OptimalGates22"
+      }
+    ],
+    "statement": "theorem transformedSuccess_one : QatlibQuantumEntanglement.Papers.OptimalGates22.cnotSuccessXY 1 = 1",
+    "statement_sha256": "d1abe66a87fdef60b4cc59f1d43a575ef21e91b10c6983ef69192fb73a333dde"
   },
   "QatlibQuantumEntanglement.Papers.OptimalWit11.no_positive_subtraction_iff_no_rankOne_subtraction": {
     "file": "QatlibQuantumEntanglement/Papers/OptimalWit11/RankOneSubtraction.lean",
@@ -27344,6 +29240,198 @@
     ],
     "statement": "theorem trace_eq_sum_blockMoments : ∀ {I : Type u_1} [inst : Fintype I] (W ρ : Matrix (Fin 2 × I) (Fin 2 × I) ℂ),\n  (W * ρ).trace = ∑ i, ∑ j, QatlibQuantumEntanglement.Papers.QubitNonlin20.blockMoments W ρ i j",
     "statement_sha256": "47572fe9002a5b5bab31d83f6a4b6e26446ae8b437076935a7dde2aeb7a60f68"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.doublyReflectedGain": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "The doubly reflected full-filter branch alone retains the reported positive gains.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem doublyReflectedGain : 0 < 303 / 50 ∧ 0 < 156 / 25",
+    "statement_sha256": "aa260c8d7978df42fbbe0d3a95446360171b954ca4eabb7cc78a03cfe0632865"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Full-filtering survival is the sum of its four branches.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem fullSurvival_eq : ∀ (p11 p10 p01 p00 : ℝ),\n  QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival p11 p10 p01 p00 = p11 + p10 + p01 + p00",
+    "statement_sha256": "f58b5461aa66cba265d3f0a315104bd40a009ff34091549b899cc982478974d0"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Nonnegative full-filtering branches give nonnegative survival.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem fullSurvival_nonneg : ∀ {p11 p10 p01 p00 : ℝ},\n  0 ≤ p11 →\n    0 ≤ p10 → 0 ≤ p01 → 0 ≤ p00 → 0 ≤ QatlibQuantumEntanglement.Papers.QubitRecycle23.fullSurvival p11 p10 p01 p00",
+    "statement_sha256": "e95a95ff9bcb04cb61dc7f0f27c6d0b1b15c21a1f31d9bbfe36b9ae0e2231bc6"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.partialSurvival_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Nonnegative partial-filtering branches give nonnegative survival.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem partialSurvival_nonneg : ∀ {p10 p01 : ℝ}, 0 ≤ p10 → 0 ≤ p01 → 0 ≤ QatlibQuantumEntanglement.Papers.QubitRecycle23.partialSurvival p10 p01",
+    "statement_sha256": "eee325d77ff527d109c1a340992379344ad1b5a3055be1491d81d4103242073a"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Equivalent printed form using `(1-γ)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reflectedEigenvalue1_eq : ∀ (α β γ : ℝ), QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1 α β γ = -α * β * (1 - γ) ^ 2 / 2",
+    "statement_sha256": "16b6b8cd6d6039b4f4b13978a3eef476e55336f21554f21f5e37dca184145dbb"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1_neg": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "The certifying eigenvalue is strictly negative under the stated nonzero conditions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reflectedEigenvalue1_neg : ∀ {α β γ : ℝ}, 0 < α → 0 < β → γ ≠ 1 → QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue1 α β γ < 0",
+    "statement_sha256": "384ecde83b6499485387222449fef4e76f3ba2edde6931256fdd467f2e3ca41d"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue23_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Eigenvalues two and three are nonnegative on the physical parameter cube.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reflectedEigenvalue23_nonneg : ∀ (α β γ : ℝ),\n  0 ≤ QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue2 α β γ ∧\n    0 ≤ QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue3 α β γ",
+    "statement_sha256": "175988d6b9ac496bbb0d8ddc93457302434d16149f59afd4739e1da1f5e67203"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue4_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "The fourth eigenvalue is strictly positive for nonzero filters and γ<1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reflectedEigenvalue4_pos : ∀ {α β γ : ℝ},\n  0 < α → 0 < β → 0 ≤ γ → γ < 1 → 0 < QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedEigenvalue4 α β γ",
+    "statement_sha256": "8740eb576c4d38053359f7d30a6a829e6b3eaff96882e86ab6481215cf0ccde6"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedMinorDeterminant_neg": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "The negative determinant supplies the exact PPT entanglement certificate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reflectedMinorDeterminant_neg : ∀ {α β γ : ℝ},\n  0 < α → 0 < β → 0 ≤ γ → γ < 1 → QatlibQuantumEntanglement.Papers.QubitRecycle23.reflectedMinorDeterminant α β γ < 0",
+    "statement_sha256": "501daeb8b9a94ddfa06dbcdd752a48da4d4e0fc864ab02a6892c1a1de1a6bfbe"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedFullGain_range": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Reported full-filtering gain range 20.8%–31.2%, represented exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reportedFullGain_range : 0 < 104 / 5 ∧ 104 / 5 < 156 / 5",
+    "statement_sha256": "2129dedfcf522fd82aca2f7c3bc6be08248a0d640942f2d4ef87a16ee096763f"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedPartialGain_range": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Reported partial-filtering gain range 20.5%–25.0%, represented exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reportedPartialGain_range : 0 < 41 / 2 ∧ 41 / 2 < 25",
+    "statement_sha256": "ac2daba81aeab0309a0b2d33f797ee14c3d5fdebe6ba30b92a9c63aa61f6d758"
+  },
+  "QatlibQuantumEntanglement.Papers.QubitRecycle23.reportedSurvivalMaxima": {
+    "file": "QatlibQuantumEntanglement/Papers/QubitRecycle23/ReflectedFilter.lean",
+    "module": "QatlibQuantumEntanglement.Papers.QubitRecycle23.ReflectedFilter",
+    "note": "Partial filtering has the higher reported maxima at both fidelity thresholds.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QubitRecycle23"
+      }
+    ],
+    "statement": "theorem reportedSurvivalMaxima : 561 / 10 < 749 / 10 ∧ 281 / 5 < 75",
+    "statement_sha256": "f046e69bc8959eeca70dca2da1e93d0dcaedd616c48d004c0f96e3520df35a8f"
   },
   "QatlibQuantumEntanglement.Papers.QuditGraph22.inverse_phase_shift": {
     "file": "QatlibQuantumEntanglement/Papers/QuditGraph22/FiniteWeylPhase.lean",
