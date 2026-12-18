@@ -1,0 +1,233 @@
+{
+  "authors": [
+    "Ming Li",
+    "Shao-Ming Fei",
+    "Xianqing Li-Jost",
+    "Heng Fan"
+  ],
+  "year": "2015",
+  "cite_key": "Zhen2015GmeConcurrenceBound",
+  "summary": "GME detection and classification through a dimension-dependent lower bound on the multipartite concurrence, with a bipartite-concurrence lower bound and the tripartite analysis.",
+  "id": "GmeConcBound15",
+  "title": "Genuine multipartite entanglement detection and lower bound of multipartite concurrence",
+  "arxiv_id": "1512.08845",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1512.08845v1",
+    "version": "v1",
+    "sha256": "21f0605dd3ce35afbc3e4ee2ab030bd93d7cf1866521bd3428057d48cdf288cd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2)",
+      "statement": "The concurrence of an N-partite pure state is C_N = 2^{1−N/2}√((2^N − 2) − Σ_α Tr ρ_α²) over all reduced density matrices, extended to mixed states by the convex roof.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem, Eq. (3)",
+      "statement": "An N-partite state is genuine multipartite entangled if C_N(ρ) exceeds the displayed bound; for odd N the bound is 2^{1−N/2}√(2^N − 4 + 2/d − 2Σ_{k=1}^{(N−1)/2} C(N,k)/d_k), which for N = 3 reads √(2 − 2/d).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Remark 1",
+      "statement": "The bound is tight: for N = 3, d = 2 the biseparable pure state |Φ⁺⟩⊗|0⟩ has concurrence C₃ = 1, the maximal value of the bound over biseparable states; together with C_N = 0 for fully separable states this yields a classification depending only on the dimensions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eq. (6), Proposition",
+      "statement": "The multipartite concurrence is bounded below by C_N(ρ) ≥ 2^{1−N/2}√(Σ_α (C₂α(ρ))²) in terms of the bipartite concurrences (4)–(5).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. on tripartite systems and the summary",
+      "statement": "For tripartite systems the states are classified by C₃ against √(2 − 2/d): fully separable (C₃ = 0), biseparable (0 < C₃ ≤ √(2 − 2/d)) and genuinely multipartite entangled (C₃ > √(2 − 2/d)), with the bipartite-concurrence lower bound providing the operational criterion.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.c3_biseparable_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.c3_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.printedBoundN3_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.four_div_le_two",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.printedBoundN3_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.printedBound_eq_biseparable",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.remarkOne_c3",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.remarkOne_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.biseparableSum_minimal",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.c3_biseparable_le_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.ghz_exceeds_bound",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "65d7c0b9fde5ad472fef0f84f02b3f245dbefed4"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "GME detection and classification through a dimension-dependent lower bound on the multipartite concurrence, with a bipartite-concurrence lower bound and the tripartite analysis.",
+      "boundary": "Only the pure-state evaluation of (1) for the biseparable and GHZ states, the odd-N bound (3) at N = 3 and its tightness are compiled. The convex-roof extension to mixed states, the even-N branch of (3) for N ≥ 4, the lower bound (6) in terms of bipartite concurrences and the operational tripartite classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.biseparableSum_minimal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.c3_biseparable_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.c3_biseparable_le_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.c3_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.four_div_le_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.ghz_exceeds_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.printedBoundN3_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.printedBoundN3_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.printedBound_eq_biseparable",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.remarkOne_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.remarkOne_c3",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "GME detection and classification through a dimension-dependent lower bound on the multipartite concurrence, with a bipartite-concurrence lower bound and the tripartite analysis.",
+      "boundary": "Only the pure-state evaluation of (1) for the biseparable and GHZ states, the odd-N bound (3) at N = 3 and its tightness are compiled. The convex-roof extension to mixed states, the even-N branch of (3) for N ≥ 4, the lower bound (6) in terms of bipartite concurrences and the operational tripartite classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeConcBound15.ghz_exceeds_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

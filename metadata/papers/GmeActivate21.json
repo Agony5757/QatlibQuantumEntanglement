@@ -1,0 +1,726 @@
+{
+  "authors": [
+    "Hayata Yamasaki",
+    "Simon Morelli",
+    "Markus Miethlinger",
+    "Jessica Bavaresco",
+    "Nicolai Friis",
+    "Marcus Huber"
+  ],
+  "year": "2021",
+  "cite_key": "Miklin2022ActivationBeyondSingleCopy",
+  "summary": "Multi-copy GME activation of isotropic GHZ states: k-copy thresholds versus partition separability, the three-qubit hierarchy and activation from PPT entangled biseparable states.",
+  "id": "GmeActivate21",
+  "title": "Activation of genuine multipartite entanglement: Beyond the single-copy paradigm of entanglement characterisation",
+  "arxiv_id": "2106.01372",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2106.01372v2",
+    "version": "v2",
+    "sha256": "72e0ab48684d425d445e108a221253c0a01b43dae1c7c16632878e88c3c696de"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3)–(7)",
+      "statement": "The N-qubit isotropic GHZ family ρ(p) with p ∈ [−1/(2^N−1), 1] is in X-form, and its GM concurrence is C_GM(ρ(p)) = max{0, |p| − (1−p)(1 − 2^{1−N})}.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (8), Eqs. (10)–(11)",
+      "statement": "ρ(p) is GME iff p > p⁽¹⁾_GME(N) = (2^{N−1}−1)/(2^N−1), and two copies are GME whenever p > p⁽²⁾_GME(N) = √(2^{N−1}−1)/(2^{N−1} + √(2^{N−1}−1)), which exceeds p⁽¹⁾_GME(N) for all N ≥ 3; for N = 3, p⁽²⁾ = √3/(4+√3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (12), Sec. 5 and Eq. (13)",
+      "statement": "Iterating the SLOCC map E∘ gives the k-copy thresholds p⁽ᵏ⁾_GME(N) = ρ/(2^{N−1} + ρ) with ρ = (2^{N−1}−1)^{1/k}; their limit k → ∞ is p_crit = 1/(1+2^{N−1}), the partition-separability threshold of ρ(p), so every p > p_crit has k-copy activatable GME asymptotically.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 5 and Appendix A, Eqs. (25)–(27)",
+      "statement": "For N = 3 and p ≤ p⁽²⁾_GME(3) two copies of ρ(p) are biseparable: ρ(p)⊗2 decomposes as (27) into a diagonal term, Γ₁, Γ₂ and the biseparable Σ, so three copies are required to activate GME.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 6, Eqs. (14)–(15), Appendix C, Eqs. (33)–(34)",
+      "statement": "The biseparable three-party states (14) built from two-qutrit PPT states convert by LOCC into the PPT-triangle states (15), whose building blocks ρ^{PPT}_{XY}(p) of (33) are PPT for all p > 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Appendix C, Eqs. (35)–(38)",
+      "statement": "The lifted-Choi witness W₃ of (35) has expectation N_xN_yN_z(xy + z/x + yz − 1) on the projected PPT-triangle state, which is negative for (1, y, y) with 0 < y < √2 − 1, and N_xN_y(x + y + xy − 1) on the two-copy state, negative for x = y < √2 − 1; hence these PPT-triangle states are GME and two copies suffice.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Sec. 1, Conjectures (i)–(ii)",
+      "statement": "There exists a hierarchy of biseparable states with k-copy activatable GME for every k ≥ 2, and GME can be activated for any biseparable but not partition-separable state as k → ∞.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.sqrt_three_pos_alt",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.one_lt_sqrt_of_lt",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.one_lt_sqrt_three",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.pos_max_iff",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.singleCopyThreshold_three",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_three",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.pcrit_three",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_three_gt_pcrit",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_three_lt_singleCopy",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.pow_two_pred",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.copyThresholdOf_r",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.threshold_algebra",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.copyThresholdOf_gt_pcritOf",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.two_le_two_pow_pred",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.two_lt_two_pow_pred",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_gt_pcrit",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.gmConcurrence_positive_iff_N3",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.gamma1_weight_nonneg_iff",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.gamma1_half_negative",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.paperRange_upper_gt_half",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.paperRange_lower_le_half",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag1_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag1_nonneg_iff",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.mul_nonpos_iff_of_lt",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_roots_lt",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_nonneg_iff",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_half_negative",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.half_in_printedRange_diag2",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag3_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.decomposition_valid",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.claimedRange_counterexample",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.claimedRange_negative_counterexample",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness3_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness2_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness3_one_third",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.printed36_one_third",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness3_one_y_y_pos",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness2_one_third",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.am_gm",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.ptBlock_det",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.ptBlock_trace_pos",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.normConst_gt_one",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.printedEigen_ne_actual",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s003"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The decomposition (27) has non-negative weights and diagonal entries exactly for 0 ≤ p ≤ (−3 + 4√3)/13; at p = 1/2 the Γ₁ weight p(3−7p) and the diagonal term 1 − 2p − 13p²/3 are negative, and at p = −1/14 the weight p(1−p) is negative, so the printed range −1/7 ≤ p ≤ (3 + 4√3)/13 fails at both ends.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix A, Eq. (27) and the following paragraph",
+        "note": "Exact Lean counterexample to the printed range."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The literal value of Tr[W₃ ρ^{△PPT}_{D₁D₂D₃}(x,y,z)] is 3(xy + yz + x/z − 1)/(N_xN_yN_z) up to the overall normalisation, strictly positive on (1,y,y) for every y > 0, so the claim that (36) detects GME for 0 < y < √2 − 1 does not follow; the two-copy value (38) is 3(x + y + xy − 1) and agrees with the printed polynomial.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix C, Eqs. (36) and (38)",
+        "note": "Exact Lean counterexample to the detection claim of (36)."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "The partial transpose of ρ^{PPT}_{XY}(p) of Eq. (33) has eigenvalues 0, 1/N_p and (p + 1/p)/N_p, each threefold degenerate with N_p = 3(1 + p + 1/p); the printed values 0, N_p and N_p(p + 1/p) are those of the unnormalised matrix.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix C, text after Eq. (33)",
+        "note": "Exact Lean evaluation of the printed and actual eigenvalue triples."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "Appendix A claims a biseparable decomposition (27) for −1/7 ≤ p ≤ (3 + 4√3)/13, but its weights and diagonal entries are non-negative exactly for 0 ≤ p ≤ (−3 + 4√3)/13; the printed range fails at p = 1/2 and at the negative end, and the printed non-negativity interval of the diagonal term is shifted.",
+      "source": {
+        "locator": "Appendix A, Eq. (27) and the following paragraph",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2106.01372v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The Γ₁ weight p(3−7p) is negative for p > 3/7, the Γ₂ weight p(1−p) is negative for p < 0, and 1 − 2p − 13p²/3 ≥ 0 holds for (−3−4√3)/13 ≤ p ≤ (−3+4√3)/13 ≈ 0.302, not for the printed [(3−4√3)/13, (3+4√3)/13]. At p = 1/2 both the Γ₁ weight and the diagonal term are −1/4 and −13/12; at p = −1/14 the Γ₂ weight is negative. The main-text statement that two copies are biseparable for p ≤ p⁽²⁾(3) ≈ 0.302 (which lies inside the valid range) is unaffected."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.claimedRange_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/GmeActivate21/CopyThresholds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.claimedRange_negative_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/GmeActivate21/CopyThresholds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.gamma1_half_negative",
+          "file": "QatlibQuantumEntanglement/Papers/GmeActivate21/CopyThresholds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_half_negative",
+          "file": "QatlibQuantumEntanglement/Papers/GmeActivate21/CopyThresholds.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c005"
+      ],
+      "classification": "typo",
+      "summary": "The partial transpose of ρ^{PPT}_{XY}(p) of Eq. (33) has eigenvalues 0, 1/N_p and (p + 1/p)/N_p (each thrice degenerate), not the printed 0, N_p and N_p(p + 1/p), which are the eigenvalues of the unnormalised matrix.",
+      "source": {
+        "locator": "Appendix C, text after Eq. (33)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2106.01372v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Each 2×2 block [[p,1],[1,1/p]] of N_p·ρ^{PT} has eigenvalues 0 and p + 1/p and the untouched diagonal entry is 1; dividing by N_p gives the stated eigenvalues. The PPT conclusion is unchanged."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.printedEigen_ne_actual",
+          "file": "QatlibQuantumEntanglement/Papers/GmeActivate21/CopyThresholds.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "The literal evaluation of the witness on the projected PPT-triangle state is 3(xy + yz + x/z − 1) up to normalisation, not N_xN_yN_z(xy + z/x + yz − 1), and it is strictly positive on (1,y,y) for every y > 0, so the claimed detection of GME for 0 < y < √2 − 1 does not follow from (36).",
+      "source": {
+        "locator": "Appendix C, Eqs. (34)–(36)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2106.01372v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With the witness (35) and the projection of ρ(x)_{A₂A₃}⊗ρ(y)_{B₁B₃}⊗ρ(z)_{C₁C₂} onto |ii⟩_{B₁C₁}|jj⟩_{A₂C₂}|kk⟩_{A₃B₃}, the exact value is N_xN_yN_z·Tr[W₃ρ^{△}] = 3(xy + yz + x/z − 1) (independent symbolic and numeric evaluation). At (1,y,y) this is 3(y + y² + 1/y − 1) > 0. The two-copy expression (38) is 3(x + y + xy − 1) and agrees with the printed polynomial up to the prefactor, so the two-copy activation conclusion of Sec. 6 stands."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness3_one_y_y_pos",
+          "file": "QatlibQuantumEntanglement/Papers/GmeActivate21/CopyThresholds.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "65d7c0b9fde5ad472fef0f84f02b3f245dbefed4"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Multi-copy GME activation of isotropic GHZ states: k-copy thresholds versus partition separability, the three-qubit hierarchy and activation from PPT entangled biseparable states.",
+      "boundary": "Only the scalar threshold algebra of (8), (11), (12), the N = 3 GM concurrence sign, the weight and diagonal-term signs of the decomposition (27), the partial-transpose block of (33) and the literal witness evaluations (36) and (38) are compiled. The LOCC implementability of E∘, the biseparable structure of Σ in (26), the PPT-triangle construction as operators and Conjectures (i)–(ii) remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.copyThresholdOf_gt_pcritOf",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.copyThresholdOf_r",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.decomposition_valid",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag1_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag1_nonneg_iff",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_nonneg_iff",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag2_roots_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.diag3_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.gamma1_weight_nonneg_iff",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.gmConcurrence_positive_iff_N3",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.mul_nonpos_iff_of_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.normConst_gt_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.one_lt_sqrt_of_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.one_lt_sqrt_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.paperRange_lower_le_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.paperRange_upper_gt_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.pcrit_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.pos_max_iff",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.pow_two_pred",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.printed36_one_third",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.ptBlock_det",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.ptBlock_trace_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.singleCopyThreshold_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.sqrt_three_pos_alt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.threshold_algebra",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_gt_pcrit",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_three_gt_pcrit",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.twoCopyThreshold_three_lt_singleCopy",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.two_le_two_pow_pred",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.two_lt_two_pow_pred",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness2_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness2_one_third",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness3_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GmeActivate21.witness3_one_third",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Multi-copy GME activation of isotropic GHZ states: k-copy thresholds versus partition separability, the three-qubit hierarchy and activation from PPT entangled biseparable states.",
+      "boundary": "Only the scalar threshold algebra of (8), (11), (12), the N = 3 GM concurrence sign, the weight and diagonal-term signs of the decomposition (27), the partial-transpose block of (33) and the literal witness evaluations (36) and (38) are compiled. The LOCC implementability of E∘, the biseparable structure of Σ in (26), the PPT-triangle construction as operators and Conjectures (i)–(ii) remain open."
+    }
+  }
+}

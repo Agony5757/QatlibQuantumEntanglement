@@ -1,0 +1,399 @@
+{
+  "authors": [
+    "Yu Lu",
+    "Shao-Ming Fei"
+  ],
+  "year": "2023",
+  "cite_key": "Lu2023KCutCorrelationTensor",
+  "summary": "k-cut correlation-tensor criteria for GME and non-full-separability of arbitrary multipartite systems, with white-noise W and GHZ₄ examples.",
+  "id": "KCutCriter23",
+  "title": "Detection of Genuine Multipartite Entanglement in Arbitrary Multipartite systems",
+  "arxiv_id": "2308.03245",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2308.03245v1",
+    "version": "v1",
+    "sha256": "3d8cb37eae4c86125a958d0fd14cdbe194cf9855ff8906f8f44dc4347474702a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(4), Lemmas 1–3",
+      "statement": "Every n-partite state has a generalized-Pauli expansion (2) with coefficients t_{μ₁…μₙ} = tr(ρA†⊗⋯⊗A†), the k-cut blocks F^{l₁…l_{k−1}|l_k…lₙ} are built as (4), and the block matrix of Lemma 3 satisfies ‖[S₁;S₂]‖_tr ≤ ‖S₁‖_tr + ‖S₂‖_tr.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (5) and the displayed W bounds, Theorem 1",
+      "statement": "If ρ is separable under the bipartition l₁|l₂…lₙ then ‖F^{l₁|l₂…lₙ}‖_tr ≤ W_{l₁}, and if it is separable under l₁…l_{k−1}|l_k…lₙ (k ≥ 3) then ‖F‖_tr ≤ W_{l₁…l_{k−1}}, with the displayed dimension-dependent bounds; for three qubits W_{l₁} = |α| + √3|β|.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (5) and Theorem 2",
+      "statement": "With T(ρ) the normalized sum of the cut norms, ρ is genuine multipartite entangled if T(ρ) > K₂ = max of the bounds W over all cuts.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Corollary 1",
+      "statement": "For a permutation-invariant density matrix ρ, GME follows from T(ρ) > J₂, the analogous normalized sum of the bounds W.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Example 1, Eq. (6), Table I and Fig. 1",
+      "statement": "For the white-noise W state ρ_W = (1−x)1/8 + x|W⟩⟨W|, T(ρ_W) is linear in x (4.7952x, 7.2704x and 6.6688x for the three parameter choices of Table I), and the criterion detects GME for x > 0.5697, 0.5452 and 0.5344 respectively, improving on the thresholds 0.7385 and 0.791 of Refs. [30] and [31].",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Example 2, Eq. (7), Figs. 2–3",
+      "statement": "For the white-noise four-qubit GHZ state ρ = x|GHZ₄⟩⟨GHZ₄| + (1−x)1/16, ρ is not separable under the bipartition l₁|l₂l₃l₄ for x > 0.4777 via f₂(x) = 6.1x − (1/10 + (6/5)√11), and is GME for x > 0.5678 by Corollary 1.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.k1CutNorm_zero_of_singlePartyZero",
+      "claims": [
+        "c002",
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_singleParty_normSq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_twoQubitBlock_normSq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_cutNorm_eq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_cutNorm_one",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.sqrt_three_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.one_lt_sqrt_three",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.tableK1_one_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.tableK1_half_two",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.tableK1_tenth_two",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_k1Cut_below_bound",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_allCutsNorm_eq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_allCutsNorm_one",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedTw_ne_allCuts",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedLinearForm_ne_quadratic",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.allCuts_criterion_iff",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedThreshold_below_criterion",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedThreshold_sq_lt_exact",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.ghz4_k1Cut_vanishes",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.ghz4_printedF2_negative",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.ghz4_printedLinearPart_ne",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s002"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Every cut norm of ρ_W is a constant multiple of x²: the k=1 cuts are x²(|α| + 3|β|)/9, the k=2 cuts (|α| + |β|)x²/3, and the sum over all six cuts is x²(4|α| + 6|β|)/3, so the linear T(ρ_W) of Table I and its thresholds cannot hold; under the unnormalised sum the criterion would require x² > 3(1 + √3)/10 and the printed 0.5697 fails it.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Example 1 and Table I",
+        "note": "Exact Lean counterexample to the linear formula and thresholds."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The single-party correlations of the white-noise GHZ₄ state vanish, so its k=1 cut norm is identically zero and the printed f₂(x) = 6.1x − (1/10 + (6/5)√11) is always negative.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Example 2, Eq. (7)",
+        "note": "Exact Lean counterexample to the claimed non-separability range."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c005"
+      ],
+      "classification": "counterexample",
+      "summary": "Table I lists T(ρ_W) as a linear function of x (4.7952x, 7.2704x, 6.6688x) with GME thresholds 0.5697, 0.5452 and 0.5344, but every cut norm of ρ_W is a constant multiple of x², so no normalisation gives a linear T(ρ_W) and the thresholds (and the claimed improvement over Refs. [30, 31]) are unsupported.",
+      "source": {
+        "locator": "Example 1, Table I and Fig. 1",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.03245v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For ρ_W = (1−x)1/8 + x|W⟩⟨W| the correlation vectors are ‖T(l)‖ = x/3 and ‖T(ll′)‖ = x, so the k=1 cut norms are x²(|α| + 3|β|)/9 and the k=2 cut norms (|α| + |β|)x²/3. The sum over all six cuts is x²(4|α| + 6|β|)/3, equal to 10/3 at α = β = 1, x = 1, and under the unnormalised sum the criterion reads x² > 3(1+√3)/10 ≈ 0.82, which the printed threshold 0.5697 does not satisfy. The Table I bounds K1 = |α| + √3|β| do agree with the Theorem 1 formula."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedTw_ne_allCuts",
+          "file": "QatlibQuantumEntanglement/Papers/KCutCriter23/WhiteNoiseBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedLinearForm_ne_quadratic",
+          "file": "QatlibQuantumEntanglement/Papers/KCutCriter23/WhiteNoiseBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.printedThreshold_below_criterion",
+          "file": "QatlibQuantumEntanglement/Papers/KCutCriter23/WhiteNoiseBounds.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "The single-qubit correlations of the white-noise GHZ₄ state vanish, so its k=1 cut norm is identically zero and the printed f₂(x) = 6.1x − (1/10 + (6/5)√11) of Example 2 is always negative; Theorem 1(i) does not show non-separability for 0.4777 < x ≤ 1.",
+      "source": {
+        "locator": "Example 2, Eq. (7) and the displayed f₂",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.03245v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For |GHZ₄⟩ every ⟨σ_u⟩ vanishes, hence T(l₁) = 0 and ‖F^{l₁|l₂l₃l₄}‖_tr = 0 for every noise level. The printed linear part 6.1x and the threshold 0.4777 therefore cannot follow from the k=1 cut; the Corollary 1 conclusion (x > 0.5678) is not affected by this computation but is not reproduced either."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.ghz4_printedF2_negative",
+          "file": "QatlibQuantumEntanglement/Papers/KCutCriter23/WhiteNoiseBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.ghz4_printedLinearPart_ne",
+          "file": "QatlibQuantumEntanglement/Papers/KCutCriter23/WhiteNoiseBounds.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "65d7c0b9fde5ad472fef0f84f02b3f245dbefed4"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "k-cut correlation-tensor criteria for GME and non-full-separability of arbitrary multipartite systems, with white-noise W and GHZ₄ examples.",
+      "boundary": "Only the k=1 and k=2 cut norms of the white-noise W and GHZ₄ states, the three-qubit bound K1 of Theorem 1 and their comparison are compiled. The block trace-norm inequality of Lemma 3, the general separability bounds for arbitrary dimensions and the mixed-state trace norms of the full correlation tensors remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.allCuts_criterion_iff",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.ghz4_k1Cut_vanishes",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.k1CutNorm_zero_of_singlePartyZero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.one_lt_sqrt_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.sqrt_three_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.tableK1_half_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.tableK1_one_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.tableK1_tenth_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_allCutsNorm_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_allCutsNorm_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_cutNorm_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_cutNorm_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_k1Cut_below_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_singleParty_normSq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.KCutCriter23.whiteNoiseW_twoQubitBlock_normSq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    }
+  }
+}

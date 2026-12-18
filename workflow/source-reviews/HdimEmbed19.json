@@ -1,0 +1,162 @@
+{
+  "paper_id": "HdimEmbed19",
+  "source_sha256": "7b48d91d23a7205911fb0cead7606ee570283f8a7593a4532358700e98652ec1",
+  "library_commit": "65d7c0b9fde5ad472fef0f84f02b3f245dbefed4",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Secs. 2–3, Eqs. (1)–(5)": [
+        "c001"
+      ],
+      "Eq. (33) and the three-qubit GHZ–W computation": [
+        "c002"
+      ],
+      "Appendix, the N ≥ 4 reduction": [
+        "c003"
+      ],
+      "Eq. (20), Table 1 and its explanatory text": [
+        "c004"
+      ],
+      "Sec. 4, Fig. 1": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Secs. 2–3, Eqs. (1)–(5). The bound (33) is bounded by |sin| ≤ 1 and x/(1+x²) ≤ 1/2; the N ≥ 4 identity is expanded trigonometrically; the orbit-point overlap is computed on the computational basis. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Eq. (33) and the three-qubit GHZ–W computation. The bound (33) is bounded by |sin| ≤ 1 and x/(1+x²) ≤ 1/2; the N ≥ 4 identity is expanded trigonometrically; the orbit-point overlap is computed on the computational basis. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Appendix, the N ≥ 4 reduction. The bound (33) is bounded by |sin| ≤ 1 and x/(1+x²) ≤ 1/2; the N ≥ 4 identity is expanded trigonometrically; the orbit-point overlap is computed on the computational basis. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Eq. (20), Table 1 and its explanatory text. The bound (33) is bounded by |sin| ≤ 1 and x/(1+x²) ≤ 1/2; the N ≥ 4 identity is expanded trigonometrically; the orbit-point overlap is computed on the computational basis. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Sec. 4, Fig. 1. The bound (33) is bounded by |sin| ≤ 1 and x/(1+x²) ≤ 1/2; the N ≥ 4 identity is expanded trigonometrically; the orbit-point overlap is computed on the computational basis. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "SLOCC-class characterisation of multipartite entanglement via maximal squared overlaps with higher-dimensional embeddings, GHZ–W overlaps and the 2×3×3 class table.",
+      "boundary": "Only the three-qubit GHZ–W bound (33), its attainment, the three-party square identity of the N ≥ 4 chain and the squared overlap of one explicit SLOCC orbit point with ψ₇ are compiled. The mixed-state SLOCC witnesses, the numerical optimisation behind the other Table 1 entries and the inclusion relation of Fig. 1 remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.abs_sin_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.abs_x_div_one_add_sq_le_half": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.lambda3Upper_le_three_quarters": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.lambda3Upper_attained": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.threePartySquareIdentity": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.threePartySinCosSquareIdentity": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.one_half_mul_threePartySquareIdentity": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.inner3_psi7_psi6Orbit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.normSq3_psi7": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.normSq3_psi6Orbit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_le_two_thirds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_lt_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_tendsto": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HdimEmbed19.familyBest_lt_statedSupremum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "SLOCC-class characterisation of multipartite entanglement via maximal squared overlaps with higher-dimensional embeddings, GHZ–W overlaps and the 2×3×3 class table.",
+      "boundary": "Only the three-qubit GHZ–W bound (33), its attainment, the three-party square identity of the N ≥ 4 chain and the squared overlap of one explicit SLOCC orbit point with ψ₇ are compiled. The mixed-state SLOCC witnesses, the numerical optimisation behind the other Table 1 entries and the inclusion relation of Fig. 1 remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

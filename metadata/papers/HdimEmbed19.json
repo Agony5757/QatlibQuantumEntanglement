@@ -1,0 +1,273 @@
+{
+  "authors": [
+    "Christina Ritz",
+    "Cornelia Spee",
+    "Otfried Gühne"
+  ],
+  "year": "2019",
+  "cite_key": "Krisnanda2019HigherDimensionalEmbeddings",
+  "summary": "SLOCC-class characterisation of multipartite entanglement via maximal squared overlaps with higher-dimensional embeddings, GHZ–W overlaps and the 2×3×3 class table.",
+  "id": "HdimEmbed19",
+  "title": "Characterizing multipartite entanglement classes via higher-dimensional embeddings",
+  "arxiv_id": "1901.08847",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1901.08847v2",
+    "version": "v2",
+    "sha256": "7b48d91d23a7205911fb0cead7606ee570283f8a7593a4532358700e98652ec1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Secs. 2–3, Eqs. (1)–(5)",
+      "statement": "The maximal squared overlap λ of a pure state with the SLOCC orbit of another state defines the SLOCC witness W̃ = λ·1 − |ψ⟩⟨ψ|, and convexity extends it to mixed states and to inclusion relations among the mixed-state classes.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (33) and the three-qubit GHZ–W computation",
+      "statement": "The maximal squared overlap between the three-qubit W and GHZ classes is bounded by (1/2)(1 + (x/(1+x²)) sin 2α₁ sin 2α₃), whose supremum 3/4 is attained at x = 1, α₁ = α₃ = π/4.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Appendix, the N ≥ 4 reduction",
+      "statement": "For N ≥ 4 qubits the GHZ–W squared-overlap chain reduces to the three-party square identity, which equals one, and yields the maximal squared overlap λ_N = 1/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eq. (20), Table 1 and its explanatory text",
+      "statement": "For the twelve unnormalised representatives ψ₆–ψ₁₇ of the 2×3×3 SLOCC classes, Table 1 lists the maximal squared overlaps; the SLOCC orbit of ψ₆ approximates ψ₇ arbitrarily well (λ = 1) while the orbit of ψ₇ reaches only λ = 3/4 for ψ₆, giving the witness W = 3/4·1 − |ψ₆⟩⟨ψ₆|.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 4, Fig. 1",
+      "statement": "The overlap values induce the inclusion relation for mixed states depicted in Fig. 1: states decomposable within the orbit of ψ₇ are also decomposable within the orbit of ψ₆, and similarly for the other pairs with λ = 1.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.abs_sin_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.abs_x_div_one_add_sq_le_half",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.lambda3Upper_le_three_quarters",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.lambda3Upper_attained",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.threePartySquareIdentity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.threePartySinCosSquareIdentity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.one_half_mul_threePartySquareIdentity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.inner3_psi7_psi6Orbit",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.normSq3_psi7",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.normSq3_psi6Orbit",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_le_two_thirds",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_lt_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_tendsto",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.familyBest_lt_statedSupremum",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "65d7c0b9fde5ad472fef0f84f02b3f245dbefed4"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "SLOCC-class characterisation of multipartite entanglement via maximal squared overlaps with higher-dimensional embeddings, GHZ–W overlaps and the 2×3×3 class table.",
+      "boundary": "Only the three-qubit GHZ–W bound (33), its attainment, the three-party square identity of the N ≥ 4 chain and the squared overlap of one explicit SLOCC orbit point with ψ₇ are compiled. The mixed-state SLOCC witnesses, the numerical optimisation behind the other Table 1 entries and the inclusion relation of Fig. 1 remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.abs_sin_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.abs_x_div_one_add_sq_le_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.familyBest_lt_statedSupremum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.inner3_psi7_psi6Orbit",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.lambda3Upper_attained",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.lambda3Upper_le_three_quarters",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.normSq3_psi6Orbit",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.normSq3_psi7",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.one_half_mul_threePartySquareIdentity",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_le_two_thirds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_lt_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.psi6Orbit_psi7_squaredOverlap_tendsto",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.threePartySinCosSquareIdentity",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.HdimEmbed19.threePartySquareIdentity",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "SLOCC-class characterisation of multipartite entanglement via maximal squared overlaps with higher-dimensional embeddings, GHZ–W overlaps and the 2×3×3 class table.",
+      "boundary": "Only the three-qubit GHZ–W bound (33), its attainment, the three-party square identity of the N ≥ 4 chain and the squared overlap of one explicit SLOCC orbit point with ψ₇ are compiled. The mixed-state SLOCC witnesses, the numerical optimisation behind the other Table 1 entries and the inclusion relation of Fig. 1 remain open."
+    }
+  }
+}

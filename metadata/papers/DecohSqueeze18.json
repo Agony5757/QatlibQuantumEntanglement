@@ -1,0 +1,634 @@
+{
+  "authors": [
+    "Kapil K. Sharma",
+    "Swaroop Ganguly"
+  ],
+  "year": "2018",
+  "cite_key": "Sharma2018DecoherenceSpinSqueezing",
+  "summary": "Spin squeezing of GHZ–W superpositions under amplitude damping, phase damping and depolarisation: Kitagawa–Ueda parameter, Kraus operators and second moments.",
+  "id": "DecohSqueeze18",
+  "title": "Decoherence assisted spin squeezing generation in superposition of tripartite GHZ and W states",
+  "arxiv_id": "1806.01730",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1806.01730v1",
+    "version": "v1",
+    "sha256": "9d1b4796a2a86f2254f1b21231ae4f02e183e4d640c30435bcb5f976f5ebf75d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (1)–(3)",
+      "statement": "The Kitagawa–Ueda criterion [(ΔJ_φ)²]_min ≤ J/2 for a symmetric state of N = 2J spins is equivalent to the squeezing parameter ε = 4[(ΔJ_φ)²]_min/N being at most one, with ε = 1 for unsqueezed states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (4)–(7)",
+      "statement": "The superposition |ψ⟩ = α|GHZ⟩ + √(1−α)|W⟩ of the tripartite GHZ and W states is normalized under the printed condition (5).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§II.A, Eqs. (8)–(9)",
+      "statement": "The Kraus operators of the amplitude-damping channel are E₁ = diag(1, e^{γt}) and E₂ as printed, and satisfy completeness.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§II.B, Eqs. (10)–(12)",
+      "statement": "The phase-damping channel has the three Kraus operators printed, which satisfy completeness.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§II.C, Eqs. (13)–(16)",
+      "statement": "The depolarizing channel has the four Kraus operators printed, with E₁ = diag(√(e^{−γt}), √(e^{γt})), and satisfies completeness.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§III.A–B, the two tables, Figs. 1–2",
+      "statement": "When the mean spin vector is along the z axis (θ = 0, all φ and all α), and for the other listed (θ,φ), no spin squeezing is generated under amplitude or phase damping because the minimum variance along the perpendicular direction, [(ΔJ_φ)²]_min, is zero.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§III.A–B, the α = 0.9 result; §IV",
+      "statement": "The superposition with α = 0.9 remains unsqueezed (ε = 1) under both amplitude and phase damping.",
+      "aspects": [
+        "resource"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§III.C, Fig. 3; §IV",
+      "statement": "The depolarizing channel generates spin squeezing even with the mean spin along the z axis for all α, and the squeezing decays slowly as γt advances but never vanishes, giving permanent spin squeezing.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.kuParameter_le_one_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.one_apply",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.exp_half_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.exp_neg_le_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.ampDamping_kraus",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedAmplitudeDamping_notComplete",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.phaseDamping_kraus",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolSigmaX_sq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolSigmaY_sq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolSigmaZ_sq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolWeight_sq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolarizing_kraus",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedDepolarizing_notComplete",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedNormalization_onlyEndpoints",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedSuperposition_normSq",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedSuperposition_normalized_iff",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.correctedSuperposition_normSq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.min_interpolation",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_le_varianceX",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_ge_min",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.sqrt_six_gt_two",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.bound_constant_lt",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_lowerBound",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.minVariance_pos",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedZeroVariance_false",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope.",
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.kuParameter_lowerBound",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for open operator, asymptotic and numerical scope."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The Kraus operators of Eq. (8)–(9) as printed are not complete for γt ≠ 0; the complete pair is E₁ = diag(1, e^{−γt/2}), E₂ as printed.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II.A, Eqs. (8)–(9)",
+        "note": "Exact Lean evidence for the misprinted E₁."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The Kraus operators of Eqs. (13)–(16) as printed are not complete for γt ≠ 0; with E₁ = √(e^{−γt})·1 the depolarising family is complete.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II.C, Eqs. (13)–(16)",
+        "note": "Exact Lean evidence for the misprinted E₁."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "The printed normalisation |α|² + |√(1−α)|² = 1 holds only for α ∈ {0,1}; the superposition α|GHZ⟩ + √(1−α²)|W⟩ is normalised.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Eqs. (4)–(5)",
+        "note": "Exact Lean evidence for the misprinted square root."
+      }
+    },
+    {
+      "id": "s004",
+      "statement": "For every α ∈ [0,1] the minimal equatorial variance of α|GHZ⟩ + √(1−α²)|W⟩ is at least 3/4 − 3/(2√6) > 0, so the vanishing minimal variance asserted in §III.A–B is false for the superposition itself.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§III.A, paragraph after the first table",
+        "note": "Exact Lean counterexample to the stated reason."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "The normalisation condition (5), |α|² + |√(1−α)|² = 1, holds only at α ∈ {0,1}; the normalised superposition is α|GHZ⟩ + √(1−α²)|W⟩.",
+      "source": {
+        "locator": "Eqs. (4)–(5)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1806.01730v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "α² + (1−α) = 1 forces α(α−1) = 0; the intended condition is |α|² + |√(1−α²)|² = 1."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedNormalization_onlyEndpoints",
+          "file": "QatlibQuantumEntanglement/Papers/DecohSqueeze18/KrausMoments.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedSuperposition_normalized_iff",
+          "file": "QatlibQuantumEntanglement/Papers/DecohSqueeze18/KrausMoments.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "The amplitude-damping Kraus operator E₁ of Eq. (8) is printed as diag(1, e^{γt}); the printed pair is not complete and the complete pair uses E₁ = diag(1, e^{−γt/2}).",
+      "source": {
+        "locator": "§II.A, Eqs. (8)–(9)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1806.01730v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "E₁†E₁ + E₂†E₂ = diag(2, e^{2γt} + 1 − e^{−γt}) ≠ 1 for γt ≠ 0, whereas diag(1, e^{−γt}) + diag(0, 1 − e^{−γt}) = 1."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedAmplitudeDamping_notComplete",
+          "file": "QatlibQuantumEntanglement/Papers/DecohSqueeze18/KrausMoments.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c005"
+      ],
+      "classification": "typo",
+      "summary": "The depolarising Kraus operator E₁ of Eq. (13) is printed as diag(√(e^{−γt}), √(e^{γt})); the printed family is not complete and the complete family uses E₁ = √(e^{−γt})·1.",
+      "source": {
+        "locator": "§II.C, Eqs. (13)–(16)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1806.01730v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The (2,2) entry of the printed Kraus sum is e^{γt} + (1−e^{−γt}) ≠ 1 for γt ≠ 0; with the scalar E₁ the Pauli part gives the standard depolarising channel."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedDepolarizing_notComplete",
+          "file": "QatlibQuantumEntanglement/Papers/DecohSqueeze18/KrausMoments.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "The stated reason for the absence of squeezing, a vanishing minimal variance [(ΔJ_φ)²]_min = 0 along the mean-spin direction, is false for the GHZ–W superposition: its minimal equatorial variance is at least 3/4 − 3/(2√6) > 0 for every α.",
+      "source": {
+        "locator": "§III.A, paragraph after the first table; §III.B",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1806.01730v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For α|GHZ⟩ + β|W⟩ with α² + β² = 1 the exact variances are V_y = (3α² + 7β²)/4 − 3αβ/√6, V_x = V_y + 6αβ/√6 − 9α²β²/6, and every equatorial variance is at least V_y ≥ 3/4 − 3/(2√6) ≈ 0.144 > 0. The plotted absence of squeezing may still hold for the decohered state, but it is not explained by a zero variance of the superposition."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.minVariance_pos",
+          "file": "QatlibQuantumEntanglement/Papers/DecohSqueeze18/KrausMoments.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.printedZeroVariance_false",
+          "file": "QatlibQuantumEntanglement/Papers/DecohSqueeze18/KrausMoments.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "65d7c0b9fde5ad472fef0f84f02b3f245dbefed4"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Spin squeezing of GHZ–W superpositions under amplitude damping, phase damping and depolarisation: Kitagawa–Ueda parameter, Kraus operators and second moments.",
+      "boundary": "Only the Kitagawa–Ueda parameter equivalence, the Kraus completeness relations of the three channels (with the printed typos isolated), the normalisation of the GHZ–W superposition and exact second moments of the undecohered superposition are compiled. The decoherence-evolved variances, the squeezing dynamics of Figs. 1–3, the α = 0.9 result and the permanent-squeezing claim for the depolarising channel remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.ampDamping_kraus",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.bound_constant_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.correctedSuperposition_normSq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolSigmaX_sq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolSigmaY_sq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolSigmaZ_sq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolWeight_sq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.depolarizing_kraus",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.exp_half_sq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.exp_neg_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.kuParameter_le_one_iff",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.kuParameter_lowerBound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.min_interpolation",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.one_apply",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.phaseDamping_kraus",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.sqrt_six_gt_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_ge_min",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_le_varianceX",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_lowerBound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Spin squeezing of GHZ–W superpositions under amplitude damping, phase damping and depolarisation: Kitagawa–Ueda parameter, Kraus operators and second moments.",
+      "boundary": "Only the Kitagawa–Ueda parameter equivalence, the Kraus completeness relations of the three channels (with the printed typos isolated), the normalisation of the GHZ–W superposition and exact second moments of the undecohered superposition are compiled. The decoherence-evolved variances, the squeezing dynamics of Figs. 1–3, the α = 0.9 result and the permanent-squeezing claim for the depolarising channel remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.bound_constant_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.kuParameter_lowerBound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.min_interpolation",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.sqrt_six_gt_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_ge_min",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_le_varianceX",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_lowerBound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Spin squeezing of GHZ–W superpositions under amplitude damping, phase damping and depolarisation: Kitagawa–Ueda parameter, Kraus operators and second moments.",
+      "boundary": "Only the Kitagawa–Ueda parameter equivalence, the Kraus completeness relations of the three channels (with the printed typos isolated), the normalisation of the GHZ–W superposition and exact second moments of the undecohered superposition are compiled. The decoherence-evolved variances, the squeezing dynamics of Figs. 1–3, the α = 0.9 result and the permanent-squeezing claim for the depolarising channel remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.bound_constant_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.kuParameter_lowerBound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.min_interpolation",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.sqrt_six_gt_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.variancePhi_ge_min",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_le_varianceX",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DecohSqueeze18.varianceY_lowerBound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}
