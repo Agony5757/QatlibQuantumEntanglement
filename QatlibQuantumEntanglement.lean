@@ -17,6 +17,7 @@ public import QatlibQuantumEntanglement.Concepts.Separability.SeparableNormaliza
 public import QatlibQuantumEntanglement.Concepts.Separability.XBlocks
 public import QatlibQuantumEntanglement.Papers.AdaptiveDist26.AdaptiveWerner
 public import QatlibQuantumEntanglement.Papers.AffRealign23.AffinePositivity
+public import QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank
 public import QatlibQuantumEntanglement.Papers.AllIncompat23.BilateralSharpness
 public import QatlibQuantumEntanglement.Papers.AllPureBiloc17.BilocPureOptimum
 public import QatlibQuantumEntanglement.Papers.AllStatesNet22.ConjugationFlag
@@ -117,7 +118,9 @@ public import QatlibQuantumEntanglement.Papers.CvScissors18.ScissorsUpdate
 public import QatlibQuantumEntanglement.Papers.CvqnnWitness25.KerrCutoff
 public import QatlibQuantumEntanglement.Papers.CycleIndex22.SmallCopyTests
 public import QatlibQuantumEntanglement.Papers.DataTsirel11.BiasTsirelsonBound
+public import QatlibQuantumEntanglement.Papers.DeGauss13.ShiftedThermal
 public import QatlibQuantumEntanglement.Papers.DensityShift11.ShiftedDensity
+public import QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum
 public import QatlibQuantumEntanglement.Papers.DesignTsirel13.SingularSpaceAttainment
 public import QatlibQuantumEntanglement.Papers.DetectZoo02.LossAssignedChsh
 public import QatlibQuantumEntanglement.Papers.DetectionLhv99.LossConditionedCorrelation
@@ -191,6 +194,7 @@ public import QatlibQuantumEntanglement.Papers.HardySelf25.HardyAmplitudeTable
 public import QatlibQuantumEntanglement.Papers.HepBell09.HadronSingletCorrelation
 public import QatlibQuantumEntanglement.Papers.HighDimChsh18.EvenBlockBornWeights
 public import QatlibQuantumEntanglement.Papers.HomogBell11.AffineHomogenization
+public import QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate
 public import QatlibQuantumEntanglement.Papers.IncompatLhv15.ParentMeasurement
 public import QatlibQuantumEntanglement.Papers.InfEmbezzle25.FiniteCatalystPurity
 public import QatlibQuantumEntanglement.Papers.IntensityBell20.IntensityMajority
@@ -208,6 +212,7 @@ public import QatlibQuantumEntanglement.Papers.LocalCtx24.ContextualTradeoff
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
 public import QatlibQuantumEntanglement.Papers.LocalUnitary25.AffineReductions
 public import QatlibQuantumEntanglement.Papers.LogicalBell12.WeightedLogicalBound
+public import QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch
 public import QatlibQuantumEntanglement.Papers.MacroBell19.FiniteCovariances
 public import QatlibQuantumEntanglement.Papers.MagicML21.BellLineState
 public import QatlibQuantumEntanglement.Papers.MagicRect21.MagicRectangleParity
@@ -373,6 +378,7 @@ public import QatlibQuantumEntanglement.Papers.SteerOperator25.SteeringChshRefer
 public import QatlibQuantumEntanglement.Papers.SteerSelf20.AssemblageFidelityBound
 public import QatlibQuantumEntanglement.Papers.SteeringPure21.SteeringFourierDiagonal
 public import QatlibQuantumEntanglement.Papers.StrengthBell09.OrthogonalProductChsh
+public import QatlibQuantumEntanglement.Papers.SuperTele05.TeleportationBound
 public import QatlibQuantumEntanglement.Papers.SuperWitness16.FinerStates
 public import QatlibQuantumEntanglement.Papers.SvmWitness21.WitnessScore
 public import QatlibQuantumEntanglement.Papers.SwapMeasure18.SwappedBellAmplitudes
@@ -384,6 +390,7 @@ public import QatlibQuantumEntanglement.Papers.SymWit09.Covariance
 public import QatlibQuantumEntanglement.Papers.SymWit09.ObservableExpansion
 public import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 public import QatlibQuantumEntanglement.Papers.SymWit09.TransposedObservable
+public import QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation
 public import QatlibQuantumEntanglement.Papers.SymmetricLhs19.SymmetricCoherenceBound
 public import QatlibQuantumEntanglement.Papers.TemporalSq20.TemporalAnticommutator
 public import QatlibQuantumEntanglement.Papers.TensorCert19.ConditionalScoreSaturation
