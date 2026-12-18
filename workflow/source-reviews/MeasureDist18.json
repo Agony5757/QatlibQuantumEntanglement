@@ -1,0 +1,106 @@
+{
+  "paper_id": "MeasureDist18",
+  "source_sha256": "1b8f29e677476393a7d9f5621947b371a594af5414d30eea123bcdffcb96f0e6",
+  "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Abstract, §IV B, Fig. 5 and the deterministic-bound discussion": [
+        "c001"
+      ],
+      "§IV B, Fig. 6 and the reverse-coherent-information comparison": [
+        "c002"
+      ],
+      "§IV B, Fig. 8 and the steering/coherent-information discussion": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Abstract, §IV B, Fig. 5 and the deterministic-bound discussion. Eqs. (2)–(5) were recomputed with det C=-c1*c2 after partial transpose. The symmetric discriminant vanishes and the common squared eigenvalue is m^2-c^2; this does not evaluate the experimental entanglement measures or success probabilities. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§IV B, Fig. 6 and the reverse-coherent-information comparison. Eqs. (2)–(5) were recomputed with det C=-c1*c2 after partial transpose. The symmetric discriminant vanishes and the common squared eigenvalue is m^2-c^2; this does not evaluate the experimental entanglement measures or success probabilities. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§IV B, Fig. 8 and the steering/coherent-information discussion. Eqs. (2)–(5) were recomputed with det C=-c1*c2 after partial transpose. The symmetric discriminant vanishes and the common squared eigenvalue is m^2-c^2; this does not evaluate the experimental entanglement measures or success probabilities. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify Gaussian covariance spectra, entanglement-measure comparisons and success-probability tradeoffs.",
+      "boundary": "Only the symmetric partial-transpose discriminant and closed symplectic eigenvalue are proved. Experimental success probabilities, deterministic-bound crossings, relative-entropy numerics and steering conclusions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MeasureDist18.ptDelta_symmetric": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_ptDiscriminant": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_nuMinusSq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_nuMinusSq_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetricDet_eq_nuMinusSq_sq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify Gaussian covariance spectra, entanglement-measure comparisons and success-probability tradeoffs.",
+      "boundary": "Only the symmetric partial-transpose discriminant and closed symplectic eigenvalue are proved. Experimental success probabilities, deterministic-bound crossings, relative-entropy numerics and steering conclusions remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

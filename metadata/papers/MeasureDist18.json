@@ -1,0 +1,144 @@
+{
+  "authors": [
+    "Hao Jeng",
+    "Spyros Tserkis",
+    "Jing Yan Haw",
+    "Helen M. Chrzanowski",
+    "Jiri Janousek",
+    "Timothy C. Ralph",
+    "Ping Koy Lam",
+    "Syed M. Assad"
+  ],
+  "year": "2018",
+  "cite_key": "Jeng2018MeasurementDistillation",
+  "summary": "Entanglement-measure analysis of measurement-based continuous-variable distillation, including success-probability tradeoffs and certified growth of distillable entanglement.",
+  "id": "MeasureDist18",
+  "title": "Entanglement properties of a measurement-based entanglement distillation experiment",
+  "arxiv_id": "1811.10822",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1811.10822v1",
+    "version": "v1",
+    "sha256": "1b8f29e677476393a7d9f5621947b371a594af5414d30eea123bcdffcb96f0e6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Abstract, §IV B, Fig. 5 and the deterministic-bound discussion",
+      "statement": "For the 90%-loss Gaussian experiment and ideal postselection model, logarithmic negativity crosses its deterministic channel bound at a much larger success probability than entanglement of formation, relative-entropy, squashed and distillable-entanglement bounds; the other measures remain below their bounds over the reported range.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV B, Fig. 6 and the reverse-coherent-information comparison",
+      "statement": "For the lossless channel, the postselected reverse coherent information exceeds the initial Gaussian relative entropy of entanglement at small nonzero success probability, certifying an increase in distillable entanglement; no increase is found for the other tested upper bounds and channel transmissivities.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV B, Fig. 8 and the steering/coherent-information discussion",
+      "statement": "At 50% loss, forward steering and coherent information are fragile but recoverable by noiseless amplification, whereas reverse steering and reverse coherent information are robust; the stated relations to the deterministic bound are limited to the reported case.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.ptDelta_symmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_ptDiscriminant",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_nuMinusSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_nuMinusSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetricDet_eq_nuMinusSq_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Gaussian covariance spectra, entanglement-measure comparisons and success-probability tradeoffs.",
+      "boundary": "Only the symmetric partial-transpose discriminant and closed symplectic eigenvalue are proved. Experimental success probabilities, deterministic-bound crossings, relative-entropy numerics and steering conclusions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.ptDelta_symmetric",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_ptDiscriminant",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_nuMinusSq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetric_nuMinusSq_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureDist18.symmetricDet_eq_nuMinusSq_sq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify Gaussian covariance spectra, entanglement-measure comparisons and success-probability tradeoffs.",
+      "boundary": "Only the symmetric partial-transpose discriminant and closed symplectic eigenvalue are proved. Experimental success probabilities, deterministic-bound crossings, relative-entropy numerics and steering conclusions remain open."
+    }
+  }
+}

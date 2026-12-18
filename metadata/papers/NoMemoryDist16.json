@@ -1,0 +1,200 @@
+{
+  "authors": [
+    "Daniela Abdelkhalek",
+    "Mareike Syllwasschy",
+    "Nicolas J. Cerf",
+    "Jaromír Fiurášek",
+    "Roman Schnabel"
+  ],
+  "year": "2016",
+  "cite_key": "Abdelkhalek2016NoMemory",
+  "summary": "Eight-port-homodyne emulation of iterative Gaussification without quantum memories, with covariance, phase-noise and secret-key analysis.",
+  "id": "NoMemoryDist16",
+  "title": "Efficient entanglement distillation without quantum memory",
+  "arxiv_id": "1612.08410",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1612.08410v1",
+    "version": "v1",
+    "sha256": "fcf7493957f8f18974a0dd0bebf2d4a611340835bf84cc75c345af61e2e7d0e9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Results, Eqs. (1)–(2) and the emulation discussion",
+      "statement": "Balanced transformations of eight-port outcomes and Gaussian thermal-postselection emulate every elementary Gaussification step, with arbitrary iterations limited by the data stream and externally indistinguishable final measurement statistics from the physical protocol.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (3)–(7) and Fig. 3(a)",
+      "statement": "For phase-diffused two-mode squeezed inputs, the iterative Gaussian acceptance converges to the displayed averaged covariance formula; for pure symmetric inputs, asymptotic Gaussian entanglement is certified exactly when n/(n+1)*tanh(r)<|q|, including every nonzero r and q in the vacuum-projection limit.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Fig. 3(b) and the secret-key discussion",
+      "statement": "The emulated distillation can give a positive Gaussian secret-key rate for phase-diffused states whose initial covariance admits no squeezing and no positive key under the stated Gaussian-measurement analysis.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Experimental setup, Experimental results and resource comparison",
+      "statement": "The experiment emulates up to three distillation iterations on a single continuous stream with at most two squeezed-light sources, reproducing the efficient-memory measurement statistics within the reported experimental limits rather than doubling sources per iteration.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.thermalFraction_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.thermalFraction_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

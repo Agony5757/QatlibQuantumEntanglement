@@ -1,0 +1,157 @@
+{
+  "authors": [
+    "Beatrix C. Hiesmayr"
+  ],
+  "year": "2021",
+  "cite_key": "Hiesmayr2021MagicML",
+  "summary": "Analytical and numerical witnesses plus machine-learning analysis of free, bound and separable regions in the two-qutrit magic simplex.",
+  "id": "MagicML21",
+  "title": "Free versus Bound Entanglement: Machine learning tackling a NP-hard problem",
+  "arxiv_id": "2106.03977",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2106.03977v1",
+    "version": "v1",
+    "sha256": "2d8b253bf7ecdaf2fd5d115fa057d8788266a34ce8040b9c2f5b8c9ef3d36795"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§III–IV, Fig. 1 and the numerical-witness summary",
+      "statement": "For the stated discretization of the two-qutrit magic simplex and enclosure polytope, analytical plus over 9000 numerical witnesses yield the reported FREE/BOUND/SEP/UNKNOWN counts and volume estimates, with more detected bound-entangled than certainly separable states; these estimates depend on the grid and witness coverage.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV A–B and Figs. 4–5",
+      "statement": "Nearest-neighbour and gradient-boosted-tree comparisons make labeling UNKNOWN states separable more consistent than labeling them bound, and subsequent classifiers attain the reported scores while still missing some known geometric symmetries; this is statistical evidence, not a separability proof for UNKNOWN states.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV C–D, Figs. 6–8 and Summary",
+      "statement": "PCA maps all 156600 detected BOUND vectors to 133 points forming a triangle without vertices, revealing a robust two-dimensional substructure and a systematic family approaching kernel vertices; adding UNKNOWN vectors destroys that structure in the reported analysis.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§§II–III, Families A–B and Appendices B–C",
+      "statement": "The magic-simplex kernel and enclosure bounds, line-state construction and quasi-pure/MUB witnesses give the reported analytical labels; quasi-pure detection succeeds on Family A while selected MUB witnesses succeed on Family B, so no single displayed witness covers both families.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.qutritLine_normalized",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.extremalWeights_normalized",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.extremalWeights_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.twoBellBoundary_normalized",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.twoBell_min_weight_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.twoBellBoundary_min_weight",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify magic-simplex analytical labels, sampled volumes and machine-learning structures.",
+      "boundary": "Only Bell-line convex weights and elementary boundary weights are proved. Witness validity, sampled volumes, UNKNOWN classifications, PCA structures and systematic bound-entangled families remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.qutritLine_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.extremalWeights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.extremalWeights_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.twoBellBoundary_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.twoBell_min_weight_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MagicML21.twoBellBoundary_min_weight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify magic-simplex analytical labels, sampled volumes and machine-learning structures.",
+      "boundary": "Only Bell-line convex weights and elementary boundary weights are proved. Witness validity, sampled volumes, UNKNOWN classifications, PCA structures and systematic bound-entangled families remain open."
+    }
+  }
+}

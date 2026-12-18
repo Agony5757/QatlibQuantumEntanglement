@@ -1,0 +1,182 @@
+{
+  "paper_id": "NoMemoryDist16",
+  "source_sha256": "fcf7493957f8f18974a0dd0bebf2d4a611340835bf84cc75c345af61e2e7d0e9",
+  "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Results, Eqs. (1)–(2) and the emulation discussion": [
+        "c001"
+      ],
+      "Eqs. (3)–(7) and Fig. 3(a)": [
+        "c002"
+      ],
+      "Fig. 3(b) and the secret-key discussion": [
+        "c003"
+      ],
+      "Experimental setup, Experimental results and resource comparison": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Results, Eqs. (1)–(2) and the emulation discussion. Balanced outcomes preserve squared amplitudes and recover both inputs. Gaussian port factors combine into one exponential, and n/(n+1)<=1 for n>=0; full iterative statistics and asymptotic secret-key conclusions are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Eqs. (3)–(7) and Fig. 3(a). Balanced outcomes preserve squared amplitudes and recover both inputs. Gaussian port factors combine into one exponential, and n/(n+1)<=1 for n>=0; full iterative statistics and asymptotic secret-key conclusions are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Fig. 3(b) and the secret-key discussion. Balanced outcomes preserve squared amplitudes and recover both inputs. Gaussian port factors combine into one exponential, and n/(n+1)<=1 for n>=0; full iterative statistics and asymptotic secret-key conclusions are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Experimental setup, Experimental results and resource comparison. Balanced outcomes preserve squared amplitudes and recover both inputs. Gaussian port factors combine into one exponential, and n/(n+1)<=1 for n>=0; full iterative statistics and asymptotic secret-key conclusions are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.thermalFraction_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify memoryless homodyne emulation, asymptotic Gaussification and secret-key gains.",
+      "boundary": "Only balanced-outcome identities, Gaussian acceptance and the thermal prefactor bound are proved. Full measurement-statistics equivalence, asymptotic covariance, phase thresholds, QKD gains and three-round experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_amplitude_sq_add": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.beam_inputs_recover": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoMemoryDist16.acceptanceProbability_eq_exp_add": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

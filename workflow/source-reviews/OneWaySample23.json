@@ -1,0 +1,117 @@
+{
+  "paper_id": "OneWaySample23",
+  "source_sha256": "522248aecdc6952fc4f29c740fed9ca7c88b7d7c467debf00597312f300b6016",
+  "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§§3–5, Eqs. (6)–(14) and the protocol abort rule": [
+        "c001"
+      ],
+      "§5.1, distance-5 numerical example and Eq. (15)": [
+        "c002"
+      ],
+      "§6, Eqs. (16)–(20) and Conclusion": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§§3–5, Eqs. (6)–(14) and the protocol abort rule. The square-root tail was rederived as 2 exp(-delta^2 k/6). For d=5, M=25, k=20000 and M omega=1/2, Eq. (14) gives exponent 4/3 and about 47.2%, while the printed Eq. (15) exponent is 8/3 and evaluates to about 86.1%. The displayed numerical value is therefore arithmetically consistent with Eq. (15), but Eq. (15) does not follow from Eq. (14). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§5.1, distance-5 numerical example and Eq. (15). The square-root tail was rederived as 2 exp(-delta^2 k/6). For d=5, M=25, k=20000 and M omega=1/2, Eq. (14) gives exponent 4/3 and about 47.2%, while the printed Eq. (15) exponent is 8/3 and evaluates to about 86.1%. The displayed numerical value is therefore arithmetically consistent with Eq. (15), but Eq. (15) does not follow from Eq. (14). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c003": {
+        "test": "§6, Eqs. (16)–(20) and Conclusion. The square-root tail was rederived as 2 exp(-delta^2 k/6). For d=5, M=25, k=20000 and M omega=1/2, Eq. (14) gives exponent 4/3 and about 47.2%, while the printed Eq. (15) exponent is 8/3 and evaluates to about 86.1%. The displayed numerical value is therefore arithmetically consistent with Eq. (15), but Eq. (15) does not follow from Eq. (14). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify restricted-adversary sampling security and the distance-five numerical guarantee.",
+      "boundary": "Only the classical-to-quantum tail algebra and exact exponent substitutions are proved. The general Pauli/measurement security claims remain open; Eq. (15) has a separately confirmed derivation mismatch and gives no positive coverage.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.OneWaySample23.quantumTail_eq_two_exp": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14_exponent": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify restricted-adversary sampling security and the distance-five numerical guarantee.",
+      "boundary": "Only the classical-to-quantum tail algebra and exact exponent substitutions are proved. The general Pauli/measurement security claims remain open; Eq. (15) has a separately confirmed derivation mismatch and gives no positive coverage.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify restricted-adversary sampling security and the distance-five numerical guarantee.",
+      "boundary": "Only the classical-to-quantum tail algebra and exact exponent substitutions are proved. The general Pauli/measurement security claims remain open; Eq. (15) has a separately confirmed derivation mismatch and gives no positive coverage.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.OneWaySample23.quantumTail_eq_two_exp": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14_exponent": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

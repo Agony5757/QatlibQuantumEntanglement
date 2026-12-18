@@ -1,0 +1,142 @@
+{
+  "authors": [
+    "D. Patanè",
+    "Rosario Fazio",
+    "L. Amico"
+  ],
+  "year": "2007",
+  "cite_key": "Patane2007XYBound",
+  "summary": "Ground-state and thermal bound entanglement in three-spin reductions of the anisotropic XY chain.",
+  "id": "XYBound07",
+  "title": "Bound entanglement in the XY model",
+  "arxiv_id": "0705.0386",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0705.0386v2",
+    "version": "v2",
+    "sha256": "38beb2d250091bf69651e584f38aedb9c024a178fbaf3d397a915c2d3e57b8a4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Ground State Entanglement, Figs. 1–2 and Conclusions",
+      "statement": "Three-spin spin/block entanglement extends beyond the pairwise spin/spin range, including configurations with no pairwise entanglement but nonzero multipartite negativity, and the multiparticle correlations persist to higher temperature.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Ground State Entanglement and Fig. 2",
+      "statement": "For suitable three-spin configurations, both external bipartitions are PPT while the central bipartition is NPT, so incomplete separability implies bound entanglement; its range exceeds the external-negativity range and diverges near the factorizing field.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Thermal Bound Entanglement, Fig. 3 and Appendix",
+      "statement": "For adjacent three-spin thermal reductions, pairwise entanglement disappears before spin/block entanglement, producing a temperature window with PPT external and NPT central bipartitions and hence bound entanglement; the qualitative behavior extends to the full anisotropic XY class.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.parityBlock_offPattern_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.parityBlock_diag",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.incompleteSeparability_central_npt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.incompleteSeparability_external_ppt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.external_ppt_not_npt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify three-spin XY reductions, incomplete separability and ground-state/thermal bound entanglement.",
+      "boundary": "Only the parity-block zero/diagonal pattern and scalar incomplete-separability signs are proved. Reduced-state spectra, PPT-versus-separable gaps, range divergence and thermal phase regions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.parityBlock_offPattern_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.parityBlock_diag",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.incompleteSeparability_central_npt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.incompleteSeparability_external_ppt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.XYBound07.external_ppt_not_npt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify three-spin XY reductions, incomplete separability and ground-state/thermal bound entanglement.",
+      "boundary": "Only the parity-block zero/diagonal pattern and scalar incomplete-separability signs are proved. Reduced-state spectra, PPT-versus-separable gaps, range divergence and thermal phase regions remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify three-spin XY reductions, incomplete separability and ground-state/thermal bound entanglement.",
+      "boundary": "Only the parity-block zero/diagonal pattern and scalar incomplete-separability signs are proved. Reduced-state spectra, PPT-versus-separable gaps, range divergence and thermal phase regions remain open."
+    }
+  }
+}

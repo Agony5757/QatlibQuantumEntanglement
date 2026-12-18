@@ -1,0 +1,297 @@
+{
+  "authors": [
+    "Zitai Xu",
+    "Guoding Liu",
+    "Xingjian Zhang"
+  ],
+  "year": "2026",
+  "cite_key": "Xu2026AnalogDistillation",
+  "summary": "Hamiltonian-scrambling entanglement distillation with finite error-detection formulas, GUE performance bounds and asymptotic QKD thresholds.",
+  "id": "AnalogDistill26",
+  "title": "Analog entanglement distillation through Hamiltonian scrambling",
+  "arxiv_id": "2603.10843",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.10843v2",
+    "version": "v2",
+    "sha256": "f11aff7a0d4833b559ed2a08a0a8dbce1b8e669d9d6aa23e2f9a07e85844a032"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Appendix B 1",
+      "statement": "For Pauli noise and conjugate measurements accepting ideal EPR pairs with certainty, the accepted-block yield equals (cI plus the averaged nonidentity OTOC) times 1-m/n, and retained fidelity is at least cI divided by that acceptance factor.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Corollary 1 and Appendices B 2–B 3",
+      "statement": "For local computational-basis measurements, the nonidentity acceptance probability and retained-state correction have the exact finite Pauli-Z-string formulas, with 0<=b<=perr, the displayed conditional fidelity and separate averaging over random evolution times.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 2 and Appendix B 4",
+      "statement": "After long-time averaging over normalized GUE Hamiltonians before postselection, the finite-dimension output fidelity and yield satisfy all three displayed sharp bounds at fixed identity weight, including the large-dimension 2^-m error-suppression bound.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Corollary 2, Eq. (15) and Appendix B 5",
+      "statement": "With m=rho*n and cI=kappa*2^-lambda*n, the asymptotic retained fidelity has the stated lambda<rho, lambda=rho and lambda>rho regimes and yield asymptotics; the depolarizing threshold approaches p=2/3 as rho approaches one.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Theorem 3 and Appendix B 6",
+      "statement": "A single normalized GUE Hamiltonian at the fixed Bessel-zero time gives the displayed fidelity lower bound and yield with the stated overwhelming-probability remainder, achieving 2^-m leading error suppression in constant time independent of n.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Eqs. (17)–(20), Theorem 4, Corollary 3 and Appendix B 7",
+      "statement": "For diagonal-Hamiltonian detection followed by classical post-processing, the acceptance, phase-error and key-rate formulas hold in the asymptotic vanishing-bit-error regime, and the depolarizing threshold approaches 2/3 as the measured fraction approaches one.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_zero",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite component of c006; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_succ",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite component of c006; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_pos",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite component of c006; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_le_one",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite component of c006; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.acceptedErrorBase_succ",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_lower",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_no_error",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify finite Hamiltonian error detection, GUE distillation and asymptotic QKD thresholds.",
+      "boundary": "Only finite Hadamard acceptance, leading error-weight halving and conditional normalization are proved. Exact Pauli-string sums, GUE averaging, constant-time bounds, asymptotic thresholds and QKD rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.acceptedErrorBase_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_lower",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_no_error",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify finite Hamiltonian error detection, GUE distillation and asymptotic QKD thresholds.",
+      "boundary": "Only finite Hadamard acceptance, leading error-weight halving and conditional normalization are proved. Exact Pauli-string sums, GUE averaging, constant-time bounds, asymptotic thresholds and QKD rates remain open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify finite Hamiltonian error detection, GUE distillation and asymptotic QKD thresholds.",
+      "boundary": "Only finite Hadamard acceptance, leading error-weight halving and conditional normalization are proved. Exact Pauli-string sums, GUE averaging, constant-time bounds, asymptotic thresholds and QKD rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.acceptedErrorBase_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_lower",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_no_error",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify finite Hamiltonian error detection, GUE distillation and asymptotic QKD thresholds.",
+      "boundary": "Only finite Hadamard acceptance, leading error-weight halving and conditional normalization are proved. Exact Pauli-string sums, GUE averaging, constant-time bounds, asymptotic thresholds and QKD rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.acceptedErrorBase_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_lower",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.retainedFidelity_no_error",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AnalogDistill26.hadamardAccept_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

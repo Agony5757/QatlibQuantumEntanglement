@@ -1,0 +1,179 @@
+{
+  "authors": [
+    "Cameron Cianci"
+  ],
+  "year": "2023",
+  "cite_key": "Cianci2023OneWaySampling",
+  "summary": "One-way entanglement purification using quantum sampling and error correction against Pauli gates and qubit measurements.",
+  "id": "OneWaySample23",
+  "title": "Security of One-Way Entanglement Purification with Quantum Sampling Against a Restricted Adversary",
+  "arxiv_id": "2306.10455",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2306.10455v1",
+    "version": "v1",
+    "sha256": "522248aecdc6952fc4f29c740fed9ca7c88b7d7c467debf00597312f300b6016"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§3–5, Eqs. (6)–(14) and the protocol abort rule",
+      "statement": "With a shared secret classical key and Eve restricted to single-qubit Pauli gates, the X/Z-basis sampling estimate bounds the number of attacks, and the stated code-distance and delta conditions give error correction or abortion with success probability at least the displayed quantum-sampling tail bound.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§5.1, distance-5 numerical example and Eq. (15)",
+      "statement": "For a distance-5 surface code, M=25, 20000 sampling qubits and M*omega=1/2, the paper claims that its displayed success expression equals 86.1% and uses that value as the concrete security guarantee.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§6, Eqs. (16)–(20) and Conclusion",
+      "statement": "If Eve can additionally perform the stated computational-basis qubit measurements, each measurement contributes relative Hamming weight 1/4, leading to the doubled code-distance condition and modified success bound for the restricted attack model.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.quantumTail_eq_two_exp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14_exponent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.printedSampleExponent_eq",
+      "claims": [],
+      "note": "Compiled derivation-mismatch evidence for e001; this does not give positive coverage of the printed numerical claim.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14SampleExponent_eq",
+      "claims": [],
+      "note": "Compiled derivation-mismatch evidence for e001; this does not give positive coverage of the printed numerical claim.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.sample_exponents_disagree",
+      "claims": [],
+      "note": "Compiled derivation-mismatch evidence for e001; this does not give positive coverage of the printed numerical claim.",
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The exact Eq. (14) substitution for d=5, M=25, k=20000 and M omega=1/2 is exponent 4/3, whereas the printed Eq. (15) exponent is 8/3; the printed 86.1% matches Eq. (15) alone but is not the Eq. (14) guarantee.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§5.1, Eqs. (14)–(15), pp. 8–9",
+        "note": "Exact Lean exponent identities and independent real-exponential evaluation."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "boundary",
+      "summary": "The distance-five example does not specialize Eq. (14): the printed Eq. (15) expression evaluates to 86.1% as reported, but direct Eq. (14) substitution gives about 47.2%.",
+      "source": {
+        "locator": "§5.1, Eqs. (14)–(15), pp. 8–9",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2306.10455v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Exact arithmetic gives printed exponent 20000/(12*25^2)=8/3 and Eq. (14) exponent 20000*(1/2)^2/(6*25^2)=4/3. Real-exponential evaluation gives 1-2*exp(-8/3)=0.861033 and 1-2*exp(-4/3)=0.472806 to six decimals. Thus the printed percentage is arithmetically consistent with Eq. (15), but Eq. (15) does not follow from Eq. (14) and its security guarantee lacks the displayed derivation. This finding is limited to the numerical example and does not refute the general sampling tail formula."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.printedSampleExponent_eq",
+          "file": "QatlibQuantumEntanglement/Papers/OneWaySample23/SamplingBound.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14SampleExponent_eq",
+          "file": "QatlibQuantumEntanglement/Papers/OneWaySample23/SamplingBound.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.sample_exponents_disagree",
+          "file": "QatlibQuantumEntanglement/Papers/OneWaySample23/SamplingBound.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify restricted-adversary sampling security and the distance-five numerical guarantee.",
+      "boundary": "Only the classical-to-quantum tail algebra and exact exponent substitutions are proved. The general Pauli/measurement security claims remain open; Eq. (15) has a separately confirmed derivation mismatch and gives no positive coverage.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.quantumTail_eq_two_exp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14_exponent",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify restricted-adversary sampling security and the distance-five numerical guarantee.",
+      "boundary": "Only the classical-to-quantum tail algebra and exact exponent substitutions are proved. The general Pauli/measurement security claims remain open; Eq. (15) has a separately confirmed derivation mismatch and gives no positive coverage."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify restricted-adversary sampling security and the distance-five numerical guarantee.",
+      "boundary": "Only the classical-to-quantum tail algebra and exact exponent substitutions are proved. The general Pauli/measurement security claims remain open; Eq. (15) has a separately confirmed derivation mismatch and gives no positive coverage.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.quantumTail_eq_two_exp",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14_exponent",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

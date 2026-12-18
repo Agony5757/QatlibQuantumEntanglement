@@ -1,0 +1,279 @@
+{
+  "authors": [
+    "Ziyue Jia",
+    "Lin Chen"
+  ],
+  "year": "2024",
+  "cite_key": "Jia2024PurificationRouting",
+  "summary": "Optimal purification scheduling and fidelity-constrained single- and multi-flow routing with explicit approximation and resource guarantees.",
+  "id": "PurifRouting24",
+  "title": "From Entanglement Purification Scheduling to Fidelity-constrained Multi-Flow Routing",
+  "arxiv_id": "2408.08243",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.08243v2",
+    "version": "v2",
+    "sha256": "5fba8b15523045ec8789c32bab66039f5728a3a96920ff7447d1b0347c0037fc"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Problem 1, Algorithm 1 and Theorem 1",
+      "statement": "For N elementary Werner pairs and a target fidelity, Algorithm 1 returns an epsilon-optimal purification tree when both discretization steps satisfy the stated output-dependent bounds, with the reported polynomial time and space complexity.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Problem 2, Lemma 1, Remark 2 and Theorem 2",
+      "statement": "PURIFY-AND-SWAP has the stated fidelity and success-probability advantages on two links and is optimal on a path when every elementary fidelity is at least 0.7 and every swapping success probability is at most 0.818; the boundary counterexample is part of the scope.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Problem 3 and Lemmas 2–3",
+      "statement": "The fidelity-constrained min-cost entanglement-path problem is NP-hard, while the auxiliary graph construction gives a bijection between feasible paths in the original and expanded graphs.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Algorithm 2, Definition 1 and Theorem 3",
+      "statement": "Algorithm 2 returns a path of cost no greater than optimal with fidelity and throughput at least 1-epsilon times their thresholds under the stated grid bounds, with the reported polynomial resource complexity in the graph and epsilon.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Problem 4, Lemma 4 and Theorem 4",
+      "statement": "The candidate-path and discounted-LP randomized rounding framework is 2-epsilon-optimal with probability at least 1/3 under the explicit node-capacity and minimum-weight conditions, and repetition amplifies the success probability.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_self_gt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_half",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify optimal purification scheduling, purify/swap conditions and constrained routing guarantees.",
+      "boundary": "Only the two-input Werner success/fidelity and two-link swap formulas are proved. All scheduling optimality, NP-hardness, approximation ratios, randomized rounding and complexity guarantees remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_symm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_symm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_self_gt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify optimal purification scheduling, purify/swap conditions and constrained routing guarantees.",
+      "boundary": "Only the two-input Werner success/fidelity and two-link swap formulas are proved. All scheduling optimality, NP-hardness, approximation ratios, randomized rounding and complexity guarantees remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_symm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_symm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_self_gt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify optimal purification scheduling, purify/swap conditions and constrained routing guarantees.",
+      "boundary": "Only the two-input Werner success/fidelity and two-link swap formulas are proved. All scheduling optimality, NP-hardness, approximation ratios, randomized rounding and complexity guarantees remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_symm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_symm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purificationSuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.purifiedFidelity_self_gt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PurifRouting24.swapFidelity_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

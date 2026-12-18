@@ -1,0 +1,191 @@
+{
+  "authors": [
+    "Yonghe Yu",
+    "Mujtaba Zahidy",
+    "Siyan Zhou",
+    "Caterina Viligar",
+    "Karsten Rottwitt",
+    "Leif Katsuo Oxenløwe",
+    "Yunhong Ding"
+  ],
+  "year": "2025",
+  "cite_key": "Yu2025ChipPurification",
+  "summary": "Silicon-photonic path-polarization hyperentanglement distribution and deterministic CNOT-assisted purification under bit- and phase-flip noise.",
+  "id": "ChipPurif25",
+  "title": "Chip-to-chip hyperentanglement distribution and entanglement purification using silicon integrated photonics",
+  "arxiv_id": "2510.18562",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.18562v1",
+    "version": "v1",
+    "sha256": "1948a7850178abc78b11d241524a38b090fd32930586424f8fc5341536aba80e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§1–2, Figs. 1–3 and the path/polarization mapping",
+      "statement": "The four-path source and grating-coupler mapping produce the normalized product of spatial and polarization Bell states, and the reported chip distribution and phase-locking implementation realizes this model up to the stated experimental fidelities and losses.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Fig. 4 and Supplemental Material on BF purification",
+      "statement": "The waveguide-crossing CNOT and path discard leave the ideal hyperentangled state unchanged, reject either single bit-flip branch by loss of coincidence and retain the appropriate corrected branches; at 20% BF noise the measured polarization fidelity and CHSH value increase as reported, below the stated theoretical improvement limit.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2, Fig. 4 and Supplemental Material on PF purification",
+      "statement": "Hadamard conversion on both sides turns phase-flip noise into the bit-flip purification model, after which the same circuit improves the conditional polarization state; at 20% PF noise the measured fidelity and CHSH value increase as reported.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.polarization_flip_rejected",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.path_flip_rejected",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.no_error_accepted",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.simultaneous_flip_accepted",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.phase_conversion_branches",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.bellProductNorm_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "227381644bd447f330d67a6a87c26f41131c8b3f"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify path-polarization hyperentanglement and deterministic CNOT purification under BF/PF noise.",
+      "boundary": "Only four-amplitude normalization and the finite Boolean BF/PF coincidence branches are proved. The full photonic unitary model, loss probabilities, theoretical improvement limit and experimental fidelity/CHSH values remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.bellProductNorm_eq_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.polarization_flip_rejected",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.path_flip_rejected",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.no_error_accepted",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.simultaneous_flip_accepted",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.phase_conversion_branches",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify path-polarization hyperentanglement and deterministic CNOT purification under BF/PF noise.",
+      "boundary": "Only four-amplitude normalization and the finite Boolean BF/PF coincidence branches are proved. The full photonic unitary model, loss probabilities, theoretical improvement limit and experimental fidelity/CHSH values remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.bellProductNorm_eq_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.polarization_flip_rejected",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.path_flip_rejected",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.no_error_accepted",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.simultaneous_flip_accepted",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ChipPurif25.phase_conversion_branches",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Verify path-polarization hyperentanglement and deterministic CNOT purification under BF/PF noise.",
+      "boundary": "Only four-amplitude normalization and the finite Boolean BF/PF coincidence branches are proved. The full photonic unitary model, loss probabilities, theoretical improvement limit and experimental fidelity/CHSH values remain open."
+    }
+  }
+}
