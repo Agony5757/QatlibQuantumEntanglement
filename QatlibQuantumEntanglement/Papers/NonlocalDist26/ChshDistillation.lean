@@ -17,7 +17,7 @@ keeps the flawed displayed one-copy correlators separate from independent distil
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.NonlocalDistill26
+namespace QatlibQuantumEntanglement.Papers.NonlocalDist26
 
 /-- Pauli operators used by the one-copy measurement strategy. -/
 inductive Pauli where
@@ -94,4 +94,4 @@ theorem mixed_L1_bound (p : ℝ) : 2 * |mixedA p - mixedB p| = (1 - 2 * p) ^ 2 :
 theorem resource_table_order : 15 < 18 ∧ 63 < 512 ∧ 150 < 500 := by
   norm_num
 
-end QatlibQuantumEntanglement.Papers.NonlocalDistill26
+end QatlibQuantumEntanglement.Papers.NonlocalDist26

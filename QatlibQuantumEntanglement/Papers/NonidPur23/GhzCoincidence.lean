@@ -18,7 +18,7 @@ The probability algebra is separated from the optical implementation and multi-r
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.NonidenticalPur23
+namespace QatlibQuantumEntanglement.Papers.NonidPur23
 
 /-- Total weight of the four identity combinations. -/
 def identityWeight (f g : Fin 4 → ℝ) : ℝ := ∑ i, f i * g i
@@ -80,4 +80,4 @@ theorem symmetricOutput_endpoint :
     symmetricOutput (1 / 4) (1 / 4) = 1 / 4 := by
   norm_num [symmetricOutput, symmetricAcceptance, symmetricError]
 
-end QatlibQuantumEntanglement.Papers.NonidenticalPur23
+end QatlibQuantumEntanglement.Papers.NonidPur23

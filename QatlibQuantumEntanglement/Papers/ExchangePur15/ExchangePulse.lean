@@ -16,7 +16,7 @@ The scalar c denotes cos(2α); no differentiability or global Pareto optimality 
 
 @[expose] public section
 
-namespace QatlibQuantumEntanglement.Papers.ExchangeDistill15
+namespace QatlibQuantumEntanglement.Papers.ExchangePur15
 
 /-- Inverse-pulse output fidelity with c = cos(2α), independent of anisotropy. -/
 noncomputable def inverseOutput (F c : ℝ) : ℝ :=
@@ -90,4 +90,4 @@ theorem threePair_at_one (F : ℝ) :
   · unfold threePairDenominator
     ring
 
-end QatlibQuantumEntanglement.Papers.ExchangeDistill15
+end QatlibQuantumEntanglement.Papers.ExchangePur15
