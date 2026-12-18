@@ -1,0 +1,232 @@
+{
+  "authors": [
+    "Hao Qin",
+    "Ming-Ming Du",
+    "Xi-Yun Li",
+    "Wei Zhong",
+    "Lan Zhou",
+    "Yu-Bo Sheng"
+  ],
+  "year": "2023",
+  "cite_key": "Qin2023NonidenticalPurification",
+  "summary": "Recurrent GHZ purification with unequal inputs and reuse of discarded cross combinations.",
+  "id": "NonidPur23",
+  "title": "Efficient multipartite entanglement purification with non-identical states",
+  "arxiv_id": "2311.10250",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2311.10250v1",
+    "version": "v1",
+    "sha256": "49bcfd3b685d6eec24221aa8ebcd3c2d4e056f0874c3c753800635b85a2b0002"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.A.1, Eqs. (2)–(8)",
+      "statement": "For two three-photon GHZ mixtures with unequal fidelities, the eee/ooo identity-combination branches give the displayed normalized output coefficients; the printed criterion implies fidelity improvement and reduces to F>1/4 for symmetric noise.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.A.2, Eqs. (9)–(18) and Table I",
+      "statement": "The twelve cross combinations yield reusable two-photon entangled states; entanglement links regenerate three-photon states with the displayed coefficient and fidelity formulas and a restricted improvement region.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§II.B, Eqs. (19)–(36)",
+      "statement": "Direct residual purification reuses all three cross-combination classes without entanglement links, giving the displayed unnormalized states, normalized fidelities and subsequent-round improvement conditions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§II.C, Eqs. (37)–(42)",
+      "statement": "The non-identical-input bit-flip protocol and residual-state formulas extend from three photons to arbitrary N-photon GHZ systems.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§III, Eqs. (43)–(49)",
+      "statement": "For phase-flip errors, Hadamard conversion and residual purification preserve useful entanglement in discarded branches, with the printed three-photon and N-photon update formulas.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§IV and Fig. 11",
+      "statement": "The comparison identifies when direct residual purification outperforms entanglement-link recycling in fidelity and resource use, yielding the claimed efficiency improvement over earlier MEPPs.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.identity_add_cross",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.outputWeight_sum",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricAcceptance_expand",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_gt_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_endpoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify non-identical GHZ identity/cross branches, recycling, N-photon and phase-flip extensions and optimization.",
+      "boundary": "Only identity/cross normalization and symmetric three-photon fidelity formulas are compiled. Optical states, residual recycling details, arbitrary N, phase flips and multi-objective optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.identity_add_cross",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.outputWeight_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricAcceptance_expand",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_endpoint",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_gt_left",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify non-identical GHZ identity/cross branches, recycling, N-photon and phase-flip extensions and optimization.",
+      "boundary": "Only identity/cross normalization and symmetric three-photon fidelity formulas are compiled. Optical states, residual recycling details, arbitrary N, phase flips and multi-objective optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.identity_add_cross",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.outputWeight_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricAcceptance_expand",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_endpoint",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_gt_left",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify non-identical GHZ identity/cross branches, recycling, N-photon and phase-flip extensions and optimization.",
+      "boundary": "Only identity/cross normalization and symmetric three-photon fidelity formulas are compiled. Optical states, residual recycling details, arbitrary N, phase flips and multi-objective optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.identity_add_cross",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.outputWeight_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricAcceptance_expand",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_endpoint",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonidPur23.symmetricOutput_gt_left",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "authors": [
+    "Peter Høyer",
+    "Jibran Rashid",
+    "Razeen ud Din"
+  ],
+  "year": "2026",
+  "cite_key": "Hoyer2026NonlocalityDistillation",
+  "summary": "Finite-copy CHSH comparisons between nonlocality and entanglement distillation, including a resource-estimation example.",
+  "id": "NonlocalDist26",
+  "title": "Nonlocality distillation can outperform entanglement distillation",
+  "arxiv_id": "2603.00940",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.00940v1",
+    "version": "v1",
+    "sha256": "61a0a0dbf84b94dc8d37496207d30df36122dc5e728763a14251871723a62d18"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.B, Eqs. (1)–(5)",
+      "statement": "The pure-state Schmidt coefficients and the displayed one-copy observables give the printed correlators and CHSH value 2√(1+(1-2p)²); the Liang–Doherty sums supply the best-known two- and three-copy nonlocality bounds.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Proof of Theorem 1 and Fig. 1",
+      "statement": "For pure states, nonlocality distillation exceeds the optimal entanglement-distillation CHSH strategy for n=2 on p∈[0.5,0.85] and for n=3 on p∈[0.5,0.746] and p∈[0.746,0.904], while n=4 favors entanglement distillation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§II.C and §III, Eqs. (6)–(10) and Proof of Theorem 2",
+      "statement": "For the specified Bell-diagonal mixed state, the optimal nonlocality protocol attains the pure-state one-copy bound at n=1 and n=2, gives the printed n=3 polynomial square-root bound and thereby outperforms optimal few-copy entanglement distillation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§III.A, Table I and Figs. 3–6",
+      "statement": "The two-copy Azure resource estimate reports 15 logical qubits, depth 63 and 150 T states for nonlocality distillation versus 18, 512 and 500 for entanglement distillation under the stated circuit model.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.actual_A0_correlators",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.actual_A1_correlators",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.actual_chsh_at_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.printed_chsh_at_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.chsh_counterexample",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixedA_sub_B",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixed_L1_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.resource_table_order",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "At p=1, the printed one-copy observables in Eq. (4) give CHSH value zero on the Phi+ state, contradicting the printed correlators and the value 2√2 in Eq. (5).",
+      "source": {
+        "locator": "§II.B, Eqs. (1) and (4)–(5), p. 2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2603.00940v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At p=1 the state is |Phi+>=(|00>+|11>)/sqrt(2), A0=Z, A1=X, B0=(-Z+X)/sqrt(2) and B1=(-Z-X)/sqrt(2). Exact Pauli expectations are <ZZ>=1, <XX>=1 and <ZX>=<XZ>=0. Thus <A0B0>=<A0B1>=-1/sqrt(2) and <A1B0>=-<A1B1>=1/sqrt(2), whose CHSH combination is zero. Eq. (4) instead prints <A0B0>=<A0B1>=1/sqrt(2) and therefore 2√2. The finding concerns the displayed one-copy measurement calculation and its later optimal-circuit attribution; it does not by itself refute the independent general pure-state maximum or the multicopy comparison."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.actual_A0_correlators",
+          "file": "QatlibQuantumEntanglement/Papers/NonlocalDist26/ChshDistillation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.actual_A1_correlators",
+          "file": "QatlibQuantumEntanglement/Papers/NonlocalDist26/ChshDistillation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.actual_chsh_at_one",
+          "file": "QatlibQuantumEntanglement/Papers/NonlocalDist26/ChshDistillation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.printed_chsh_at_one",
+          "file": "QatlibQuantumEntanglement/Papers/NonlocalDist26/ChshDistillation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.chsh_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/NonlocalDist26/ChshDistillation.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify finite-copy CHSH strategies and mixed bounds, the displayed one-copy calculation and resource table.",
+      "boundary": "The displayed one-copy Eq. (4) is contradicted at p=1 and receives no positive coverage. Only n=1 mixed coefficient identities and resource-table ordering are positive support; multicopy optimality and full resource estimation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixedA_sub_B",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixed_L1_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify finite-copy CHSH strategies and mixed bounds, the displayed one-copy calculation and resource table.",
+      "boundary": "The displayed one-copy Eq. (4) is contradicted at p=1 and receives no positive coverage. Only n=1 mixed coefficient identities and resource-table ordering are positive support; multicopy optimality and full resource estimation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixedA_sub_B",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixed_L1_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.resource_table_order",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify finite-copy CHSH strategies and mixed bounds, the displayed one-copy calculation and resource table.",
+      "boundary": "The displayed one-copy Eq. (4) is contradicted at p=1 and receives no positive coverage. Only n=1 mixed coefficient identities and resource-table ordering are positive support; multicopy optimality and full resource estimation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixedA_sub_B",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.mixed_L1_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NonlocalDist26.resource_table_order",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

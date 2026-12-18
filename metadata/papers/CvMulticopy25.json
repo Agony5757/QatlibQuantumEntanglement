@@ -1,0 +1,274 @@
+{
+  "authors": [
+    "Jaromír Fiurášek"
+  ],
+  "year": "2025",
+  "cite_key": "Fiurasek2025MulticopyDistillation",
+  "summary": "Equivalent continuous-variable distillation circuits with Gaussian measurements absorbed into state preparation.",
+  "id": "CvMulticopy25",
+  "title": "Simplified scheme for continuous-variable entanglement distillation: multicopy distillation of Gaussian entanglement without heralding Gaussian measurements",
+  "arxiv_id": "2509.15065",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.15065v1",
+    "version": "v1",
+    "sha256": "589f26db1952204c499a525eda29326995c9495697aa8197b3a3d22e419c60a2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Eqs. (7)–(12) and Fig. 2",
+      "statement": "Beam-splitter reordering and Gaussian-state invariance eliminate Gaussian measurements while preserving the output; the simplified success probability is multiplied by 1/Pσ, with the printed pure-state Pσ and reduced squeezing.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV, Eqs. (13)–(28)",
+      "statement": "For pure two-mode squeezed inputs, the two-copy protocol gives the displayed polynomially modulated output, normalization, success probability and tunable-κ squeezing and fidelity formulas.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§VI, Eqs. (33)–(42)",
+      "statement": "For lossy mixed Gaussian inputs, the same simplification preserves the LOCC structure and yields the stated auxiliary-state parameters, thermal noise, squeezing bounds and equivalent output.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§VII, Eqs. (43)–(49) and Fig. 8",
+      "statement": "The M-copy generalization absorbs all Gaussian measurements into auxiliary-state preparation, gains the corresponding product success factor and approaches a Gaussian state with squeezing 2Tλ as M grows.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.success_boost",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.reducedSqueezing_endpoints",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.outputCoefficient_first_three",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.kappa_one_coefficient",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_signal",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_le",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Gaussian-measurement elimination, finite pure/mixed outputs and multicopy convergence.",
+      "boundary": "Only Pσ endpoints, success-ratio algebra, finite output coefficients and lossy transmittance are compiled. Beam-splitter semantics, mixed-state formulas, general M-copy output and convergence remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.kappa_one_coefficient",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_signal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.outputCoefficient_first_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.reducedSqueezing_endpoints",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.success_boost",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify Gaussian-measurement elimination, finite pure/mixed outputs and multicopy convergence.",
+      "boundary": "Only Pσ endpoints, success-ratio algebra, finite output coefficients and lossy transmittance are compiled. Beam-splitter semantics, mixed-state formulas, general M-copy output and convergence remain open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify Gaussian-measurement elimination, finite pure/mixed outputs and multicopy convergence.",
+      "boundary": "Only Pσ endpoints, success-ratio algebra, finite output coefficients and lossy transmittance are compiled. Beam-splitter semantics, mixed-state formulas, general M-copy output and convergence remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.kappa_one_coefficient",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_signal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.outputCoefficient_first_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.reducedSqueezing_endpoints",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.success_boost",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify Gaussian-measurement elimination, finite pure/mixed outputs and multicopy convergence.",
+      "boundary": "Only Pσ endpoints, success-ratio algebra, finite output coefficients and lossy transmittance are compiled. Beam-splitter semantics, mixed-state formulas, general M-copy output and convergence remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.kappa_one_coefficient",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_le",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.lossyTransmittance_signal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.outputCoefficient_first_three",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.pSigma_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.reducedSqueezing_endpoints",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CvMulticopy25.success_boost",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

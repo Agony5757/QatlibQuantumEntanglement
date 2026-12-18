@@ -1,0 +1,233 @@
+{
+  "authors": [
+    "David P. DiVincenzo",
+    "Tal Mor",
+    "Peter W. Shor",
+    "John A. Smolin",
+    "Barbara M. Terhal"
+  ],
+  "year": "1999",
+  "cite_key": "DiVincenzo2000ProductBases",
+  "summary": "Product-base constructions, orthogonality graphs and limits on bound-entanglement-assisted distillation.",
+  "id": "UpbTiles99",
+  "title": "Unextendible Product Bases, Uncompletable Product Bases and Bound Entanglement",
+  "arxiv_id": "quant-ph/9908070",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/9908070v3",
+    "version": "v3",
+    "sha256": "025faddf2c5b043ce87202e72b51804eb508acc86ae90ec35856736410dc25d8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.D, Lemma 3",
+      "statement": "Every uncompletable product basis admits an orthogonal product set in its complement such that the normalized projector onto the remaining subspace is bound entangled, with the stated exceptional empty-complement case.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Theorem 2",
+      "statement": "A bipartite product basis completable in its Hilbert space is exactly distinguishable by a separable superoperator, giving the stated sufficient separable-measurement condition.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV, Theorem 3 and Eqs. (4.1)–(4.4)",
+      "statement": "Every bipartite product basis with at most four states is locally distinguishable and completable; in 3⊗3, five-state UPBs have the displayed orthogonality graph and exhaustive six-parameter family, including Pyramid and Tiles.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§V.A–V.B, Theorems 5–6",
+      "statement": "The GenTiles1 and GenTiles2 constructions form unextendible product bases in the stated even and rectangular dimension ranges, yielding complementary bound-entangled states.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§V.C–V.D, Theorems 7–8 and Appendix B",
+      "statement": "The quadratic-residue construction gives UPBs for the stated prime dimensions, and tensor products of bipartite UPBs remain UPBs under the proved multipartite partition argument.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§VI.A, Lemmas 4–5 and Proposition 3",
+      "statement": "Bound-entanglement assistance cannot increase distillable entanglement beyond regularized bound-assisted entanglement of formation, yielding D(ρ)≤Db(ρ)≤Eb(ρ)≤E(ρ) while leaving nonadditivity open.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_orthonormal",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_raw_norm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.upb_three_qutrit_lower_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tilesComplementDimension_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_complement_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_complement_normalization_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify UCPB/UPB constructions, distinguishability, generalized Tiles families and bound-assisted distillation.",
+      "boundary": "Only Tiles orthonormality, the 3⊗3 count and complement normalization are compiled. Unextendibility, separable measurements, generalized constructions and regularized distillation bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tilesComplementDimension_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_complement_normalization_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_complement_trace",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_orthonormal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_raw_norm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.upb_three_qutrit_lower_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify UCPB/UPB constructions, distinguishability, generalized Tiles families and bound-assisted distillation.",
+      "boundary": "Only Tiles orthonormality, the 3⊗3 count and complement normalization are compiled. Unextendibility, separable measurements, generalized constructions and regularized distillation bounds remain open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify UCPB/UPB constructions, distinguishability, generalized Tiles families and bound-assisted distillation.",
+      "boundary": "Only Tiles orthonormality, the 3⊗3 count and complement normalization are compiled. Unextendibility, separable measurements, generalized constructions and regularized distillation bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_orthonormal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_raw_norm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.upb_three_qutrit_lower_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify UCPB/UPB constructions, distinguishability, generalized Tiles families and bound-assisted distillation.",
+      "boundary": "Only Tiles orthonormality, the 3⊗3 count and complement normalization are compiled. Unextendibility, separable measurements, generalized constructions and regularized distillation bounds remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tilesComplementDimension_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_complement_normalization_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_complement_trace",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_orthonormal",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.tiles_raw_norm",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.UpbTiles99.upb_three_qutrit_lower_bound",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

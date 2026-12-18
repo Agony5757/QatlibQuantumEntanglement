@@ -1,0 +1,245 @@
+{
+  "authors": [
+    "Armin Tavakoli",
+    "Carles Roch i Carceller",
+    "Lucas Tendick",
+    "Tamás Vértesi"
+  ],
+  "year": "2025",
+  "cite_key": "Tavakoli2025BoundAdvantage",
+  "summary": "Single-copy and repeated bound-entanglement advantages in a two-sender communication task.",
+  "id": "BoundAdv25",
+  "title": "Unlimited quantum correlation advantage from bound entanglement",
+  "arxiv_id": "2504.06395",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.06395v1",
+    "version": "v1",
+    "sha256": "14319d7767383de6a13ac234ca442c0e1276ee4713a0fb002930bdf9eb7a48de"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.A, Eqs. (1)–(5)",
+      "statement": "For the 16-setting Hadamard communication task, every separable strategy with D-dimensional messages has score at most D/16; the D=4 bound is one quarter and is saturated by explicit product encodings and decoding.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.B, Eqs. (6)–(7) and Table I",
+      "statement": "The Bloch-diagonal protocol has score CCNR/4, so a CCNR-violating PPT state yields a correlation advantage; the explicit state has CCNR=3/2, score 3/8 and single-copy critical visibility 3/5.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III and Appendix A, Eqs. (8)–(11)",
+      "statement": "The N-fold task retains the separable upper bound D/16^N while N copies of the explicit state attain (3/8)^N at message dimension 4^N, forcing message dimension at least 6^N for a separable simulation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§III, Eq. (12)",
+      "statement": "For N independent copies with white-noise visibility v, the critical visibility is (4^N-1)/(6^N-1), tending to zero with the stated exponential scaling.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_inner",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_row_sq_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_inner",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_row_sq_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_inner",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_row_sq_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

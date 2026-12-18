@@ -1,0 +1,213 @@
+{
+  "paper_id": "BoundAdv25",
+  "source_sha256": "14319d7767383de6a13ac234ca442c0e1276ee4713a0fb002930bdf9eb7a48de",
+  "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§II.A, Eqs. (1)–(5)": [
+        "c001"
+      ],
+      "§II.B, Eqs. (6)–(7) and Table I": [
+        "c002"
+      ],
+      "§III and Appendix A, Eqs. (8)–(11)": [
+        "c003"
+      ],
+      "§III, Eq. (12)": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§II.A, Eqs. (1)–(5). Finite row sums give four on the diagonal and zero off diagonal. Score 3/8 exceeds 1/4; Eq. (12) evaluates to 3/5 and 3/7 at N=1,2. No general bound or limit is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§II.B, Eqs. (6)–(7) and Table I. Finite row sums give four on the diagonal and zero off diagonal. Score 3/8 exceeds 1/4; Eq. (12) evaluates to 3/5 and 3/7 at N=1,2. No general bound or limit is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§III and Appendix A, Eqs. (8)–(11). Finite row sums give four on the diagonal and zero off diagonal. Score 3/8 exceeds 1/4; Eq. (12) evaluates to 3/5 and 3/7 at N=1,2. No general bound or limit is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§III, Eq. (12). Finite row sums give four on the diagonal and zero off diagonal. Score 3/8 exceeds 1/4; Eq. (12) evaluates to 3/5 and 3/7 at N=1,2. No general bound or limit is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_inner": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_row_sq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the separable Hadamard-task bound, CCNR advantage, repeated-copy overhead and visibility limit.",
+      "boundary": "Only Hadamard orthogonality, single-copy scalar identities, a dimension ratio and N=1,2 visibility checks are compiled. General separable optimality, the CCNR/PPT state, full N-copy protocol and limits remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_inner": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.hadamard_row_sq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_eq_ccnr_div": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.exampleScore_gt_separable": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.dimension_ratio_pow": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundAdv25.criticalVisibility_two": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}

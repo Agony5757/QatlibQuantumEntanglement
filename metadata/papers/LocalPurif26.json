@@ -1,0 +1,240 @@
+{
+  "authors": [
+    "Katerina Stloukalova",
+    "Jorge Miguel-Ramiro",
+    "Wolfgang Dür",
+    "Julius Wallnöfer"
+  ],
+  "year": "2026",
+  "cite_key": "Stloukalova2026LocalizedPurification",
+  "summary": "Localized graph-state purification using small adaptive GHZ auxiliaries and channel-use accounting.",
+  "id": "LocalPurif26",
+  "title": "Localized Entanglement Purification",
+  "arxiv_id": "2604.02428",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2604.02428v1",
+    "version": "v1",
+    "sha256": "9b2a6fdea29d83f55608591757e306c3d5398fed340e4794970ec2fb0444a152"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A and Appendix A, Eqs. (16)–(18)",
+      "statement": "For any graph state and selected target qubit, the localized MCNOT map and single target-stabilizer postselection retain the main copy, update the diagonal coefficients by the displayed convolution and suppress target Z errors.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.C.2 and §III.A.2, Eqs. (15) and (19)",
+      "statement": "TCP resources multiply the round-dependent two-copy factors, whereas LEP uses R0=L and then (previous resources plus the selected auxiliary edge count)/success probability, reducing consumption in the stated asymmetric-noise regimes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III.B, Figs. 2–3",
+      "statement": "The S-α, C-α and LEP-TCP-α strategies implement the stated virtual auxiliary selection, ordered-pair look-ahead and hybrid purification rules, with the corresponding adaptive fidelity and resource tradeoffs.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV and Appendices B–C",
+      "statement": "Numerical simulations on linear clusters show the reported asymmetric-noise advantage, fixed-target-fidelity and fixed-total-resource comparisons, including where gate noise or nearly symmetric noise favors TCP.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§IV.E, Fig. 8",
+      "statement": "The localized and hybrid protocols extend to the simulated two-dimensional cluster state with corner-localized Z noise, yielding the reported fidelity improvements and resource counts.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_ne",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.accepted_nu_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_gt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify localized graph-state syndromes, resource recurrence, adaptive strategies and numerical comparisons.",
+      "boundary": "Only Boolean target acceptance and the scalar LEP resource recurrence are compiled. Graph stabilizer proofs, adaptive strategies, simulations and two-dimensional performance remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_ne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_self",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.accepted_nu_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_gt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify localized graph-state syndromes, resource recurrence, adaptive strategies and numerical comparisons.",
+      "boundary": "Only Boolean target acceptance and the scalar LEP resource recurrence are compiled. Graph stabilizer proofs, adaptive strategies, simulations and two-dimensional performance remain open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify localized graph-state syndromes, resource recurrence, adaptive strategies and numerical comparisons.",
+      "boundary": "Only Boolean target acceptance and the scalar LEP resource recurrence are compiled. Graph stabilizer proofs, adaptive strategies, simulations and two-dimensional performance remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_ne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_self",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.accepted_nu_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_gt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify localized graph-state syndromes, resource recurrence, adaptive strategies and numerical comparisons.",
+      "boundary": "Only Boolean target acceptance and the scalar LEP resource recurrence are compiled. Graph stabilizer proofs, adaptive strategies, simulations and two-dimensional performance remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_ne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.acceptTarget_self",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.accepted_nu_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_gt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LocalPurif26.lepNext_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

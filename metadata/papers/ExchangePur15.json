@@ -1,0 +1,254 @@
+{
+  "authors": [
+    "Adrian Auer",
+    "René Schwonnek",
+    "Christian Schoder",
+    "Lars Dammeier",
+    "Reinhard F. Werner",
+    "Guido Burkard"
+  ],
+  "year": "2015",
+  "cite_key": "Auer2016ExchangeDistillation",
+  "summary": "Two-pair and three-pair entanglement distillation driven by anisotropic and isotropic exchange pulses.",
+  "id": "ExchangePur15",
+  "title": "Entanglement Distillation using the Exchange Interaction",
+  "arxiv_id": "1508.00364",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1508.00364v2",
+    "version": "v2",
+    "sha256": "a2b95ec3937c57fd9783d384616c2f201c4935243c7f494f33704a3f7d9c6a7b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1, Eqs. (6)–(17)",
+      "statement": "Two-pair postselection after anisotropic exchange gives the printed ν/δ fidelity; inverse pulses β=-α eliminate the anisotropy and yield the stated Fout(F,α,-α), with fixed points 1/2 and 1.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3.2–3.4, Eqs. (18)–(27)",
+      "statement": "For inverse Heisenberg pulses the optimum is α=π/2 modulo π with output (16F²+F+1)/(8F²+2F+8); the XY and dipole cases reduce to the same inverse-pulse map at the stated rescaled pulse areas.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§4.1–4.2, Eqs. (28)–(38)",
+      "statement": "Three-pair exchange-generated unitaries are characterized by the permutation-algebra projectors and Pauli-like representation, and the identified parameter family is numerically found to be Pareto efficient.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§4.3, Eqs. (39)–(41) and Fig. 5",
+      "statement": "The identified three-pair family has the displayed output fidelity and success probability, interpolating between no interaction and the printed Fmax, and improves the stated fidelity-success tradeoff against iterated two-pair protocols.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_half",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimal_denominator_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_pi",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimalOutput_improves",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.threePair_at_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify inverse exchange pulses, optimal two-pair output and three-pair Pareto tradeoffs.",
+      "boundary": "Only inverse-pulse fixed points, the c=-1 optimal formula, its improvement and three-pair endpoint coefficients are compiled. General pulse derivation, reachability and Pareto optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_pi",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimalOutput_improves",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimal_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.threePair_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify inverse exchange pulses, optimal two-pair output and three-pair Pareto tradeoffs.",
+      "boundary": "Only inverse-pulse fixed points, the c=-1 optimal formula, its improvement and three-pair endpoint coefficients are compiled. General pulse derivation, reachability and Pareto optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_pi",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimalOutput_improves",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimal_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.threePair_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify inverse exchange pulses, optimal two-pair output and three-pair Pareto tradeoffs.",
+      "boundary": "Only inverse-pulse fixed points, the c=-1 optimal formula, its improvement and three-pair endpoint coefficients are compiled. General pulse derivation, reachability and Pareto optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_pi",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_cos_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_half",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.inverseOutput_fixed_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimalOutput_improves",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.optimal_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ExchangePur15.threePair_at_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}

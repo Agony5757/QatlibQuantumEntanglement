@@ -1,0 +1,243 @@
+{
+  "authors": [
+    "Michael Epping",
+    "Caslav Brukner"
+  ],
+  "year": "2012",
+  "cite_key": "Epping2013BoundCommunication",
+  "summary": "A three-party communication task with a small success advantage from fully bound entanglement.",
+  "id": "BoundComm12",
+  "title": "Bound entanglement helps to reduce communication complexity",
+  "arxiv_id": "1209.2962",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1209.2962v2",
+    "version": "v2",
+    "sha256": "bcd356550d79413eb4397b59fa247f3c93cbf55062365951f1f0d1346c23af22"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (1)–(8)",
+      "statement": "The Bell-inequality construction gives classical and quantum success probabilities (1+B/G)/2 and (1+S/G)/2, where G is the total absolute Bell-coefficient weight and the simultaneous broadcasts use the specified product guess.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eqs. (9)–(15)",
+      "statement": "Using the published fully nondistillable nonlocal state, homogenization produces the H05 Bell expression with classical bound 8 and the stated measurement value S=5+3.00685=8.00685.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III, Eq. (16) and the following evaluation",
+      "statement": "The associated task has PC=0.681818 and PQ=0.681974 to the printed precision, hence the bound-entangled resource strictly improves the optimal classical success probability by the displayed small margin.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_strict_mono",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.homogenized_absolute_weight",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.classical_score_exact",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_exact",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_gt_classical",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.printed_scores_round",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational scope and any counterexample."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "323dcd359ec66bffa9ba3bedb477c7efd0359520"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify Bell-score conversion, the H05 value and the printed communication advantage.",
+      "boundary": "Only Bell-score algebra, coefficient weight 22, exact rational scores, strict advantage and decimal rounding are compiled. The fully bound resource and the full measurement/separability proofs remain external or open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.classical_score_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.homogenized_absolute_weight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.printed_scores_round",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_gt_classical",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_strict_mono",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_sub",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify Bell-score conversion, the H05 value and the printed communication advantage.",
+      "boundary": "Only Bell-score algebra, coefficient weight 22, exact rational scores, strict advantage and decimal rounding are compiled. The fully bound resource and the full measurement/separability proofs remain external or open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.classical_score_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.homogenized_absolute_weight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.printed_scores_round",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_gt_classical",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_strict_mono",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_sub",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify Bell-score conversion, the H05 value and the printed communication advantage.",
+      "boundary": "Only Bell-score algebra, coefficient weight 22, exact rational scores, strict advantage and decimal rounding are compiled. The fully bound resource and the full measurement/separability proofs remain external or open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.classical_score_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.homogenized_absolute_weight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.printed_scores_round",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_exact",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.quantum_score_gt_classical",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_strict_mono",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell_sub",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
+}
