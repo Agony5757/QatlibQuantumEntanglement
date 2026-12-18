@@ -1,0 +1,78 @@
+{
+  "authors": [
+    "André Roque",
+    "Diogo Cruz",
+    "Francisco A. Monteiro",
+    "Bruno C. Coutinho"
+  ],
+  "year": "2023",
+  "cite_key": "Cruz2024NoiseGuessPurification",
+  "summary": "Purification GRAND using random Clifford encodings, syndrome lookup and low-weight Pauli error guesses.",
+  "id": "NoiseGuess23",
+  "title": "Efficient entanglement purification based on noise guessing decoding",
+  "arxiv_id": "2310.19914",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2310.19914v4",
+    "version": "v4",
+    "sha256": "2225747d98b790fb4a72d8925cafa1162aeeac56150c8fe4b637830527c88a9a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1.1–3.1.4, Eqs. (9)–(10)",
+      "statement": "Random local Clifford encoding and transposed Bell stabilizers implement the virtual measurement/decoding scheme, with the stated expected gate count, O(log³n) depth, stabilizer/LUT complexity and 3(n/k−1) overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.2, Eqs. (11)–(12)",
+      "statement": "Under local depolarizing error probability p, a weight-w Pauli pattern has probability (p/3)^w(1−p)^(n−w); for p<3/4 probability decreases with weight, motivating lowest-weight syndrome guesses.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§3.2, Eqs. (13)–(15) and Appendix A",
+      "statement": "With correctable fractions fw and truncation t, pe=1−Σi=0^t〈fi〉fBin(n,p)(i); average output fidelity obeys 〈Fa〉≥1−pe and purification means this strictly exceeds 1−p.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§3.2, Eq. (16) and Figs. 3–4",
+      "statement": "For nondegenerate stabilizer codes the quantum Hamming bound gives k/n<1−p log₂3−H(p) in the large-n analysis; this restriction does not apply to degenerate codes and is not identified with the channel capacity.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§§3.2–5, Tables 1–5 and Figs. 2–9",
+      "statement": "The reported finite-n simulations, fidelity thresholds, effective yields and noisy-gate comparisons quantify where PGRAND improves on hashing, EXPEDIENT and recurrence protocols under the stated LUT and LDN models.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": []
+}
