@@ -1,0 +1,170 @@
+{
+  "paper_id": "TwoColorPur04",
+  "source_sha256": "c8e390c516c7cd11f39d964f72a6807f81113a1151f322c0107ce4fc2bb4a468",
+  "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§III, recurrence and multi-party hashing protocols": [
+        "c001"
+      ],
+      "§IV, generic local-operation error model and restricted analytic model": [
+        "c002"
+      ],
+      "§VI, direct-multiparticle versus bipartite purification": [
+        "c003"
+      ],
+      "§VII, private entanglement and security": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§III, recurrence and multi-party hashing protocols. Eq. (22) was recomputed from squaring the binary coefficients. At F=1/(m+1) the denominator equals F, and for 1/(m+1)<F<1 the positive factor F(1-F)((m+1)F-1) proves strict improvement.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§IV, generic local-operation error model and restricted analytic model. The restricted model was distinguished from the generic local-operation error model. The graph-degree and party-number discussion was inspected, but no general analytic graph threshold follows from the binary scalar formula.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§VI, direct-multiparticle versus bipartite purification. The identities (2/K)*(K/2)=1 and (K/2)*(L/2)=K*L/4 were checked for the paper convention. They do not establish the claimed direct-multiparticle superiority over bipartite purification.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§VII, private entanglement and security. The private-entanglement and security statements were retained as independent original obligations. No syndrome or probability scalar theorem in this batch proves privacy.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify two-color graph-state recurrence and hashing, graph thresholds, resource advantages and private entanglement.",
+      "boundary": "Only the binary-like recurrence formula and finite resource identities are proved. General graph-state convergence, hashing yield, graph thresholds, bipartite comparisons and privacy remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.binarySuccess_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.binary_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.binaryOutput_strictly_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.expectedCopies_mul_stepEfficiency": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.totalEfficiency_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify two-color graph-state recurrence and hashing, graph thresholds, resource advantages and private entanglement.",
+      "boundary": "Only the binary-like recurrence formula and finite resource identities are proved. General graph-state convergence, hashing yield, graph thresholds, bipartite comparisons and privacy remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify two-color graph-state recurrence and hashing, graph thresholds, resource advantages and private entanglement.",
+      "boundary": "Only the binary-like recurrence formula and finite resource identities are proved. General graph-state convergence, hashing yield, graph thresholds, bipartite comparisons and privacy remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify two-color graph-state recurrence and hashing, graph thresholds, resource advantages and private entanglement.",
+      "boundary": "Only the binary-like recurrence formula and finite resource identities are proved. General graph-state convergence, hashing yield, graph thresholds, bipartite comparisons and privacy remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.binarySuccess_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.binary_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.binaryOutput_strictly_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.expectedCopies_mul_stepEfficiency": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.TwoColorPur04.totalEfficiency_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

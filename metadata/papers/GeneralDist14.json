@@ -1,0 +1,191 @@
+{
+  "authors": [
+    "Yu-Bo Sheng",
+    "Lan Zhou"
+  ],
+  "year": "2014",
+  "cite_key": "Sheng2014GeneralizedDistillation",
+  "summary": "Generalized entanglement distillation combining purification and concentration using weak cross-Kerr parity measurements.",
+  "id": "GeneralDist14",
+  "title": "Generalized entanglement distillation",
+  "arxiv_id": "1404.3594",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1404.3594v1",
+    "version": "v1",
+    "sha256": "39d257682ce0a3eb9a165723356f01798333e0ab6a6918f2a6978610ba19fb6c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (5)–(18)",
+      "statement": "For the mixed state with two less-entangled components, same-phase QND selection performs bit-flip purification and concentration in one step, yielding the printed output fidelity F^2/(F^2+(1-F)^2), mixed Bell form and total success probability P1.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, Eqs. (19)–(27) and Fig. 4",
+      "statement": "Reusing the same nonzero 2θ branches with the stated single-photon inputs gives the displayed round probabilities PN and total probability sum, increasing the overall success probability over the reported iterations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III, Eqs. (28)–(33)",
+      "statement": "The phase-flip protocol first converts the input to the standard phase-flip mixture and then uses Hadamard conversion and the bit-flip protocol, with the displayed branch probabilities and repeatable success sum.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV, Eqs. (34)–(46)",
+      "statement": "The same QND purification and phase conversion extend to multipartite GHZ mixtures, producing the stated output states and branch probabilities without changing the less-entangled normalization conditions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matchedSuccess_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matchedFidelity_mul_success",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matched_weights_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matchedFidelity_strictly_improves",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.roundProbability_succ",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.totalRoundProbability_succ",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.accepted_branch_factor",
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "note": "Compiled finite component of c003,c004; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify matched purification/concentration, finite round probabilities, phase-flip conversion and multipartite GHZ extension.",
+      "boundary": "Only matched accepted-weight normalization, interior fidelity improvement and finite round recurrences are proved. The optical QND model, exact phase/GHZ states, total-probability limit and experimental conclusions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.accepted_branch_factor",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matchedFidelity_mul_success",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matchedFidelity_strictly_improves",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matchedSuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.matched_weights_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.roundProbability_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.totalRoundProbability_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify matched purification/concentration, finite round probabilities, phase-flip conversion and multipartite GHZ extension.",
+      "boundary": "Only matched accepted-weight normalization, interior fidelity improvement and finite round recurrences are proved. The optical QND model, exact phase/GHZ states, total-probability limit and experimental conclusions remain open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify matched purification/concentration, finite round probabilities, phase-flip conversion and multipartite GHZ extension.",
+      "boundary": "Only matched accepted-weight normalization, interior fidelity improvement and finite round recurrences are proved. The optical QND model, exact phase/GHZ states, total-probability limit and experimental conclusions remain open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify matched purification/concentration, finite round probabilities, phase-flip conversion and multipartite GHZ extension.",
+      "boundary": "Only matched accepted-weight normalization, interior fidelity improvement and finite round recurrences are proved. The optical QND model, exact phase/GHZ states, total-probability limit and experimental conclusions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.roundProbability_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.GeneralDist14.totalRoundProbability_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

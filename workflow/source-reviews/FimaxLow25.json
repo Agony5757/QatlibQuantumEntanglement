@@ -1,0 +1,184 @@
+{
+  "paper_id": "FimaxLow25",
+  "source_sha256": "1c393de6c87333123a2888dcdadcf09c326cf2850bd9a39f0a465a03a9bc1875",
+  "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§2 and §5.3, FIMAX protocol": [
+        "c001"
+      ],
+      "§3.1, d=2 low-fidelity sampling": [
+        "c002"
+      ],
+      "§3.1, d=3 low-fidelity sampling": [
+        "c003"
+      ],
+      "§3.2 and §4, strict low-fidelity and qualitative observations": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§2 and §5.3, FIMAX protocol. Steps 4–5 accept s=a-b, equivalently s+b=a in ZMod d. A two-coset accepted branch was normalized, and F<=F^2/(F^2+G^2) was verified for 0<=G<=F<=1/2 with F>0; this restricted condition is essential.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§3.1, d=2 low-fidelity sampling. The d=2 sampling percentages depend on pure, standard and generalized Bell-diagonal sample populations. The binary accepted branch does not reproduce those populations or percentages.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§3.1, d=3 low-fidelity sampling. The d=3 comparisons require qutrit coset maxima and recurrent-protocol outputs. The general modular syndrome predicate alone does not establish the reported shares.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§3.2 and §4, strict low-fidelity and qualitative observations. The stricter all-Bell-fidelity restriction and PPT/fixed-point observations are numerical-precision claims. No crossing or subset inclusion between distillable-state sets was proved.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify FIMAX syndrome selection, accepted outputs and low-fidelity d=2/3 comparisons with recurrent protocols.",
+      "boundary": "Only the modular syndrome predicate and a binary low-fidelity accepted branch are proved. Input-dependent stabilizer optimality, general qudit outputs, sampling percentages, strict low-fidelity comparisons and numerical observations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.syndromeAccept_difference": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.syndromeAccept_iff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binarySuccess_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binary_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binaryOutput_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binaryOutput_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify FIMAX syndrome selection, accepted outputs and low-fidelity d=2/3 comparisons with recurrent protocols.",
+      "boundary": "Only the modular syndrome predicate and a binary low-fidelity accepted branch are proved. Input-dependent stabilizer optimality, general qudit outputs, sampling percentages, strict low-fidelity comparisons and numerical observations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.syndromeAccept_difference": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.syndromeAccept_iff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binarySuccess_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binary_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binaryOutput_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binaryOutput_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify FIMAX syndrome selection, accepted outputs and low-fidelity d=2/3 comparisons with recurrent protocols.",
+      "boundary": "Only the modular syndrome predicate and a binary low-fidelity accepted branch are proved. Input-dependent stabilizer optimality, general qudit outputs, sampling percentages, strict low-fidelity comparisons and numerical observations remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.syndromeAccept_difference": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.syndromeAccept_iff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binarySuccess_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binary_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binaryOutput_le_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.FimaxLow25.binaryOutput_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

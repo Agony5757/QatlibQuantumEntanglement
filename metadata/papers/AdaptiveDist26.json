@@ -1,0 +1,178 @@
+{
+  "authors": [
+    "Sijie Cheng",
+    "Narayanan Rengaswamy"
+  ],
+  "year": "2026",
+  "cite_key": "Cheng2026AdaptiveDistillation",
+  "summary": "Adaptive QEC and DEJMPS code selection for single- and multi-hop entanglement distillation with a rate-entanglement efficiency metric.",
+  "id": "AdaptiveDist26",
+  "title": "Adaptive Entanglement Distillation",
+  "arxiv_id": "2504.11670",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.11670v3",
+    "version": "v3",
+    "sha256": "d4da8f15e62fdcf346e68d53f05d9aac2f061fee39583d21cfa2656ad9c689fd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§II–III, adaptive code sequences and Figs. 5–8",
+      "statement": "Adaptive selection among [[9,1,3]], [[9,2,3]] and [[9,3,3]] codes increases code rate while improving output fidelity and produces an efficiency envelope with operating-point-dependent switches rather than a globally optimal code sequence.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III B–D, efficiency definition and metric comparison",
+      "statement": "The proposed efficiency combines overall protocol rate with the hashing lower bound on distillable entanglement, accounts for output-qubit matching and provides the stated comparison with yield and secret-key-rate metrics and the reported switching points.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§IV, DEJMPS-to-QEC switching and multi-repeater comparisons",
+      "statement": "Switching from DEJMPS to QEC after reaching the code threshold gives the reported advantage region over continuing DEJMPS in first- and second-generation repeater models; probabilistic link generation, waiting and finite-memory decoherence remain outside the guarantee.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.codeRate_mono",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.printed_codeRates_ordered",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.efficiency_eq_rate_mul_gain",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.efficiency_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.switchToQec_mono",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.not_switchToQec_of_lt",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify adaptive code scheduling, rate-entanglement efficiency and DEJMPS-to-QEC switching in single- and multi-hop models.",
+      "boundary": "Only code-rate ordering, scalar efficiency factorization and the deterministic threshold predicate are proved. Werner updates, output-qubit scheduling, numerical envelopes, switching points and multi-hop optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.codeRate_mono",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.efficiency_eq_rate_mul_gain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.efficiency_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.not_switchToQec_of_lt",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.printed_codeRates_ordered",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.switchToQec_mono",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify adaptive code scheduling, rate-entanglement efficiency and DEJMPS-to-QEC switching in single- and multi-hop models.",
+      "boundary": "Only code-rate ordering, scalar efficiency factorization and the deterministic threshold predicate are proved. Werner updates, output-qubit scheduling, numerical envelopes, switching points and multi-hop optimality remain open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify adaptive code scheduling, rate-entanglement efficiency and DEJMPS-to-QEC switching in single- and multi-hop models.",
+      "boundary": "Only code-rate ordering, scalar efficiency factorization and the deterministic threshold predicate are proved. Werner updates, output-qubit scheduling, numerical envelopes, switching points and multi-hop optimality remain open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify adaptive code scheduling, rate-entanglement efficiency and DEJMPS-to-QEC switching in single- and multi-hop models.",
+      "boundary": "Only code-rate ordering, scalar efficiency factorization and the deterministic threshold predicate are proved. Werner updates, output-qubit scheduling, numerical envelopes, switching points and multi-hop optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.codeRate_mono",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.efficiency_eq_rate_mul_gain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.efficiency_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AdaptiveDist26.printed_codeRates_ordered",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

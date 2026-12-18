@@ -1,0 +1,177 @@
+{
+  "paper_id": "BosonicDist26",
+  "source_sha256": "9c64f0cb9a6b6c287e8750f1119304010f7b2987a6447c67cfcc039895a9c310",
+  "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§2, discretized error model and measurement protocol": [
+        "c001"
+      ],
+      "§3, realistic squeezed-state protocol and break-even analysis": [
+        "c002"
+      ],
+      "§§1–4, hardware-efficiency comparison": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§2, discretized error model and measurement protocol. Independent survival expands as 1-p-q+pq and is bounded by either branch for probability parameters. Protocol step 7 was checked to abort at expected=fcut as well as below it; zero cutoff retains every positive expected fidelity.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§3, realistic squeezed-state protocol and break-even analysis. The squeezed-state implementation and break-even region require the paper realistic noise model. Independent branch weights alone cannot establish that region or the single-photon comparison.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§§1–4, hardware-efficiency comparison. The hardware comparison was kept to the paper stated one-bosonic-pair model. No universal operation-count or fidelity advantage over arbitrary qubit protocols is inferred.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify bosonic measurement and abort branches, realistic break-even behavior and hardware-efficiency comparisons.",
+      "boundary": "Only independent two-branch weights and the scalar abort predicate, including equality at the cutoff, are proved. Rotation-code states, fidelity/entropy improvements, squeezed-state break-even and hardware advantage remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.independentSurvival_expand": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.independentSurvival_le_left": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.abort_at_cutoff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.retained_above_cutoff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.zero_cutoff_retains": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.abort_mono": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify bosonic measurement and abort branches, realistic break-even behavior and hardware-efficiency comparisons.",
+      "boundary": "Only independent two-branch weights and the scalar abort predicate, including equality at the cutoff, are proved. Rotation-code states, fidelity/entropy improvements, squeezed-state break-even and hardware advantage remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.independentSurvival_expand": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.independentSurvival_le_left": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.abort_at_cutoff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.retained_above_cutoff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.zero_cutoff_retains": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.abort_mono": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify bosonic measurement and abort branches, realistic break-even behavior and hardware-efficiency comparisons.",
+      "boundary": "Only independent two-branch weights and the scalar abort predicate, including equality at the cutoff, are proved. Rotation-code states, fidelity/entropy improvements, squeezed-state break-even and hardware advantage remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.independentSurvival_expand": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.independentSurvival_le_left": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.abort_at_cutoff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.retained_above_cutoff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.zero_cutoff_retains": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BosonicDist26.abort_mono": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

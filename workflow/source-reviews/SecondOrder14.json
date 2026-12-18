@@ -1,0 +1,193 @@
+{
+  "paper_id": "SecondOrder14",
+  "source_sha256": "f6d0ceb0ec2608069dfbce2db8fac8f0c73f3ab2659d43679d4e76aff24b757c",
+  "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§IV, Propositions 4.3, 4.7, 4.9, 4.12 and §VI": [
+        "c001"
+      ],
+      "Theorems 5.5 and 5.8": [
+        "c002"
+      ],
+      "Theorems 5.10 and 5.11": [
+        "c003"
+      ],
+      "Theorems 5.15 and 5.16": [
+        "c004"
+      ],
+      "Theorems 5.18 and 5.19 and the irreversibility discussion": [
+        "c005"
+      ],
+      "Theorem 5.24 and Proposition 5.25": [
+        "c006"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§IV, Propositions 4.3, 4.7, 4.9, 4.12 and §VI. Definition 3.6 was evaluated on two outcomes: V=p(1-p)(x-y)^2>=0 for 0<=p<=1, with zero variance when x=y. Eq. (3) gives s^2=V; DPI and spectral equivalences were not inferred.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Theorems 5.5 and 5.8. The source-coding expansion has the common dispersion-times-quantile form, but Theorems 5.5 and 5.8 require one-shot achievability and converse bounds not present in the binary variance identity.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Theorems 5.10 and 5.11. The dense-coding second-order coefficient has the same scalar shape, while its channel-dependent dispersion and one-shot bounds remain unproved.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Theorems 5.15 and 5.16. The concentration coefficient sign was checked against the paper expansion. Scalar coefficient algebra does not prove Theorems 5.15 and 5.16 or the optimal-rate limit.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Theorems 5.18 and 5.19 and the irreversibility discussion. Concentration and dilution use opposite second-order signs at fixed dispersion. The distinct entropies, Harrow–Lo refinement and irreversibility conclusion remain open.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Theorem 5.24 and Proposition 5.25. The c-q channel formula also uses a dispersion and Gaussian quantile, but Theorem 5.24 and Proposition 5.25 have channel-specific one-shot hypotheses not captured by the binary example.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify information-spectrum relative entropies, one-shot bounds and tight second-order asymptotics for all six tasks.",
+      "boundary": "Only two-outcome information variance, dispersion and scalar second-order coefficient identities are proved. Data processing, one-shot task bounds, spectral rates, asymptotic expansions and irreversibility remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SecondOrder14.binaryVariance_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SecondOrder14.binaryVariance_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SecondOrder14.binaryVariance_self": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SecondOrder14.binaryDispersion_sq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SecondOrder14.secondOrderCoefficient_sq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SecondOrder14.secondOrderCoefficient_neg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify information-spectrum relative entropies, one-shot bounds and tight second-order asymptotics for all six tasks.",
+      "boundary": "Only two-outcome information variance, dispersion and scalar second-order coefficient identities are proved. Data processing, one-shot task bounds, spectral rates, asymptotic expansions and irreversibility remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify information-spectrum relative entropies, one-shot bounds and tight second-order asymptotics for all six tasks.",
+      "boundary": "Only two-outcome information variance, dispersion and scalar second-order coefficient identities are proved. Data processing, one-shot task bounds, spectral rates, asymptotic expansions and irreversibility remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

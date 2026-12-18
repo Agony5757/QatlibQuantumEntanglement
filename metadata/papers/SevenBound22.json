@@ -1,0 +1,227 @@
+{
+  "authors": [
+    "Michael Gaida",
+    "Matthias Kleinmann"
+  ],
+  "year": "2023",
+  "cite_key": "Gaida2023SevenBound",
+  "summary": "Self-contained unification of seven operational definitions of bipartite bound entanglement and related alternative formulations.",
+  "id": "SevenBound22",
+  "title": "Seven definitions of bipartite bound entanglement",
+  "arxiv_id": "2212.11015",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.11015v2",
+    "version": "v2",
+    "sha256": "d4cd53734bb5c429d327f6e47e6c63dd179645430954ff7a2c56784506aa0c0c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§III–VII, Theorems 2–17",
+      "statement": "Rate, single, probabilistic, filter, projection, qubit-probabilistic and qubit distillability are all equivalent for bipartite states, using deterministic postselection approximation, local filters, recurrence and hashing with the stated asymptotic quantifiers.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Appendix A, alternative and naive definitions",
+      "statement": "Extended rate distillability and the further alternative definitions in Appendices A1–A3 are equivalent to the seven main definitions, while the naive formulation in Appendix A4 is ill behaved and must be excluded from the equivalence claim.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.conditionalWeight_mul_success",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.conditionalWeight_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_add_failure",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_succ",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify the seven definitions of bipartite bound entanglement, their asymptotic equivalences and the appendix alternatives.",
+      "boundary": "Only postselection normalization and finite independent-retry probabilities are proved. All seven operational definitions, their asymptotic equivalences, extended definitions and the naive-definition exclusion remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.conditionalWeight_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.conditionalWeight_mul_success",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_add_failure",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Verify the seven definitions of bipartite bound entanglement, their asymptotic equivalences and the appendix alternatives.",
+      "boundary": "Only postselection normalization and finite independent-retry probabilities are proved. All seven operational definitions, their asymptotic equivalences, extended definitions and the naive-definition exclusion remain open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify the seven definitions of bipartite bound entanglement, their asymptotic equivalences and the appendix alternatives.",
+      "boundary": "Only postselection normalization and finite independent-retry probabilities are proved. All seven operational definitions, their asymptotic equivalences, extended definitions and the naive-definition exclusion remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.conditionalWeight_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.conditionalWeight_mul_success",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_add_failure",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_le_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SevenBound22.retrySuccess_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

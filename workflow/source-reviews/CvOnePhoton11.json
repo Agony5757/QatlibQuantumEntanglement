@@ -1,0 +1,143 @@
+{
+  "paper_id": "CvOnePhoton11",
+  "source_sha256": "35ca22886543b3a56dfad1985e750b151f4e79c3869459043b452aa9acd83ab9",
+  "library_commit": "6fcafa15316e2f485e917096867006ee7350efb5",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Abstract, Fig. 1 and numerical results": [
+        "c001"
+      ],
+      "Eqs. (1)–(3) and Appendix A": [
+        "c002"
+      ],
+      "Appendix B, N-mode transfer theorem": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Abstract, Fig. 1 and numerical results. For 0<=p<=1, independent heralds give p^(N+1)<=p, with equality at the trivial endpoints. This verifies the finite probability comparison but not the simultaneous logarithmic-negativity improvement.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Eqs. (1)–(3) and Appendix A. Eq. (3) gives delta/(delta-1)-1/(delta-1)=1 and Psucc*delta=delta-1. For delta>1 the success lies in [0,1); delta=1 is singular and is excluded from the normalization proof.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Appendix B, N-mode transfer theorem. Appendix B contains derivative and R/F kernel identities beyond the scalar Gaussian trace. The finite normalization evidence for Eq. (3) was not counted as proof of the N-mode transfer theorem.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify one-photon-subtraction normalization, N-party success scaling, entanglement gains and the N-mode transfer theorem.",
+      "boundary": "Only the Gaussian-difference trace normalization, scalar success bounds and independent-herald comparison are proved. Covariance updates, logarithmic-negativity gains and the N-mode derivative/kernel theorem remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.independentSubtraction_le_oneSubtraction": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.gaussian_difference_normalized": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.subtractionSuccess_mul_delta": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.subtractionSuccess_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.subtractionSuccess_lt_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify one-photon-subtraction normalization, N-party success scaling, entanglement gains and the N-mode transfer theorem.",
+      "boundary": "Only the Gaussian-difference trace normalization, scalar success bounds and independent-herald comparison are proved. Covariance updates, logarithmic-negativity gains and the N-mode derivative/kernel theorem remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify one-photon-subtraction normalization, N-party success scaling, entanglement gains and the N-mode transfer theorem.",
+      "boundary": "Only the Gaussian-difference trace normalization, scalar success bounds and independent-herald comparison are proved. Covariance updates, logarithmic-negativity gains and the N-mode derivative/kernel theorem remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify one-photon-subtraction normalization, N-party success scaling, entanglement gains and the N-mode transfer theorem.",
+      "boundary": "Only the Gaussian-difference trace normalization, scalar success bounds and independent-herald comparison are proved. Covariance updates, logarithmic-negativity gains and the N-mode derivative/kernel theorem remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.independentSubtraction_le_oneSubtraction": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.gaussian_difference_normalized": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.subtractionSuccess_mul_delta": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.subtractionSuccess_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.CvOnePhoton11.subtractionSuccess_lt_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}
