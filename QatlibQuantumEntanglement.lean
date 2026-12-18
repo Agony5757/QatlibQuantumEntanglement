@@ -43,6 +43,8 @@ public import QatlibQuantumEntanglement.Papers.BlochSep25.ProductMixture
 public import QatlibQuantumEntanglement.Papers.BlochSep25.PureSpectrum
 public import QatlibQuantumEntanglement.Papers.BosonicDist26.BosonicBranch
 public import QatlibQuantumEntanglement.Papers.BoundActivate98.QutritActivation
+public import QatlibQuantumEntanglement.Papers.BoundAdv25.HadamardAdvantage
+public import QatlibQuantumEntanglement.Papers.BoundComm12.CommunicationScore
 public import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
 public import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
 public import QatlibQuantumEntanglement.Papers.BoundWit24.PartialTransposes
@@ -112,6 +114,7 @@ public import QatlibQuantumEntanglement.Papers.CtxSelfRand24.DecoupledOutcomeSta
 public import QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates
 public import QatlibQuantumEntanglement.Papers.CvBellCtx26.FiniteBinning
 public import QatlibQuantumEntanglement.Papers.CvFilter21.FilteredRealignment
+public import QatlibQuantumEntanglement.Papers.CvMulticopy25.PhotonSubtraction
 public import QatlibQuantumEntanglement.Papers.CvNetwork25.QuasiprobabilitySpectrum
 public import QatlibQuantumEntanglement.Papers.CvOnePhoton11.SubtractionMatrix
 public import QatlibQuantumEntanglement.Papers.CvScissors18.ScissorsUpdate
@@ -150,6 +153,7 @@ public import QatlibQuantumEntanglement.Papers.EntangleTrans99.MainResults.Unita
 public import QatlibQuantumEntanglement.Papers.EntangleTrans99.MainResults.Unitary.SchmidtUnitary
 public import QatlibQuantumEntanglement.Papers.EntropicBell14.FiniteConditionalEntropy
 public import QatlibQuantumEntanglement.Papers.EquiFrame24.CoincidenceDesign
+public import QatlibQuantumEntanglement.Papers.ExchangeDistill15.ExchangePulse
 public import QatlibQuantumEntanglement.Papers.ExpActBound11.SmolinActivationTable
 public import QatlibQuantumEntanglement.Papers.ExpBound10.NoisySmolinCuts
 public import QatlibQuantumEntanglement.Papers.ExpDistill26.HoeffdingDivergenceGap
@@ -210,6 +214,7 @@ public import QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit
 public import QatlibQuantumEntanglement.Papers.LinearNetwork25.ConditionalStrategyMarginals
 public import QatlibQuantumEntanglement.Papers.LocalCtx24.ContextualTradeoff
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
+public import QatlibQuantumEntanglement.Papers.LocalPurif26.LocalSyndrome
 public import QatlibQuantumEntanglement.Papers.LocalUnitary25.AffineReductions
 public import QatlibQuantumEntanglement.Papers.LogicalBell12.WeightedLogicalBound
 public import QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch
@@ -254,6 +259,8 @@ public import QatlibQuantumEntanglement.Papers.NetworkAssist23.CyclicHardyLocal
 public import QatlibQuantumEntanglement.Papers.NetworkBreak25.DepolarizingNetworkThreshold
 public import QatlibQuantumEntanglement.Papers.NoMemoryDist16.HomodyneEmulation
 public import QatlibQuantumEntanglement.Papers.NonDegDist26.AmplitudeDampingChoi
+public import QatlibQuantumEntanglement.Papers.NonidenticalPur23.GhzCoincidence
+public import QatlibQuantumEntanglement.Papers.NonlocalDistill26.ChshDistillation
 public import QatlibQuantumEntanglement.Papers.NptSubspace13.AntiDiagonalSubspace
 public import QatlibQuantumEntanglement.Papers.NsBoundary22.FinitePrBoxes
 public import QatlibQuantumEntanglement.Papers.NumberSsr10.TwoCopySectorWeights
@@ -424,6 +431,7 @@ public import QatlibQuantumEntanglement.Papers.UnentPhot25.FourPhotonFringe
 public import QatlibQuantumEntanglement.Papers.UnivRobust26.FiniteChoiWeakDuality
 public import QatlibQuantumEntanglement.Papers.UnivScheme23.MaxEntConditionedEffect
 public import QatlibQuantumEntanglement.Papers.UnreliableNet25.ProductSourcePostselection
+public import QatlibQuantumEntanglement.Papers.UpbTiles99.TilesComplement
 public import QatlibQuantumEntanglement.Papers.VerticalBell07.VerticalSchmidtScore
 public import QatlibQuantumEntanglement.Papers.VqcPurif22.MultiDofPurification
 public import QatlibQuantumEntanglement.Papers.WeakBell25.WeakPhaseChsh
