@@ -102,8 +102,277 @@
       ]
     }
   ],
-  "theorem_bindings": [],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.global_le_local",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.local_le_upper",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.expectedErrors_perfect",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_good",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_zeroOne",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_oneZero",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.opposite_pair_ambiguous",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.positionSyndrome_one",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.phaseCorrection_involutive",
+      "claims": [
+        "c007"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.twoError_auxiliary_eight",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    }
+  ],
   "supplemental_results": [],
   "errata": [],
-  "relations": []
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c01d9732fc4a8fa63711793f9e0628e03467d5f1"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify fidelity bounds, counter and position maps, deterministic/probabilistic resource-yield protocols, noisy auxiliaries, GHZ generalization and ebit lower bound.",
+      "boundary": "Only finite weighted-ensemble fidelity bounds, modular syndromes, one-position mapping, phase involution and an auxiliary dimension are compiled. Full protocol semantics, resource/yield formulas, asymptotics, noisy auxiliaries, GHZ procedure and the ebit lower bound remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.expectedErrors_perfect",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.global_le_local",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.local_le_upper",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.opposite_pair_ambiguous",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.phaseCorrection_involutive",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.positionSyndrome_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_good",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_oneZero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_zeroOne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.twoError_auxiliary_eight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify fidelity bounds, counter and position maps, deterministic/probabilistic resource-yield protocols, noisy auxiliaries, GHZ generalization and ebit lower bound.",
+      "boundary": "Only finite weighted-ensemble fidelity bounds, modular syndromes, one-position mapping, phase involution and an auxiliary dimension are compiled. Full protocol semantics, resource/yield formulas, asymptotics, noisy auxiliaries, GHZ procedure and the ebit lower bound remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.expectedErrors_perfect",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.opposite_pair_ambiguous",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.positionSyndrome_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_good",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_oneZero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_zeroOne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.twoError_auxiliary_eight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify fidelity bounds, counter and position maps, deterministic/probabilistic resource-yield protocols, noisy auxiliaries, GHZ generalization and ebit lower bound.",
+      "boundary": "Only finite weighted-ensemble fidelity bounds, modular syndromes, one-position mapping, phase involution and an auxiliary dimension are compiled. Full protocol semantics, resource/yield formulas, asymptotics, noisy auxiliaries, GHZ procedure and the ebit lower bound remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.expectedErrors_perfect",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.opposite_pair_ambiguous",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.phaseCorrection_involutive",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.positionSyndrome_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_good",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_oneZero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_zeroOne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.twoError_auxiliary_eight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify fidelity bounds, counter and position maps, deterministic/probabilistic resource-yield protocols, noisy auxiliaries, GHZ generalization and ebit lower bound.",
+      "boundary": "Only finite weighted-ensemble fidelity bounds, modular syndromes, one-position mapping, phase involution and an auxiliary dimension are compiled. Full protocol semantics, resource/yield formulas, asymptotics, noisy auxiliaries, GHZ procedure and the ebit lower bound remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.expectedErrors_perfect",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.opposite_pair_ambiguous",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.positionSyndrome_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_good",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_oneZero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.syndrome_zeroOne",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ErrorCount20.twoError_auxiliary_eight",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
 }

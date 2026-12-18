@@ -1,0 +1,239 @@
+{
+  "paper_id": "IndistPur23",
+  "source_sha256": "41ca50269123662ee95bbc3d5f4195edb3c259d2e7cf8f60f01b45eb96239326",
+  "library_commit": "c01d9732fc4a8fa63711793f9e0628e03467d5f1",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§II and Appendices A–B, Eqs. (1)–(5), (A1)–(B2)": [
+        "c001"
+      ],
+      "§II, Eq. (6)": [
+        "c002"
+      ],
+      "§III, Eqs. (7)–(10) and Figs. 2–4": [
+        "c003"
+      ],
+      "§IV, Eqs. (11)–(12)": [
+        "c004"
+      ],
+      "§IV, Figs. 5–6": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§II and Appendices A–B, Eqs. (1)–(5), (A1)–(B2). Nonnegative opposite-spin weights give at most 1/2 success and vanish exactly when both vanish. At θ=π/2, cos(2θ)=-1 gives PLR=(2-p)/4 and unit fidelity for p≤1; θ=0 gives unit postselection. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§II, Eq. (6). Nonnegative opposite-spin weights give at most 1/2 success and vanish exactly when both vanish. At θ=π/2, cos(2θ)=-1 gives PLR=(2-p)/4 and unit fidelity for p≤1; θ=0 gives unit postselection. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§III, Eqs. (7)–(10) and Figs. 2–4. Nonnegative opposite-spin weights give at most 1/2 success and vanish exactly when both vanish. At θ=π/2, cos(2θ)=-1 gives PLR=(2-p)/4 and unit fidelity for p≤1; θ=0 gives unit postselection. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§IV, Eqs. (11)–(12). Nonnegative opposite-spin weights give at most 1/2 success and vanish exactly when both vanish. At θ=π/2, cos(2θ)=-1 gives PLR=(2-p)/4 and unit fidelity for p≤1; θ=0 gives unit postselection. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "§IV, Figs. 5–6. Nonnegative opposite-spin weights give at most 1/2 success and vanish exactly when both vanish. At θ=π/2, cos(2θ)=-1 gives PLR=(2-p)/4 and unit fidelity for p≤1; θ=0 gives unit postselection. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify spatial postselection, boson/fermion singlet branches, thermal and Werner formulas and constrained optimization.",
+      "boundary": "Only the bosonic success bound/zero condition, Werner trigonometric specializations and two thermal endpoints are compiled. General coefficients, fermions, concurrence formulas and constrained numerical optimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.bosonicSuccess_le_half": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.bosonicSuccess_eq_zero_iff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.thermalSuccess_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.thermalSuccess_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerSuccess_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerFidelity_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerSuccess_zero_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify spatial postselection, boson/fermion singlet branches, thermal and Werner formulas and constrained optimization.",
+      "boundary": "Only the bosonic success bound/zero condition, Werner trigonometric specializations and two thermal endpoints are compiled. General coefficients, fermions, concurrence formulas and constrained numerical optimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.bosonicSuccess_le_half": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.bosonicSuccess_eq_zero_iff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.thermalSuccess_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.thermalSuccess_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerSuccess_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerFidelity_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerSuccess_zero_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify spatial postselection, boson/fermion singlet branches, thermal and Werner formulas and constrained optimization.",
+      "boundary": "Only the bosonic success bound/zero condition, Werner trigonometric specializations and two thermal endpoints are compiled. General coefficients, fermions, concurrence formulas and constrained numerical optimization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.bosonicSuccess_le_half": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.bosonicSuccess_eq_zero_iff": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.thermalSuccess_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.thermalSuccess_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerSuccess_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerFidelity_equal_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.IndistPur23.wernerSuccess_zero_deformation": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "paper_id": "AssistPur11",
+  "source_sha256": "7acebc956e92a669ca238b38332bd7df4c4f36ad26ff9c2a00e3137b51c243e4",
+  "library_commit": "c01d9732fc4a8fa63711793f9e0628e03467d5f1",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§3.2 and §1.3.I–II, especially Proposition 3.2.5": [
+        "c001"
+      ],
+      "§3.3, Theorems 3.3.4–3.3.5": [
+        "c002"
+      ],
+      "§4.1, Theorem 4.1.2 and Proposition 4.1.4, Eq. (4.10)": [
+        "c003"
+      ],
+      "§4.2, Examples I–III": [
+        "c004"
+      ],
+      "§5.2, Definition 5.2.1 and Theorem 5.2.5, Eq. (5.5)": [
+        "c005"
+      ],
+      "§5.3, Theorem 5.3.2 and Corollary 5.3.3, Eqs. (5.10)–(5.12)": [
+        "c006"
+      ],
+      "§5.3, Optimality and Fault-tolerance discussions": [
+        "c007"
+      ],
+      "§5.4, Theorem 5.4.4 and Lemma 5.4.5, Eq. (5.14)": [
+        "c008"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§3.2 and §1.3.I–II, especially Proposition 3.2.5. Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§3.3, Theorems 3.3.4–3.3.5. Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§4.1, Theorem 4.1.2 and Proposition 4.1.4, Eq. (4.10). Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§4.2, Examples I–III. Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "§5.2, Definition 5.2.1 and Theorem 5.2.5, Eq. (5.5). Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c006": {
+        "test": "§5.3, Theorem 5.3.2 and Corollary 5.3.3, Eqs. (5.10)–(5.12). Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c007": {
+        "test": "§5.3, Optimality and Fault-tolerance discussions. Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c008": {
+        "test": "§5.4, Theorem 5.4.4 and Lemma 5.4.5, Eq. (5.14). Product logarithms split into sender costs; the lossless blocking estimate is L; max/min includes both rate terms. No decoupling or operational rate theorem is inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify direct and split transfer, one-shot cost regions, mixed-state assistance, min-cut rates, fault tolerance and multipartite extensions.",
+      "boundary": "Only product-cost logarithm identities, zero-error blocking endpoints and max/min bookkeeping are compiled. Decoupling, typicality, split-transfer construction, one-shot protocols, operational equivalence and fault-tolerant rates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.pairCost_eq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.subset_cost_identity": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_perfect": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_le": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify direct and split transfer, one-shot cost regions, mixed-state assistance, min-cut rates, fault tolerance and multipartite extensions.",
+      "boundary": "Only product-cost logarithm identities, zero-error blocking endpoints and max/min bookkeeping are compiled. Decoupling, typicality, split-transfer construction, one-shot protocols, operational equivalence and fault-tolerant rates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_perfect": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_le": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify direct and split transfer, one-shot cost regions, mixed-state assistance, min-cut rates, fault tolerance and multipartite extensions.",
+      "boundary": "Only product-cost logarithm identities, zero-error blocking endpoints and max/min bookkeeping are compiled. Decoupling, typicality, split-transfer construction, one-shot protocols, operational equivalence and fault-tolerant rates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.pairCost_eq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.subset_cost_identity": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_perfect": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_le": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify direct and split transfer, one-shot cost regions, mixed-state assistance, min-cut rates, fault tolerance and multipartite extensions.",
+      "boundary": "Only product-cost logarithm identities, zero-error blocking endpoints and max/min bookkeeping are compiled. Decoupling, typicality, split-transfer construction, one-shot protocols, operational equivalence and fault-tolerant rates remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.pairCost_eq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.subset_cost_identity": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_perfect": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.blockedRate_le": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.AssistPur11.unassisted_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_assisted_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.AssistPur11.mincut_le_cuts": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}
