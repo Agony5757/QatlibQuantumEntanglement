@@ -1,0 +1,272 @@
+{
+  "paper_id": "SwitchDist23",
+  "source_sha256": "c055085074887933dce50e041a8edc1123a8cf58e56ae4f023831191245e65b0",
+  "library_commit": "671469a1e202657fa58233c743f4f276ff268048",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§II, Eqs. (1)–(4) and §III": [
+        "c001"
+      ],
+      "§II.A–B, Eqs. (5)–(8)": [
+        "c002"
+      ],
+      "§§III–V, Eqs. (9)–(12)": [
+        "c003"
+      ],
+      "§V, Figs. 2–4 and §VI": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§II, Eqs. (1)–(4) and §III. Eq. (8) has 10F1F2 in its numerator after including (1−F1)(1−F2)/9. Equal-F gain factors exactly as (1−F)(2F−1)(4F−1)/(9p). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§II.A–B, Eqs. (5)–(8). Eq. (8) has 10F1F2 in its numerator after including (1−F1)(1−F2)/9. Equal-F gain factors exactly as (1−F)(2F−1)(4F−1)/(9p). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§§III–V, Eqs. (9)–(12). Eq. (8) has 10F1F2 in its numerator after including (1−F1)(1−F2)/9. Equal-F gain factors exactly as (1−F)(2F−1)(4F−1)/(9p). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§V, Figs. 2–4 and §VI. Eq. (8) has 10F1F2 in its numerator after including (1−F1)(1−F2)/9. Equal-F gain factors exactly as (1−F)(2F−1)(4F−1)/(9p). The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify Werner operations, throughput-optimal MDP policies and simulated throughput/fidelity/jitter comparisons.",
+      "boundary": "Exact swap/distill formulas, equal-fidelity gain and threshold rewards are compiled. Aging dynamics, age discretization, policy iteration and all simulation metrics remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.werner_entangled_threshold": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swap_eq": {
+              "coverage": "full",
+              "note": "The complete original finite statement in this dimension is proved; other dimensions retain separate scope."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_eq_sum": {
+              "coverage": "full",
+              "note": "The complete original finite statement in this dimension is proved; other dimensions retain separate scope."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator_eq": {
+              "coverage": "full",
+              "note": "The complete original finite statement in this dimension is proved; other dimensions retain separate scope."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput_mul": {
+              "coverage": "full",
+              "note": "The complete original finite statement in this dimension is proved; other dimensions retain separate scope."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_gain_equal": {
+              "coverage": "full",
+              "note": "The complete original finite statement in this dimension is proved; other dimensions retain separate scope."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_below": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_above": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.nonSwap_immediateReward": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify Werner operations, throughput-optimal MDP policies and simulated throughput/fidelity/jitter comparisons.",
+      "boundary": "Exact swap/distill formulas, equal-fidelity gain and threshold rewards are compiled. Aging dynamics, age discretization, policy iteration and all simulation metrics remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_below": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_above": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.nonSwap_immediateReward": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify Werner operations, throughput-optimal MDP policies and simulated throughput/fidelity/jitter comparisons.",
+      "boundary": "Exact swap/distill formulas, equal-fidelity gain and threshold rewards are compiled. Aging dynamics, age discretization, policy iteration and all simulation metrics remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swap_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_eq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput_mul": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_pos_equal": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_gain_equal": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_improves_equal": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_below": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_above": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.nonSwap_immediateReward": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify Werner operations, throughput-optimal MDP policies and simulated throughput/fidelity/jitter comparisons.",
+      "boundary": "Exact swap/distill formulas, equal-fidelity gain and threshold rewards are compiled. Aging dynamics, age discretization, policy iteration and all simulation metrics remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.werner_entangled_threshold": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swap_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_eq_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput_mul": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_pos_equal": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_gain_equal": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_improves_equal": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_below": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_above": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.SwitchDist23.nonSwap_immediateReward": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

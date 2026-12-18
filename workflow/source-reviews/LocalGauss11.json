@@ -1,0 +1,304 @@
+{
+  "paper_id": "LocalGauss11",
+  "source_sha256": "7133ca2c97167850b9d25f1c7d9162c5288c692a73c37b67fa8ddd29670231f5",
+  "library_commit": "671469a1e202657fa58233c743f4f276ff268048",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Pure-state distillation, Eqs. (1)–(4)": [
+        "c001"
+      ],
+      "Theorem 1, Eqs. (5)–(8) and footnotes 23–24": [
+        "c002"
+      ],
+      "Pure-state distillation, Fig. 2": [
+        "c003"
+      ],
+      "Mixed-state distillation and teleportation, Figs. 3–4": [
+        "c004"
+      ],
+      "Optimal Gaussian unitaries and Summary": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Pure-state distillation, Eqs. (1)–(4). Loss interpolation has the correct η=0,1 endpoints. Printed enhancements are checked as reported decimals, not regenerated numerical certificates. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Theorem 1, Eqs. (5)–(8) and footnotes 23–24. Loss interpolation has the correct η=0,1 endpoints. Printed enhancements are checked as reported decimals, not regenerated numerical certificates. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Pure-state distillation, Fig. 2. Loss interpolation has the correct η=0,1 endpoints. Printed enhancements are checked as reported decimals, not regenerated numerical certificates. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Mixed-state distillation and teleportation, Figs. 3–4. Loss interpolation has the correct η=0,1 endpoints. Printed enhancements are checked as reported decimals, not regenerated numerical certificates. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Optimal Gaussian unitaries and Summary. Loss interpolation has the correct η=0,1 endpoints. Printed enhancements are checked as reported decimals, not regenerated numerical certificates. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify local-squeezing photon subtraction, Fock formulas, pure/mixed enhancements, teleportation and optimal Gaussian unitaries.",
+      "boundary": "Rotation/squeezing determinants, loss interpolation, Wigner normalization endpoints and printed numerical comparisons are compiled. Fock derivatives, full covariance optimization and physical enhancement proofs remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.fourGaussianSuccess_first": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.reported_pure_improvement": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_no_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_complete_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_complete_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_lower": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_upper": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_bounds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.rotationDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify local-squeezing photon subtraction, Fock formulas, pure/mixed enhancements, teleportation and optimal Gaussian unitaries.",
+      "boundary": "Rotation/squeezing determinants, loss interpolation, Wigner normalization endpoints and printed numerical comparisons are compiled. Fock derivatives, full covariance optimization and physical enhancement proofs remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.fourGaussianSuccess_first": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.reported_pure_improvement": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_no_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_complete_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_complete_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_lower": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_upper": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_bounds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.rotationDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify local-squeezing photon subtraction, Fock formulas, pure/mixed enhancements, teleportation and optimal Gaussian unitaries.",
+      "boundary": "Rotation/squeezing determinants, loss interpolation, Wigner normalization endpoints and printed numerical comparisons are compiled. Fock derivatives, full covariance optimization and physical enhancement proofs remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.fourGaussianSuccess_first": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.reported_pure_improvement": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_no_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_complete_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_complete_loss": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_lower": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_upper": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_bounds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.rotationDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}

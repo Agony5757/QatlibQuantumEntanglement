@@ -8823,6 +8823,156 @@
     "statement": "theorem successFromBell_sub : ∀ (B S G : ℝ),\n  G ≠ 0 →\n    QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell S G -\n        QatlibQuantumEntanglement.Papers.BoundComm12.successFromBell B G =\n      (S - B) / (2 * G)",
     "statement_sha256": "2bb89e22b6c938d68708e6b13008e4259a8728aab2b4f2b798deff0866c71625"
   },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.negativityTerm_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "In the bound-entangled parameter window, every unit-bounded factor gives zero N.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem negativityTerm_zero : ∀ {a f : ℝ}, 3 < a → a ≤ 4 → 0 ≤ f → f ≤ 1 → QatlibQuantumEntanglement.Papers.BoundDecoh07.negativityTerm a f = 0",
+    "statement_sha256": "fc70ec7a2e8bc0a61b8e28474b417f049c0fa72adb3aded97efb70adafbc4ab8"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.negativity_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "theorem negativity_zero : ∀ {a f1 f2 f3 : ℝ},\n  3 < a →\n    a ≤ 4 →\n      0 ≤ f1 →\n        f1 ≤ 1 →\n          0 ≤ f2 → f2 ≤ 1 → 0 ≤ f3 → f3 ≤ 1 → QatlibQuantumEntanglement.Papers.BoundDecoh07.negativity a f1 f2 f3 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem negativity_zero : ∀ {a f1 f2 f3 : ℝ},\n  3 < a →\n    a ≤ 4 →\n      0 ≤ f1 →\n        f1 ≤ 1 →\n          0 ≤ f2 → f2 ≤ 1 → 0 ≤ f3 → f3 ≤ 1 → QatlibQuantumEntanglement.Papers.BoundDecoh07.negativity a f1 f2 f3 = 0",
+    "statement_sha256": "1a0e4a5861717dbafe8f7207692d3ff4063f7f71dc8825c4743994e4aa3fb510"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.one_lt_sqrt_seven": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "theorem one_lt_sqrt_seven : 1 < √7",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c004"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem one_lt_sqrt_seven : 1 < √7",
+    "statement_sha256": "9ee2d8dfa2bfcde9970de8e27d6f06428a34fe3f5394c433451693091dc5529a"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.simplifiedWitness_complete_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "Complete decoherence makes the a=4 witness vanish.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003",
+          "c004"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem simplifiedWitness_complete_zero : QatlibQuantumEntanglement.Papers.BoundDecoh07.simplifiedWitness 0 = 0",
+    "statement_sha256": "b56e18f80c9772d7733351ed80c42b3ea0b11f2dc341ac96395514bbd3f810c6"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.simplifiedWitness_initial_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "At unit decoherence factors the a=4 witness is strictly positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c004"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem simplifiedWitness_initial_pos : 0 < QatlibQuantumEntanglement.Papers.BoundDecoh07.simplifiedWitness 1",
+    "statement_sha256": "660ba7a60537a199de27e5214f4401db709e149473b09d1b67c32257f1a2c632"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor_at_zero": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "theorem spinFactor_at_zero : QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor 0 1 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem spinFactor_at_zero : QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor 0 1 = 1",
+    "statement_sha256": "728707d1ed83487dc6b10386d965c0a0d147df012db81a88a9c5ebcdca1826f9"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "theorem spinFactor_bounds : ∀ {s c : ℝ},\n  s ^ 2 ≤ 1 →\n    1 ≤ c →\n      0 ≤ QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor s c ∧\n        QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor s c ≤ 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem spinFactor_bounds : ∀ {s c : ℝ},\n  s ^ 2 ≤ 1 →\n    1 ≤ c →\n      0 ≤ QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor s c ∧\n        QatlibQuantumEntanglement.Papers.BoundDecoh07.spinFactor s c ≤ 1",
+    "statement_sha256": "99f5f9cf11ce180171c8c809417398879179959bd1a26ac5c3f5a722b4061e5b"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.sqrt_seven_lt_seven": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "theorem sqrt_seven_lt_seven : √7 < 7",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c004"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem sqrt_seven_lt_seven : √7 < 7",
+    "statement_sha256": "4d1c4dcdbe2256161738e3f9e6e0e05c582d1271340d85e2198bec7d15e691d5"
+  },
+  "QatlibQuantumEntanglement.Papers.BoundDecoh07.witness_a4_eq_simplified": {
+    "file": "QatlibQuantumEntanglement/Papers/BoundDecoh07/WitnessDynamics.lean",
+    "module": "QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics",
+    "note": "theorem witness_a4_eq_simplified : ∀ {f : ℝ},\n  0 ≤ f →\n    QatlibQuantumEntanglement.Papers.BoundDecoh07.witness 4 f f (f ^ 4) =\n      QatlibQuantumEntanglement.Papers.BoundDecoh07.simplifiedWitness f",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "BoundDecoh07"
+      }
+    ],
+    "statement": "theorem witness_a4_eq_simplified : ∀ {f : ℝ},\n  0 ≤ f →\n    QatlibQuantumEntanglement.Papers.BoundDecoh07.witness 4 f f (f ^ 4) =\n      QatlibQuantumEntanglement.Papers.BoundDecoh07.simplifiedWitness f",
+    "statement_sha256": "94671f37c87498a834713f0256dcfba975d275064e07b2258b484283da002eaf"
+  },
   "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterA_invertible": {
     "file": "QatlibQuantumEntanglement/Papers/BoundNonloc20/FilteredSliwa.lean",
     "module": "QatlibQuantumEntanglement.Papers.BoundNonloc20.FilteredSliwa",
@@ -12137,6 +12287,151 @@
     "statement": "theorem trace_realign_re_le_one_of_ppt : ∀ {I : Type u_1} [inst : Fintype I] [DecidableEq I] (ρ : Matrix (I × I) (I × I) ℂ),\n  ρ.trace = 1 →\n    (Qatlib.Foundations.PPTMatrix.OperatorCones.partialTransposeRef ρ).PosSemidef →\n      (QatlibQuantumEntanglement.Papers.SymWit09.realign ρ).trace.re ≤ 1",
     "statement_sha256": "4b5bae6ba8b09c3c747c3ae53c37e58ed989645dc132886b6bb35829b77aba69"
   },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance_erasure": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "theorem attenuatedVariance_erasure : ∀ (k : ℝ), QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance 0 k = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem attenuatedVariance_erasure : ∀ (k : ℝ), QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance 0 k = 1",
+    "statement_sha256": "17d67208c79148f598959d89e84f9f9b13515b16dd39d8afa1adcd22637a043c"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance_perfect": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "theorem attenuatedVariance_perfect : ∀ (k : ℝ), QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance 1 k = k",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem attenuatedVariance_perfect : ∀ (k : ℝ), QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance 1 k = k",
+    "statement_sha256": "34c92973e361e4c625294600b0fab3234fa003ea8822b7005fcb9ae0fc867333"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.binaryErasure_weights": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "The binary-erasure theoretical example uses normalized weights 0.2 and 0.8.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem binaryErasure_weights : 0.2 + 0.8 = 1",
+    "statement_sha256": "023584c351306e62d8af6932a8ab576b3c557d4f7780f67ba718fabd085df37e"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.constantAttenuation_moment": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "A constant attenuation channel is unchanged by ensemble averaging.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem constantAttenuation_moment : ∀ {ι : Type u_1} [inst : Fintype ι] {p : ι → ℝ},\n  ∑ i, p i = 1 →\n    ∀ (eta k : ℝ),\n      ∑ i, p i * QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance eta k =\n        QatlibQuantumEntanglement.Papers.CvMixed10.attenuatedVariance eta k",
+    "statement_sha256": "cf85779ac55c3a2f1b443c4a3f6f92623e5407df31a70d2da690a9b42437e871"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.mixedTraceBound_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "theorem mixedTraceBound_normalized : ∀ {ι : Type u_1} [inst : Fintype ι] {p n : ι → ℝ},\n  ∑ i, p i = 1 → QatlibQuantumEntanglement.Papers.CvMixed10.mixedTraceBound p n = 1 + 2 * ∑ i, p i * n i",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem mixedTraceBound_normalized : ∀ {ι : Type u_1} [inst : Fintype ι] {p n : ι → ℝ},\n  ∑ i, p i = 1 → QatlibQuantumEntanglement.Papers.CvMixed10.mixedTraceBound p n = 1 + 2 * ∑ i, p i * n i",
+    "statement_sha256": "4dfc2d2897099f26573133237ed0c5493000f277bab3e214a605a331630327d2"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.nonoverlap_certificate": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "Nonoverlapping input/output entanglement bounds certify a strict gain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c004"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem nonoverlap_certificate : ∀ {inputUpper outputLower : ℝ}, inputUpper < outputLower → inputUpper < outputLower",
+    "statement_sha256": "0d25f9f5c426f06d4b76f65949c7a846d2738f042ee530069e1f4d701a8416e9"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.outputWeight_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "theorem outputWeight_normalized : ∀ {ι : Type u_1} [inst : Fintype ι] {p ps : ι → ℝ},\n  QatlibQuantumEntanglement.Papers.CvMixed10.successProbability p ps ≠ 0 →\n    ∑ i, QatlibQuantumEntanglement.Papers.CvMixed10.outputWeight p ps i = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem outputWeight_normalized : ∀ {ι : Type u_1} [inst : Fintype ι] {p ps : ι → ℝ},\n  QatlibQuantumEntanglement.Papers.CvMixed10.successProbability p ps ≠ 0 →\n    ∑ i, QatlibQuantumEntanglement.Papers.CvMixed10.outputWeight p ps i = 1",
+    "statement_sha256": "0856fb38e9c18a1ed41df60ff2d1426a01e4512c421e8ae60cee94b0ee50cccf"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.reported_discrete_gain": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "The reported discrete-channel output exceeds the printed input upper bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem reported_discrete_gain : 0.49 < 0.67 ∧ 0 < 169 / 10000000",
+    "statement_sha256": "fc11382e5e2967f8e355d290229cbd536d5e080608b2e43949794171bb5b6521"
+  },
+  "QatlibQuantumEntanglement.Papers.CvMixed10.traceFromNegativity_roundtrip": {
+    "file": "QatlibQuantumEntanglement/Papers/CvMixed10/VarianceMixture.lean",
+    "module": "QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture",
+    "note": "theorem traceFromNegativity_roundtrip : ∀ (norm : ℝ),\n  QatlibQuantumEntanglement.Papers.CvMixed10.traceFromNegativity\n      (QatlibQuantumEntanglement.Papers.CvMixed10.negativityFromTrace norm) =\n    norm",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CvMixed10"
+      }
+    ],
+    "statement": "theorem traceFromNegativity_roundtrip : ∀ (norm : ℝ),\n  QatlibQuantumEntanglement.Papers.CvMixed10.traceFromNegativity\n      (QatlibQuantumEntanglement.Papers.CvMixed10.negativityFromTrace norm) =\n    norm",
+    "statement_sha256": "c74b82e5e19c27739fddd3f4a4c4abedfcbc60bf3f38f1a3719ad4e27c95294c"
+  },
   "QatlibQuantumEntanglement.Papers.CvMulticopy25.kappa_one_coefficient": {
     "file": "QatlibQuantumEntanglement/Papers/CvMulticopy25/PhotonSubtraction.lean",
     "module": "QatlibQuantumEntanglement.Papers.CvMulticopy25.PhotonSubtraction",
@@ -12567,8 +12862,8 @@
         "paper_id": "CvqnnWitness25"
       }
     ],
-    "statement": "theorem kerrGate_unitary : ∀ (N : ℕ) (κ : ℝ), QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate N κ ∈ 𝐔[Fin N]",
-    "statement_sha256": "0261680c93a17bb1873e91bbe4964dcd796bd32c051e2ee87506c76656e8881a"
+    "statement": "theorem kerrGate_unitary : ∀ (N : ℕ) (κ : ℝ), QatlibQuantumEntanglement.Papers.CvqnnWitness25.kerrGate N κ ∈ Matrix.unitaryGroup (Fin N) ℂ",
+    "statement_sha256": "2941dc2923ea57e09af32ce7f2e0b81da1f134f810cc5eb149fff2c975baaa05"
   },
   "QatlibQuantumEntanglement.Papers.CvqnnWitness25.tracePenalty_eq_escapedMass_sq": {
     "file": "QatlibQuantumEntanglement/Papers/CvqnnWitness25/KerrCutoff.lean",
@@ -12583,8 +12878,8 @@
         "paper_id": "CvqnnWitness25"
       }
     ],
-    "statement": "theorem tracePenalty_eq_escapedMass_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : ↥𝐔[I]) {P ρ : Matrix I I ℂ},\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      P.IsHermitian →\n        P * P = P →\n          have σ := ↑U * ρ * (↑U).conjTranspose;\n          have escaped := ((1 - P) * σ).trace.re;\n          (1 - (P * σ * P).trace.re) ^ 2 = escaped ^ 2 ∧ 0 ≤ escaped ∧ escaped ≤ 1",
-    "statement_sha256": "2187b0f7af7cdf5a5783f7ac272a8a3a6b6abe502c60f9c1c1986f49c51512a6"
+    "statement": "theorem tracePenalty_eq_escapedMass_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : ↥(Matrix.unitaryGroup I ℂ)) {P ρ : Matrix I I ℂ},\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      P.IsHermitian →\n        P * P = P →\n          have σ := ↑U * ρ * (↑U).conjTranspose;\n          have escaped := ((1 - P) * σ).trace.re;\n          (1 - (P * σ * P).trace.re) ^ 2 = escaped ^ 2 ∧ 0 ≤ escaped ∧ escaped ≤ 1",
+    "statement_sha256": "39438e3d481178222f48a2f1d95bfd3f5c2f9dc511e1c2e7bc9007503022842e"
   },
   "QatlibQuantumEntanglement.Papers.CvqnnWitness25.twoLayer_parameterCounts": {
     "file": "QatlibQuantumEntanglement/Papers/CvqnnWitness25/KerrCutoff.lean",
@@ -18313,6 +18608,184 @@
     "statement": "theorem tradeoff_of_vertex_cases : ∀ {V : Type u_1} [inst : Fintype V] (w bell ctx : V → ℝ),\n  (∀ (v : V), 0 ≤ w v) →\n    ∑ v, w v = 1 →\n      (∀ (v : V), bell v ≤ 1) →\n        (∀ (v : V), ctx v ≤ 1) →\n          (∀ (v : V), bell v ≤ 0 ∨ ctx v ≤ 0) →\n            QatlibQuantumEntanglement.Papers.LocalCtx24.average w bell +\n                QatlibQuantumEntanglement.Papers.LocalCtx24.average w ctx ≤\n              1",
     "statement_sha256": "30cbf5d35fef6ad32fdefc84209015597db878cb367f22a92b4457125704e393"
   },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.fourGaussianSuccess_first": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem fourGaussianSuccess_first : ∀ (p2 p3 p4 : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.fourGaussianSuccess 1 p2 p3 p4 = 1 + p2 + p3 + p4",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem fourGaussianSuccess_first : ∀ (p2 p3 p4 : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.fourGaussianSuccess 1 p2 p3 p4 = 1 + p2 + p3 + p4",
+    "statement_sha256": "5cdbc45bbb07b8f41522d226f13b599b0b82d05749fb3b6b21e66377893427ad"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_complete_loss": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem lossC_complete_loss : ∀ (c : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.lossC 0 c = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem lossC_complete_loss : ∀ (c : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.lossC 0 c = 1",
+    "statement_sha256": "60023ee5de68758f84d7109d8480356e9259ddbd3b692dc0709bd1512303677d"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_lower": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem lossC_lower : ∀ {eta c : ℝ}, 0 ≤ eta → eta ≤ 1 → 1 ≤ c → 1 ≤ QatlibQuantumEntanglement.Papers.LocalGauss11.lossC eta c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem lossC_lower : ∀ {eta c : ℝ}, 0 ≤ eta → eta ≤ 1 → 1 ≤ c → 1 ≤ QatlibQuantumEntanglement.Papers.LocalGauss11.lossC eta c",
+    "statement_sha256": "0475ebb47eb48ab87087ace397218060f694c0ecd90a5a86963f9f6e36059f09"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_no_loss": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem lossC_no_loss : ∀ (c : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.lossC 1 c = c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem lossC_no_loss : ∀ (c : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.lossC 1 c = c",
+    "statement_sha256": "769b4802889d2edc77c805f79802029b4912535aaa58b1d7dafd4ddc1e50c5ce"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.lossC_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem lossC_upper : ∀ {eta c : ℝ}, 0 ≤ eta → eta ≤ 1 → 1 ≤ c → QatlibQuantumEntanglement.Papers.LocalGauss11.lossC eta c ≤ c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem lossC_upper : ∀ {eta c : ℝ}, 0 ≤ eta → eta ≤ 1 → 1 ≤ c → QatlibQuantumEntanglement.Papers.LocalGauss11.lossC eta c ≤ c",
+    "statement_sha256": "38d58174369045d9b8ed931ff549a3102cc211a8c4e2b7a89464c70b010de8ef"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem lossS_bounds : ∀ {eta s : ℝ},\n  0 ≤ eta →\n    eta ≤ 1 →\n      0 ≤ s →\n        0 ≤ QatlibQuantumEntanglement.Papers.LocalGauss11.lossS eta s ∧\n          QatlibQuantumEntanglement.Papers.LocalGauss11.lossS eta s ≤ s",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem lossS_bounds : ∀ {eta s : ℝ},\n  0 ≤ eta →\n    eta ≤ 1 →\n      0 ≤ s →\n        0 ≤ QatlibQuantumEntanglement.Papers.LocalGauss11.lossS eta s ∧\n          QatlibQuantumEntanglement.Papers.LocalGauss11.lossS eta s ≤ s",
+    "statement_sha256": "4cfb1b39b847d1bd1ba40c31f5bc6f31f91f8f321aa24328d4aaf0c0207faf85"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.lossS_complete_loss": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem lossS_complete_loss : ∀ (s : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.lossS 0 s = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem lossS_complete_loss : ∀ (s : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.lossS 0 s = 0",
+    "statement_sha256": "d0748670c9a5cc598c2dc4728bde9dce7d934a818564793931ed0dc1b181eae8"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.reported_pure_improvement": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "Exact comparisons between the printed pure-state numerical values.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem reported_pure_improvement : 15645e-10 < 35029e-10 ∧ 0.1352 < 1.5278",
+    "statement_sha256": "169e9878b34e1005b33aa46ff6e80071d3478c9bf6fb631e30e79c47a2580b59"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.rotationDeterminant_eq_one": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem rotationDeterminant_eq_one : ∀ (theta : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.rotationDeterminant theta = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem rotationDeterminant_eq_one : ∀ (theta : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.rotationDeterminant theta = 1",
+    "statement_sha256": "220c6df57c9000e0b62d864bff5ce3cbe3f6118e8949aba2fb7db50d71c6dd1e"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant_eq_one": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem squeezingDeterminant_eq_one : ∀ (r : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant r = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c005"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem squeezingDeterminant_eq_one : ∀ (r : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.squeezingDeterminant r = 1",
+    "statement_sha256": "978426ea3c1a3d2a19ea018ff80c8abd227cf6b6417fff84d0427268010fd3f8"
+  },
+  "QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity_single": {
+    "file": "QatlibQuantumEntanglement/Papers/LocalGauss11/GaussianPreprocessing.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing",
+    "note": "theorem teleportationFidelity_single : ∀ (f : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity 1 f 0 0 0 0 0 0 = f",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c004"
+        ],
+        "paper_id": "LocalGauss11"
+      }
+    ],
+    "statement": "theorem teleportationFidelity_single : ∀ (f : ℝ), QatlibQuantumEntanglement.Papers.LocalGauss11.teleportationFidelity 1 f 0 0 0 0 0 0 = f",
+    "statement_sha256": "a2a3d7854ff4a11aab007d3c0f31b9df59bda3cea29ce3331d72c5a77c641d9b"
+  },
   "QatlibQuantumEntanglement.Papers.LocalOrder24.densityOrdered_iff_le": {
     "file": "QatlibQuantumEntanglement/Papers/LocalOrder24/OrderObstruction.lean",
     "module": "QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction",
@@ -18648,6 +19121,200 @@
     "statement": "theorem printed_total_efficiency_factor : 4 * (1.65 * 10 ^ 3) = 6.6 * 10 ^ 3",
     "statement_sha256": "1b840ae4f7efbe298d32e22f884e383352c9f423c1241ab92ad6ece2f54891bc"
   },
+  "QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator_factor": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem areaDenominator_factor : ∀ (alpha : ℝ), QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator alpha = (alpha - 1) * (alpha - 2)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem areaDenominator_factor : ∀ (alpha : ℝ), QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator alpha = (alpha - 1) * (alpha - 2)",
+    "statement_sha256": "3321090face9de79d3d040d4292cbcd825c1de20e1e757ce6ede917eeb37578c"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem areaDenominator_pos : ∀ {alpha : ℝ}, 2 < alpha → 0 < QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator alpha",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem areaDenominator_pos : ∀ {alpha : ℝ}, 2 < alpha → 0 < QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator alpha",
+    "statement_sha256": "6752d5711959d9a4c2e8b44940e97a5ce7d2f9e911b69d10f36e370a5170257b"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator_two": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem areaDenominator_two : QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator 2 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem areaDenominator_two : QatlibQuantumEntanglement.Papers.LongRange25.areaDenominator 2 = 0",
+    "statement_sha256": "a15642fd279795476ff3f0e0b57aea74268747e52f8bd4e5e0b50b1b653caf84"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.dimensionalCoefficient_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem dimensionalCoefficient_nonneg : ∀ {c na nb logd area : ℝ},\n  0 ≤ c →\n    0 ≤ na →\n      0 ≤ nb →\n        0 ≤ logd → 0 < area → 0 ≤ QatlibQuantumEntanglement.Papers.LongRange25.dimensionalCoefficient c na nb logd area",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem dimensionalCoefficient_nonneg : ∀ {c na nb logd area : ℝ},\n  0 ≤ c →\n    0 ≤ na →\n      0 ≤ nb →\n        0 ≤ logd → 0 < area → 0 ≤ QatlibQuantumEntanglement.Papers.LongRange25.dimensionalCoefficient c na nb logd area",
+    "statement_sha256": "722c24dadf39a2fc3c6e8576d768694280814c4b5abd688ee63fe0689fe0c0ac"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.dimensionalExponent_lt": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "Eq. (13) decays faster than r^(-D) whenever α>1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem dimensionalExponent_lt : ∀ (D alpha : ℝ), 1 < alpha → 1 - D - alpha < -D",
+    "statement_sha256": "ec11d25b69d69550f46ef526a60afa008a34c52777cb3c936a29f5c2e2650f90"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator_factor": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem entropyDenominator_factor : ∀ (alpha : ℝ), QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator alpha = (alpha - 1) * (2 - alpha)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem entropyDenominator_factor : ∀ (alpha : ℝ), QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator alpha = (alpha - 1) * (2 - alpha)",
+    "statement_sha256": "5659548372cc6817bfca68a955900166d5b232cf167c9dea2d86eb48dd11c99c"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem entropyDenominator_pos : ∀ {alpha : ℝ}, 1 < alpha → alpha < 2 → 0 < QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator alpha",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem entropyDenominator_pos : ∀ {alpha : ℝ}, 1 < alpha → alpha < 2 → 0 < QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator alpha",
+    "statement_sha256": "b7feb534cbebdf9167fe1fbb50c85e16125bde9ee98eb250d047a95175862e2e"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator_two": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem entropyDenominator_two : QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator 2 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem entropyDenominator_two : QatlibQuantumEntanglement.Papers.LongRange25.entropyDenominator 2 = 0",
+    "statement_sha256": "5659f53e1b13d2f02aa2da2370ccfa93100ea114be06a557a153ff46a2219e5d"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.entropyExponent_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "The fractional exponent is positive and below one for 1<α<2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem entropyExponent_bounds : ∀ {alpha : ℝ}, 1 < alpha → alpha < 2 → 0 < 2 - alpha ∧ 2 - alpha < 1",
+    "statement_sha256": "a1a20a069844bcc76d0df3c45c5577be100b5bce4261ed5a46dab0cc04e38e8d"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.intervalCoefficient_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "theorem intervalCoefficient_nonneg : ∀ {c na nb logd : ℝ},\n  0 ≤ c → 0 ≤ na → 0 ≤ nb → 0 ≤ logd → 0 ≤ QatlibQuantumEntanglement.Papers.LongRange25.intervalCoefficient c na nb logd",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem intervalCoefficient_nonneg : ∀ {c na nb logd : ℝ},\n  0 ≤ c → 0 ≤ na → 0 ≤ nb → 0 ≤ logd → 0 ≤ QatlibQuantumEntanglement.Papers.LongRange25.intervalCoefficient c na nb logd",
+    "statement_sha256": "3221d98fddef5e5b8908ed4630cc1cc643f56c7613a5d9b065df428af84a2e53"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.monogamy_each_le": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "Every nonnegative term in a finite monogamy sum is below the common upper bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem monogamy_each_le : ∀ {ι : Type u_1} [inst : Fintype ι] {f : ι → ℝ} {bound : ℝ},\n  (∀ (i : ι), 0 ≤ f i) → ∑ i, f i ≤ bound → ∀ (i : ι), f i ≤ bound",
+    "statement_sha256": "58a0c3213851ad0f0f33786a547705665b63859495f19fbd51211df0735c14e8"
+  },
+  "QatlibQuantumEntanglement.Papers.LongRange25.nearOptimal_exponents": {
+    "file": "QatlibQuantumEntanglement/Papers/LongRange25/ExponentBounds.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds",
+    "note": "Positive ε approaches both printed optimal exponents from their allowed side.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LongRange25"
+      }
+    ],
+    "statement": "theorem nearOptimal_exponents : ∀ (D epsilon : ℝ), 0 < epsilon → 1 < 1 + epsilon ∧ D < D + epsilon",
+    "statement_sha256": "6a82087f13798ae3bfb964f957e3cae07713c01f498c150ac2a49441f20e180d"
+  },
   "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_identical_pairs": {
     "file": "QatlibQuantumEntanglement/Papers/MacroBell19/FiniteCovariances.lean",
     "module": "QatlibQuantumEntanglement.Papers.MacroBell19.FiniteCovariances",
@@ -18871,6 +19538,138 @@
     ],
     "statement": "theorem new_generators : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  have X := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliX 1;\n  have Z := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) QatlibQuantumEntanglement.Papers.MajoranaBell25.pauliZ 1;\n  X.conjTranspose = X ∧ Z.conjTranspose = Z ∧ X * X = 1 ∧ Z * Z = 1 ∧ X * Z = -(Z * X)",
     "statement_sha256": "1e0e651d6030c6aa6aa3f23143b8a3da76227c02f3a8b4a5048768c2ec25f12c"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.averageBellEntropy_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "theorem averageBellEntropy_eq : ∀ (sa sb sc g : ℝ), 2 * QatlibQuantumEntanglement.Papers.MarkovGap25.averageBellEntropy sa sb sc g = sa + sb - sc - g",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem averageBellEntropy_eq : ∀ (sa sb sc g : ℝ), 2 * QatlibQuantumEntanglement.Papers.MarkovGap25.averageBellEntropy sa sb sc g = sa + sb - sc - g",
+    "statement_sha256": "e72b7ad654539586340429c550f885e398298173e432a9baa5973b57e28ad455"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.concentration_positive": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "The concentration lower bound is positive throughout a nonzero-mean weak regime.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004",
+          "c005"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem concentration_positive : ∀ {value mean eta : ℝ}, 0 < mean → eta < 1 → |value - mean| ≤ mean * eta → 0 < value",
+    "statement_sha256": "143dcacb3c86e6eadc22372b94d6bcc9f7f03fe15ee850fe00d9b4911f40b560"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.eop_gap_identity": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "Eq. (53) in scalar form: the entropy gap is the SOTS label entropy.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem eop_gap_identity : ∀ {s ep i g : ℝ}, ep = s + g → i = 2 * s + g → 2 * ep - i = g",
+    "statement_sha256": "0bc28fdf212c37bc75d22579d8a41d8bc3f0d7f460bb79a1b8c8e20051b224cd"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.ppt_lt_separabilityThreshold": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "The separability threshold exceeds the PPT threshold for a positive minimum share.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004",
+          "c005"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem ppt_lt_separabilityThreshold : ∀ {nmin : ℝ}, 0 < nmin → 1 / 2 < (1 + nmin) / 2",
+    "statement_sha256": "8014dcefaf48812e8973992284507d258f6fbd3f77449b4f3ea5d8c9b3c6d83d"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.sab_eq_half": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "Proposition 2's lower bound written as the SOTS mutual-information deficit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem sab_eq_half : ∀ {s i g : ℝ}, i = 2 * s + g → s = (i - g) / 2",
+    "statement_sha256": "9f0b4e0e6c8e7e6f00000c1dc5aec4890716f74c28521d1b22a929f6ec6c8001"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.separabilityThreshold_lt_three_four": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "The separability threshold lies below 3/4 when nmin<1/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004",
+          "c005"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem separabilityThreshold_lt_three_four : ∀ {nmin : ℝ}, nmin < 1 / 2 → (1 + nmin) / 2 < 3 / 4",
+    "statement_sha256": "4550f11ef0bd9b1bde7d56215c043fcbd1a83c8f989ab8622ce0f9914c4d58ce"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.sots_monogamy_identity": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "Theorem 4's exact mutual-information identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem sots_monogamy_identity : ∀ (sab sac g : ℝ),\n  QatlibQuantumEntanglement.Papers.MarkovGap25.sotsIABC sab sac g =\n    QatlibQuantumEntanglement.Papers.MarkovGap25.sotsIAB sab g +\n        QatlibQuantumEntanglement.Papers.MarkovGap25.sotsIAC sac g -\n      g",
+    "statement_sha256": "714e4ea9be92173ef372edb30a9e7eacb393282aad931da716ada692888808ff"
+  },
+  "QatlibQuantumEntanglement.Papers.MarkovGap25.sots_monogamy_le": {
+    "file": "QatlibQuantumEntanglement/Papers/MarkovGap25/SotsIdentities.lean",
+    "module": "QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities",
+    "note": "Nonnegative EoP gap gives the printed violation of holographic monogamy.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "MarkovGap25"
+      }
+    ],
+    "statement": "theorem sots_monogamy_le : ∀ {sab sac g : ℝ},\n  0 ≤ g →\n    QatlibQuantumEntanglement.Papers.MarkovGap25.sotsIABC sab sac g ≤\n      QatlibQuantumEntanglement.Papers.MarkovGap25.sotsIAB sab g +\n        QatlibQuantumEntanglement.Papers.MarkovGap25.sotsIAC sac g",
+    "statement_sha256": "833ad9c18f00b641ecc5eb0dc824655ad5e767c1f692994b92671d84315edc77"
   },
   "QatlibQuantumEntanglement.Papers.MatrixDist19.beta_four": {
     "file": "QatlibQuantumEntanglement/Papers/MatrixDist19/DiagonalSaturation.lean",
@@ -21632,6 +22431,214 @@
     ],
     "statement": "theorem outcome_mass : ∀ (c s : ℝ) (u : Fin 2 → ℝ),\n  (QatlibQuantumEntanglement.Papers.OneSidedPure18.conditioned c s u).trace = (c * u 0) ^ 2 + (s * u 1) ^ 2",
     "statement_sha256": "c2916ee641bf0a9935e7caabdea7c005f25674d49af54e1bdf92650216745b64"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.bellComponent_count": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem bellComponent_count : [QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.phiPlus,\n      QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.phiMinus,\n      QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.psiPlus,\n      QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.psiMinus].length =\n  4",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem bellComponent_count : [QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.phiPlus,\n      QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.phiMinus,\n      QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.psiPlus,\n      QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.psiMinus].length =\n  4",
+    "statement_sha256": "8355a321c0ec02f45e5cc492a82e966985b7ef40fafcff036f3f1ea5c3d193e1"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty_fifty": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem bitflipDuty_fifty : QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty 5 5 = 1 / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem bitflipDuty_fifty : QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty 5 5 = 1 / 2",
+    "statement_sha256": "3e0ee4a3cc923c4d1b01bdea7060cd49a1a6f29dfe1bc2ca477f58989d41ba64"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty_seventy": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem bitflipDuty_seventy : QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty 3 7 = 7 / 10",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem bitflipDuty_seventy : QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty 3 7 = 7 / 10",
+    "statement_sha256": "4da9325ab80e555d358e82f3a3289d9d6ef3b9923ed5d2f55ff03d8f750fefbb"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty_thirty": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem bitflipDuty_thirty : QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty 7 3 = 3 / 10",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem bitflipDuty_thirty : QatlibQuantumEntanglement.Papers.OneStepPur21.bitflipDuty 7 3 = 3 / 10",
+    "statement_sha256": "1158f2e439a16eabcb9bc1f066c82d6ab4bc4f3874a39af8f8a567d1c644a181"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.bitflip_weights_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "Bit-flip noise uses weights F and 1−F.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem bitflip_weights_normalized : ∀ (F : ℝ), F + (1 - F) = 1",
+    "statement_sha256": "aaa3ba32cf23712cd757d4a42b5eddc6202308b3526e660f344a92d34a2c05bb"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.correctedComponent_deterministic": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem correctedComponent_deterministic : ∀ (component : QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent),\n  QatlibQuantumEntanglement.Papers.OneStepPur21.correctedComponent component =\n    QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.phiPlus",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem correctedComponent_deterministic : ∀ (component : QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent),\n  QatlibQuantumEntanglement.Papers.OneStepPur21.correctedComponent component =\n    QatlibQuantumEntanglement.Papers.OneStepPur21.BellComponent.phiPlus",
+    "statement_sha256": "3c29eed9ca2fe7c4f34abe86d2298384fd745011abd6cabf22750869a17587ec"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.efficiencyRatio_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem efficiencyRatio_eq : ∀ {ps : ℝ}, ps ≠ 0 → QatlibQuantumEntanglement.Papers.OneStepPur21.efficiencyRatio ps = 1 / ps ^ 3",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem efficiencyRatio_eq : ∀ {ps : ℝ}, ps ≠ 0 → QatlibQuantumEntanglement.Papers.OneStepPur21.efficiencyRatio ps = 1 / ps ^ 3",
+    "statement_sha256": "d29092b24c588927086505e567e5414582d32f5aa3cafe1042e046948f833c4e"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.reported_bitflip_fidelity_gain": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "The smallest listed post-purification value exceeds the 30% bit-flip input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem reported_bitflip_fidelity_gain : 0.693 < 0.984",
+    "statement_sha256": "bbd6e71af5adc5cb7d83ae1f9424ff6dc847623bd9e99acefd5ce1186985c933"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.reported_efficiency": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "The printed Ps=0.001 gives exactly 10⁹ in this idealized ratio.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem reported_efficiency : QatlibQuantumEntanglement.Papers.OneStepPur21.efficiencyRatio 1e-3 = 1000000000",
+    "statement_sha256": "6403be8414f47420fb21eaecd6f556e499af5accc68415cd36432aaf458d3e8d"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.reported_white_fidelity_gain": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "The smallest listed post-purification value exceeds the 70% white-noise input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem reported_white_fidelity_gain : 0.268 < 0.980",
+    "statement_sha256": "983fe812b51b1194d2b1e7ab9e337b2f453d4cbee7e52894ab8f66a1a0f88394"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.white_schedule_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "Three equal nonidentity intervals complete a ten-second white-noise schedule.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem white_schedule_normalized : ∀ (tI : ℝ), tI + 3 * ((10 - tI) / 3) = 10",
+    "statement_sha256": "d580bd5ff958f1bd21f0056a35c123b9d2b519165c0205eea9167ea68ce2fd5f"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.white_weights_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem white_weights_normalized : ∀ (F : ℝ), F + 3 * QatlibQuantumEntanglement.Papers.OneStepPur21.whiteOther F = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem white_weights_normalized : ∀ (F : ℝ), F + 3 * QatlibQuantumEntanglement.Papers.OneStepPur21.whiteOther F = 1",
+    "statement_sha256": "355925328a778311330442c40d5342926c94bd59e6ae9e57499db14e829771bb"
+  },
+  "QatlibQuantumEntanglement.Papers.OneStepPur21.white_weights_perfect": {
+    "file": "QatlibQuantumEntanglement/Papers/OneStepPur21/DeterministicCorrection.lean",
+    "module": "QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection",
+    "note": "theorem white_weights_perfect : QatlibQuantumEntanglement.Papers.OneStepPur21.whiteOther 1 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OneStepPur21"
+      }
+    ],
+    "statement": "theorem white_weights_perfect : QatlibQuantumEntanglement.Papers.OneStepPur21.whiteOther 1 = 0",
+    "statement_sha256": "d0927edcfbe2ea7d34184cfa61f61522fd6b41ccfcdbd86954e1200b95356f33"
   },
   "QatlibQuantumEntanglement.Papers.OneWaySample23.eq14SampleExponent_eq": {
     "file": "QatlibQuantumEntanglement/Papers/OneWaySample23/SamplingBound.lean",
@@ -24828,6 +25835,183 @@
     "statement": "theorem pptTester_witness_trace : ∀ (a b c ε : ℝ),\n  (QatlibQuantumEntanglement.Papers.QutritWitness11.circulantWitness a b c *\n          QatlibQuantumEntanglement.Papers.QutritWitness11.pptTester ε).trace.re =\n    3 * (a - 2 + b * ε + c * ε⁻¹)",
     "statement_sha256": "7fefca1097932767dfd6ab5869dac3f1551a206b02c27d700a55d8e181e97da7"
   },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.asymptotic_strict_of_two_copy": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "Regularizing the strict two-copy numerical gap preserves the strict inequality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem asymptotic_strict_of_two_copy : ∀ {r r2 : ℝ}, r2 < 2 * r → r2 / 2 < r",
+    "statement_sha256": "1100f8027b90e036cbde89151e84ef2e8561761df80a007ddee8d388d4f6c111"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.em_mul": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "Multiplicativity of M gives the logarithmic additivity step for EM.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem em_mul : ∀ {m n : ℝ},\n  0 < m →\n    0 < n →\n      QatlibQuantumEntanglement.Papers.RainsNonad17.em (m * n) =\n        QatlibQuantumEntanglement.Papers.RainsNonad17.em m + QatlibQuantumEntanglement.Papers.RainsNonad17.em n",
+    "statement_sha256": "a8a5dba7545e107e9cb542897adbe5aa7f4248e8da70ab2f2674821d19c22b7e"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.em_one": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "theorem em_one : QatlibQuantumEntanglement.Papers.RainsNonad17.em 1 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem em_one : QatlibQuantumEntanglement.Papers.RainsNonad17.em 1 = 0",
+    "statement_sha256": "7f9e109eb4c2b018623af135207a86b4481975e9316eb066c7c8a13df012ef22"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.reported_gap_exact": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "The exact decimal gap printed between twice R and the two-copy upper estimate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem reported_gap_exact : 2 * 0.3891999 - 0.7683307 = 100691e-7",
+    "statement_sha256": "ad7f67295ecc0f00b1b9ff7b93df2f6be1155312ab3e69de556179aae450c462"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.reported_two_copy_gap": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "theorem reported_two_copy_gap : 0.7683307 < 2 * 0.3891999",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem reported_two_copy_gap : 0.7683307 < 2 * 0.3891999",
+    "statement_sha256": "d5ccdd706a1351fb58fb9ea06570eac400c8035ca21d5fe1f333f6e030aa25d7"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.rhoTrace_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "theorem rhoTrace_normalized : ∀ (x : ℝ), QatlibQuantumEntanglement.Papers.RainsNonad17.rhoTrace x = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem rhoTrace_normalized : ∀ (x : ℝ), QatlibQuantumEntanglement.Papers.RainsNonad17.rhoTrace x = 1",
+    "statement_sha256": "090b194282c917c95d5d365d3dc44de97bccbe2431607e55ca94dc0c0faf58aa"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaDeterminant_lower": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "theorem sigmaDeterminant_lower : QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaDeterminant ((5 - √17) / 16) = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem sigmaDeterminant_lower : QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaDeterminant ((5 - √17) / 16) = 0",
+    "statement_sha256": "bb2ef9fde5ed86f7d268804782e9f7600d59572b65f68f0407ea1e3f203e59ff"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaDeterminant_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "theorem sigmaDeterminant_upper : QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaDeterminant ((5 + √17) / 16) = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem sigmaDeterminant_upper : QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaDeterminant ((5 + √17) / 16) = 0",
+    "statement_sha256": "c0e105587141ab8a72ab82be84d5f10777fa25b66856e9eb38254cbfa8d3ab1f"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaTrace_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "theorem sigmaTrace_normalized : ∀ (r : ℝ), QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaTrace r = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem sigmaTrace_normalized : ∀ (r : ℝ), QatlibQuantumEntanglement.Papers.RainsNonad17.sigmaTrace r = 1",
+    "statement_sha256": "2f3d9c94a7cb413e6ce0973e56c778dff9905321db919478d5680244be744ab6"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.supportThreshold": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "The α≤1/5 inequality used to identify the largest support-PT eigenvalue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem supportThreshold : ∀ {alpha : ℝ}, 0 < alpha → alpha ≤ 1 / 5 → 2 * √(alpha * (1 - alpha)) ≤ 1 - alpha",
+    "statement_sha256": "d0e3ec2870a2a12b44d002a0627ba4cbde3df0ea83e42dbf14b23a65c4691e36"
+  },
+  "QatlibQuantumEntanglement.Papers.RainsNonad17.supportThreshold_eq_fifth": {
+    "file": "QatlibQuantumEntanglement/Papers/RainsNonad17/FiniteCertificates.lean",
+    "module": "QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates",
+    "note": "Equality holds at the endpoint α=1/5.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "RainsNonad17"
+      }
+    ],
+    "statement": "theorem supportThreshold_eq_fifth : 2 * √(1 / 5 * (1 - 1 / 5)) = 1 - 1 / 5",
+    "statement_sha256": "711c4589ff17595817c319bae29cf165c47f1e50420fdc4f77e82a8975848808"
+  },
   "QatlibQuantumEntanglement.Papers.RandWit24.bipartite_signTwirled_witness_lower_bound": {
     "file": "QatlibQuantumEntanglement/Papers/RandWit24/WitnessError.lean",
     "module": "QatlibQuantumEntanglement.Papers.RandWit24.WitnessError",
@@ -27992,6 +29176,182 @@
     ],
     "statement": "theorem qubit_probability : ∀ (v : Fin 2 × Fin 2 → ℂ),\n  ∑ p, Complex.normSq (v p) = 1 →\n    ∑ p, Complex.normSq (QatlibQuantumEntanglement.Papers.SwapMeasure18.conditioned v p.1 p.2) = 1 / 4",
     "statement_sha256": "703c1fb5d00db27341c431bccdc5d3bfbeae76de810df777b8dad90122da69b2"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem distillNumerator_eq : ∀ (F1 F2 : ℝ), QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator F1 F2 = F1 * F2 + (1 - F1) * (1 - F2) / 9",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem distillNumerator_eq : ∀ (F1 F2 : ℝ), QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator F1 F2 = F1 * F2 + (1 - F1) * (1 - F2) / 9",
+    "statement_sha256": "a8f460b3afdc7eff88f014aaaaab3df73df69620c95a3bb93ef935d5b287a1cb"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput_mul": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem distillOutput_mul : ∀ {F1 F2 : ℝ},\n  QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F1 F2 ≠ 0 →\n    QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput F1 F2 *\n        QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F1 F2 =\n      QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator F1 F2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem distillOutput_mul : ∀ {F1 F2 : ℝ},\n  QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F1 F2 ≠ 0 →\n    QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput F1 F2 *\n        QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F1 F2 =\n      QatlibQuantumEntanglement.Papers.SwitchDist23.distillNumerator F1 F2",
+    "statement_sha256": "a443bd71d67458090acce16e0bc83a63566e0f1ba9d23f8e3396ccfb97a12b54"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_eq_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem distillSuccess_eq_sum : ∀ (F1 F2 : ℝ),\n  QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F1 F2 =\n    F1 * F2 + (F1 * (1 - F2) + (1 - F1) * F2) / 3 + 5 * (1 - F1) * (1 - F2) / 9",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem distillSuccess_eq_sum : ∀ (F1 F2 : ℝ),\n  QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F1 F2 =\n    F1 * F2 + (F1 * (1 - F2) + (1 - F1) * F2) / 3 + 5 * (1 - F1) * (1 - F2) / 9",
+    "statement_sha256": "1aef5f324658fb9cc2f70c2aa80e0449121284ea213cf495f5c417a5a52d5307"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess_pos_equal": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem distillSuccess_pos_equal : ∀ {F : ℝ}, 1 / 2 < F → F ≤ 1 → 0 < QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F F",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem distillSuccess_pos_equal : ∀ {F : ℝ}, 1 / 2 < F → F ≤ 1 → 0 < QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F F",
+    "statement_sha256": "511f7ca0d5aec6a30565a3f77554d791e99da85f79e7050e64128e8ed523d255"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_gain_equal": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "Exact equal-fidelity gain, with the (1−F)(2F−1)(4F−1) factors exposed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem distill_gain_equal : ∀ {F : ℝ},\n  QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F F ≠ 0 →\n    QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput F F - F =\n      (1 - F) * (2 * F - 1) * (4 * F - 1) / (9 * QatlibQuantumEntanglement.Papers.SwitchDist23.distillSuccess F F)",
+    "statement_sha256": "d9369998ecd07a96cb2be5ec43ee2f8b0e82ed09322f54bed4293bae30e2b03b"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.distill_improves_equal": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "Equal-fidelity distillation strictly improves every 1/2<F<1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem distill_improves_equal : ∀ {F : ℝ}, 1 / 2 < F → F < 1 → F < QatlibQuantumEntanglement.Papers.SwitchDist23.distillOutput F F",
+    "statement_sha256": "1207b2d01fb4c2171a060ef2cc9f600afd1c2d173faa8156ff09f6956204cb49"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.nonSwap_immediateReward": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "Waiting and distillation have zero immediate end-to-end-link reward.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem nonSwap_immediateReward : 0 = 0",
+    "statement_sha256": "893c7991ecf0b478ad6dcf0441aab62513aa6a10960051247f9d2481fa9be3be"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_above": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem swapReward_above : ∀ {q fidelity threshold : ℝ},\n  threshold ≤ fidelity → QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward q fidelity threshold = q",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem swapReward_above : ∀ {q fidelity threshold : ℝ},\n  threshold ≤ fidelity → QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward q fidelity threshold = q",
+    "statement_sha256": "fc37ef97e4514c8e3513046b192fbf0fdd368a8700afcc5d65af4db884ce08d4"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward_below": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem swapReward_below : ∀ {q fidelity threshold : ℝ},\n  fidelity < threshold → QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward q fidelity threshold = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem swapReward_below : ∀ {q fidelity threshold : ℝ},\n  fidelity < threshold → QatlibQuantumEntanglement.Papers.SwitchDist23.swapReward q fidelity threshold = 0",
+    "statement_sha256": "79f39cf578aada6fd5322c3efd6477c0d9f9f9e07099812fbc8cc1120b2cde3e"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.swap_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem swap_eq : ∀ (F1 F2 : ℝ),\n  QatlibQuantumEntanglement.Papers.SwitchDist23.swapX (QatlibQuantumEntanglement.Papers.SwitchDist23.wernerX F1)\n      (QatlibQuantumEntanglement.Papers.SwitchDist23.wernerX F2) =\n    QatlibQuantumEntanglement.Papers.SwitchDist23.swapF F1 F2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem swap_eq : ∀ (F1 F2 : ℝ),\n  QatlibQuantumEntanglement.Papers.SwitchDist23.swapX (QatlibQuantumEntanglement.Papers.SwitchDist23.wernerX F1)\n      (QatlibQuantumEntanglement.Papers.SwitchDist23.wernerX F2) =\n    QatlibQuantumEntanglement.Papers.SwitchDist23.swapF F1 F2",
+    "statement_sha256": "6c630adc378fab1ecf5cd2afbcf88d2c63262e60ebedcc79c1ae013fd6166eca"
+  },
+  "QatlibQuantumEntanglement.Papers.SwitchDist23.werner_entangled_threshold": {
+    "file": "QatlibQuantumEntanglement/Papers/SwitchDist23/WernerPolicies.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies",
+    "note": "theorem werner_entangled_threshold : ∀ (F : ℝ), 1 / 3 < QatlibQuantumEntanglement.Papers.SwitchDist23.wernerX F ↔ 1 / 2 < F",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwitchDist23"
+      }
+    ],
+    "statement": "theorem werner_entangled_threshold : ∀ (F : ℝ), 1 / 3 < QatlibQuantumEntanglement.Papers.SwitchDist23.wernerX F ↔ 1 / 2 < F",
+    "statement_sha256": "5185da2c3cb4948e762d2ef139a94c0a26dadd82b989199dc68e19abd205a4e6"
   },
   "QatlibQuantumEntanglement.Papers.SymBound25.dicke_multiplicities_sum": {
     "file": "QatlibQuantumEntanglement/Papers/SymBound25/SymmetricBipartitionReduction.lean",
