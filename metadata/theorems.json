@@ -6544,6 +6544,134 @@
     "statement": "theorem posSemidef_of_trace_purity : ∀ {I : Type u_1} [inst : Fintype I] [DecidableEq I] {Y : Matrix I I ℂ},\n  Y.IsHermitian → 0 ≤ Y.trace.re → (↑(Fintype.card I) - 1) * (Y * Y).trace.re ≤ Y.trace.re ^ 2 → Y.PosSemidef",
     "statement_sha256": "e541291bb0615c127bf1d2b25436a1bd6ab2f30594459fadc552891894a5d200"
   },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.asymmetric_dimensions": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "The asymmetric construction has 23 UBB states and a four-dimensional GES.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem asymmetric_dimensions : QatlibQuantumEntanglement.Papers.AllBipDistill18.asymmetricUbbCount = 23 ∧\n  QatlibQuantumEntanglement.Papers.AllBipDistill18.asymmetricGesDimension = 4",
+    "statement_sha256": "ec308b71a8d9ada596e1adeef4fc65a6a244488d16918f6c5a42f94f41623548"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.ces_dimension": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "The original completely entangled subspace has dimension eight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem ces_dimension : 27 - 19 = 8",
+    "statement_sha256": "5675c35432c0cfab8266283b20a40d88a404d096ff54833abe0bebba358cefad"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "The d=5 symmetric construction leaves a ten-dimensional GES.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem dimension_five_ges : 5 ^ 3 - (109 + 2 * 3) = 10",
+    "statement_sha256": "1bd858ae3b39e98db42470819e682cd127d39b5bbbc3a9ee46f22a66ef762c5f"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges_le_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "The d=5 symmetric GES satisfies the printed upper bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem dimension_five_ges_le_upper : 10 ≤ QatlibQuantumEntanglement.Papers.AllBipDistill18.bidistillableUpper 5",
+    "statement_sha256": "19bbba93d59c5ab439b8cd9d71002a5a771325268004c0cb4291d8b445ece9a1"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.marginalDistillable_of_marginals": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "Marginal ranks bounded below by `n+1` imply the rank criterion.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem marginalDistillable_of_marginals : ∀ {n rankA rankB : ℕ},\n  n + 1 ≤ rankA → n + 1 ≤ rankB → QatlibQuantumEntanglement.Papers.AllBipDistill18.marginalDistillable n rankA rankB",
+    "statement_sha256": "a4c5fdb574f9c1b7f30030d2f7945d666d0554c2285b318a6e63e0e0ecee2e21"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.normalizedProjector_trace": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "A normalized finite-rank projector has trace one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem normalizedProjector_trace : ∀ {rank : ℕ}, 0 < rank → ↑rank * (1 / ↑rank) = 1",
+    "statement_sha256": "b4adaffc6049de7bff9cf8fcd1a68f95f38a53d973715da86a781cee1a98ac0a"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_dimensions": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "The symmetric construction has 22 UBB states and a five-dimensional GES.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem symmetric_dimensions : QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetricUbbCount = 22 ∧\n  QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetricGesDimension = 5",
+    "statement_sha256": "30c742ba628b62acaeec4e97b742c01288b72ec7f1eca45e3b031d5e509e7006"
+  },
+  "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_ges_le_upper": {
+    "file": "QatlibQuantumEntanglement/Papers/AllBipDistill18/PositiveRank.lean",
+    "module": "QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank",
+    "note": "The three-qutrit symmetric GES satisfies the printed upper bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AllBipDistill18"
+      }
+    ],
+    "statement": "theorem symmetric_ges_le_upper : QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetricGesDimension ≤\n  QatlibQuantumEntanglement.Papers.AllBipDistill18.bidistillableUpper 3",
+    "statement_sha256": "149461eecdfa0bc069ba3e0b83f3c77ff68dbbf79dae5fc1c0bff67df6134fa7"
+  },
   "QatlibQuantumEntanglement.Papers.AllIncompat23.scaled_score_abs_le_two": {
     "file": "QatlibQuantumEntanglement/Papers/AllIncompat23/BilateralSharpness.lean",
     "module": "QatlibQuantumEntanglement.Papers.AllIncompat23.BilateralSharpness",
@@ -11324,6 +11452,86 @@
     "statement": "theorem tsirelson_of_bias_disk : ∀ (E : Bool → Bool → ℝ),\n  QatlibQuantumEntanglement.Papers.DataTsirel11.firstBias E ^ 2 +\n        QatlibQuantumEntanglement.Papers.DataTsirel11.secondBias E ^ 2 ≤\n      1 →\n    |E false false + E false true + E true false - E true true| ≤ 2 * √2",
     "statement_sha256": "0f1898910e1b3948c919953565f0e932d9a3f217efa1bbf6779a51fc921f5194"
   },
+  "QatlibQuantumEntanglement.Papers.DeGauss13.balanced_mixture_normalized": {
+    "file": "QatlibQuantumEntanglement/Papers/DeGauss13/ShiftedThermal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DeGauss13.ShiftedThermal",
+    "note": "The balanced-mixture weights are normalized.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DeGauss13"
+      }
+    ],
+    "statement": "theorem balanced_mixture_normalized : 1 / 2 + (1 - 1 / 2) = 1",
+    "statement_sha256": "c7fabf45cc2154cc5fa28c99f04a42efcf4ac6229bb83f9987bcd3064aef65ea"
+  },
+  "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/DeGauss13/ShiftedThermal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DeGauss13.ShiftedThermal",
+    "note": "Shifted-thermal weights are positive for positive thermal mean.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DeGauss13"
+      }
+    ],
+    "statement": "theorem shiftedThermalWeight_pos : ∀ {nbar : ℝ}, 0 < nbar → ∀ (n : ℕ), 0 < QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight nbar n",
+    "statement_sha256": "8ae4ea045ac309e6c4ab3ce213a2f26d479001c5b85eda22353c4a69949ba036"
+  },
+  "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_succ": {
+    "file": "QatlibQuantumEntanglement/Papers/DeGauss13/ShiftedThermal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DeGauss13.ShiftedThermal",
+    "note": "Successive shifted-thermal weights differ by the thermal ratio.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DeGauss13"
+      }
+    ],
+    "statement": "theorem shiftedThermalWeight_succ : ∀ {nbar : ℝ},\n  0 < nbar →\n    ∀ (n : ℕ),\n      QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight nbar (n + 1) =\n        QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight nbar n * (nbar / (nbar + 1))",
+    "statement_sha256": "20e4dd07f85d76b7db9407130c37a6e1b5bcba1a314185f8e4c0574d5f0cb571"
+  },
+  "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermal_hankelDet": {
+    "file": "QatlibQuantumEntanglement/Papers/DeGauss13/ShiftedThermal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DeGauss13.ShiftedThermal",
+    "note": "The shifted geometric distribution saturates the leading Hankel-minor inequality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DeGauss13"
+      }
+    ],
+    "statement": "theorem shiftedThermal_hankelDet : ∀ {nbar : ℝ},\n  0 < nbar →\n    QatlibQuantumEntanglement.Papers.DeGauss13.hankelDet\n        (QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight nbar 0)\n        (QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight nbar 1)\n        (QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight nbar 2) =\n      0",
+    "statement_sha256": "3668bca014d2a8eee6c38fe1bbff4d87c1ca11866c0443682db71ad3eee3d3ee"
+  },
+  "QatlibQuantumEntanglement.Papers.DeGauss13.smallSqueezing_bounds": {
+    "file": "QatlibQuantumEntanglement/Papers/DeGauss13/ShiftedThermal.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DeGauss13.ShiftedThermal",
+    "note": "Small squeezing is nonzero and has squared magnitude at most `1e-6`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DeGauss13"
+      }
+    ],
+    "statement": "theorem smallSqueezing_bounds : ∀ {omega : ℝ}, QatlibQuantumEntanglement.Papers.DeGauss13.smallSqueezing omega → omega ≠ 0 ∧ omega ^ 2 ≤ 1e-6",
+    "statement_sha256": "df37402e40d183e26f117cd1b8e65bc7a48e001a30293f1af1d5920defbcce10"
+  },
   "QatlibQuantumEntanglement.Papers.DensityShift11.density_shift_detects_iff": {
     "file": "QatlibQuantumEntanglement/Papers/DensityShift11/ShiftedDensity.lean",
     "module": "QatlibQuantumEntanglement.Papers.DensityShift11.ShiftedDensity",
@@ -11355,6 +11563,104 @@
     ],
     "statement": "theorem exists_density_shift : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] [Nonempty I] {W : Matrix I I ℂ},\n  W.IsHermitian → ∃ ρ c scale, ρ.PosSemidef ∧ ρ.trace = 1 ∧ 0 ≤ c ∧ 0 < scale ∧ ρ - ↑c • 1 = ↑scale • W",
     "statement_sha256": "3b7a6560e9c40d6140d1e90673135121e2375556f47c25ef0995f9820cdc8ae3"
+  },
+  "QatlibQuantumEntanglement.Papers.DephWerner17.complete_dephasing_thresholds": {
+    "file": "QatlibQuantumEntanglement/Papers/DephWerner17/DephasedSpectrum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum",
+    "note": "In the complete-dephasing limit, both thresholds approach one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DephWerner17"
+      }
+    ],
+    "statement": "theorem complete_dephasing_thresholds : QatlibQuantumEntanglement.Papers.DephWerner17.qutritQpThreshold 0 = 1 ∧\n  QatlibQuantumEntanglement.Papers.DephWerner17.qutritPptThreshold 0 0 = 1",
+    "statement_sha256": "9fe44cbcf599267426d553e169efc4d5e987bee6ce1671f52de93542aadc0868"
+  },
+  "QatlibQuantumEntanglement.Papers.DephWerner17.no_dephasing_thresholds": {
+    "file": "QatlibQuantumEntanglement/Papers/DephWerner17/DephasedSpectrum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum",
+    "note": "Without dephasing, the qutrit QP and PT thresholds coincide at one third.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DephWerner17"
+      }
+    ],
+    "statement": "theorem no_dephasing_thresholds : QatlibQuantumEntanglement.Papers.DephWerner17.qutritQpThreshold 1 = 1 / 3 ∧\n  QatlibQuantumEntanglement.Papers.DephWerner17.qutritPptThreshold 1 1 = 1 / 3",
+    "statement_sha256": "fa0a6ab725f3f5be0b09bf8ad80e8d88ae594e347fa15a251d84a639ae441d11"
+  },
+  "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/DephWerner17/DephasedSpectrum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum",
+    "note": "The qubit eigenvalue factors through its printed threshold.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "DephWerner17"
+      }
+    ],
+    "statement": "theorem qubitScaledEigenvalue_eq : ∀ (alpha lambda : ℝ),\n  QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue alpha lambda =\n    (1 + |lambda|) * (QatlibQuantumEntanglement.Papers.DephWerner17.qubitThreshold lambda - alpha)",
+    "statement_sha256": "9df5e9abb2c492ebcdd5d701bd63655da7b8067e6717bdb36e499b45e9260afb"
+  },
+  "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_neg": {
+    "file": "QatlibQuantumEntanglement/Papers/DephWerner17/DephasedSpectrum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum",
+    "note": "Above the qubit threshold, the scaled partial-transpose eigenvalue is negative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "DephWerner17"
+      }
+    ],
+    "statement": "theorem qubitScaledEigenvalue_neg : ∀ {alpha lambda : ℝ},\n  QatlibQuantumEntanglement.Papers.DephWerner17.qubitThreshold lambda < alpha →\n    QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue alpha lambda < 0",
+    "statement_sha256": "523a91b5605010941ad64406fb7e6f1e5f319fadac6f8b171bacdcc700a15bb7"
+  },
+  "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/DephWerner17/DephasedSpectrum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum",
+    "note": "The qutrit lower eigenvalue factors through its printed threshold.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DephWerner17"
+      }
+    ],
+    "statement": "theorem qutritScaledEigenvalue_eq : ∀ (alpha lambda01 lambda02 : ℝ),\n  QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue alpha lambda01 lambda02 =\n    (2 + |lambda02| + √(8 * |lambda01| ^ 2 + |lambda02| ^ 2)) *\n      (QatlibQuantumEntanglement.Papers.DephWerner17.qutritPptThreshold lambda01 lambda02 - alpha)",
+    "statement_sha256": "36f7f98bbecebfa4565b74ae579dff5adb3bc6af84b25931ab601172da2b6327"
+  },
+  "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_neg": {
+    "file": "QatlibQuantumEntanglement/Papers/DephWerner17/DephasedSpectrum.lean",
+    "module": "QatlibQuantumEntanglement.Papers.DephWerner17.DephasedSpectrum",
+    "note": "Above the qutrit PT threshold, the scaled lower eigenvalue is negative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DephWerner17"
+      }
+    ],
+    "statement": "theorem qutritScaledEigenvalue_neg : ∀ {alpha lambda01 lambda02 : ℝ},\n  QatlibQuantumEntanglement.Papers.DephWerner17.qutritPptThreshold lambda01 lambda02 < alpha →\n    QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue alpha lambda01 lambda02 < 0",
+    "statement_sha256": "c879bf1ba72de416b4b6f04008c0d8b7df65bcff38d6ae77b57979fac5cb3aeb"
   },
   "QatlibQuantumEntanglement.Papers.DesignTsirel13.optimal_among_vectors": {
     "file": "QatlibQuantumEntanglement/Papers/DesignTsirel13/SingularSpaceAttainment.lean",
@@ -15007,6 +15313,102 @@
     "statement": "theorem homogeneous_eq : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] (c M : ℝ) (α : I → ℝ) (β : J → ℝ)\n  (γ : I → J → ℝ) (a₀ b₀ : ℝ) (a : I → ℝ) (b : J → ℝ),\n  a₀ * a₀ = 1 →\n    b₀ * b₀ = 1 →\n      QatlibQuantumEntanglement.Papers.HomogBell11.homogeneous c M α β γ a₀ b₀ a b =\n        a₀ * b₀ *\n          ((QatlibQuantumEntanglement.Papers.HomogBell11.affine c α β γ (fun i => a₀ * a i) fun j => b₀ * b j) - M / 2)",
     "statement_sha256": "2edb7db4a9afb44e2a7ee3dab87a5502631a6b3c3bd6a5aba684eac694000848"
   },
+  "QatlibQuantumEntanglement.Papers.HyperDistill23.auxiliaryOutput_improves": {
+    "file": "QatlibQuantumEntanglement/Papers/HyperDistill23/FrequencyControlledGate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate",
+    "note": "The shared auxiliary formula improves fidelity above one-half auxiliary fidelity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "HyperDistill23"
+      }
+    ],
+    "statement": "theorem auxiliaryOutput_improves : ∀ {Fp Fa : ℝ},\n  0 < Fp → Fp < 1 → 1 / 2 < Fa → Fa < 1 → Fp < QatlibQuantumEntanglement.Papers.HyperDistill23.auxiliaryOutput Fp Fa",
+    "statement_sha256": "f6476c37bbf8754f794ed5c9a0b4823163d1129d312c7b2a1b101ddd81d03375"
+  },
+  "QatlibQuantumEntanglement.Papers.HyperDistill23.convertedScenario1_unit": {
+    "file": "QatlibQuantumEntanglement/Papers/HyperDistill23/FrequencyControlledGate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate",
+    "note": "Unit conversion efficiency recovers the ideal Scenario-1 output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "HyperDistill23"
+      }
+    ],
+    "statement": "theorem convertedScenario1_unit : ∀ (Fp Ff : ℝ), 0 < Fp → QatlibQuantumEntanglement.Papers.HyperDistill23.convertedScenario1 Fp Ff 1 = Ff",
+    "statement_sha256": "1b04aea1393f8807b25671f3fb90aad9c5fdc4ce2dbd47c408dc80db5297aba3"
+  },
+  "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario2_at_one": {
+    "file": "QatlibQuantumEntanglement/Papers/HyperDistill23/FrequencyControlledGate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate",
+    "note": "Scenario-2 has the same output as the long-distance accepted numerator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "HyperDistill23"
+      }
+    ],
+    "statement": "theorem scenario2_at_one : ∀ (Ff : ℝ), QatlibQuantumEntanglement.Papers.HyperDistill23.scenario2Output 1 Ff = Ff",
+    "statement_sha256": "377ce8134ef5c696f7eb8f629062f9d8384819dcadc06da3c072601167a93119"
+  },
+  "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_weights_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/HyperDistill23/FrequencyControlledGate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate",
+    "note": "Scenario-3 accepted target and alternate weights normalize to one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HyperDistill23"
+      }
+    ],
+    "statement": "theorem scenario3_weights_sum : ∀ {Fp Ff A : ℝ},\n  0 < Fp →\n    0 ≤ A →\n      QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3Output Fp Ff A +\n          (Fp * (1 - Ff) + A * Ff) / QatlibQuantumEntanglement.Papers.HyperDistill23.scenarioYield Fp A =\n        1",
+    "statement_sha256": "2514e5d8024468c1f0e54785210e835e2cdb74a534615ebf145995216be460b4"
+  },
+  "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_zero_A": {
+    "file": "QatlibQuantumEntanglement/Papers/HyperDistill23/FrequencyControlledGate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate",
+    "note": "Scenario 1 is the `A=0` branch and returns frequency fidelity exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "HyperDistill23"
+      }
+    ],
+    "statement": "theorem scenario3_zero_A : ∀ (Fp Ff : ℝ), 0 < Fp → QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3Output Fp Ff 0 = Ff",
+    "statement_sha256": "20b83623c95a5580cc2dc4a9dd1565022a1881034594986717a2eeef9468736f"
+  },
+  "QatlibQuantumEntanglement.Papers.HyperDistill23.scenarioYield_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/HyperDistill23/FrequencyControlledGate.lean",
+    "module": "QatlibQuantumEntanglement.Papers.HyperDistill23.FrequencyControlledGate",
+    "note": "Positive polarization weight and nonnegative PF weight give positive yield.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HyperDistill23"
+      }
+    ],
+    "statement": "theorem scenarioYield_pos : ∀ {Fp A : ℝ}, 0 < Fp → 0 ≤ A → 0 < QatlibQuantumEntanglement.Papers.HyperDistill23.scenarioYield Fp A",
+    "statement_sha256": "c5eeee6fd72e5de2b9302fabafeb313d740a6b3f2d4a65ff7def1e46882de8cd"
+  },
   "QatlibQuantumEntanglement.Papers.IncompatLhv15.born_noisy_left_eq": {
     "file": "QatlibQuantumEntanglement/Papers/IncompatLhv15/ParentMeasurement.lean",
     "module": "QatlibQuantumEntanglement.Papers.IncompatLhv15.ParentMeasurement",
@@ -15963,6 +16365,102 @@
     ],
     "statement": "theorem weighted_bound : ∀ {S : Type u_1} {I : Type u_2} [inst : Fintype S] [inst_1 : Fintype I] (q : S → ℝ) (w : I → ℝ) (holds : S → I → Bool)\n  (m : ℝ),\n  (∀ (s : S), 0 ≤ q s) →\n    ∑ s, q s = 1 →\n      (∀ (i : I), 0 ≤ w i) →\n        (∀ (s : S), ∃ i, holds s i = false ∧ m ≤ w i) →\n          (∑ i, w i * QatlibQuantumEntanglement.Papers.LogicalBell12.probability q fun s => holds s i) ≤ ∑ i, w i - m",
     "statement_sha256": "47cf6e2456b0c2732029f662afb9e1c885120c2d357549f7684ac3791fb1f2e0"
+  },
+  "QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance_pos": {
+    "file": "QatlibQuantumEntanglement/Papers/LongDistPur21/LongDistanceBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch",
+    "note": "Acceptance is positive for two input fidelities strictly between zero and one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LongDistPur21"
+      }
+    ],
+    "statement": "theorem acceptance_pos : ∀ {F1 F2 : ℝ}, 0 < F1 → F1 < 1 → 0 < F2 → F2 < 1 → 0 < QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance F1 F2",
+    "statement_sha256": "a13cb63e33450ec2c1212f158c248d4fd9d3f9e2f43d22461814e149bb8f3b7f"
+  },
+  "QatlibQuantumEntanglement.Papers.LongDistPur21.accepted_weights_sum": {
+    "file": "QatlibQuantumEntanglement/Papers/LongDistPur21/LongDistanceBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch",
+    "note": "Accepted target and alternate weights normalize to one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LongDistPur21"
+      }
+    ],
+    "statement": "theorem accepted_weights_sum : ∀ {F1 F2 : ℝ},\n  0 < F1 →\n    F1 < 1 →\n      0 < F2 →\n        F2 < 1 →\n          QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity F1 F2 +\n              (1 - F1) * (1 - F2) / QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance F1 F2 =\n            1",
+    "statement_sha256": "f1d0e9d7eca507acbe3eb0f24fe74549dca53346d077651372c795bcdda92198"
+  },
+  "QatlibQuantumEntanglement.Papers.LongDistPur21.efficiencyRatio_mul_factors": {
+    "file": "QatlibQuantumEntanglement/Papers/LongDistPur21/LongDistanceBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch",
+    "note": "The efficiency ratio undoes the source and transmission factors exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "LongDistPur21"
+      }
+    ],
+    "statement": "theorem efficiencyRatio_mul_factors : ∀ {Ps eta : ℝ},\n  Ps ≠ 0 → eta ≠ 0 → QatlibQuantumEntanglement.Papers.LongDistPur21.efficiencyRatio Ps eta * (Ps * eta) = 4",
+    "statement_sha256": "5dbfc757f5f3fc893408a41b04e418c4c63f33e83ea7966fcd93cb03f8c95143"
+  },
+  "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_left": {
+    "file": "QatlibQuantumEntanglement/Papers/LongDistPur21/LongDistanceBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch",
+    "note": "The output fidelity exceeds the first input in the stated interior regime.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LongDistPur21"
+      }
+    ],
+    "statement": "theorem outputFidelity_gt_left : ∀ {F1 F2 : ℝ},\n  0 < F1 → F1 < 1 → 1 / 2 < F2 → F2 < 1 → F1 < QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity F1 F2",
+    "statement_sha256": "0f66d0984898ac2eb5208d5b0fa499b45c5c7ed7be196c80681cd65729462542"
+  },
+  "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_right": {
+    "file": "QatlibQuantumEntanglement/Papers/LongDistPur21/LongDistanceBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch",
+    "note": "The output fidelity exceeds the second input in the stated interior regime.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LongDistPur21"
+      }
+    ],
+    "statement": "theorem outputFidelity_gt_right : ∀ {F1 F2 : ℝ},\n  1 / 2 < F1 → F1 < 1 → 0 < F2 → F2 < 1 → F2 < QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity F1 F2",
+    "statement_sha256": "685f595791c3f8016699ce94e39f0026e6b9034df647a99e1f9d0951ff7898fd"
+  },
+  "QatlibQuantumEntanglement.Papers.LongDistPur21.printed_total_efficiency_factor": {
+    "file": "QatlibQuantumEntanglement/Papers/LongDistPur21/LongDistanceBranch.lean",
+    "module": "QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch",
+    "note": "The printed source factor and ideal factor give the total efficiency estimate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "LongDistPur21"
+      }
+    ],
+    "statement": "theorem printed_total_efficiency_factor : 4 * (1.65 * 10 ^ 3) = 6.6 * 10 ^ 3",
+    "statement_sha256": "1b840ae4f7efbe298d32e22f884e383352c9f423c1241ab92ad6ece2f54891bc"
   },
   "QatlibQuantumEntanglement.Papers.MacroBell19.covariance_identical_pairs": {
     "file": "QatlibQuantumEntanglement/Papers/MacroBell19/FiniteCovariances.lean",
@@ -24399,6 +24897,73 @@
     "statement": "theorem product_abs_le : ∀ (a a' b b' : ℝ),\n  a ^ 2 + a' ^ 2 ≤ 1 →\n    b ^ 2 + b' ^ 2 ≤ 1 → |QatlibQuantumEntanglement.Papers.StrengthBell09.productScore a a' b b'| ≤ √2",
     "statement_sha256": "18d6860fb9298b05b3da669c78af24886a2e67c265215cede397c29961bcb7af"
   },
+  "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_node": {
+    "file": "QatlibQuantumEntanglement/Papers/SuperTele05/TeleportationBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SuperTele05.TeleportationBound",
+    "note": "Adding one node adds exactly one singlet to a nonempty uniform chain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "SuperTele05"
+      }
+    ],
+    "statement": "theorem chainSinglets_add_node : ∀ {nodes : ℕ},\n  0 < nodes →\n    QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets (nodes + 1) =\n      QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets nodes + 1",
+    "statement_sha256": "fb8fc0acd7996fa512b47746767c38cde5afb05158649fc88ce431f7bb616d2d"
+  },
+  "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_one": {
+    "file": "QatlibQuantumEntanglement/Papers/SuperTele05/TeleportationBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SuperTele05.TeleportationBound",
+    "note": "A nonempty chain has one fewer singlet than nodes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "SuperTele05"
+      }
+    ],
+    "statement": "theorem chainSinglets_add_one : ∀ {nodes : ℕ}, 0 < nodes → QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets nodes + 1 = nodes",
+    "statement_sha256": "3a39c9e5a23237db8d4b0cdefe48f5cb0ea623c440529f28e009f5ae60f7b951"
+  },
+  "QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply_involution": {
+    "file": "QatlibQuantumEntanglement/Papers/SuperTele05/TeleportationBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SuperTele05.TeleportationBound",
+    "note": "Applying the same Pauli label twice restores the original label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperTele05"
+      }
+    ],
+    "statement": "theorem pauliApply_involution : ∀ (x state : ZMod 2 × ZMod 2),\n  QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply x\n      (QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply x state) =\n    state",
+    "statement_sha256": "9dcf6b18c5aa1b31011beef8f0c2fc681779c7814ba8e4f34a16b38fc55a8581"
+  },
+  "QatlibQuantumEntanglement.Papers.SuperTele05.superactivation_nodes": {
+    "file": "QatlibQuantumEntanglement/Papers/SuperTele05/TeleportationBound.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SuperTele05.TeleportationBound",
+    "note": "The seven-singlet construction has eight nodes before ABE replacements.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "SuperTele05"
+      }
+    ],
+    "statement": "theorem superactivation_nodes : QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets 8 =\n  QatlibQuantumEntanglement.Papers.SuperTele05.superactivationSinglets",
+    "statement_sha256": "b35718e89d43b5d7c8f4eaf1fca273682dba76023f04c078b62e1cddf66eaef8"
+  },
   "QatlibQuantumEntanglement.Papers.SuperWitness16.expectation_le_of_finer_of_neg": {
     "file": "QatlibQuantumEntanglement/Papers/SuperWitness16/FinerStates.lean",
     "module": "QatlibQuantumEntanglement.Papers.SuperWitness16.FinerStates",
@@ -25020,6 +25585,89 @@
     ],
     "statement": "theorem trace_same_observable_eq_quadratic : ∀ {ι : Type u_1} [inst : Fintype ι] (ρ : Matrix (ι × ι) (ι × ι) ℂ),\n  (∀ (p q : ι × ι), ρ p.swap q = ρ p q) →\n    ∀ (A : Matrix ι ι ℂ),\n      A.IsHermitian →\n        have v := fun p => A p.2 p.1;\n        (ρ * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A A).trace =\n          star v ⬝ᵥ (QatlibQuantumEntanglement.Papers.SymWit09.partialTransposeFirst ρ).mulVec v",
     "statement_sha256": "7e307958abfbf07d65a2e146fc68c95f7e93f957e507f733349bc838f28c1428"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricCost07.cloneEntropyUpper_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricCost07/SchmidtTruncation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation",
+    "note": "The cloning entropy upper bound is nonnegative for nonnegative input entropy.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "SymmetricCost07"
+      }
+    ],
+    "statement": "theorem cloneEntropyUpper_nonneg : ∀ (m : ℕ) {H : ℝ}, 0 ≤ H → 0 ≤ QatlibQuantumEntanglement.Papers.SymmetricCost07.cloneEntropyUpper m H",
+    "statement_sha256": "3f9644bfe014b417d4e07aa74c872abfd3977dc2c9cc2ad3d037ccbe31045880"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricCost07.degeneracyCombine_div": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricCost07/SchmidtTruncation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation",
+    "note": "Degeneracy-weighted reduced coefficients recover the block weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SymmetricCost07"
+      }
+    ],
+    "statement": "theorem degeneracyCombine_div : ∀ {dimU : ℕ},\n  0 < dimU → ∀ (b : ℝ), QatlibQuantumEntanglement.Papers.SymmetricCost07.degeneracyCombine dimU (b / ↑dimU) = b",
+    "statement_sha256": "efa9fec7e55cf484e4106ab61e529986e2e1f78dd7979f2d3906e6223a8bc90d"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricCost07.schmidtTruncation_partition": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricCost07/SchmidtTruncation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation",
+    "note": "Accepted Schmidt-rank prefix and discarded suffix partition the total rank.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "SymmetricCost07"
+      }
+    ],
+    "statement": "theorem schmidtTruncation_partition : ∀ (D K : ℕ), min D K + (D - K) = D",
+    "statement_sha256": "a32f6c9217fbbab872b951a395fb6d23aeff869947ebe248add4c0f7cb3d4bc1"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_eq": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricCost07/SchmidtTruncation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation",
+    "note": "The two cutoff factors simplify to the printed exponentially small tail.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "SymmetricCost07"
+      }
+    ],
+    "statement": "theorem spectralTail_eq : ∀ (n R gamma : ℕ), QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail n R gamma = 2 ^ (-(↑n * ↑gamma))",
+    "statement_sha256": "5150407794580d168bae4c63c4f21ccee260ad769a2c25dfc192d2fca4e1d5cf"
+  },
+  "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_nonneg": {
+    "file": "QatlibQuantumEntanglement/Papers/SymmetricCost07/SchmidtTruncation.lean",
+    "module": "QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation",
+    "note": "The finite tail budget is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "SymmetricCost07"
+      }
+    ],
+    "statement": "theorem spectralTail_nonneg : ∀ (n R gamma : ℕ), 0 ≤ QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail n R gamma",
+    "statement_sha256": "d6f2788cd459759a27803a03228cbb83c25bda92d69ef434b778a664fe077af8"
   },
   "QatlibQuantumEntanglement.Papers.SymmetricLhs19.even_bell_coherence": {
     "file": "QatlibQuantumEntanglement/Papers/SymmetricLhs19/SymmetricCoherenceBound.lean",

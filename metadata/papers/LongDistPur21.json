@@ -1,0 +1,227 @@
+{
+  "authors": [
+    "Xiao-Min Hu",
+    "Cen-Xiao Huang",
+    "Yu-Bo Sheng",
+    "Lan Zhou",
+    "Bi-Heng Liu",
+    "Yu Guo",
+    "Chao Zhang",
+    "Wen-Bo Xing",
+    "Yun-Feng Huang",
+    "Chuan-Feng Li",
+    "Guang-Can Guo"
+  ],
+  "year": "2021",
+  "cite_key": "Hu2021LongDistancePurification",
+  "summary": "One-pair polarization-spatial hyperentanglement purification over 11 km, with QKD and efficiency analysis.",
+  "id": "LongDistPur21",
+  "title": "Long-distance entanglement purification for quantum communication",
+  "arxiv_id": "2101.07441",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2101.07441v2",
+    "version": "v2",
+    "sha256": "a0698de7235926f00a2d38fb5e5cbd23754b491a9c187b5e0f1f79624f96e667"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 1 and Eqs. (1)–(3)",
+      "statement": "Selecting the same-output branches of one polarization-spatial hyperentangled pair gives output fidelity F1F2/(F1F2+(1-F1)(1-F2)); when both input fidelities exceed one half, the output fidelity exceeds each input fidelity.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main text Figs. 2–4 and the QKD/CHSH analysis",
+      "statement": "The 11 km multicore-fiber experiment reports polarization-fidelity improvement from 0.771 to 0.887, CHSH improvement from 1.829 to 2.128 and an effective key-rate increase from zero to the stated positive values, including 0.332 in the reported BF case.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Supplement Eqs. (S6)–(S8) and the efficiency discussion",
+      "statement": "The efficiency factors are protocol acceptance, source efficiency and transmission; the one-pair/two-pair ratio is 4/(Ps*eta), leading to the reported fourfold ideal advantage, 1.65e3 source implementation factor and 6.6e3 total estimated advantage under the stated parameters.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.accepted_weights_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.efficiencyRatio_mul_factors",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.printed_total_efficiency_factor",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify one-pair hyperentanglement purification, long-distance experimental improvements and efficiency factors.",
+      "boundary": "Only one-pair fidelity normalization, strict improvement and efficiency-factor algebra are proved. The optical circuit, 11 km data, CHSH/QKD values and measured source rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.accepted_weights_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.efficiencyRatio_mul_factors",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_left",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_right",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.printed_total_efficiency_factor",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify one-pair hyperentanglement purification, long-distance experimental improvements and efficiency factors.",
+      "boundary": "Only one-pair fidelity normalization, strict improvement and efficiency-factor algebra are proved. The optical circuit, 11 km data, CHSH/QKD values and measured source rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.accepted_weights_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.efficiencyRatio_mul_factors",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_left",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_right",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.printed_total_efficiency_factor",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify one-pair hyperentanglement purification, long-distance experimental improvements and efficiency factors.",
+      "boundary": "Only one-pair fidelity normalization, strict improvement and efficiency-factor algebra are proved. The optical circuit, 11 km data, CHSH/QKD values and measured source rates remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.acceptance_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.accepted_weights_sum",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.efficiencyRatio_mul_factors",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_left",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.outputFidelity_gt_right",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.LongDistPur21.printed_total_efficiency_factor",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

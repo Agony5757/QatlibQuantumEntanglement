@@ -1,0 +1,163 @@
+{
+  "authors": [
+    "P. Thomas",
+    "M. Bohmann",
+    "W. Vogel"
+  ],
+  "year": "2017",
+  "cite_key": "Thomas2017DephasedWerner",
+  "summary": "Partial-transpose spectra and entanglement quasiprobabilities for dephased qubit and qutrit Werner states.",
+  "id": "DephWerner17",
+  "title": "Verifying bound entanglement of dephased Werner states",
+  "arxiv_id": "1708.03109",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1708.03109v2",
+    "version": "v2",
+    "sha256": "537e31a6e53378e4fdff9af77fed0a7b3718119521bd46d4bde06d3ec05416e8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (5)–(17)",
+      "statement": "General and Gaussian dephasing preserve the Werner algebraic structure while damping off-diagonal terms; the qubit and qutrit partial-transpose spectra give the printed NPT thresholds, including the Gaussian-dephasing formulas.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eqs. (18)–(31) and Appendix A",
+      "statement": "The separability eigenvalue solutions and optimized entanglement quasiprobabilities have the displayed entries; qubit PT and QP thresholds coincide, whereas the qutrit QP threshold differs from the PT threshold.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Fig. 2, Eq. (32) and the endpoint discussion",
+      "statement": "For Gaussian dephasing, the interval alpha_QP<alpha<=alpha_PT certifies PPT bound entanglement; it is empty at delta=0 and in the infinite-dephasing limit, nonempty for every finite positive delta, and largest at the reported delta=1.362.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_eq",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Compiled finite component of c001,c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_neg",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Compiled finite component of c001,c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.no_dephasing_thresholds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.complete_dephasing_thresholds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify dephased-Werner PT spectra, quasiprobability thresholds and the Gaussian bound-entanglement interval.",
+      "boundary": "Only scaled PT eigenvalue threshold identities and endpoint thresholds are proved. Full SEP optimization, Gaussian parameter monotonicity and the complete finite-delta bound-entanglement interval remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.complete_dephasing_thresholds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.no_dephasing_thresholds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_neg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify dephased-Werner PT spectra, quasiprobability thresholds and the Gaussian bound-entanglement interval.",
+      "boundary": "Only scaled PT eigenvalue threshold identities and endpoint thresholds are proved. Full SEP optimization, Gaussian parameter monotonicity and the complete finite-delta bound-entanglement interval remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.complete_dephasing_thresholds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DephWerner17.no_dephasing_thresholds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    }
+  }
+}

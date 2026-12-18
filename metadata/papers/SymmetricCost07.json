@@ -1,0 +1,220 @@
+{
+  "authors": [
+    "Keiji Matsumoto"
+  ],
+  "year": "2007",
+  "cite_key": "Matsumoto2007SymmetricCost",
+  "summary": "Information-spectrum entanglement cost and distillation for non-i.i.d. symmetric states and optimal cloning outputs.",
+  "id": "SymmetricCost07",
+  "title": "Entanglement cost and distillable entanglement of symmetric states",
+  "arxiv_id": "0708.3129",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0708.3129v1",
+    "version": "v1",
+    "sha256": "5023c77be4ea87038453a5f6d1380009df5661408b104754c56799038c26d564"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Lemma 1 and Theorems 2–3",
+      "statement": "For an arbitrary non-i.i.d. sequence of bipartite states, entanglement cost equals the infimum over pure-state ensemble sequences of the probabilistic spectral limsup, with the stated fidelity thresholds above and below that rate.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, Lemma 4 and Theorems 5–6",
+      "statement": "For symmetric states, entanglement cost specializes to the spectral limsup of the b weights and equally of the reduced-state c weights, and is achievable by local state creation followed by teleportation without the general ensemble maximization.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§5–6, Lemmas 7–8 and Theorems 9–10",
+      "statement": "Symmetric-state distillable entanglement equals the same b/c spectral limsup and can be achieved universally without knowing the input beyond symmetry; dilution and distillation strong converse properties are each equivalent to entanglement cost equals distillable entanglement.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§7, Theorems 11–12",
+      "statement": "For the known-Schmidt-basis optimal cloning output, entanglement cost and distillable entanglement both equal the input entropy, so all measures between them agree with true copies, while the printed dilution error exponent is no larger than that of true copies.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§8 and Discussions",
+      "statement": "For the cloning machine optimized over arbitrary pure bipartite inputs, the paper proves only the input-entropy upper bound on entanglement cost; equality of entanglement cost and distillable entanglement with that entropy remains an explicitly stated conjecture.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.schmidtTruncation_partition",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite component of c001,c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_eq",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite component of c001,c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_nonneg",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite component of c001,c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.degeneracyCombine_div",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.cloneEntropyUpper_nonneg",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite component of c005; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify non-i.i.d. entanglement cost, symmetric cost/distillation formulas, strong converses and cloning bounds.",
+      "boundary": "Only finite Schmidt partitions, integer-exponent tail algebra, degeneracy combination and a scalar cloning upper bound are proved. All probabilistic limits, universal protocols, strong converses and cloning exponent formulas remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.cloneEntropyUpper_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.degeneracyCombine_div",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.schmidtTruncation_partition",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify non-i.i.d. entanglement cost, symmetric cost/distillation formulas, strong converses and cloning bounds.",
+      "boundary": "Only finite Schmidt partitions, integer-exponent tail algebra, degeneracy combination and a scalar cloning upper bound are proved. All probabilistic limits, universal protocols, strong converses and cloning exponent formulas remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.cloneEntropyUpper_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.degeneracyCombine_div",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.schmidtTruncation_partition",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Verify non-i.i.d. entanglement cost, symmetric cost/distillation formulas, strong converses and cloning bounds.",
+      "boundary": "Only finite Schmidt partitions, integer-exponent tail algebra, degeneracy combination and a scalar cloning upper bound are proved. All probabilistic limits, universal protocols, strong converses and cloning exponent formulas remain open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify non-i.i.d. entanglement cost, symmetric cost/distillation formulas, strong converses and cloning bounds.",
+      "boundary": "Only finite Schmidt partitions, integer-exponent tail algebra, degeneracy combination and a scalar cloning upper bound are proved. All probabilistic limits, universal protocols, strong converses and cloning exponent formulas remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.cloneEntropyUpper_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.degeneracyCombine_div",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.schmidtTruncation_partition",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SymmetricCost07.spectralTail_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "paper_id": "HyperDistill23",
+  "source_sha256": "7ef043a10bfb6508d66655941e9bea7d4ef981366419e05f17a89f4e1eca543f",
+  "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§II, Table I and Eq. (7)": [
+        "c001"
+      ],
+      "§III, Eq. (8), Fig. 2 and Appendix": [
+        "c002"
+      ],
+      "Fig. 3 and the auxiliary-error comparison": [
+        "c003"
+      ],
+      "Distillation-rate discussion and Eq. (9)": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§II, Table I and Eq. (7). Scenario-3 weights normalize and A=0 recovers Ff; Scenario-2 is retained as a sum rather than incorrectly asserting improvement. Unit conversion recovers Scenario 1, and the auxiliary ratio improves for 0<Fp<1 and 1/2<Fa<1. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§III, Eq. (8), Fig. 2 and Appendix. Scenario-3 weights normalize and A=0 recovers Ff; Scenario-2 is retained as a sum rather than incorrectly asserting improvement. Unit conversion recovers Scenario 1, and the auxiliary ratio improves for 0<Fp<1 and 1/2<Fa<1. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Fig. 3 and the auxiliary-error comparison. Scenario-3 weights normalize and A=0 recovers Ff; Scenario-2 is retained as a sum rather than incorrectly asserting improvement. Unit conversion recovers Scenario 1, and the auxiliary ratio improves for 0<Fp<1 and 1/2<Fa<1. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Distillation-rate discussion and Eq. (9). Scenario-3 weights normalize and A=0 recovers Ff; Scenario-2 is retained as a sum rather than incorrectly asserting improvement. Unit conversion recovers Scenario 1, and the auxiliary ratio improves for 0<Fp<1 and 1/2<Fa<1. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify polarization-frequency CNOT acceptance, scenario fidelities, auxiliary-error gains and conversion-efficiency rates.",
+      "boundary": "Only scenario acceptance/output formulas, unit-efficiency specializations and the shared auxiliary improvement are proved. Full error tables, gain-yield optimization, implementation and rate comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenarioYield_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_zero_A": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario2_at_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.auxiliaryOutput_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.convertedScenario1_unit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify polarization-frequency CNOT acceptance, scenario fidelities, auxiliary-error gains and conversion-efficiency rates.",
+      "boundary": "Only scenario acceptance/output formulas, unit-efficiency specializations and the shared auxiliary improvement are proved. Full error tables, gain-yield optimization, implementation and rate comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenarioYield_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_zero_A": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario2_at_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.auxiliaryOutput_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.convertedScenario1_unit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify polarization-frequency CNOT acceptance, scenario fidelities, auxiliary-error gains and conversion-efficiency rates.",
+      "boundary": "Only scenario acceptance/output formulas, unit-efficiency specializations and the shared auxiliary improvement are proved. Full error tables, gain-yield optimization, implementation and rate comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenarioYield_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_weights_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario3_zero_A": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.scenario2_at_one": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.auxiliaryOutput_improves": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.HyperDistill23.convertedScenario1_unit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    }
+  }
+}

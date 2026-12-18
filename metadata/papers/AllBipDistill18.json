@@ -1,0 +1,238 @@
+{
+  "authors": [
+    "Sristy Agrawal",
+    "Saronath Halder",
+    "Manik Banik"
+  ],
+  "year": "2019",
+  "cite_key": "Agrawal2019BidistillableSubspace",
+  "summary": "Unextendible biseparable bases and genuinely entangled subspaces distillable across every bipartition.",
+  "id": "AllBipDistill18",
+  "title": "Genuinely entangled subspace with all-encompassing distillable entanglement across every bipartition",
+  "arxiv_id": "1809.04202",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1809.04202v2",
+    "version": "v2",
+    "sha256": "7c76fa063fb568b4ecb3137164a6f62735ff10a77caf58bc645ba493eb27bab7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 1 and Propositions 1–2",
+      "statement": "The three-qutrit symmetric construction forms a 19-state UPB and then a 22-state UBB by adding three biseparable states, leaving a five-dimensional genuinely entangled complementary subspace and an eight-dimensional completely entangled subspace before the addition.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 1 and Theorem 1",
+      "statement": "The marginal-rank criterion implies that every state supported on the five-dimensional symmetric GES, including all rank-five mixed states and lower-rank projectors, is 1-distillable across every bipartition.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Proposition 3 and Lemma 2",
+      "statement": "The asymmetric construction gives a 23-state UBB; its remaining four-dimensional GES has a normalized projector that is PPT bound entangled in the distinguished AB|C cut and 1-distillable in the other two cuts.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Lemma 3",
+      "statement": "The normalized projector onto the eight-dimensional completely entangled subspace associated with the symmetric multipartite UPB is PPT entangled in every bipartition, with the entanglement arising from the cut-dependent biseparable deficit.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§§IV–V, Appendix C and Discussions",
+      "statement": "The t-OPB, UPB and symmetric/asymmetric UBB constructions extend to d=4, d=5 and arbitrary d>=3 with the stated GES dimensions, while the bidistillable-GES upper bound d^3-d^2-d+1 and stronger multipartite-distillability questions remain separate from the proved constructions.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.marginalDistillable_of_marginals",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_dimensions",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.asymmetric_dimensions",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.ces_dimension",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite component of c005; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_ges_le_upper",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite component of c005; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges_le_upper",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite component of c005; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.normalizedProjector_trace",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite component of c004; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify UBB/GES constructions, marginal-rank distillability, asymmetric PPT states and higher-dimensional bounds.",
+      "boundary": "Only the marginal-rank arithmetic, finite UBB/GES counts, upper-bound checks and projector normalization are proved. Orthogonality, unextendibility, PPT entanglement and full mixed-state 1-distillability remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.asymmetric_dimensions",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.ces_dimension",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges_le_upper",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.marginalDistillable_of_marginals",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.normalizedProjector_trace",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_dimensions",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_ges_le_upper",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify UBB/GES constructions, marginal-rank distillability, asymmetric PPT states and higher-dimensional bounds.",
+      "boundary": "Only the marginal-rank arithmetic, finite UBB/GES counts, upper-bound checks and projector normalization are proved. Orthogonality, unextendibility, PPT entanglement and full mixed-state 1-distillability remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.marginalDistillable_of_marginals",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify UBB/GES constructions, marginal-rank distillability, asymmetric PPT states and higher-dimensional bounds.",
+      "boundary": "Only the marginal-rank arithmetic, finite UBB/GES counts, upper-bound checks and projector normalization are proved. Orthogonality, unextendibility, PPT entanglement and full mixed-state 1-distillability remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.asymmetric_dimensions",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.ces_dimension",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.dimension_five_ges_le_upper",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.marginalDistillable_of_marginals",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_dimensions",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AllBipDistill18.symmetric_ges_le_upper",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

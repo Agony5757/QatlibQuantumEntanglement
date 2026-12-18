@@ -1,0 +1,187 @@
+{
+  "authors": [
+    "Somshubhro Bandyopadhyay",
+    "Vwani Roychowdhury"
+  ],
+  "year": "2006",
+  "cite_key": "Bandyopadhyay2006Superadditivity",
+  "summary": "Teleportation-chain constructions of superactivation, activation by bound-entangled states and noiseless relays.",
+  "id": "SuperTele05",
+  "title": "Superadditivity of distillable entanglement From Quantum Teleportation",
+  "arxiv_id": "quant-ph/0611081",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0611081v1",
+    "version": "v1",
+    "sha256": "57fffbb45dafbb67c98407c6c7f01452e9ff72f2bf23e8a918828f10f4e5d8b3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), Remarks 1–2 and the ABE-channel discussion",
+      "statement": "The four-party ABE state can replace a pair of singlets in a teleportation chain: the same unknown Pauli error acts twice and squares to identity, restoring the input at the end node; the ABE channel also transmits states invariant under the correlated Pauli operations, including Werner states, unchanged.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Fig. 2, superactivation from teleportation and Remark 3",
+      "statement": "Two four-party ABE states in the seven-singlet construction yield one ebit between the end parties after the stated local grouping, while two such ABE states remain bound if they share at most two parties; three shared parties are required for the displayed end-to-end distillation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Fig. 3 and superadditivity in the activation scenario",
+      "statement": "A third ABE state unlocks the six-party bound-entangled state obtained from the other two, giving one ebit between A and E by the remaining Bell measurements and providing activation by another bound-entangled state rather than by free entanglement or bringing parties together.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Fig. 4 and Discussions",
+      "statement": "The relay built from two ABE states has no distillable entanglement between any pair except the end pair A,E yet provides a noiseless relay; the uniform singlet chain with the stated initial LOCC conversions systematically generates the known and new superactivation examples.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply_involution",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_node",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite component of c002,c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_one",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite component of c002,c004; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.superactivation_nodes",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite component of c002,c004; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify ABE teleportation replacement, superactivation, activation by bound entanglement and the noiseless relay.",
+      "boundary": "Only the additive Pauli-label involution and finite singlet counts are proved. ABE separability, activation protocols, exact output states and the relay no-distillability assertions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_node",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply_involution",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.superactivation_nodes",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify ABE teleportation replacement, superactivation, activation by bound entanglement and the noiseless relay.",
+      "boundary": "Only the additive Pauli-label involution and finite singlet counts are proved. ABE separability, activation protocols, exact output states and the relay no-distillability assertions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_node",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply_involution",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.superactivation_nodes",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify ABE teleportation replacement, superactivation, activation by bound entanglement and the noiseless relay.",
+      "boundary": "Only the additive Pauli-label involution and finite singlet counts are proved. ABE separability, activation protocols, exact output states and the relay no-distillability assertions remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_node",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.chainSinglets_add_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.pauliApply_involution",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SuperTele05.superactivation_nodes",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}

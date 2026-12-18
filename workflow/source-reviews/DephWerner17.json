@@ -1,0 +1,119 @@
+{
+  "paper_id": "DephWerner17",
+  "source_sha256": "537e31a6e53378e4fdff9af77fed0a7b3718119521bd46d4bde06d3ec05416e8",
+  "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§II, Eqs. (5)–(17)": [
+        "c001"
+      ],
+      "§III, Eqs. (18)–(31) and Appendix A": [
+        "c002"
+      ],
+      "Fig. 2, Eq. (32) and the endpoint discussion": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§II, Eqs. (5)–(17). The scaled eigenvalues factor as D*(threshold-alpha), giving negative signs above threshold. At lambda=1 both qutrit thresholds are 1/3; at lambda=0 both are 1. Full QP optimization and the strict finite-delta interval are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§III, Eqs. (18)–(31) and Appendix A. The scaled eigenvalues factor as D*(threshold-alpha), giving negative signs above threshold. At lambda=1 both qutrit thresholds are 1/3; at lambda=0 both are 1. Full QP optimization and the strict finite-delta interval are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Fig. 2, Eq. (32) and the endpoint discussion. The scaled eigenvalues factor as D*(threshold-alpha), giving negative signs above threshold. At lambda=1 both qutrit thresholds are 1/3; at lambda=0 both are 1. Full QP optimization and the strict finite-delta interval are not inferred. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify dephased-Werner PT spectra, quasiprobability thresholds and the Gaussian bound-entanglement interval.",
+      "boundary": "Only scaled PT eigenvalue threshold identities and endpoint thresholds are proved. Full SEP optimization, Gaussian parameter monotonicity and the complete finite-delta bound-entanglement interval remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_neg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.DephWerner17.qutritScaledEigenvalue_neg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_eq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.DephWerner17.qubitScaledEigenvalue_neg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DephWerner17.no_dephasing_thresholds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.DephWerner17.complete_dephasing_thresholds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify dephased-Werner PT spectra, quasiprobability thresholds and the Gaussian bound-entanglement interval.",
+      "boundary": "Only scaled PT eigenvalue threshold identities and endpoint thresholds are proved. Full SEP optimization, Gaussian parameter monotonicity and the complete finite-delta bound-entanglement interval remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.DephWerner17.no_dephasing_thresholds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.DephWerner17.complete_dephasing_thresholds": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "authors": [
+    "F. E. S. Steinhoff",
+    "M. C. de Oliveira",
+    "J. Sperling",
+    "W. Vogel"
+  ],
+  "year": "2013",
+  "cite_key": "Steinhoff2013DeGaussification",
+  "summary": "Photon-added shifted thermal states, Hankel positivity and range-criterion bound entanglement in continuous variables.",
+  "id": "DeGauss13",
+  "title": "Bipartite bound entanglement in continuous variables through deGaussification",
+  "arxiv_id": "1304.1592",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1304.1592v1",
+    "version": "v1",
+    "sha256": "56cab1851c291891f74d7aa7301f47d3e9f3a81f3a954d0942f173812e93a767"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Preparation, Eqs. (1)–(8)",
+      "statement": "The preparation combines a photon-added shifted-thermal component with a squeezed-vacuum component, eliminating the thermal vacuum term and allowing the stated conditional and calibrated-unconditional realizations of the mixed state family.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Observation 1, Proposition 1 and Appendices A–B",
+      "statement": "For every nonzero squeezing magnitude below one, the mixed-state range contains no product vector and is therefore entangled; separately, the component state in Eq. (2) is PPT whenever the infinite Hankel matrix A0 is positive semidefinite.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Observation 2 and Appendix C",
+      "statement": "Small squeezing perturbations restore positivity of the partial transpose, producing PPT bound-entangled instances of the family; the balanced-mixture, unit-mean-photon example justifies the conservative |omega|<=1e-3 estimate through block perturbation bounds.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_succ",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermal_hankelDet",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite component of c002; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.balanced_mixture_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite component of c001; see the source review for the unproved operational scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.smallSqueezing_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite component of c003; see the source review for the unproved operational scope."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8185980f22e6cc09b65aefa0ded9bf7f7350e8c6"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify shifted-thermal preparation, range-criterion entanglement, Hankel PPT conditions and small-squeezing bound entanglement.",
+      "boundary": "Only shifted-geometric weights, a finite Hankel determinant, balanced normalization and small-squeezing bounds are proved. Range exclusion, infinite Hankel PSD, perturbation spectra and unconditional preparation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.balanced_mixture_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermal_hankelDet",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.smallSqueezing_bounds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify shifted-thermal preparation, range-criterion entanglement, Hankel PPT conditions and small-squeezing bound entanglement.",
+      "boundary": "Only shifted-geometric weights, a finite Hankel determinant, balanced normalization and small-squeezing bounds are proved. Range exclusion, infinite Hankel PSD, perturbation spectra and unconditional preparation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.balanced_mixture_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify shifted-thermal preparation, range-criterion entanglement, Hankel PPT conditions and small-squeezing bound entanglement.",
+      "boundary": "Only shifted-geometric weights, a finite Hankel determinant, balanced normalization and small-squeezing bounds are proved. Range exclusion, infinite Hankel PSD, perturbation spectra and unconditional preparation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.balanced_mixture_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DeGauss13.shiftedThermalWeight_succ",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem used in the source review; the complete paper-level Claim is not inferred."
+        }
+      ]
+    }
+  }
+}
