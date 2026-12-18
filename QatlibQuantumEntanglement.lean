@@ -49,6 +49,7 @@ public import QatlibQuantumEntanglement.Papers.BosonicDist26.BosonicBranch
 public import QatlibQuantumEntanglement.Papers.BoundActivate98.QutritActivation
 public import QatlibQuantumEntanglement.Papers.BoundAdv25.HadamardAdvantage
 public import QatlibQuantumEntanglement.Papers.BoundComm12.CommunicationScore
+public import QatlibQuantumEntanglement.Papers.BoundDecoh07.WitnessDynamics
 public import QatlibQuantumEntanglement.Papers.BoundNonloc20.FilteredSliwa
 public import QatlibQuantumEntanglement.Papers.BoundWit24.GHZEntries
 public import QatlibQuantumEntanglement.Papers.BoundWit24.KayWitness
@@ -121,6 +122,7 @@ public import QatlibQuantumEntanglement.Papers.CtxSelfRand24.DecoupledOutcomeSta
 public import QatlibQuantumEntanglement.Papers.CustomSos23.FiniteSosCertificates
 public import QatlibQuantumEntanglement.Papers.CvBellCtx26.FiniteBinning
 public import QatlibQuantumEntanglement.Papers.CvFilter21.FilteredRealignment
+public import QatlibQuantumEntanglement.Papers.CvMixed10.VarianceMixture
 public import QatlibQuantumEntanglement.Papers.CvMulticopy25.PhotonSubtraction
 public import QatlibQuantumEntanglement.Papers.CvNetwork25.QuasiprobabilitySpectrum
 public import QatlibQuantumEntanglement.Papers.CvOnePhoton11.SubtractionMatrix
@@ -225,15 +227,18 @@ public import QatlibQuantumEntanglement.Papers.LightLevels26.CollectiveVariance
 public import QatlibQuantumEntanglement.Papers.LimitedPauli19.TwoQubit
 public import QatlibQuantumEntanglement.Papers.LinearNetwork25.ConditionalStrategyMarginals
 public import QatlibQuantumEntanglement.Papers.LocalCtx24.ContextualTradeoff
+public import QatlibQuantumEntanglement.Papers.LocalGauss11.GaussianPreprocessing
 public import QatlibQuantumEntanglement.Papers.LocalOrder24.OrderObstruction
 public import QatlibQuantumEntanglement.Papers.LocalPurif26.LocalSyndrome
 public import QatlibQuantumEntanglement.Papers.LocalUnitary25.AffineReductions
 public import QatlibQuantumEntanglement.Papers.LogicalBell12.WeightedLogicalBound
 public import QatlibQuantumEntanglement.Papers.LongDistPur21.LongDistanceBranch
+public import QatlibQuantumEntanglement.Papers.LongRange25.ExponentBounds
 public import QatlibQuantumEntanglement.Papers.MacroBell19.FiniteCovariances
 public import QatlibQuantumEntanglement.Papers.MagicML21.BellLineState
 public import QatlibQuantumEntanglement.Papers.MagicRect21.MagicRectangleParity
 public import QatlibQuantumEntanglement.Papers.MajoranaBell25.JordanWignerStep
+public import QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities
 public import QatlibQuantumEntanglement.Papers.MatrixDist19.DiagonalSaturation
 public import QatlibQuantumEntanglement.Papers.MaxEntMub18.FourierGramSum
 public import QatlibQuantumEntanglement.Papers.MdiClose22.UniformNonlinear
@@ -281,6 +286,7 @@ public import QatlibQuantumEntanglement.Papers.NsBoundary22.FinitePrBoxes
 public import QatlibQuantumEntanglement.Papers.NumberSsr10.TwoCopySectorWeights
 public import QatlibQuantumEntanglement.Papers.OneShotDist19.PureSchmidtOverlap
 public import QatlibQuantumEntanglement.Papers.OneSidedPure18.PureSchmidtAssemblage
+public import QatlibQuantumEntanglement.Papers.OneStepPur21.DeterministicCorrection
 public import QatlibQuantumEntanglement.Papers.OneWaySample23.SamplingBound
 public import QatlibQuantumEntanglement.Papers.OpticDisord25.CoincidenceCorrelations
 public import QatlibQuantumEntanglement.Papers.OptimalData21.FiniteLogPartition
@@ -348,6 +354,7 @@ public import QatlibQuantumEntanglement.Papers.QuditStab25.StabilizerSpectrum
 public import QatlibQuantumEntanglement.Papers.QuenchWit23.ConnectedCorrelation
 public import QatlibQuantumEntanglement.Papers.QutritInert22.SchmidtPairInertia
 public import QatlibQuantumEntanglement.Papers.QutritWitness11.CirculantWitness
+public import QatlibQuantumEntanglement.Papers.RainsNonad17.FiniteCertificates
 public import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 public import QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds
 public import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
@@ -405,6 +412,7 @@ public import QatlibQuantumEntanglement.Papers.SuperTele05.TeleportationBound
 public import QatlibQuantumEntanglement.Papers.SuperWitness16.FinerStates
 public import QatlibQuantumEntanglement.Papers.SvmWitness21.WitnessScore
 public import QatlibQuantumEntanglement.Papers.SwapMeasure18.SwappedBellAmplitudes
+public import QatlibQuantumEntanglement.Papers.SwitchDist23.WernerPolicies
 public import QatlibQuantumEntanglement.Papers.SymBound25.SymmetricBipartitionReduction
 public import QatlibQuantumEntanglement.Papers.SymDimBell26.PartySwapAveraging
 public import QatlibQuantumEntanglement.Papers.SymMeasure25.AugmentedCorrelations
