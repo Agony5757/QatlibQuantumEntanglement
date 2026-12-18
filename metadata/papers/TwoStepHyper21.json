@@ -1,0 +1,111 @@
+{
+  "authors": [
+    "Lan Zhou",
+    "Yu-Bo Sheng"
+  ],
+  "year": "2021",
+  "cite_key": "Sheng2021TwoStepHyper",
+  "summary": "Two-step recurrence purification with one polarization/spatial/time-bin hyperentangled pair and reusable failure branches.",
+  "id": "TwoStepHyper21",
+  "title": "High-efficient two-step entanglement purification using hyperentanglement",
+  "arxiv_id": "2101.09006",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2101.09006v2",
+    "version": "v2",
+    "sha256": "1ea96c186ad354efbec1e8d911d7be1150f97b307a32d26965f320311cbab50d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, first step, Eqs. (6)–(12)",
+      "statement": "Ideal spatial heralding accepts the eight bit-flip-compatible Bell configurations and produces the normalized F1,F2,F3 coefficients and their stated gain region.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, second step, Eqs. (12)–(19)",
+      "statement": "Time-bin heralding accepts the phase-compatible configurations and produces P2 and the normalized second-stage coefficients with the stated gain conditions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III, Eqs. (20)–(31)",
+      "statement": "For generally noisy Werner ancillas both stages have the printed success probabilities, output coefficients and polynomial threshold inequalities for fidelity gains.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§IV, Eqs. (32)–(35) and Fig. 6",
+      "statement": "The one-pair scheme and the previous four-pair recurrence scheme have the displayed efficiency formulas and their ratio, including transmission/detector/coupling efficiencies.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§IV, Eqs. (36)–(47), Figs. 7–9 and Conclusion",
+      "statement": "Each success/failure branch has normalized residual coefficients and the stated residual-entanglement thresholds and reuse conditions, distinct from deterministic protocols.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "Eq. (29) prints the F2n' numerator with the opposite sign; the printed coefficient can be negative and the three output weights do not normalize.",
+      "source": {
+        "locator": "§III, Eqs. (27)–(29), p. 6, the second displayed expression for F2n'",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2101.09006v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Combining F2n'=(F1n(1-pt)+3F3n pt)/(3P2n) with Eqs. (23) and (27) gives numerator 10pp ps-pp-ps+1+pt(5-5pp-5ps-4pp ps), exactly the negation of the printed numerator. With this correction F1n'+F2n'+2F3n'=1 follows from Eq. (27). At pp=3/5, ps=4/5, pt=1 the printed numerator is -12/25 while the denominator is 1402/125, so the printed F2n' is negative. The defect is local to the displayed F2n' expression; subsequent threshold and reuse claims still require separate verification."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.secondPhase_eq_neg_printed",
+          "file": "QatlibQuantumEntanglement/Papers/TwoStepHyper21/TwoStageFormulas.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.secondPhasePrinted_negative_example",
+          "file": "QatlibQuantumEntanglement/Papers/TwoStepHyper21/TwoStageFormulas.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TwoStepHyper21.second_weights_normalized",
+          "file": "QatlibQuantumEntanglement/Papers/TwoStepHyper21/TwoStageFormulas.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": []
+}

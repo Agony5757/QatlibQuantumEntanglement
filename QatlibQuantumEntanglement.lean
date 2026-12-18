@@ -175,6 +175,7 @@ public import QatlibQuantumEntanglement.Papers.ExpRobust18.FidelityOperatorCerti
 public import QatlibQuantumEntanglement.Papers.ExpTilt18.IdealTiltedScore
 public import QatlibQuantumEntanglement.Papers.ExpandBell23.ExpandedConditionalBounds
 public import QatlibQuantumEntanglement.Papers.FacetBell25.CollectiveBellCoordinates
+public import QatlibQuantumEntanglement.Papers.FastPurSim23.BellPreservingCount
 public import QatlibQuantumEntanglement.Papers.FastRnd17.EmpiricalChshScores
 public import QatlibQuantumEntanglement.Papers.FewSetting08.FewSettingSlices
 public import QatlibQuantumEntanglement.Papers.FimaxLow25.SyndromeAcceptance
@@ -190,6 +191,7 @@ public import QatlibQuantumEntanglement.Papers.FullNetwork21.EndpointIndependenc
 public import QatlibQuantumEntanglement.Papers.FullSpanWit15.SpanningFace
 public import QatlibQuantumEntanglement.Papers.GateSelf99.GateReturnProbabilities
 public import QatlibQuantumEntanglement.Papers.GaussGme24.CovarianceBoundary
+public import QatlibQuantumEntanglement.Papers.Gaussifier13.PumpingCentralLimit
 public import QatlibQuantumEntanglement.Papers.GeneralChsh20.WeightedChshCorrelators
 public import QatlibQuantumEntanglement.Papers.GeneralDist14.MatchedPurification
 public import QatlibQuantumEntanglement.Papers.GeneralPur16.XStateNormalization
@@ -241,6 +243,8 @@ public import QatlibQuantumEntanglement.Papers.MajoranaBell25.JordanWignerStep
 public import QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities
 public import QatlibQuantumEntanglement.Papers.MatrixDist19.DiagonalSaturation
 public import QatlibQuantumEntanglement.Papers.MaxEntMub18.FourierGramSum
+public import QatlibQuantumEntanglement.Papers.MbDistill25.DepolarizingRepeaters
+public import QatlibQuantumEntanglement.Papers.MbqcPur17.LocalNoiseModels
 public import QatlibQuantumEntanglement.Papers.MdiClose22.UniformNonlinear
 public import QatlibQuantumEntanglement.Papers.MdiInputNoise20.UniformAdjoint
 public import QatlibQuantumEntanglement.Papers.MdiNonlin21.EffectiveOperator
@@ -279,6 +283,7 @@ public import QatlibQuantumEntanglement.Papers.NeutralDist25.FiniteHashing
 public import QatlibQuantumEntanglement.Papers.NoMemoryDist16.HomodyneEmulation
 public import QatlibQuantumEntanglement.Papers.NoiseGuess23.PauliWeight
 public import QatlibQuantumEntanglement.Papers.NonDegDist26.AmplitudeDampingChoi
+public import QatlibQuantumEntanglement.Papers.NonGaussCV10.PhotonSubtraction
 public import QatlibQuantumEntanglement.Papers.NonidPur23.GhzCoincidence
 public import QatlibQuantumEntanglement.Papers.NonlocalDist26.ChshDistillation
 public import QatlibQuantumEntanglement.Papers.NptSubspace13.AntiDiagonalSubspace
@@ -366,6 +371,7 @@ public import QatlibQuantumEntanglement.Papers.RelativWit09.DiagonalOptimization
 public import QatlibQuantumEntanglement.Papers.RelativWit09.WignerSpin
 public import QatlibQuantumEntanglement.Papers.RelaxedBell18.MeasurementDependence
 public import QatlibQuantumEntanglement.Papers.RenyiPpt08.ReplicaPurity
+public import QatlibQuantumEntanglement.Papers.Repeater98.NestedResources
 public import QatlibQuantumEntanglement.Papers.RgBell25.BornConnector
 public import QatlibQuantumEntanglement.Papers.RigorousDist98.IsotropicProjection
 public import QatlibQuantumEntanglement.Papers.RobustGame24.PerfectGameSupport
@@ -442,6 +448,7 @@ public import QatlibQuantumEntanglement.Papers.TransPerfect13.TranslationMonogam
 public import QatlibQuantumEntanglement.Papers.TriPhoton24.TriangleHardyBorn
 public import QatlibQuantumEntanglement.Papers.TropicalBell24.ClosedWalkPotential
 public import QatlibQuantumEntanglement.Papers.TrustedInput19.TrustedQubitTomography
+public import QatlibQuantumEntanglement.Papers.TwistedBE13.Complementarity
 public import QatlibQuantumEntanglement.Papers.TwoColorPur04.BicolorCnot
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BipartiteCriterion
 public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.BlochProducts
@@ -450,6 +457,7 @@ public import QatlibQuantumEntanglement.Papers.TwoQubitPpt09.Mixtures
 public import QatlibQuantumEntanglement.Papers.TwoQubitRob24.IdealBellBlocks
 public import QatlibQuantumEntanglement.Papers.TwoQubitSos24.StateWeightedSquares
 public import QatlibQuantumEntanglement.Papers.TwoStageQkd24.RepetitionAcceptance
+public import QatlibQuantumEntanglement.Papers.TwoStepHyper21.TwoStageFormulas
 public import QatlibQuantumEntanglement.Papers.Ultrafine18.RotatedTest
 public import QatlibQuantumEntanglement.Papers.UnentPhot25.FourPhotonFringe
 public import QatlibQuantumEntanglement.Papers.UnivRobust26.FiniteChoiWeakDuality
