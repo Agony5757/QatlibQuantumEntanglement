@@ -1,0 +1,221 @@
+{
+  "paper_id": "BoundNonloc20",
+  "source_sha256": "9234ce9ff4dd9cf65ae07faf92f014702c9486b03b3daa1be21b2e71b9772964",
+  "library_commit": "a1b1f464f2a6998f54b858d95e223377ec7a3c57",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Main text, Methods Eqs. (9)–(13) and Results following Eq. (16)": [
+        "c001"
+      ],
+      "Main text, Eqs. (6) and (14)–(16), Results and Supplement Eq. (A1)": [
+        "c002"
+      ],
+      "Main text, Eq. (14) and discussion": [
+        "c003"
+      ],
+      "Conclusions and Supplement, Local bound entanglement in filter normal form": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Main text, Methods Eqs. (9)–(13) and Results following Eq. (16). The diagonal sums to one and 3.0152 exceeds 3. These numerical checks do not construct the POVM local model or compute the Bell expectation from the full density matrix. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Main text, Eqs. (6) and (14)–(16), Results and Supplement Eq. (A1). The diagonal sums to one and 3.0152 exceeds 3. These numerical checks do not construct the POVM local model or compute the Bell expectation from the full density matrix. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Main text, Eq. (14) and discussion. The diagonal sums to one and 3.0152 exceeds 3. These numerical checks do not construct the POVM local model or compute the Bell expectation from the full density matrix. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Conclusions and Supplement, Local bound entanglement in filter normal form. The diagonal sums to one and 3.0152 exceeds 3. These numerical checks do not construct the POVM local model or compute the Bell expectation from the full density matrix. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify the general-POVM local model, filtering and Śliwa violation, PPT/biseparability and supplemental filter-normal candidate.",
+      "boundary": "Only diagonal normalization, printed violation and filter/direction scalar checks are compiled. POVM locality, partial transposes, biseparability, the filtered density matrix and SDP evidence remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedDiagonal_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedSliwa_violates": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterA_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterB_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterC_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.observable_directions_nonzero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.observable_directions_near_unit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedDiagonal_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Verify the general-POVM local model, filtering and Śliwa violation, PPT/biseparability and supplemental filter-normal candidate.",
+      "boundary": "Only diagonal normalization, printed violation and filter/direction scalar checks are compiled. POVM locality, partial transposes, biseparability, the filtered density matrix and SDP evidence remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedDiagonal_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedSliwa_violates": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterA_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterB_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterC_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.observable_directions_nonzero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.observable_directions_near_unit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedDiagonal_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify the general-POVM local model, filtering and Śliwa violation, PPT/biseparability and supplemental filter-normal candidate.",
+      "boundary": "Only diagonal normalization, printed violation and filter/direction scalar checks are compiled. POVM locality, partial transposes, biseparability, the filtered density matrix and SDP evidence remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedDiagonal_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedSliwa_violates": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterA_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterB_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.filterC_invertible": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.observable_directions_nonzero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.observable_directions_near_unit": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BoundNonloc20.printedDiagonal_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

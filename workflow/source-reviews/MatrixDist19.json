@@ -1,0 +1,133 @@
+{
+  "paper_id": "MatrixDist19",
+  "source_sha256": "03b3e42ec1355e61f4f9aa64d893443b09992cf63bf1e14bfe094b2669ae7a84",
+  "library_commit": "a1b1f464f2a6998f54b858d95e223377ec7a3c57",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§I, Theorem 10 and Corollary 11, Eq. (15); §III": [
+        "c001"
+      ],
+      "§I, Eqs. (16)–(19), p. 7": [
+        "c002"
+      ],
+      "§I, Theorem 12 and Corollary 13, Eqs. (20)–(21)": [
+        "c003"
+      ],
+      "§II, Lemmas 16–17 and §III, Theorem 18 with Appendices A–D": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§I, Theorem 10 and Corollary 11, Eq. (15); §III. A has norm 4d(d−1)β² and B has 2d(d−2)β², summing to 1/d. The first row of A pairs with both positive entries of B, giving two values (3d−4)β and squared sum (3d−4)/d². The suspected defect was a miscount and is not an erratum. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§I, Eqs. (16)–(19), p. 7. A has norm 4d(d−1)β² and B has 2d(d−2)β², summing to 1/d. The first row of A pairs with both positive entries of B, giving two values (3d−4)β and squared sum (3d−4)/d². The suspected defect was a miscount and is not an erratum. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§I, Theorem 12 and Corollary 13, Eqs. (20)–(21). A has norm 4d(d−1)β² and B has 2d(d−2)β², summing to 1/d. The first row of A pairs with both positive entries of B, giving two values (3d−4)β and squared sum (3d−4)/d². The suspected defect was a miscount and is not an erratum. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§II, Lemmas 16–17 and §III, Theorem 18 with Appendices A–D. A has norm 4d(d−1)β² and B has 2d(d−2)β², summing to 1/d. The first row of A pairs with both positive entries of B, giving two values (3d−4)β and squared sum (3d−4)/d². The suspected defect was a miscount and is not an erratum. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify the one-normal singular-value bound, its diagonal saturation, sharp maxima and the real/complex optimization proof.",
+      "boundary": "Only the trace, squared-norm and leading-diagonal scalar identities for Eqs. (16)–(19) are compiled. The general matrix inequality, ordering proof over all singular values and optimization arguments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.beta_pos": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.traceA_eq_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.traceB_eq_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.beta_sq": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.energy_normalized": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.leading_pair_squared_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.beta_four": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.leadingDiagonal_four": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.leading_pair_four": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.leading_pair_squared_sum": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.MatrixDist19.leading_pair_four": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Verify the one-normal singular-value bound, its diagonal saturation, sharp maxima and the real/complex optimization proof.",
+      "boundary": "Only the trace, squared-norm and leading-diagonal scalar identities for Eqs. (16)–(19) are compiled. The general matrix inequality, ordering proof over all singular values and optimization arguments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

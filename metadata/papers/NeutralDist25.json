@@ -70,8 +70,215 @@
       ]
     }
   ],
-  "theorem_bindings": [],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.remainingPairs_add",
+      "claims": [
+        "c001",
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_nonneg",
+      "claims": [
+        "c001",
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_zero_rounds",
+      "claims": [
+        "c001",
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.mem_spectrumSupport",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.sum_eq_sum_support",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliWeightCount_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliWeightCount_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliCumulativeCount_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    }
+  ],
   "supplemental_results": [],
   "errata": [],
-  "relations": []
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a1b1f464f2a6998f54b858d95e223377ec7a3c57"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Verify finite Hartley and smooth-Hartley hashing bounds, their discrete entropy optimization and the neutral-atom implementation.",
+      "boundary": "Only finite round/rate accounting, Hartley-support restriction and small Pauli-count identities are compiled. Entropy bounds, purified distance, discrete optimality and CZ hardware implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_zero_rounds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.mem_spectrumSupport",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliCumulativeCount_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliWeightCount_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliWeightCount_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.remainingPairs_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.sum_eq_sum_support",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Verify finite Hartley and smooth-Hartley hashing bounds, their discrete entropy optimization and the neutral-atom implementation.",
+      "boundary": "Only finite round/rate accounting, Hartley-support restriction and small Pauli-count identities are compiled. Entropy bounds, purified distance, discrete optimality and CZ hardware implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_zero_rounds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.remainingPairs_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify finite Hartley and smooth-Hartley hashing bounds, their discrete entropy optimization and the neutral-atom implementation.",
+      "boundary": "Only finite round/rate accounting, Hartley-support restriction and small Pauli-count identities are compiled. Entropy bounds, purified distance, discrete optimality and CZ hardware implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_zero_rounds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.remainingPairs_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Verify finite Hartley and smooth-Hartley hashing bounds, their discrete entropy optimization and the neutral-atom implementation.",
+      "boundary": "Only finite round/rate accounting, Hartley-support restriction and small Pauli-count identities are compiled. Entropy bounds, purified distance, discrete optimality and CZ hardware implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_nonneg",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.finiteRate_zero_rounds",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.mem_spectrumSupport",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliCumulativeCount_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliWeightCount_one",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.pauliWeightCount_zero",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.remainingPairs_add",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NeutralDist25.sum_eq_sum_support",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
 }

@@ -1,0 +1,251 @@
+{
+  "paper_id": "NoiseGuess23",
+  "source_sha256": "2225747d98b790fb4a72d8925cafa1162aeeac56150c8fe4b637830527c88a9a",
+  "library_commit": "a1b1f464f2a6998f54b858d95e223377ec7a3c57",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§3.1.1–3.1.4, Eqs. (9)–(10)": [
+        "c001"
+      ],
+      "§3.2, Eqs. (11)–(12)": [
+        "c002"
+      ],
+      "§3.2, Eqs. (13)–(15) and Appendix A": [
+        "c003"
+      ],
+      "§3.2, Eq. (16) and Figs. 3–4": [
+        "c004"
+      ],
+      "§§3.2–5, Tables 1–5 and Figs. 2–9": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "§3.1.1–3.1.4, Eqs. (9)–(10). Factoring each weight probability by (1−p)^n leaves [p/(3(1−p))]^w, whose base is below one for 0≤p<3/4. Eq. (16) remains restricted to nondegenerate stabilizer codes and is not called channel capacity. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "§3.2, Eqs. (11)–(12). Factoring each weight probability by (1−p)^n leaves [p/(3(1−p))]^w, whose base is below one for 0≤p<3/4. Eq. (16) remains restricted to nondegenerate stabilizer codes and is not called channel capacity. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "§3.2, Eqs. (13)–(15) and Appendix A. Factoring each weight probability by (1−p)^n leaves [p/(3(1−p))]^w, whose base is below one for 0≤p<3/4. Eq. (16) remains restricted to nondegenerate stabilizer codes and is not called channel capacity. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "§3.2, Eq. (16) and Figs. 3–4. Factoring each weight probability by (1−p)^n leaves [p/(3(1−p))]^w, whose base is below one for 0≤p<3/4. Eq. (16) remains restricted to nondegenerate stabilizer codes and is not called channel capacity. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "§§3.2–5, Tables 1–5 and Figs. 2–9. Factoring each weight probability by (1−p)^n leaves [p/(3(1−p))]^w, whose base is below one for 0≤p<3/4. Eq. (16) remains restricted to nondegenerate stabilizer codes and is not called channel capacity. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Verify Clifford PGRAND, Pauli-weight ordering, truncated decoding/fidelity, nondegenerate Hamming bounds and numerical effective yields.",
+      "boundary": "Only exact Pauli probabilities and weight ordering, finite weight/decoding endpoints and auxiliary overhead are compiled. Random-code performance, full fidelity proof, Hamming asymptotics and numerical experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.auxiliaryOverhead_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.errorProbability_factor": {
+              "coverage": "full",
+              "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.errorProbability_antitone": {
+              "coverage": "full",
+              "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.decodingError_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.purification_of_average_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.pauliWeightCount_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Verify Clifford PGRAND, Pauli-weight ordering, truncated decoding/fidelity, nondegenerate Hamming bounds and numerical effective yields.",
+      "boundary": "Only exact Pauli probabilities and weight ordering, finite weight/decoding endpoints and auxiliary overhead are compiled. Random-code performance, full fidelity proof, Hamming asymptotics and numerical experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.auxiliaryOverhead_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.decodingError_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.purification_of_average_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.pauliWeightCount_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Verify Clifford PGRAND, Pauli-weight ordering, truncated decoding/fidelity, nondegenerate Hamming bounds and numerical effective yields.",
+      "boundary": "Only exact Pauli probabilities and weight ordering, finite weight/decoding endpoints and auxiliary overhead are compiled. Random-code performance, full fidelity proof, Hamming asymptotics and numerical experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.auxiliaryOverhead_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.errorProbability_factor": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.errorProbability_antitone": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.pauliWeightCount_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.decodingError_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.purification_of_average_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Verify Clifford PGRAND, Pauli-weight ordering, truncated decoding/fidelity, nondegenerate Hamming bounds and numerical effective yields.",
+      "boundary": "Only exact Pauli probabilities and weight ordering, finite weight/decoding endpoints and auxiliary overhead are compiled. Random-code performance, full fidelity proof, Hamming asymptotics and numerical experiments remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.auxiliaryOverhead_nonneg": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.decodingError_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            },
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.purification_of_average_bound": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.NoiseGuess23.pauliWeightCount_zero": {
+              "coverage": "partial_support",
+              "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

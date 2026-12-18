@@ -51,8 +51,239 @@
       ]
     }
   ],
-  "theorem_bindings": [],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.correctBitFlip_keeps_all",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.bitflip_case_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.corrected_weights_normalized",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.phase_denominator_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_gain",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_improves",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_at_threshold",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_perfect",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for open operational, asymptotic and numerical scope."
+    }
+  ],
   "supplemental_results": [],
   "errata": [],
-  "relations": []
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a1b1f464f2a6998f54b858d95e223377ec7a3c57"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Verify ideal bit-flip retention, Eq. (11) and its strict improvement range, and the phase/wavelength-conversion protocol boundaries.",
+      "boundary": "Finite port labels, the normalized corrected ensemble, exact Eq. (11) algebra and strict 1/8<F<1 gain are compiled. Optical operators, actual wavelength-conversion efficiency and full physical implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.bitflip_case_count",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.correctBitFlip_keeps_all",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.corrected_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_at_threshold",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_gain",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_improves",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_eq",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_perfect",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.phase_denominator_pos",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Verify ideal bit-flip retention, Eq. (11) and its strict improvement range, and the phase/wavelength-conversion protocol boundaries.",
+      "boundary": "Finite port labels, the normalized corrected ensemble, exact Eq. (11) algebra and strict 1/8<F<1 gain are compiled. Optical operators, actual wavelength-conversion efficiency and full physical implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.bitflip_case_count",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.correctBitFlip_keeps_all",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.corrected_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_at_threshold",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_gain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_improves",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_perfect",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.phase_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "A",
+      "target": "Verify ideal bit-flip retention, Eq. (11) and its strict improvement range, and the phase/wavelength-conversion protocol boundaries.",
+      "boundary": "Finite port labels, the normalized corrected ensemble, exact Eq. (11) algebra and strict 1/8<F<1 gain are compiled. Optical operators, actual wavelength-conversion efficiency and full physical implementation remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.bitflip_case_count",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.correctBitFlip_keeps_all",
+          "coverage": "full",
+          "note": "The complete original scalar statement in this dimension is proved under the same assumptions; other dimensions retain their separate scope."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.corrected_weights_normalized",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_at_threshold",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_gain",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.fidelity_improves",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_eq",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.outputFidelity_perfect",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DoublePur08.phase_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Compiled finite theorem; complete paper-level coverage is not inferred."
+        }
+      ]
+    }
+  }
 }
