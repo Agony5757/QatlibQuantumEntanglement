@@ -1,0 +1,219 @@
+{
+  "paper_id": "EntPolytopes17",
+  "source_sha256": "888950e48ed7b9ea670fffc08575a2b1352236509aeef667667bf5c11118a231",
+  "library_commit": "8d67e15f958924317757c174dfbda71ea471782d",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. II, Eq. (4); Sec. III, Eqs. (5)–(6)": [
+        "c001"
+      ],
+      "Sec. IV, Fact 1 and Sec. IV.A, Eq. (7)": [
+        "c002"
+      ],
+      "Abstract, Sec. IV and Fig. 2": [
+        "c003"
+      ],
+      "Sec. V, Fig. 3": [
+        "c004"
+      ],
+      "Sec. V, Fig. 4 and Refs. [20,36]": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Sec. II, Eq. (4); Sec. III, Eqs. (5)–(6). Pure Python exact rational checks fix the Gamma mean and the threshold 1−L^(−3/2)+1/(2L^3); the L=7 threshold is 0.9474628..., consistent with the printed approximate 0.95. The source explicitly defers the Bernoulli proof. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Sec. IV, Fact 1 and Sec. IV.A, Eq. (7). Pure Python exact rational checks fix the Gamma mean and the threshold 1−L^(−3/2)+1/(2L^3); the L=7 threshold is 0.9474628..., consistent with the printed approximate 0.95. The source explicitly defers the Bernoulli proof. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Abstract, Sec. IV and Fig. 2. Pure Python exact rational checks fix the Gamma mean and the threshold 1−L^(−3/2)+1/(2L^3); the L=7 threshold is 0.9474628..., consistent with the printed approximate 0.95. The source explicitly defers the Bernoulli proof. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Sec. V, Fig. 3. Pure Python exact rational checks fix the Gamma mean and the threshold 1−L^(−3/2)+1/(2L^3); the L=7 threshold is 0.9474628..., consistent with the printed approximate 0.95. The source explicitly defers the Bernoulli proof. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Sec. V, Fig. 4 and Refs. [20,36]. Pure Python exact rational checks fix the Gamma mean and the threshold 1−L^(−3/2)+1/(2L^3); the L=7 threshold is 0.9474628..., consistent with the printed approximate 0.95. The source explicitly defers the Bernoulli proof. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+      "boundary": "Compiled are the qubit entropy identity, critical-norm monotonicity, simplex rescaling, gamma rate/mean and RMS scale, and the full scalar precision-versus-purity equivalence for L≥1. The Wishart/Bartlett measure-theoretic derivation, Bernoulli limit, weak-overlap geometry and smallest-distance comparisons remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.qubitLinearEntropy_eq": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.meanLinearEntropy_antitone_normSq": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.rescaled_simplex_distance": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.bartlett_scaled_rate": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.main_gamma_mean": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+      "boundary": "Compiled are the qubit entropy identity, critical-norm monotonicity, simplex rescaling, gamma rate/mean and RMS scale, and the full scalar precision-versus-purity equivalence for L≥1. The Wishart/Bartlett measure-theoretic derivation, Bernoulli limit, weak-overlap geometry and smallest-distance comparisons remain open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.bartlett_scaled_rate": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.main_gamma_mean": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+      "boundary": "Compiled are the qubit entropy identity, critical-norm monotonicity, simplex rescaling, gamma rate/mean and RMS scale, and the full scalar precision-versus-purity equivalence for L≥1. The Wishart/Bartlett measure-theoretic derivation, Bernoulli limit, weak-overlap geometry and smallest-distance comparisons remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    }
+  }
+}

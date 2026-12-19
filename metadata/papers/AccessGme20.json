@@ -1,0 +1,465 @@
+{
+  "authors": [
+    "Yue Dai",
+    "Yuli Dong",
+    "Zhenyu Xu",
+    "Wenlong You",
+    "Chengjie Zhang",
+    "Otfried Gühne"
+  ],
+  "year": "2018",
+  "cite_key": "Dai2018AccessibleGme",
+  "summary": "Single-fidelity lower bounds for convex-roof GME and coherence measures: CREN, concurrence, G-concurrence, geometric measures and coherence of formation, with experimental examples.",
+  "id": "AccessGme20",
+  "title": "Experimentally accessible lower bounds for genuine multipartite entanglement and coherence measures",
+  "arxiv_id": "1810.07492",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1810.07492v2",
+    "version": "v2",
+    "sha256": "4a0a7b8ace99375395d6a7cb0710d35ff088e238399c209ba863171ff85d2cfb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Appendix A, Eqs. (3),(12)–(15)",
+      "statement": "For any multipartite state, convex-roof extended negativity of GME satisfies N_GME(rho)≥S−1, where S=max{<phi|rho|phi>/s1_prime,1}.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2 and Appendix A, Eqs. (4),(16)–(18)",
+      "statement": "For the same S and m0=max_alpha{m_alpha}, concurrence of GME satisfies C_GME(rho)≥sqrt(2/(m0(m0−1)))(S−1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 3 and Appendix A, Eqs. (5),(19)–(21)",
+      "statement": "G-concurrence of GME satisfies G_GME(rho)≥1−m0+S.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 4, Lemma 1 and Appendix A, Eqs. (6),(22)–(26)",
+      "statement": "Geometric GME satisfies G_GME(rho)≥1−gamma_m0(S), with gamma_m(S)=[sqrt S+sqrt((m−1)(m−S))]²/m² and the claimed monotonicity in m and s1_prime.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Theorem 5 and Appendix B, Eqs. (7),(27)–(29)",
+      "statement": "The convex roof of l1 coherence satisfies Ctilde_l1(rho)≥D−1 for D=max{<phi|rho|phi>/|dmax|²,1}.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Theorem 6 and Appendix B, Eqs. (8),(30)–(31)",
+      "statement": "Geometric coherence satisfies Cg(rho)≥1−gamma_m(D), using convexity of 1−gamma and clipped per-pure-state D(j).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Theorem 7 and Appendix B, Eqs. (9)–(10),(32)–(34)",
+      "statement": "Coherence of formation and coherence cost satisfy Cf(rho)≥R(D) for the printed piecewise binary-entropy/linear expression R(D), with threshold 4(m−1)/m.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "Secs. II–III, witness discussion",
+      "statement": "The bounds use witnesses W=s1_prime I−|phi><phi| and W=|dmax|²I−|phi><phi|; if the witness is not violated (S≤1), a biseparable state has the same fidelity and GME cannot be inferred, so the bounds are optimal in this sense.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "Examples 1–4, Table I and Fig. 4",
+      "statement": "For GHZ-diagonal states the CREN bound is max{2F_i−1,0}; W-white-noise, 6–10-photon and 4–12-qubit cluster examples give the printed numerical GME/coherence lower bounds, and monotone bounds can use a lower bound on fidelity.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.concurrenceBound_two",
+      "claims": [
+        "c002",
+        "c009"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.gamma_one",
+      "claims": [
+        "c004",
+        "c006",
+        "c007"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.gamma_at_m",
+      "claims": [
+        "c004",
+        "c006",
+        "c007"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.gamma_nonneg",
+      "claims": [
+        "c004",
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.clipped_two_point_average",
+      "claims": [
+        "c004",
+        "c006",
+        "c007"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.clipped_average_counterexample",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.repaired_clipped_step",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.clipped_equality_fails",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.renormalized_mono_of_fidelity_le",
+      "claims": [
+        "c001",
+        "c005",
+        "c009"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.cren_bound_mono_of_fidelity_le",
+      "claims": [
+        "c001",
+        "c009"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_at_half",
+      "claims": [
+        "c009"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_at_one",
+      "claims": [
+        "c009"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_example",
+      "claims": [
+        "c009"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_table_m",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_actual_rank",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_printed_interval",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_weaker",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.formation_qubit_second_branch_zero_over_zero",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s003"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For p∈[0,1], max{p x+(1−p)y,1}≤p max{x,1}+(1−p)max{y,1}. At p=1/2,x=3/2,y=1/2 the left side is 1 and the right side is 5/4, so the printed equality is repaired by an inequality and monotonicity.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix A Eq. (26) and Appendix B Eqs. (31),(34)",
+        "note": "Exact two-point Lean counterexample and repaired inequality."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The six-photon Table I concurrence value uses m0=8 and lies in (0.0793,0.0795), whereas the stated GHZ Schmidt rank m0=2 gives 0.420. The table is a weaker relaxed-rank evaluation.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Example 3, Table I",
+        "note": "Exact Lean formulas and certified square-root interval; other rows independently recomputed in Python."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "For m=2,D=2 the second printed coherence-formation branch has numerator (D−m)log2(m−1)=0 and denominator m−2=0. The first branch remains well-defined and should be used at this qubit endpoint.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Theorem 7, Eqs. (9)–(10)",
+        "note": "Exact endpoint calculation."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004",
+        "c006",
+        "c007"
+      ],
+      "classification": "typo",
+      "summary": "The final equality between the clipped ensemble average and max{fidelity/scale,1} is false for components straddling the cutoff; it must be an inequality followed by monotonicity.",
+      "source": {
+        "locator": "Appendix A Eq. (26); Appendix B Eqs. (31),(34)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1810.07492v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Take p=1/2, normalized component fidelities x=3/2 and y=1/2. The raw clipped average is 1, while the average of clipped components is 5/4. Convexity gives an average at least as large as the raw cutoff, so the final lower bounds survive after replacing equality with the correct inequality."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.clipped_average_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.clipped_equality_fails",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.repaired_clipped_step",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c009"
+      ],
+      "classification": "boundary",
+      "summary": "Table I evaluates concurrence and geometric GME with m0=2^(N/2), although the N-GHZ Schmidt rank defined in the text gives m0=2; the printed values are weaker relaxed-rank bounds.",
+      "source": {
+        "locator": "Sec. II definition of m0; Example 3, Table I",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1810.07492v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For six photons, m0=8 reproduces the printed 0.0794 and 0.00540, while m0=2 gives 0.420 and approximately 0.04624. The same m0=2^(N/2) convention reproduces all five table rows. The weaker values can be retained only by declaring this relaxed upper rank, since the text defines m0 from nonvanishing Schmidt coefficients of the chosen state."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_table_m",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_actual_rank",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.table_six_concurrence_weaker",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c007"
+      ],
+      "classification": "boundary",
+      "summary": "The second coherence-formation branch is singular at m=2,D=2; the qubit endpoint must use the first branch.",
+      "source": {
+        "locator": "Theorem 7, Eqs. (9)–(10)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1810.07492v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At m=2,D=2 both the numerator (D−m)log2(m−1) and denominator m−2 vanish, producing 0/0. The first branch applies at D=4(m−1)/m=2 and gives H2(1/2)=1, so the theorem needs an explicit m=2 branch restriction rather than changing the physical bound."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.formation_qubit_second_branch_zero_over_zero",
+          "file": "QatlibQuantumEntanglement/Papers/AccessGme20/AccessibleBounds.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8d67e15f958924317757c174dfbda71ea471782d"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Single-fidelity lower bounds for convex-roof GME and coherence measures: CREN, concurrence, G-concurrence, geometric measures and coherence of formation, with experimental examples.",
+      "boundary": "Compiled are scalar endpoint formulas, the clipped two-point inequality and repair, fidelity monotonicity, GHZ-diagonal evaluations and the six-photon m0 comparison. The operator-level convex-roof bounds, gamma convexity/monotonicity, entropy branch, witness optimality and full experimental tables remain open; three source boundaries are separate findings.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.clipped_two_point_average",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.concurrenceBound_two",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.cren_bound_mono_of_fidelity_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.gamma_at_m",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.gamma_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.gamma_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_at_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_at_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_example",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.renormalized_mono_of_fidelity_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Single-fidelity lower bounds for convex-roof GME and coherence measures: CREN, concurrence, G-concurrence, geometric measures and coherence of formation, with experimental examples.",
+      "boundary": "Compiled are scalar endpoint formulas, the clipped two-point inequality and repair, fidelity monotonicity, GHZ-diagonal evaluations and the six-photon m0 comparison. The operator-level convex-roof bounds, gamma convexity/monotonicity, entropy branch, witness optimality and full experimental tables remain open; three source boundaries are separate findings.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.concurrenceBound_two",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.cren_bound_mono_of_fidelity_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_at_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_at_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.ghzDiagonalBound_example",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.AccessGme20.renormalized_mono_of_fidelity_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "authors": [
+    "Tomasz Maciążek",
+    "Adam Sawicki"
+  ],
+  "year": "2017",
+  "cite_key": "Maciazek2017AsymptoticPolytopes",
+  "summary": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+  "id": "EntPolytopes17",
+  "title": "Asymptotic properties of entanglement polytopes for large number of qubits",
+  "arxiv_id": "1706.05019",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1706.05019v3",
+    "version": "v3",
+    "sha256": "888950e48ed7b9ea670fffc08575a2b1352236509aeef667667bf5c11118a231"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eq. (4); Sec. III, Eqs. (5)–(6)",
+      "statement": "For L qubits the mean one-body linear entropy is E=1/2−(2/L)||Psi||², the critical spectrum maximizes it at the polytope point closest to the origin, and the simplex volume formula gives ||lambda_C||²=det G(v1,…,vL)/det G(v1−vL,…,vL−1−vL), with d_C²=4||lambda_C||².",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. IV, Fact 1 and Sec. IV.A, Eq. (7)",
+      "statement": "For independent standard Gaussian vectors the exact Wishart/Bartlett calculation gives ||lambda_C||²=(1/4)d² distributed as Gamma(1/2,2L), using the ratio of successive Gram determinants and gamma scaling.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Abstract, Sec. IV and Fig. 2",
+      "statement": "For uniformly sampled linearly independent Bernoulli cube vertices, the squared distances of full-dimensional entanglement polytopes tend in distribution to Gamma(1/2,2L) as L grows; the fixed text explicitly defers the rigorous Bernoulli proof and presents numerical histograms for L≥20.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. V, Fig. 3",
+      "statement": "The concentration of lower facets near distance 1/(2 sqrt L) forces full-dimensional entanglement polytopes sharing the separable vertex to overlap in a region along the origin-to-separable line, producing weak SLOCC witnessing there.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. V, Fig. 4 and Refs. [20,36]",
+      "statement": "A state of purity p has local-spectrum precision delta_L(p)=(L/2)(1−sqrt(2p−1)); generic polytope witnessing uses delta_L(p)≤1/(2 sqrt L), while distinguishing every polytope needs precision below the smallest critical distance, giving about p=.95 versus .99 at L=7.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.qubitLinearEntropy_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.meanLinearEntropy_antitone_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.rescaled_simplex_distance",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.bartlett_scaled_rate",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.main_gamma_mean",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8d67e15f958924317757c174dfbda71ea471782d"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+      "boundary": "Compiled are the qubit entropy identity, critical-norm monotonicity, simplex rescaling, gamma rate/mean and RMS scale, and the full scalar precision-versus-purity equivalence for L≥1. The Wishart/Bartlett measure-theoretic derivation, Bernoulli limit, weak-overlap geometry and smallest-distance comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.bartlett_scaled_rate",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.main_gamma_mean",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.meanLinearEntropy_antitone_normSq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.qubitLinearEntropy_eq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.rescaled_simplex_distance",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+      "boundary": "Compiled are the qubit entropy identity, critical-norm monotonicity, simplex rescaling, gamma rate/mean and RMS scale, and the full scalar precision-versus-purity equivalence for L≥1. The Wishart/Bartlett measure-theoretic derivation, Bernoulli limit, weak-overlap geometry and smallest-distance comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.bartlett_scaled_rate",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.main_gamma_mean",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Asymptotic entanglement polytopes: critical local spectra, simplex distances, the Gaussian Wishart calculation, the Bernoulli large-L limit, weak witnessing regions and distillation precision.",
+      "boundary": "Compiled are the qubit entropy identity, critical-norm monotonicity, simplex rescaling, gamma rate/mean and RMS scale, and the full scalar precision-versus-purity equivalence for L≥1. The Wishart/Bartlett measure-theoretic derivation, Bernoulli limit, weak-overlap geometry and smallest-distance comparisons remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_maximally_mixed",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_at_pure",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.precision_le_iff_purity",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolytopes17.rms_distance_scale",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    }
+  }
+}

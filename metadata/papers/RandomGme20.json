@@ -1,0 +1,443 @@
+{
+  "authors": [
+    "Anindita Bera",
+    "Sudipto Singha Roy"
+  ],
+  "year": "2020",
+  "cite_key": "Bera2020RandomCircuitGme",
+  "summary": "Random-circuit GME growth: short/long-range and Clifford circuits, random MPS comparisons, inverse participation ratio and the exact weak-measurement GHZ profile used to fit random states.",
+  "id": "RandomGme20",
+  "title": "Growth of genuine multipartite entanglement in random unitary circuits",
+  "arxiv_id": "2003.12546",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2003.12546v2",
+    "version": "v2",
+    "sha256": "ee9fe7517b50292b236f682861d04a4a37588bf2411348b3df13450e305ba744"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II and Sec. IV, Cases I–II",
+      "statement": "One short-range iteration uses N−1 two-qubit gates on two staggered nearest-neighbor layers, the quasi-long-range star uses N−1 gates and the complete long-range circuit uses N(N−1)/2 gates per iteration.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Secs. IV–V, Figs. 2–5 and Appendix A",
+      "statement": "For N=12 random-unitary GME is fitted by G(t)=G_sat tanh(t/t0) with G_sat=.478,t0≈6 and fit error below 9×10⁻³; long-range saturation steps 20,11,3, Clifford growth is slower with nearly equal saturation, and all ergodic circuits approach the same Haar limit.",
+      "aspects": [
+        "circuit",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. V and Appendix B, Figs. 6,10",
+      "statement": "Random MPS GME grows with bond dimension and for N=12 saturates near .470 at D_sat=56; D=24 matches iteration t=10 within .01, and random unitary and general matrices give nearly the same values with different parameter costs.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. VI, Eq. (5) and Fig. 7",
+      "statement": "The IPR is reciprocal to the sum of fourth-power computational amplitudes, with localized and uniform values 1 and 2^N; observed random-unitary and Clifford IPR growth closely tracks their GME growth, although GHZ is a low-IPR maximum-GME counterexample to a universal monotone relation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. VII, weak-measurement definition and Eq. (6)",
+      "statement": "M_lambda±=(I±lambda sigma_z)/sqrt(2(1+lambda²)) obey completeness and become projective at lambda=1; a conditional N-qubit GHZ outcome has GGM exactly (1−lambda)²/[2(1+lambda²)].",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. VII, Fig. 8 and Conclusion",
+      "statement": "After 100 weak measurements on t=50 random-circuit states, average saturated GME is approximated by the same polynomial as the GHZ profile and remains nonzero for high lambda below one.",
+      "aspects": [
+        "circuit",
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.short_range_gate_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.star_gate_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.gate_counts_n12",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.participationRatio_uniform",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.participationRatio_localized",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_denominator_pos",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weakPlus_probabilities_sum",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weakPlusOne_le_zero",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_plus",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_minus",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_kraus_completeness",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_zero",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_one",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_nonneg",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_pos",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_le_half",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8d67e15f958924317757c174dfbda71ea471782d"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Random-circuit GME growth: short/long-range and Clifford circuits, random MPS comparisons, inverse participation ratio and the exact weak-measurement GHZ profile used to fit random states.",
+      "boundary": "Compiled are gate counts, IPR endpoints and the full two-outcome weak-measurement GHZ Schmidt calculation for arbitrary N. Haar/Clifford numerical growth, MPS fits, random-state IPR correspondence and the random-state weak-measurement fit remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.gate_counts_n12",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.participationRatio_localized",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.participationRatio_uniform",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.short_range_gate_count",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.star_gate_count",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weakPlusOne_le_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weakPlus_probabilities_sum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_le_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_minus",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_plus",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_kraus_completeness",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Random-circuit GME growth: short/long-range and Clifford circuits, random MPS comparisons, inverse participation ratio and the exact weak-measurement GHZ profile used to fit random states.",
+      "boundary": "Compiled are gate counts, IPR endpoints and the full two-outcome weak-measurement GHZ Schmidt calculation for arbitrary N. Haar/Clifford numerical growth, MPS fits, random-state IPR correspondence and the random-state weak-measurement fit remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_le_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Random-circuit GME growth: short/long-range and Clifford circuits, random MPS comparisons, inverse participation ratio and the exact weak-measurement GHZ profile used to fit random states.",
+      "boundary": "Compiled are gate counts, IPR endpoints and the full two-outcome weak-measurement GHZ Schmidt calculation for arbitrary N. Haar/Clifford numerical growth, MPS fits, random-state IPR correspondence and the random-state weak-measurement fit remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.gate_counts_n12",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.participationRatio_localized",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.participationRatio_uniform",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.short_range_gate_count",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.star_gate_count",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weakPlusOne_le_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weakPlus_probabilities_sum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_denominator_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_le_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_minus",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_plus",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_kraus_completeness",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Random-circuit GME growth: short/long-range and Clifford circuits, random MPS comparisons, inverse participation ratio and the exact weak-measurement GHZ profile used to fit random states.",
+      "boundary": "Compiled are gate counts, IPR endpoints and the full two-outcome weak-measurement GHZ Schmidt calculation for arbitrary N. Haar/Clifford numerical growth, MPS fits, random-state IPR correspondence and the random-state weak-measurement fit remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_at_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_le_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RandomGme20.weak_ghz_ggm_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    }
+  }
+}

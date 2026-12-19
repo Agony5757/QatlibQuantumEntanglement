@@ -1,0 +1,333 @@
+{
+  "authors": [
+    "Minjin Choi",
+    "Eunok Bae",
+    "Soojoon Lee"
+  ],
+  "year": "2022",
+  "cite_key": "Choi2022TeleportationGme",
+  "summary": "Teleportation-capability GME measures: exact three-qubit fidelities, separability and LOCC properties, min/geometric-mean measures, two-fidelity variants and the four-qubit criterion.",
+  "id": "TeleportGme22",
+  "title": "Genuine multipartite entanglement measures based on multi-party teleportation capability",
+  "arxiv_id": "2211.15986",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2211.15986v2",
+    "version": "v2",
+    "sha256": "e927c3085907411c977ff20eaa67ecdf7bb7d973fb5bc37a78d314cd9cb2760a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(10)",
+      "statement": "Optimal two-qubit teleportation has F=(2f+1)/3, a pure Schmidt state has F=2/3+(2/3)sqrt(a(1−a)) and C=3F−2; three-qubit Fij=(sqrt(tau+Cij²)+2)/3 with tau=Ci(jk)²−Cij²−Cik².",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 1 and Appendix, Eqs. (23)–(24)",
+      "statement": "For a three-qubit pure state, Fij=2/3 iff the state is separable across i|jk or j|ik; if two fidelities sharing a party exceed 2/3, the third also exceeds 2/3.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 2 and Appendix, Eqs. (25)–(33)",
+      "statement": "On three-qubit pure states each maximal average teleportation fidelity Fij is nonincreasing on average under LOCC, including the nontrivial BC square-root estimate.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Definition 3 and Theorem 4; Appendix Eqs. (34)–(41)",
+      "statement": "Tij=3Fij−2 and the convex roofs of Tmin=min{TAB,TBC,TCA} and TGM=(TAB TBC TCA)^(1/3) satisfy discrimination, local-unitary invariance, LOCC monotonicity and convexity, hence are GME measures.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Definition 5 and Theorem 6",
+      "statement": "For each fixed i, the convex roofs of Tmin^(i)=min{Tij,Tik} and TGM^(i)=sqrt(Tij Tik) are also three-qubit GME measures.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Eqs. (14)–(18), Figs. 1–2 and the biseparable example",
+      "statement": "Teleportation measures can order states differently from concurrence-based measures, while omitting one party-pair concurrence can assign a positive value to a biseparable state.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Proposition 8 and Eqs. (19)–(22)",
+      "statement": "For N-qubit pure states, separability across a bipartition placing i,j on opposite sides forces Fij^(N)=Fbarij^(N)=2/3; hence all fidelities above 2/3 imply GME, and checking all j for one fixed i suffices.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "Proposition 9 and Corollary 10; Conclusion",
+      "statement": "For N=4, Fij^(4)=2/3 implies a separating bipartition with i,j on opposite sides, so all four min/geometric-mean candidates satisfy GME conditions (i),(ii),(iv); LOCC monotonicity and the N≥5 general measure remain future work.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.teleportMeasure_fidelityFromFraction",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.pureSchmidt_concurrence",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.threeFidelity_measure",
+      "claims": [
+        "c001",
+        "c004",
+        "c005",
+        "c008"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.threeFidelity_baseline_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.three_tangle_rearrangement",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.twoOutcome_factor_le_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.canonicalTau_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.canonicalCAB_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.canonical_zero_dichotomy",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11Defect_pos",
+      "claims": [
+        "c008"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11_forced_overlap",
+      "claims": [
+        "c008"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.not_biseparable_of_fixed_party",
+      "claims": [
+        "c007"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.omitted_concurrence_counterexample",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8d67e15f958924317757c174dfbda71ea471782d"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Teleportation-capability GME measures: exact three-qubit fidelities, separability and LOCC properties, min/geometric-mean measures, two-fidelity variants and the four-qubit criterion.",
+      "boundary": "Compiled are fidelity identities, the baseline sqrt criterion, the two-outcome POVM factor bound, canonical Schmidt zero dichotomy, Lemma 11 purity defect and fixed-party logical criterion. Full LOCC operator proofs, convex-roof GME properties and the exhaustive four-qubit separability analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.canonicalCAB_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.canonicalTau_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.canonical_zero_dichotomy",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11Defect_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11_forced_overlap",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.not_biseparable_of_fixed_party",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.omitted_concurrence_counterexample",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.pureSchmidt_concurrence",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.teleportMeasure_fidelityFromFraction",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.threeFidelity_baseline_iff",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.threeFidelity_measure",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.three_tangle_rearrangement",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.twoOutcome_factor_le_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Teleportation-capability GME measures: exact three-qubit fidelities, separability and LOCC properties, min/geometric-mean measures, two-fidelity variants and the four-qubit criterion.",
+      "boundary": "Compiled are fidelity identities, the baseline sqrt criterion, the two-outcome POVM factor bound, canonical Schmidt zero dichotomy, Lemma 11 purity defect and fixed-party logical criterion. Full LOCC operator proofs, convex-roof GME properties and the exhaustive four-qubit separability analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11Defect_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11_forced_overlap",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.not_biseparable_of_fixed_party",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.threeFidelity_measure",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.twoOutcome_factor_le_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Teleportation-capability GME measures: exact three-qubit fidelities, separability and LOCC properties, min/geometric-mean measures, two-fidelity variants and the four-qubit criterion.",
+      "boundary": "Compiled are fidelity identities, the baseline sqrt criterion, the two-outcome POVM factor bound, canonical Schmidt zero dichotomy, Lemma 11 purity defect and fixed-party logical criterion. Full LOCC operator proofs, convex-roof GME properties and the exhaustive four-qubit separability analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11Defect_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.lemma11_forced_overlap",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.omitted_concurrence_counterexample",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.TeleportGme22.threeFidelity_measure",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    }
+  }
+}
