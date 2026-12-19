@@ -1,0 +1,204 @@
+{
+  "paper_id": "MlGme23",
+  "source_sha256": "41de3e5809081f6f95b3a9d207d1d66f1e823e79b4117b1eeb78738086f2b7c7",
+  "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. II.A, Eqs. (1)–(3)": [
+        "c001"
+      ],
+      "Sec. II.A, Eqs. (4)–(9)": [
+        "c002"
+      ],
+      "Sec. II.B, Fig. 1 and Table I": [
+        "c003"
+      ],
+      "Sec. III.A, S4VM program and steps (1)–(4)": [
+        "c004"
+      ],
+      "Sec. III.B, Figs. 3–7 and Table II": [
+        "c005"
+      ],
+      "Sec. III.B, Fig. 8 and Discussion": [
+        "c006"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Sec. II.A, Eqs. (1)–(3). The two-sample Gram form at unit distance is 2*(1-exp(1.8))<0. Feature count 64, filtered count 57, sample total 110000 and reported percentage-point differences are recomputed exactly. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Sec. II.A, Eqs. (4)–(9). The two-sample Gram form at unit distance is 2*(1-exp(1.8))<0. Feature count 64, filtered count 57, sample total 110000 and reported percentage-point differences are recomputed exactly. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c003": {
+        "test": "Sec. II.B, Fig. 1 and Table I. The two-sample Gram form at unit distance is 2*(1-exp(1.8))<0. Feature count 64, filtered count 57, sample total 110000 and reported percentage-point differences are recomputed exactly. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Sec. III.A, S4VM program and steps (1)–(4). The two-sample Gram form at unit distance is 2*(1-exp(1.8))<0. Feature count 64, filtered count 57, sample total 110000 and reported percentage-point differences are recomputed exactly. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Sec. III.B, Figs. 3–7 and Table II. The two-sample Gram form at unit distance is 2*(1-exp(1.8))<0. Feature count 64, filtered count 57, sample total 110000 and reported percentage-point differences are recomputed exactly. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Sec. III.B, Fig. 8 and Discussion. The two-sample Gram form at unit distance is 2*(1-exp(1.8))<0. Feature count 64, filtered count 57, sample total 110000 and reported percentage-point differences are recomputed exactly. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+      "boundary": "Compiled are feature/data counts, exact reported accuracy arithmetic and the negative-gamma counterexample. The GMN SDP, global S4VM optimum, empirical learning curves and active-learning error analysis remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.pauliFeatureCount_eq": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MlGme23.balanced_sample_total": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.gaussianGramForm_one_neg": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MlGme23.gaussian_diagonal_pos": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.filteredFeatureCount": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MlGme23.svm_accuracy_gain": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewal_accuracy_gain_l60": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewalMaxima_ordered": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+      "boundary": "Compiled are feature/data counts, exact reported accuracy arithmetic and the negative-gamma counterexample. The GMN SDP, global S4VM optimum, empirical learning curves and active-learning error analysis remain open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+      "boundary": "Compiled are feature/data counts, exact reported accuracy arithmetic and the negative-gamma counterexample. The GMN SDP, global S4VM optimum, empirical learning curves and active-learning error analysis remain open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.filteredFeatureCount": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MlGme23.svm_accuracy_gain": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewal_accuracy_gain_l60": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MlGme23.renewalMaxima_ordered": {
+              "coverage": "partial_support",
+              "note": "Exact compiled declaration; the complete source claim is assessed separately."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

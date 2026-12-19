@@ -1,0 +1,297 @@
+{
+  "authors": [
+    "Michal Mičuda",
+    "Robert Stárek",
+    "Jan Provazník",
+    "Olga Leskovjanová",
+    "Ladislav Mišta,"
+  ],
+  "year": "2020",
+  "cite_key": "Micuda2020SeparableParts",
+  "summary": "A three-qubit GME state certified from separable two-qubit marginals, its fully decomposable marginal witness, white-noise behavior and photonic realization.",
+  "id": "PartsGme19",
+  "title": "Verifying genuine multipartite entanglement of the whole from its separable parts",
+  "arxiv_id": "2008.01599",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2008.01599v1",
+    "version": "v1",
+    "sha256": "5d452e0e2a12ff908332866864e1ebc7a2006b50b23fefee044b39f450202226"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Eqs. (2)–(5)",
+      "statement": "The specified xi/Wbar mixture is normalized and all two-qubit marginals are separable, with common minimal partial-transpose eigenvalue (5-2sqrt6)/27.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Eq. (6)",
+      "statement": "A fully decomposable witness supported only on two-qubit marginals is obtained by SDP, has trace one and ideal expectation approximately -1.98e-2, certifying GME from the separable marginals.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2, Eq. (7)",
+      "statement": "For rho_p=p*rho+(1-p)I/8, marginal eigenvalues and witness expectation are affine in p, with a reported white-noise tolerance up to 13.7%.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. 3–4, Eqs. (8)–(11) and Fig. 1",
+      "statement": "The hyper-encoded optical circuit uses deterministic one/two-qubit gates and a probabilistic CCZ of theoretical success 1/9 to prepare xi and Wbar from the printed inputs.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 4, fidelities and purities",
+      "statement": "Optimized preparation reports xi fidelity .935 and Wbar fidelity .912, mixture fidelity .89(1) and purity .473(9) against ideal purity 5/9; identity purity is .1368 against ideal .125.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. 5, Table 1 and Fig. 2",
+      "statement": "At p=.868 all experimental marginal eigenvalues are positive and the witness value is (-2.5 +/-1.6)e-3; nearly 79% of Monte Carlo samples satisfy all sign conditions simultaneously.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.marginalBeta_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.marginalBeta_interval",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.ideal_mixture_purity",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.xi_normalization",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.noisyWitness_affine",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.noisyEigen_increases",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.noisyEigen_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.criticalVisibility_value",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.criticalNoise_interval",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experiment_witness_negative",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_witness_interval_negative",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_marginals_positive",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_resource_counts",
+      "claims": [
+        "c004",
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A three-qubit GME state certified from separable two-qubit marginals, its fully decomposable marginal witness, white-noise behavior and photonic realization.",
+      "boundary": "Compiled are marginal eigenvalue positivity, ideal purity, exact noise-affinity and experimental sign/resource arithmetic. The explicit fully decomposable witness SDP, optical unitaries and tomographic statistics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.criticalNoise_interval",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.criticalVisibility_value",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experiment_witness_negative",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_marginals_positive",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_resource_counts",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_witness_interval_negative",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.ideal_mixture_purity",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.marginalBeta_interval",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.marginalBeta_pos",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.noisyEigen_increases",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.noisyEigen_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.noisyWitness_affine",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.xi_normalization",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A three-qubit GME state certified from separable two-qubit marginals, its fully decomposable marginal witness, white-noise behavior and photonic realization.",
+      "boundary": "Compiled are marginal eigenvalue positivity, ideal purity, exact noise-affinity and experimental sign/resource arithmetic. The explicit fully decomposable witness SDP, optical unitaries and tomographic statistics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_resource_counts",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A three-qubit GME state certified from separable two-qubit marginals, its fully decomposable marginal witness, white-noise behavior and photonic realization.",
+      "boundary": "Compiled are marginal eigenvalue positivity, ideal purity, exact noise-affinity and experimental sign/resource arithmetic. The explicit fully decomposable witness SDP, optical unitaries and tomographic statistics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experiment_witness_negative",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_marginals_positive",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_resource_counts",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.experimental_witness_interval_negative",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.PartsGme19.ideal_mixture_purity",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    }
+  }
+}

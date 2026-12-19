@@ -1,0 +1,412 @@
+{
+  "authors": [
+    "Huan Cao",
+    "Simon Morelli",
+    "Lee A. Rozema",
+    "Chao Zhang",
+    "Armin Tavakoli",
+    "Philip Walther"
+  ],
+  "year": "2023",
+  "cite_key": "Cao2024ImperfectGme",
+  "summary": "GME witnesses for trusted but imperfect measurements, including Mermin and stabilizer corrections, experimental false positives, fidelity bounds and noise comparisons.",
+  "id": "MeasureGme24",
+  "title": "Genuine multipartite entanglement detection with imperfect measurements: concept and experiment",
+  "arxiv_id": "2310.11946",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2310.11946v2",
+    "version": "v2",
+    "sha256": "4398eb1cdcec3ad469c950ca05d1f3d02ac0933151da198ee6a90a5973218555"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Main text, measurement model and Eqs. (1)–(3)",
+      "statement": "The n-qubit Mermin operator has ideal biseparable bound 2^(n-2), GHZ value 2^(n-1), and dichotomic imperfect observables qX+sqrt(1-q^2)Xperp with q>=1-2epsilon.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main text Eq. (2) and Appendix A",
+      "statement": "For epsilon below (2-sqrt2)/4 the imperfect-Mermin biseparable bound is 2^(n-2)*(1-2epsilon+2sqrt(epsilon(1-epsilon))), with a stated saturation strategy and a device-independent large-epsilon bound.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Main text Eq. (4) and Appendices B–C",
+      "statement": "The product-form stabilizer witness has the printed biseparable and GHZ bounds; Appendix C prints a fully separable W3 formula and a four-qubit one-party expression containing the factor (1-2)epsilon.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Appendix D, Eqs. (D.1)–(D.5)",
+      "statement": "The W witness D3 has ideal biseparable bound 1+sqrt5 and W value 4, while cluster witness C4 has bound 4 and cluster value 6; imperfect-measurement optimizations are evaluated numerically.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Main experimental sections and Appendices E–F",
+      "statement": "A three-qubit-GHZ times product state with small alignment error produces a four-qubit false positive; observed Mermin and stabilizer values 7.4665 and 10.5168 exceed corrected bounds 4.38 and 7.19.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Main fidelity and robustness sections, Eq. (5)",
+      "statement": "Imperfection-adapted fidelity bounds reduce the reported Mermin estimate from 93.25% to 86.61% and the stabilizer estimate from 93.96% to 88.07%.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Main robustness section and Appendices G–H",
+      "statement": "Dephasing/depolarizing GHZ noise is compared with device-independent witnesses; reported visibility thresholds include 86.4%,84.3% for I42/I43 and 79.4% for the adapted Mermin witness at epsilon=.5%.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.imperfection_sq",
+      "claims": [
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.mermin_disc_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.mermin_disc_saturation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.w3Product_zero",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.printedC6_zero",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.printedC6_ne_direct",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.c9_factor_correction",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.y_not_perpendicular_self",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.corrected_y_perpendicular_x",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.w_witness_gap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.cluster_witness_gap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.false_positive_exceeds_ideal",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.corrected_experimental_violations",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.adapted_fidelity_decreases",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.visibility_threshold_comparison",
+      "claims": [
+        "c007"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Appendix C.6 contradicts C.1-C.3 already at epsilon=0; the direct fully product value is 5/(2*sqrt(2))*(1-2epsilon+2*sqrt(epsilon(1-epsilon)))^3.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix C, Eq. (C.6)",
+        "note": "Compiled counterexample or independently verified correction."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "Appendix C.9 prints (1-2)epsilon instead of (1-2epsilon)epsilon in the square-root expression.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix C, text following Eq. (C.9)",
+        "note": "Compiled counterexample or independently verified correction."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "Appendix A repeats Xperp=Y; the second label must be Yperp=X for orthogonality and for the cross term in A.15.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix A, discussion after Eq. (A.13)",
+        "note": "Compiled counterexample or independently verified correction."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "Appendix C.6 contradicts C.1-C.3 already at epsilon=0; the direct fully product value is 5/(2*sqrt(2))*(1-2epsilon+2*sqrt(epsilon(1-epsilon)))^3.",
+      "source": {
+        "locator": "Appendix C, Eq. (C.6)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.11946v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At epsilon=0 the printed expression is (3+sqrt2)/2, whereas direct substitution into C.3 gives 5*sqrt2/4. The cubic expression follows from equal X/Z expectations at theta=pi/8."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.w3Product_zero",
+          "file": "QatlibQuantumEntanglement/Papers/MeasureGme24/ImperfectWitnesses.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.printedC6_zero",
+          "file": "QatlibQuantumEntanglement/Papers/MeasureGme24/ImperfectWitnesses.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.printedC6_ne_direct",
+          "file": "QatlibQuantumEntanglement/Papers/MeasureGme24/ImperfectWitnesses.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "Appendix C.9 prints (1-2)epsilon instead of (1-2epsilon)epsilon in the square-root expression.",
+      "source": {
+        "locator": "Appendix C, text following Eq. (C.9)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.11946v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The measurement model and C.1-C.2 use q=1-2epsilon. The two factors differ by 2epsilon(1-epsilon), which is positive for 0<epsilon<1."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.c9_factor_correction",
+          "file": "QatlibQuantumEntanglement/Papers/MeasureGme24/ImperfectWitnesses.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "Appendix A repeats Xperp=Y; the second label must be Yperp=X for orthogonality and for the cross term in A.15.",
+      "source": {
+        "locator": "Appendix A, discussion after Eq. (A.13)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.11946v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Y is not perpendicular to itself. Choosing Xperp=Y and Yperp=X produces the stated 4q*sqrt(1-q^2)<X><Y> term and matches the explicit saturation observables on the next page."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.y_not_perpendicular_self",
+          "file": "QatlibQuantumEntanglement/Papers/MeasureGme24/ImperfectWitnesses.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.corrected_y_perpendicular_x",
+          "file": "QatlibQuantumEntanglement/Papers/MeasureGme24/ImperfectWitnesses.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "GME witnesses for trusted but imperfect measurements, including Mermin and stabilizer corrections, experimental false positives, fidelity bounds and noise comparisons.",
+      "boundary": "Compiled are the normalized scalar Mermin disc, direct product-state C.6 correction, C.9 and perpendicular-label corrections, plus exact reported inequalities. Full operator optimizations, POVM tomography and statistical noise analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.adapted_fidelity_decreases",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.cluster_witness_gap",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.corrected_experimental_violations",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.false_positive_exceeds_ideal",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.imperfection_sq",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.mermin_disc_bound",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.mermin_disc_saturation",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.visibility_threshold_comparison",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.w_witness_gap",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "GME witnesses for trusted but imperfect measurements, including Mermin and stabilizer corrections, experimental false positives, fidelity bounds and noise comparisons.",
+      "boundary": "Compiled are the normalized scalar Mermin disc, direct product-state C.6 correction, C.9 and perpendicular-label corrections, plus exact reported inequalities. Full operator optimizations, POVM tomography and statistical noise analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.adapted_fidelity_decreases",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.cluster_witness_gap",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.corrected_experimental_violations",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.false_positive_exceeds_ideal",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.visibility_threshold_comparison",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MeasureGme24.w_witness_gap",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    }
+  }
+}

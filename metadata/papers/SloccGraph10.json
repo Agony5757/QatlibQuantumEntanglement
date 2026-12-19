@@ -1,0 +1,249 @@
+{
+  "authors": [
+    "Adam G. D'Souza",
+    "Jop Briët",
+    "David L. Feder"
+  ],
+  "year": "2009",
+  "cite_key": "DSouza2010SloccGraph",
+  "summary": "Stabilizer-based necessary and sufficient SLOCC-equivalence conditions for graph states, low-degree tests and constructive separable generalized stabilizers.",
+  "id": "SloccGraph10",
+  "title": "Testing equivalence of pure quantum states and graph states under SLOCC",
+  "arxiv_id": "0911.4517",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0911.4517v2",
+    "version": "v2",
+    "sha256": "11b7be8c34aee0b09979d1e34258c5dce9f8cd488901dcc98dd6919758885755"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem III.1, Eq. (1)",
+      "statement": "An arbitrary pure state equals S|g> for local invertible S iff all 4^n conjugated bilinear stabilizer conditions with determinant RHS hold, without requiring an initially normalized state.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemmas III.2–III.3 and Sec. V",
+      "statement": "Category I conditions vanish automatically by Y/Z parity, Category II conditions impose no constraints on S, and only Category III conditions are needed for the equivalence test.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Examples III.4–III.5",
+      "statement": "The three- and five-qubit cluster stabilizer products give the printed zero/nonzero determinant conditions, including degree-two equations and the displayed sign conventions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Lemmas IV.1–IV.4 and Remark IV.3",
+      "statement": "Graph-state Z/stabilizer expectation conditions characterize the state up to phase; transformed conditions use the inverse-transpose Y identity and the conjugate dual vector.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. V practical test and Conclusions",
+      "statement": "Ordering Category III polynomial conditions by degree can detect inequivalence early, is not generally efficient, and for graph states also tests LU equivalence.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Theorem VI.1 and Corollary VI.2",
+      "statement": "The sums sigma_i=sum_j(-1)^(i.j)|v_j><v_j| construct the graph-state Pauli stabilizer, and conjugates S sigma_i S^-1 form a separable generalized stabilizer of S|g>.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_products_ab",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_product_ac",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_product_abc",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster5_product_1234",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster5_product_12345",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster5_product_1245",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.characterSum_zero",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.characterSum_singletons",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.characterSum_mixed",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.conjugated_stabilizer",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_single_target_count",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Stabilizer-based necessary and sufficient SLOCC-equivalence conditions for graph states, low-degree tests and constructive separable generalized stabilizers.",
+      "boundary": "Compiled are decidable Pauli products and phases, finite character sums and the conjugation fixed-point law. The full 4^n-equivalence theorem, graph-state uniqueness proof and general algorithm complexity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.characterSum_mixed",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.characterSum_singletons",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.characterSum_zero",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_product_abc",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_product_ac",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_products_ab",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_single_target_count",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster5_product_1234",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster5_product_12345",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster5_product_1245",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.conjugated_stabilizer",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Stabilizer-based necessary and sufficient SLOCC-equivalence conditions for graph states, low-degree tests and constructive separable generalized stabilizers.",
+      "boundary": "Compiled are decidable Pauli products and phases, finite character sums and the conjugation fixed-point law. The full 4^n-equivalence theorem, graph-state uniqueness proof and general algorithm complexity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_single_target_count",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Stabilizer-based necessary and sufficient SLOCC-equivalence conditions for graph states, low-degree tests and constructive separable generalized stabilizers.",
+      "boundary": "Compiled are decidable Pauli products and phases, finite character sums and the conjugation fixed-point law. The full 4^n-equivalence theorem, graph-state uniqueness proof and general algorithm complexity remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccGraph10.cluster3_single_target_count",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "authors": [
+    "Yi-Jun Luo",
+    "Jin-Ming Liu",
+    "Chengjie Zhang"
+  ],
+  "year": "2023",
+  "cite_key": "Luo2023MachineGme",
+  "summary": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+  "id": "MlGme23",
+  "title": "Detecting genuine multipartite entanglement via machine learning",
+  "arxiv_id": "2311.17548",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2311.17548v1",
+    "version": "v1",
+    "sha256": "41de3e5809081f6f95b3a9d207d1d66f1e823e79b4117b1eeb78738086f2b7c7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II.A, Eqs. (1)–(3)",
+      "statement": "The three-qubit Pauli expansion has 64 real coefficients; renormalized GMN is computed by the stated SDP, positive GMN is labeled -1 and non-positive GMN +1, with 44000 training and 11000 test states per label.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II.A, Eqs. (4)–(9)",
+      "statement": "The hard/soft-margin SVM uses a separating hyperplane and Gaussian kernel exp(-gamma*distance^2); five-fold grid search reports C=3.5 and gamma=-1.8 for the printed kernel.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. II.B, Fig. 1 and Table I",
+      "statement": "Filtering dimensions 23,36,51,54,55,57,63 raises the reported accuracy from 86.80% to 87.67% on 110000 states.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.A, S4VM program and steps (1)–(4)",
+      "statement": "Renewal SVM-S4VM sorts unlabeled fitted values, predicts outside-in groups, treats predictions as labels and retrains; the m=2 example has two groups of 1000 states.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. III.B, Figs. 3–7 and Table II",
+      "statement": "For l=40,60,80 the reported best Renewal accuracies are 86.16,89.72,90.52 percent; l=60 improves 4.25 percentage points over SVM-S4VM, with further groupwise trends reported.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. III.B, Fig. 8 and Discussion",
+      "statement": "Active learning selects 60 points with smallest average trace distance, reports 97.62% maximum accuracy, and discusses threshold optimization to reduce false GME classifications below 1% in the cited setting.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.pauliFeatureCount_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.filteredFeatureCount",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.balanced_sample_total",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.svm_accuracy_gain",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_accuracy_gain_l60",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewalMaxima_ordered",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.gaussianGramForm_one_neg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.negative_gamma_indefinite",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.reported_gamma_indefinite",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.gaussian_diagonal_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The reported gamma=-1.8 in exp(-gamma*distance^2) gives an indefinite two-point Gram form; gamma>0 is required for the standard Gaussian RKHS interpretation, or the value must be identified as a log-parameter.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Sec. II.A, Eqs. (8)–(9)",
+        "note": "Compiled counterexample or independently verified correction."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "boundary",
+      "summary": "The reported gamma=-1.8 in exp(-gamma*distance^2) gives an indefinite two-point Gram form; gamma>0 is required for the standard Gaussian RKHS interpretation, or the value must be identified as a log-parameter.",
+      "source": {
+        "locator": "Sec. II.A, Eqs. (8)–(9)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2311.17548v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For two points at unit distance, the (1,-1) Gram direction is 2*(1-exp(1.8))<0. This contradicts positive semidefiniteness without assuming anything about the empirical accuracy."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.negative_gamma_indefinite",
+          "file": "QatlibQuantumEntanglement/Papers/MlGme23/LearningCertificates.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.reported_gamma_indefinite",
+          "file": "QatlibQuantumEntanglement/Papers/MlGme23/LearningCertificates.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+      "boundary": "Compiled are feature/data counts, exact reported accuracy arithmetic and the negative-gamma counterexample. The GMN SDP, global S4VM optimum, empirical learning curves and active-learning error analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.balanced_sample_total",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.filteredFeatureCount",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.gaussianGramForm_one_neg",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.gaussian_diagonal_pos",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.pauliFeatureCount_eq",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewalMaxima_ordered",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_accuracy_gain_l60",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.svm_accuracy_gain",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+      "boundary": "Compiled are feature/data counts, exact reported accuracy arithmetic and the negative-gamma counterexample. The GMN SDP, global S4VM optimum, empirical learning curves and active-learning error analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Supervised and semi-supervised three-qubit GME classification using renormalized GMN labels, Gaussian SVM, dimension filtering, Renewal SVM-S4VM and active learning.",
+      "boundary": "Compiled are feature/data counts, exact reported accuracy arithmetic and the negative-gamma counterexample. The GMN SDP, global S4VM optimum, empirical learning curves and active-learning error analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.filteredFeatureCount",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewalMaxima_ordered",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_accuracy_gain_l60",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.renewal_group_sizes",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MlGme23.svm_accuracy_gain",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    }
+  }
+}

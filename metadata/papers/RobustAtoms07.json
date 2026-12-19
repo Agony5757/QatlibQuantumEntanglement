@@ -1,0 +1,299 @@
+{
+  "authors": [
+    "Chang-shui Yu",
+    "X. X. Yi",
+    "He-shan Song",
+    "D. Mei"
+  ],
+  "year": "2007",
+  "cite_key": "Yu2007RobustAtoms",
+  "summary": "GHZ and W preparation of three distant Lambda atoms via cavity photon indistinguishability, polarizing optics and postselection, with success-probability and robustness analysis.",
+  "id": "RobustAtoms07",
+  "title": "Robust Preparation of GHZ and W States of Three Distant Atoms",
+  "arxiv_id": "0709.0802",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0709.0802v1",
+    "version": "v1",
+    "sha256": "17916daadf8d80289144a4fd737eae783cb31e5b68b2305e6b409abf2b18a2fb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Model, Eqs. (1)–(2)",
+      "statement": "A Lambda atom and cavity evolve to cos(Omega*t)|e00>-i sin(Omega*t)|phi>, with Omega^2=lambda_l^2+lambda_r^2 and photon-emission probability P1=sin^2(Omega*t).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "GHZ scheme, Eqs. (3)–(5)",
+      "statement": "The two PBS antibunching branches and three rotated PBS detectors prepare GHZ plus/minus states by F-count parity, with maximal total success probability 1/4.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "W scheme, Eqs. (6)–(10)",
+      "statement": "Direct three-photon bunching and two beam splitters yield W or flipped-W states, and Pprime=(sqrt3*lambda_l*lambda_r*Omega/Omega^3)^2*(2/3)=2 lambda_l^2 lambda_r^2/Omega^4.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Alternate scheme, Eq. (11) and following probabilities",
+      "statement": "The alternate scheme defines Ps=Omega^4/(2Omega^4+8lambda_l^2lambda_r^2), but the displayed PW1 product substitutes Omega^4/(4Omega^4+8lambda_l^2lambda_r^2), prints Ps=1/6 and obtains PW1=1/36 and fourfold-enhanced total probability 1/9.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Robustness discussion",
+      "statement": "Loss, dark counts, missed excitation and asynchronous emissions are argued to preserve postselected fidelity, with asynchronous clicks allowed in the Lamb-Dicke limit.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Robustness discussion, unequal couplings and beam splitters",
+      "statement": "Unequal couplings or non-50/50 splitters reduce W efficiency without changing ideal branch fidelity; for lambda_l/lambda_r=1.1 the GHZ fidelity is reported above .98.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.emission_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.emission_probability_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.ghz_max_probability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.directP_simplified",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.directP_equal",
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.alternate_probabilities_equal",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.pw1_printed",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.pw1_literal",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.printedPs_forms_differ",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.fourfold_totals",
+      "claims": [],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.coupling_fidelity_1_1",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.w_branch_normalization",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The alternate scheme defines Ps with denominator 2Omega^4+8lambda_l^2lambda_r^2 but substitutes 4Omega^4+8lambda_l^2lambda_r^2 in PW1.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Alternate W scheme, Ps definition and the following PW1 product",
+        "note": "Compiled counterexample or independently verified correction."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "The alternate scheme defines Ps with denominator 2Omega^4+8lambda_l^2lambda_r^2 but substitutes 4Omega^4+8lambda_l^2lambda_r^2 in PW1.",
+      "source": {
+        "locator": "Alternate W scheme, Ps definition and the following PW1 product",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0709.0802v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At equal unit couplings Omega^2=2, these give Ps=1/4 and 1/6, PW1=1/24 and 1/36, and fourfold totals 1/6 and 1/9. The physical Ps requires a separate derivation, so no corrected probability is asserted."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.alternate_probabilities_equal",
+          "file": "QatlibQuantumEntanglement/Papers/RobustAtoms07/PreparationProbabilities.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.pw1_printed",
+          "file": "QatlibQuantumEntanglement/Papers/RobustAtoms07/PreparationProbabilities.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.pw1_literal",
+          "file": "QatlibQuantumEntanglement/Papers/RobustAtoms07/PreparationProbabilities.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.printedPs_forms_differ",
+          "file": "QatlibQuantumEntanglement/Papers/RobustAtoms07/PreparationProbabilities.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.fourfold_totals",
+          "file": "QatlibQuantumEntanglement/Papers/RobustAtoms07/PreparationProbabilities.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "GHZ and W preparation of three distant Lambda atoms via cavity photon indistinguishability, polarizing optics and postselection, with success-probability and robustness analysis.",
+      "boundary": "Compiled are emission/GHZ normalization, the direct W probability, unequal-coupling fidelity and both alternate-Ps evaluations. Full optical dynamics, physical repair of Ps, asynchronous click enumeration and loss statistics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.coupling_fidelity_1_1",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.directP_equal",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.directP_simplified",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.emission_norm",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.emission_probability_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.ghz_max_probability",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.w_branch_normalization",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "GHZ and W preparation of three distant Lambda atoms via cavity photon indistinguishability, polarizing optics and postselection, with success-probability and robustness analysis.",
+      "boundary": "Compiled are emission/GHZ normalization, the direct W probability, unequal-coupling fidelity and both alternate-Ps evaluations. Full optical dynamics, physical repair of Ps, asynchronous click enumeration and loss statistics remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.directP_equal",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.directP_simplified",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.ghz_max_probability",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.RobustAtoms07.w_branch_normalization",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "GHZ and W preparation of three distant Lambda atoms via cavity photon indistinguishability, polarizing optics and postselection, with success-probability and robustness analysis.",
+      "boundary": "Compiled are emission/GHZ normalization, the direct W probability, unequal-coupling fidelity and both alternate-Ps evaluations. Full optical dynamics, physical repair of Ps, asynchronous click enumeration and loss statistics remain open."
+    }
+  }
+}

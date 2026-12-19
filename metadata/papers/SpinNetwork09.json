@@ -1,0 +1,293 @@
+{
+  "authors": [
+    "L. Jin",
+    "Z. Song"
+  ],
+  "year": "2009",
+  "cite_key": "Jin2009SpinNetworkGhzW",
+  "summary": "Resonance scattering in XXZ spin networks implements double-dot qubit switching, entangling Y-beam splitters and probabilistic GHZ/W preparation.",
+  "id": "SpinNetwork09",
+  "title": "Generation of GHZ and W states for stationary qubits in spin network via resonance scattering",
+  "arxiv_id": "0901.0161",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0901.0161v2",
+    "version": "v2",
+    "sha256": "8f5f5fa9e7ae7044974f70b3af63b36e84634b7af086e7d4e75b9d3fffe2beae"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Secs. II–III, Eqs. (1)–(7)",
+      "statement": "Under h=Jz the four-site single-flip Hamiltonian preserves a three-dimensional subspace with eigenvectors (1,0,-1)/sqrt2 and (1,-/+sqrt2,1)/2 and energies h and h +/- Jperp/sqrt2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (8)–(14)",
+      "statement": "Resonant transmission switches |0> to |1> while incidence on |1> is reflected; a superposed flying qubit produces concurrence 2|alpha beta|, maximized at one by balanced amplitudes.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV, Eqs. (12)–(18) and Appendix A",
+      "statement": "Two Y-beam splitters implement the single-DD Hadamard branch with optimal success probability 1/2 and the n-qubit GHZ branch with ideal probability 1/2.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. IV, Eq. (19) and Fig. 4",
+      "statement": "Near-resonant n-DD GHZ preparation has PGHZ=2/|1+t^(-n)|^2 under the printed optimal real-amplitude conditions, reducing to 1/2 at unit transmission.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. V, Eqs. (20)–(24)",
+      "statement": "The n-arm W preparation normalizes the one-excitation branch, has ideal success probability 1/n and near-resonant probability |t|^2/n.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Appendices A–B, Eqs. (25)–(35)",
+      "statement": "Exact 1x2 and uniform 1xn beam-splitter transforms follow from normalized amplitudes and decoupled Fourier modes, including the inverse arm transform and n=2 specialization.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.dd_antisymmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.dd_eigen_plus",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.dd_eigen_minus",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.eigenStep_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.concurrenceNN_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.concurrenceNN_balanced",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.balanced_y_success",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_le_half",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.wNear_one",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.wNear_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.uniformSplitNormSq_eq_one",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; exact scope and remaining obligations are stated separately."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "21b4304281abdc39f9b495add1de47f97f3fcf58"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Resonance scattering in XXZ spin networks implements double-dot qubit switching, entangling Y-beam splitters and probabilistic GHZ/W preparation.",
+      "boundary": "Compiled are finite DD eigenbranches at J=2, normalized concurrence and splitter identities, and near-resonant probability bounds. Full spin-network dynamics, arbitrary-J eigensystems and experimental transmission optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.balanced_y_success",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.concurrenceNN_balanced",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.concurrenceNN_le_one",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.dd_antisymmetric",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.dd_eigen_minus",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.dd_eigen_plus",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.eigenStep_two",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_eq",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_le_half",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_one",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.uniformSplitNormSq_eq_one",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.wNear_le",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.wNear_one",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Resonance scattering in XXZ spin networks implements double-dot qubit switching, entangling Y-beam splitters and probabilistic GHZ/W preparation.",
+      "boundary": "Compiled are finite DD eigenbranches at J=2, normalized concurrence and splitter identities, and near-resonant probability bounds. Full spin-network dynamics, arbitrary-J eigensystems and experimental transmission optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_eq",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_le_half",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.ghzNear_one",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Resonance scattering in XXZ spin networks implements double-dot qubit switching, entangling Y-beam splitters and probabilistic GHZ/W preparation.",
+      "boundary": "Compiled are finite DD eigenbranches at J=2, normalized concurrence and splitter identities, and near-resonant probability bounds. Full spin-network dynamics, arbitrary-J eigensystems and experimental transmission optimization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.balanced_y_success",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.wNear_le",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SpinNetwork09.wNear_one",
+          "coverage": "partial_support",
+          "note": "Exact compiled declaration; the complete source claim is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    }
+  }
+}
