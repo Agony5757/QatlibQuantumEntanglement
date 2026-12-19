@@ -29,7 +29,7 @@
     {
       "id": "c002",
       "locator": "Eqs. (2.6)–(2.8) and the Denotation",
-      "statement": "The semi-invariants D1, D2, D3 transform as D1(ψ′) = det²(β)det²(δ)det²(γ) D1(ψ), D2(ψ′) = det²(α)det²(γ)det²(δ) D2(ψ) and D3(ψ′) = det²(α)det²(β)det²(δ) D3(ψ) under SLOCC, and their zero/nonzero pattern separates the classes of the Tables.",
+      "statement": "The semi-invariants D1, D2, D3 of (2.6)–(2.8) are evaluated on the representative states and their zero/nonzero patterns are used to distinguish the SLOCC classes of the Tables; the Denotation defines P, Q, R, S, T as determinant products for subsequent calculations, without asserting a unified determinant-squared scaling law for D1–D3 under arbitrary local operators.",
       "aspects": [
         "math"
       ]
@@ -172,7 +172,7 @@
     },
     {
       "id": "s003",
-      "statement": "For psi=-|1011⟩-|0100⟩+2|1100⟩+2|0111⟩+|1000⟩, D2=2; determinant-one shears on qubits 2 and 1 give D2=6 and D2=−2, refuting the printed determinant-squared scaling law.",
+      "statement": "For psi=-|1011⟩-|0100⟩+2|1100⟩+2|0111⟩+|1000⟩, D2=2; determinant-one shears on qubits 2 and 1 give D2=6 and D2=−2. This refutes an overgeneralized unified determinant-squared law, not the restricted semi-invariant transformations asserted in the source.",
       "aspects": [
         "math"
       ],
@@ -234,42 +234,6 @@
           "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
         }
       ]
-    },
-    {
-      "id": "e003",
-      "claims": [
-        "c002"
-      ],
-      "classification": "counterexample",
-      "summary": "D2 does not obey the printed SLOCC determinant-squared scaling law: a det-1 shear changes it from 2 to 6, and another from 2 to −2.",
-      "source": {
-        "locator": "Eqs. (2.6)–(2.8) and the Denotation",
-        "evidence_urls": [
-          "https://arxiv.org/pdf/0712.1876v3"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "For psi=-|1011⟩-|0100⟩+2|1100⟩+2|0111⟩+|1000>, D2=2. Applying [[1,1],[0,1]] on qubit 2 gives 6 and on qubit 1 gives −2 although every printed determinant factor is 1. The claimed zero/nonzero pattern and all classifications that rely on the algebraic D2 law therefore need a separate proof."
-      },
-      "lean_evidence": [
-        {
-          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_value",
-          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
-        },
-        {
-          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ2",
-          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
-        },
-        {
-          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ1",
-          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
-        },
-        {
-          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.shear_determinant_one",
-          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
-        }
-      ]
     }
   ],
   "relations": [],
@@ -281,7 +245,7 @@
     "math": {
       "rank": "C",
       "target": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
-      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification, D1–D3 scaling and the printed phi4 identity are not accepted; the last two have explicit counterexamples.",
+      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification and the printed phi4 identity remain open; the latter has an explicit counterexample. The D2 generalization is supplemental only and is not attributed to the source as an erratum.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.b11_diagonal_identity",
@@ -311,7 +275,7 @@
     "resource": {
       "rank": "D",
       "target": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
-      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification, D1–D3 scaling and the printed phi4 identity are not accepted; the last two have explicit counterexamples."
+      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification and the printed phi4 identity remain open; the latter has an explicit counterexample. The D2 generalization is supplemental only and is not attributed to the source as an erratum."
     }
   }
 }
