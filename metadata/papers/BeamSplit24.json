@@ -1,0 +1,302 @@
+{
+  "authors": [
+    "F. E. S. Steinhoff"
+  ],
+  "year": "2024",
+  "cite_key": "Steinhoff2024BeamSplitterClasses",
+  "summary": "SLOCC classes of multiport beam-splitter outputs: number, coherent and hybrid inputs, Schmidt-rank hierarchies, product-range separation and the balanced-port reduction.",
+  "id": "BeamSplit24",
+  "title": "Multipartite entanglement classes of a multiport beam-splitter",
+  "arxiv_id": "2401.02619",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2401.02619v4",
+    "version": "v4",
+    "sha256": "d8ade0612700603bc4c92d5986fca4779e8f45a3c3579a330f79eb207b8437f9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II.B and Sec. III.A, Observation 2",
+      "statement": "A balanced m-port maps a number state to the symmetric multinomial state Psi_n; local diagonal filters convert any finite number-state superposition and each Psi_n to the corresponding uniform state Phi_n.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III.A, Observation 3 and Appendix B",
+      "statement": "For a finite number-state superposition with nonzero highest coefficient c_N, the output is SLOCC-equivalent to Psi_N; every nontrivial bipartition has Schmidt rank N+1, so N>0 implies GME and different N give a closure hierarchy.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.B, Observation 4",
+      "statement": "An r-term distinct-coherent-state superposition with nonzero coefficients is SLOCC-equivalent to the normalized r-level GHZ state; its Schmidt rank r gives the nonclassicality-rank hierarchy.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.C, Observation 5",
+      "statement": "A hybrid with highest number N and r nonzero distinct coherent terms is SLOCC-equivalent to Phi_N plus the next r local number-basis GHZ terms and has Schmidt rank N+r+1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. IV, Theorem 1 and classification bullets",
+      "statement": "The number, r-coherent and hybrid representatives have local product-state counts 1,r,r+1 respectively and are mutually SLOCC-inequivalent even when their Schmidt ranks coincide.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Appendix A",
+      "statement": "For an arbitrary unitary m-port with first-column weights gamma_k normalized in l2, inverse diagonal local filters are asserted to reduce every output to the balanced-port form, including columns with a zero gamma_k.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.balanceFilter_apply",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.zero_mode_cannot_balance",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.balanced_two_port_target_ne_zero",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.zero_mode_counterexample",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.schmidt_rank_gt_one_of_positive",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.schmidt_rank_strictMono",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.hybrid_rank_example",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.product_range_example",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.coherent_support_card",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.coherent_support_card_pos",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.hybrid_rank_exceeds_number",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.equal_rank_does_not_identify_product_ranges",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For gamma!=0 the diagonal filter (1/sqrt(m))*gamma^(-k) satisfies filter*gamma^k=1/sqrt(m). For gamma=0 no diagonal filter can produce a unit target; the arbitrary-port reduction requires a nonzero-weight hypothesis.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "basis": {
+        "locator": "Appendix A",
+        "note": "Compiled nonzero repair and zero-mode counterexample."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c006"
+      ],
+      "classification": "boundary",
+      "summary": "The arbitrary-port balanced reduction uses inverse gamma weights without excluding gamma_k=0; zero-transmission ports make the inverse undefined and cannot be balanced by it.",
+      "source": {
+        "locator": "Appendix A, definition of Dq",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2401.02619v4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Take a valid first-column weight (1,0). For one photon, any second-mode diagonal factor maps gamma_2=0 to zero, while the balanced target is nonzero. Requiring every gamma_k nonzero repairs the inverse-filter identity."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.zero_mode_cannot_balance",
+          "file": "QatlibQuantumEntanglement/Papers/BeamSplit24/EntanglementClasses.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.zero_mode_counterexample",
+          "file": "QatlibQuantumEntanglement/Papers/BeamSplit24/EntanglementClasses.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.balanceFilter_apply",
+          "file": "QatlibQuantumEntanglement/Papers/BeamSplit24/EntanglementClasses.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "SLOCC classes of multiport beam-splitter outputs: number, coherent and hybrid inputs, Schmidt-rank hierarchies, product-range separation and the balanced-port reduction.",
+      "boundary": "Compiled are the nonzero-mode inverse-filter identity, zero-mode counterexample, binary Fock normalization, support cardinality and finite hybrid/rank examples. General multiport SLOCC proofs, all-bipartition Schmidt calculations, coherent-state Gram–Schmidt maps and the full product-range classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_normalized",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_sum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.coherent_support_card",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.coherent_support_card_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.equal_rank_does_not_identify_product_ranges",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.hybrid_rank_example",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.hybrid_rank_exceeds_number",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.product_range_example",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.schmidt_rank_gt_one_of_positive",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.schmidt_rank_strictMono",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "SLOCC classes of multiport beam-splitter outputs: number, coherent and hybrid inputs, Schmidt-rank hierarchies, product-range separation and the balanced-port reduction.",
+      "boundary": "Compiled are the nonzero-mode inverse-filter identity, zero-mode counterexample, binary Fock normalization, support cardinality and finite hybrid/rank examples. General multiport SLOCC proofs, all-bipartition Schmidt calculations, coherent-state Gram–Schmidt maps and the full product-range classification remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_normalized",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_sum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    }
+  }
+}

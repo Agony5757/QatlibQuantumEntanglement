@@ -1,0 +1,362 @@
+{
+  "authors": [
+    "Konstantin Wernli"
+  ],
+  "year": "2018",
+  "cite_key": "Wernli2018ComputingPolytopes",
+  "summary": "Computing entanglement polytopes: closest-point/free-state methods, exact low-dimensional vertices and inequalities, N-qubit Dicke states, extended gradient flow and semi-interactive computation.",
+  "id": "EntPolyCalc18",
+  "title": "Computing Entanglement Polytopes",
+  "arxiv_id": "1808.03382",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1808.03382v1",
+    "version": "v1",
+    "sha256": "59ffd9300ac66cce3fbdc8d19237625a333255a94b915e8157540da786618e14"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Propositions 3.2.1–3.2.5",
+      "statement": "If a pure state is an eigenvector of the sum of its embedded local reductions, its local spectrum is the unique closest point to the origin in its entanglement polytope and gives the supporting halfspace.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Propositions 3.3.2–3.3.3 and Corollary 3.3.8",
+      "statement": "Free states have diagonal reductions; every computational-basis point in their support lies in the orbit closure, the support convex hull is an inner polytope approximation, and the stated support/rank condition gives torus transitivity.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Proposition 3.3.5 and Corollary 3.3.6",
+      "statement": "For a free state the closest-point eigencondition is equivalent to the common column-sum condition and to A times the squared-amplitude vector equaling lambda times the all-one vector.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Propositions 4.1.2–4.1.7",
+      "statement": "The generic and W3 polytopes for 2x2x3 have the stated inequalities and nine/eight vertices; generic 2x2x4 is the cone obtained by adding the maximally mixed vertex.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Proposition 4.2.4 and Appendix Tables A.4–A.5",
+      "statement": "Psi4 is cut from the generic polytope by one halfspace, with printed critical weights 1/9,2/9,... and first spectrum 5/9,4/9; Psi1 uses three halfspaces, with the first printed as sum>=3 in the main text and >=2 in the appendix, and includes the listed w1–w6 vertices.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Proposition 4.2.6",
+      "statement": "For N qubits and 0<M<N/2, the Dicke-state polytope is the full N-qubit polytope intersected with sum_i lambda_max_i>=N-M; half-one vertex coordinates satisfy the bound exactly when at most 2M entries are 1/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Lemmas 5.1.2–5.1.3 and Proposition 5.1.4",
+      "statement": "Veronese and Segre moment maps scale by k and add, and a critical point of the extended norm gives the unique point closest to lambda/k in the original polytope.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "Sec. 5.3, Chapter 6 and Appendices A–C",
+      "statement": "Exact convexity and gradient oracles make SIC finite and correct; the numerical implementation computes all listed 2x3xN polytopes and selected higher-dimensional examples, with explicit rounding, termination and instability limitations.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_critical_eigenpair",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_weights_sum",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_later_formula_first_spectrum",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_first_spectrum_conflict",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_direct_support_first_spectrum",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi1_w6_coordinate_sum",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi1_rhs_conflict",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.genericVertices_spec",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.dickeVertexSum_threshold",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.dickeVertexSum_saturated",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.freePair_has_mismatch",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.extended_map_affine",
+      "claims": [
+        "c007"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.cone_tip_coordinates",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.sic_worklist_decreases",
+      "claims": [
+        "c008"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The psi4 critical weights satisfy A*w=(11/9)*1, but the source’s later spectrum formula gives first entry 1/3 rather than 5/9; direct support accounting gives 1/9. The printed local spectrum needs recomputation.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Proposition 4.2.4 and the following lambda formula",
+        "note": "Compiled eigenpair and two exact support/spectrum identities."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The included psi1 vertex w6 has coordinate sum 2. Thus Appendix Table A.4’s bound >=2 is consistent with the example, while the main-text Eq. (4.24) bound >=3 must be corrected to >=2.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Proposition 4.2.4, w6; Appendix Table A.4",
+        "note": "Compiled exact vertex arithmetic."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c005"
+      ],
+      "classification": "typo",
+      "summary": "The psi4 first local spectrum is inconsistent with the source’s later lambda formula and with direct support accounting.",
+      "source": {
+        "locator": "Proposition 4.2.4 and the subsequent support-convex-hull formula",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1808.03382v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The printed weights satisfy A*w=(11/9)*1. The later formula gives first entry 1/3, not 5/9; on the original ordered support, direct accounting gives 1/9 for the distinguished level. The local spectrum and derived inequality require a consistent recomputation."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_first_spectrum_conflict",
+          "file": "QatlibQuantumEntanglement/Papers/EntPolyCalc18/CriticalVertices.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_direct_support_first_spectrum",
+          "file": "QatlibQuantumEntanglement/Papers/EntPolyCalc18/CriticalVertices.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_later_formula_first_spectrum",
+          "file": "QatlibQuantumEntanglement/Papers/EntPolyCalc18/CriticalVertices.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c005"
+      ],
+      "classification": "typo",
+      "summary": "Main-text Eq. (4.24) requires a coordinate sum at least 3, but the included w6 has sum 2; Appendix Table A.4 uses the consistent bound 2.",
+      "source": {
+        "locator": "Proposition 4.2.4, w6; Appendix Table A.4",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1808.03382v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The explicitly included w6=(2/3,1/3,1/3,1/3,1/3) has coordinate sum 2, violating >=3 and attaining >=2. The main-text right-hand side should be corrected to the appendix value."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi1_w6_coordinate_sum",
+          "file": "QatlibQuantumEntanglement/Papers/EntPolyCalc18/CriticalVertices.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi1_rhs_conflict",
+          "file": "QatlibQuantumEntanglement/Papers/EntPolyCalc18/CriticalVertices.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Computing entanglement polytopes: closest-point/free-state methods, exact low-dimensional vertices and inequalities, N-qubit Dicke states, extended gradient flow and semi-interactive computation.",
+      "boundary": "Compiled are the psi4 critical eigenpair, generic vertices, Dicke half-one combinatorics, free-pair support, extended affine map and SIC worklist decrease. Moment-map closest-point theory, exact orbit polytopes, extended critical-point equivalence and numerical SIC completeness remain open; two source inconsistencies are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.cone_tip_coordinates",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.dickeVertexSum_saturated",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.dickeVertexSum_threshold",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.extended_map_affine",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.freePair_has_mismatch",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.genericVertices_spec",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_critical_eigenpair",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.psi4_weights_sum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.sic_worklist_decreases",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Computing entanglement polytopes: closest-point/free-state methods, exact low-dimensional vertices and inequalities, N-qubit Dicke states, extended gradient flow and semi-interactive computation.",
+      "boundary": "Compiled are the psi4 critical eigenpair, generic vertices, Dicke half-one combinatorics, free-pair support, extended affine map and SIC worklist decrease. Moment-map closest-point theory, exact orbit polytopes, extended critical-point equivalence and numerical SIC completeness remain open; two source inconsistencies are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.extended_map_affine",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Computing entanglement polytopes: closest-point/free-state methods, exact low-dimensional vertices and inequalities, N-qubit Dicke states, extended gradient flow and semi-interactive computation.",
+      "boundary": "Compiled are the psi4 critical eigenpair, generic vertices, Dicke half-one combinatorics, free-pair support, extended affine map and SIC worklist decrease. Moment-map closest-point theory, exact orbit polytopes, extended critical-point equivalence and numerical SIC completeness remain open; two source inconsistencies are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.sic_worklist_decreases",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Computing entanglement polytopes: closest-point/free-state methods, exact low-dimensional vertices and inequalities, N-qubit Dicke states, extended gradient flow and semi-interactive computation.",
+      "boundary": "Compiled are the psi4 critical eigenpair, generic vertices, Dicke half-one combinatorics, free-pair support, extended affine map and SIC worklist decrease. Moment-map closest-point theory, exact orbit polytopes, extended critical-point equivalence and numerical SIC completeness remain open; two source inconsistencies are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.EntPolyCalc18.sic_worklist_decreases",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    }
+  }
+}

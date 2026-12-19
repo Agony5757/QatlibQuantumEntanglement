@@ -1,0 +1,321 @@
+{
+  "authors": [
+    "Hyunchul Nha"
+  ],
+  "year": "2008",
+  "cite_key": "Nha2008SinglePhotonW",
+  "summary": "Linear-optical GME witnesses for single-photon W states: inverse beam-splitter fidelity, one-setting efficiency thresholds, asymmetric optimization, phase handling and an N+1-setting modified witness.",
+  "id": "SingleW08",
+  "title": "Linear optical scheme to demonstrate genuine multipartite entanglement for single-particle W states",
+  "arxiv_id": "0803.1232",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0803.1232v3",
+    "version": "v3",
+    "sha256": "dcc21db2d1ca62992793659c1bc37adc78ddf813188841c40f8b02fd54be689f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (2)–(5)",
+      "statement": "For a normalized single-excitation W state the maximum biseparable overlap is alpha=1-min_i|ci|^2, minimized by the symmetric W state at 1-1/N.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (6)–(12)",
+      "statement": "The adjacent beam-splitter cascade produces c1=sin(theta1), cj=(product of earlier cosines)sin(thetaj) and cN=product of all cosines, with normalization and local phases; the inverse cascade reduces ideal fidelity to one photon-counting probability.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV, Eqs. (13)–(16)",
+      "statement": "With source probability pS and detector efficiency eta, one setting detects GME when alpha<eta pS; the symmetric threshold is 1-1/N, the asymmetric example changes from 3/4 to 12-8sqrt2, and the general reference-state ratio is at least 1-1/N.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. IV, Eq. (17)",
+      "statement": "Unknown local phases can make a fixed inverse setting return zero overlap, while scanning local phase shifters restores the fidelity test without changing the entanglement class.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. V, Eqs. (18)–(20), Fig. 2",
+      "statement": "The modified witness uses N+1 settings and threshold ec=alpha/(1-(N-1)beta); numerical optimization gives substantially lower efficiency, including ec about .515 for N=3 at 2beta=1-10^-3.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.normSq_scale",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_normSq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_two",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_three",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_length",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.symmetricAlpha_three",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_ratio",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_lt_original",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_pos",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_interval",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.asymmetric_original_threshold",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.phaseOverlap_opposite",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.phase_pair_normSq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Linear-optical GME witnesses for single-photon W states: inverse beam-splitter fidelity, one-setting efficiency thresholds, asymmetric optimization, phase handling and an N+1-setting modified witness.",
+      "boundary": "Compiled are arbitrary finite cascade normalization and lengths, symmetric/asymmetric threshold evaluations and the phase-zero example. The maximum-biseparable-overlap derivation, full inverse-unitary semantics, general reference optimization and the modified N+1-setting numerical witness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.asymmetric_original_threshold",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_length",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_normSq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_three",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_two",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.normSq_scale",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_interval",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_lt_original",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_ratio",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.phaseOverlap_opposite",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.phase_pair_normSq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.symmetricAlpha_three",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Linear-optical GME witnesses for single-photon W states: inverse beam-splitter fidelity, one-setting efficiency thresholds, asymmetric optimization, phase handling and an N+1-setting modified witness.",
+      "boundary": "Compiled are arbitrary finite cascade normalization and lengths, symmetric/asymmetric threshold evaluations and the phase-zero example. The maximum-biseparable-overlap derivation, full inverse-unitary semantics, general reference optimization and the modified N+1-setting numerical witness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_length",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_normSq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_three",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.cascade_two",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.normSq_scale",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.phaseOverlap_opposite",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.phase_pair_normSq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Linear-optical GME witnesses for single-photon W states: inverse beam-splitter fidelity, one-setting efficiency thresholds, asymmetric optimization, phase handling and an N+1-setting modified witness.",
+      "boundary": "Compiled are arbitrary finite cascade normalization and lengths, symmetric/asymmetric threshold evaluations and the phase-zero example. The maximum-biseparable-overlap derivation, full inverse-unitary semantics, general reference optimization and the modified N+1-setting numerical witness remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.asymmetric_original_threshold",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_interval",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_lt_original",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.optimizedThreshold_ratio",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SingleW08.symmetricAlpha_three",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "authors": [
+    "Zhi-Xiang Jin",
+    "Yuan-Hong Tao",
+    "Yao-Ting Gui",
+    "Shao-Ming Fei",
+    "Xianqing Li-Jost",
+    "Cong-Feng Qiao"
+  ],
+  "year": "2022",
+  "cite_key": "Jin2022ConcurrenceTriangle",
+  "summary": "Concurrence-triangle GME: polygamy inequalities, normalized Heron areas and their geometric means, pure/mixed LOCC monotonicity, purification witness and explicit examples.",
+  "id": "ConcTri22",
+  "title": "Concurrence triangle induced genuine multipartite entanglement measure",
+  "arxiv_id": "2212.07067",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.07067v1",
+    "version": "v1",
+    "sha256": "7a599e91d82c15d4d6e138ea52f930da8d9bc2ab58f0e685814f021920f8e634"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (1)–(4)",
+      "statement": "For every N-qudit pure state, squared and unsquared one-to-rest concurrences obey the stated polygamy inequalities, yielding concurrence triangles for singleton, grouped and union vertices.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2 and Appendix A",
+      "statement": "The normalized tripartite Heron area F3=sqrt((16/3)Q product(Q-Ci)) lies in [0,1], is positive exactly for GME and is nonincreasing under LOCC by componentwise concurrence monotonicity and nonnegative derivatives.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 3, Example 1 and Appendix B",
+      "statement": "F4 is the geometric mean of twelve triangle areas and a GME measure; GHZ gives one, while four-qubit W with Ci=sqrt3/2 and Cij=1 is assigned Fi=F4=(5/12)^(1/4).",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 4, five-party discussion and Appendix D",
+      "statement": "The two five-party triangle families have equal zero sets, and the grouped general-N geometric means give normalized GME measures with positivity exactly across every bipartition and LOCC monotonicity.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Eq. (7) and mixed-state discussion",
+      "statement": "The convex roof of each pure FN vanishes exactly for non-GME mixed states and is nonincreasing under LOCC.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Eq. (8), purification witness",
+      "statement": "Defining FN(rhoA)=FN+1(psiAR) is claimed to give zero only for non-GME rhoA and positive values for every GME rhoA, independent of the chosen purification.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Examples 2–3 and Appendices C,E",
+      "statement": "The printed four-qubit example is factorized as A1,A2,A34; the three-qubit Example 3 matrix is said to have pairwise concurrence 1/2, eigenvalues 3/4,1/4 and purification value F3=.8034, with its displayed 8x8 entries used as a density matrix.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_same",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronArea_same",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.ghz3_area",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w3_area",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.polygamy_squared_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_w4",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronArea_w4",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w4_area_fourth_power",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w4_printed_area_mismatch",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.geomean12_same",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.ghz4_geomean",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w4_geomean",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.separableWeight_sum",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.purification_false_positive",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.example3_trace",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.example3_trace_ne_one",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.example3_renormalized_trace",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s003"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For four-qubit W edges sqrt(3)/2,sqrt(3)/2,1, normalized Heron square is 2/3. The area and the constant twelve-triangle geometric mean are sqrt(2/3), whose fourth power is 4/9, not 5/12.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "basis": {
+        "locator": "Theorem 3, Example 1",
+        "note": "Compiled corrected area and geometric mean."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The fully separable mixture (|000><000|+|111><111|)/2 has a four-qubit GHZ purification. Equation (8) therefore assigns a positive value to a non-GME state and cannot be used as a GME detector.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Eq. (8)",
+        "note": "Compiled separable weights and unit purification value."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "The eight printed diagonal entries in Example 3 sum to 4000001/1000000. Dividing every matrix entry by this trace is required before density-matrix calculations.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix E, Example 3",
+        "note": "Compiled exact trace and normalization."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "The four-qubit W evaluation is sqrt(2/3), not (5/12)^(1/4); the fourth powers are respectively 4/9 and 5/12.",
+      "source": {
+        "locator": "Theorem 3, Example 1",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2212.07067v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With a=sqrt(3)/2 and b=1, Q=a+b/2 and the normalized Heron square simplifies to 2/3. The GHZ ordering conclusion survives, but the printed numerical value is inconsistent with the paper’s own definition."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w4_printed_area_mismatch",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_w4",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w4_area_fourth_power",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "Equation (8) gives false positives for GME detection: a fully separable GHZ-diagonal mixture has a genuinely entangled GHZ purification.",
+      "source": {
+        "locator": "Eq. (8), purification witness",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2212.07067v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Take rho=(|000><000|+|111><111|)/2, a fully separable two-component ensemble. Its canonical purification is the four-qubit GHZ state, for which the paper’s Example 1 assigns F4=1. Hence F3(rho)>0 cannot imply that rho is GME."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.purification_false_positive",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.separableWeight_sum",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c007"
+      ],
+      "classification": "typo",
+      "summary": "The displayed Example 3 matrix has trace 4.000001 rather than one and must be normalized before its eigenvalues and GME value are used.",
+      "source": {
+        "locator": "Appendix E, Example 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2212.07067v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The eight displayed diagonal entries sum to 4000001/1000000. The matrix cannot directly be a density matrix; its entries and derived quantities require the corresponding normalization."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.example3_trace",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.example3_trace_ne_one",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.example3_renormalized_trace",
+          "file": "QatlibQuantumEntanglement/Papers/ConcTri22/HeronMeasures.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Concurrence-triangle GME: polygamy inequalities, normalized Heron areas and their geometric means, pure/mixed LOCC monotonicity, purification witness and explicit examples.",
+      "boundary": "Compiled are Heron nonnegativity, equal-edge and GHZ/W3 formulas, the corrected W4 area and geometric mean, plus separable-purification and trace counterexamples. General polygamy, LOCC/convex-roof proofs, general-N measures and the reported numerical Example 3 remain open; three findings are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.geomean12_same",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.ghz3_area",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.ghz4_geomean",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronArea_same",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_same",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.polygamy_squared_step",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w3_area",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Concurrence-triangle GME: polygamy inequalities, normalized Heron areas and their geometric means, pure/mixed LOCC monotonicity, purification witness and explicit examples.",
+      "boundary": "Compiled are Heron nonnegativity, equal-edge and GHZ/W3 formulas, the corrected W4 area and geometric mean, plus separable-purification and trace counterexamples. General polygamy, LOCC/convex-roof proofs, general-N measures and the reported numerical Example 3 remain open; three findings are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.geomean12_same",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.ghz3_area",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.ghz4_geomean",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronArea_same",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_same",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.ConcTri22.w3_area",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    }
+  }
+}

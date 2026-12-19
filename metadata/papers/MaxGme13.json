@@ -1,0 +1,293 @@
+{
+  "authors": [
+    "S. Agarwal",
+    "S. M. Hashemi Rafsanjani"
+  ],
+  "year": "2012",
+  "cite_key": "Agarwal2012MaximizingGme",
+  "summary": "Maximum genuine multipartite concurrence at fixed linear entropy for N-qubit X states, using the cited exact X-concurrence formula: entropy transport, X-MEMS branches, critical entropy and large-N behavior.",
+  "id": "MaxGme13",
+  "title": "Maximizing genuine multipartite entanglement of N mixed qubits",
+  "arxiv_id": "1210.7278",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1210.7278v2",
+    "version": "v2",
+    "sha256": "d3176e72ada61ba9fe3a6bf713fab45c0b4660ff0452714e55c2998f0a9fa020"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. III, Eqs. (7)–(9)",
+      "statement": "The X-to-Xbar transformation preserves the selected concurrence and is asserted to give the printed Eq. (9) entropy difference, with S(Xbar)>=S(X) whenever |z1| is at least the sum of the other square-root diagonal products.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (10)–(15)",
+      "statement": "Among Xbar states at fixed gamma, entropy is maximized by alpha=beta=x and equal remaining diagonal entries y; the resulting quadratic has its admissible optimum at x+|gamma|=1/(n+1) below the branch point and at x=0 above it.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, Eqs. (16)–(19)",
+      "statement": "The piecewise f,g matrix family is the X-MEMS class with trace one, positivity, concurrence 2|gamma| and the stated entropy polynomial for every n=2^(N-1) and 0<=|gamma|<=1/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Introduction and Sec. III, Eqs. (2),(20)",
+      "statement": "At gamma=0 the critical linear entropy is 2^(2N-1)/((2^N-1)(2^(N-1)+1)), above which no X state has GME; N=2 gives 8/9.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Fig. 4 and Conclusion",
+      "statement": "The critical entropy increases strictly with N and tends to one, allowing increasingly mixed X states with GME.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsTrace",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsF_nonneg",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsG_nonneg",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsEntropy_formula",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_eq_entropy_zero",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.criticalN_succ",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.criticalN_two",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_lt_one",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_strictMono",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.transport_purity_repair",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.printedEq9Sum_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.transport_purity_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.printed_eq9_missing_cross",
+      "claims": [],
+      "note": "Compiled source component; the review states exact coverage and remaining obligations.",
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For two additional X blocks with r_i=sqrt(a_i*b_i), the purity decrease is 2*printedEq9Sum+4*r1*r2. Positive cross products refute the printed equality, while the corrected expression remains nonnegative under z1>=r1+r2.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Sec. III, Eqs. (7)–(9)",
+        "note": "Compiled repaired identity, strict defect and entropy nondecrease."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "Equation (9) omits cross terms between distinct X blocks; the actual purity decrease has an additional positive 4*sum_{i<j}r_i*r_j term.",
+      "source": {
+        "locator": "Sec. III, Eqs. (7)–(9)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1210.7278v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Expanding the original and transported purities gives 2*printedEq9Sum+4*r1*r2 for two additional blocks. Positive r1,r2 refute equality. The missing term is nonnegative, so the entropy-nondecrease conclusion survives with the repaired identity."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.transport_purity_repair",
+          "file": "QatlibQuantumEntanglement/Papers/MaxGme13/MixedQubits.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.printed_eq9_missing_cross",
+          "file": "QatlibQuantumEntanglement/Papers/MaxGme13/MixedQubits.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Maximum genuine multipartite concurrence at fixed linear entropy for N-qubit X states, using the cited exact X-concurrence formula: entropy transport, X-MEMS branches, critical entropy and large-N behavior.",
+      "boundary": "Compiled are physical-branch trace/positivity and entropy formulas, critical values and strict monotonicity for n>=2, plus the repaired entropy-transport identity and nondecrease. The global X-MEMS optimization, the above-threshold necessity and the large-N limit remain open; printed Eq. (9) is a separate finding.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.criticalN_succ",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.criticalN_two",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_eq_entropy_zero",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_lt_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_strictMono",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsEntropy_formula",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsF_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsG_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.memsTrace",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.printedEq9Sum_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.transport_purity_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Maximum genuine multipartite concurrence at fixed linear entropy for N-qubit X states, using the cited exact X-concurrence formula: entropy transport, X-MEMS branches, critical entropy and large-N behavior.",
+      "boundary": "Compiled are physical-branch trace/positivity and entropy formulas, critical values and strict monotonicity for n>=2, plus the repaired entropy-transport identity and nondecrease. The global X-MEMS optimization, the above-threshold necessity and the large-N limit remain open; printed Eq. (9) is a separate finding.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_lt_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.MaxGme13.critical_strictMono",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; claim-level scope is assessed separately."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    }
+  }
+}

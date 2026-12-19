@@ -1,0 +1,205 @@
+{
+  "paper_id": "ConcTri22",
+  "source_sha256": "7a599e91d82c15d4d6e138ea52f930da8d9bc2ab58f0e685814f021920f8e634",
+  "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Theorem 1, Eqs. (1)–(4)": [
+        "c001"
+      ],
+      "Theorem 2 and Appendix A": [
+        "c002"
+      ],
+      "Theorem 3, Example 1 and Appendix B": [
+        "c003"
+      ],
+      "Theorem 4, five-party discussion and Appendix D": [
+        "c004"
+      ],
+      "Eq. (7) and mixed-state discussion": [
+        "c005"
+      ],
+      "Eq. (8), purification witness": [
+        "c006"
+      ],
+      "Examples 2–3 and Appendices C,E": [
+        "c007"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Theorem 1, Eqs. (1)–(4). The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Theorem 2 and Appendix A. The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Theorem 3, Example 1 and Appendix B. The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c004": {
+        "test": "Theorem 4, five-party discussion and Appendix D. The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Eq. (7) and mixed-state discussion. The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Eq. (8), purification witness. The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c007": {
+        "test": "Examples 2–3 and Appendices C,E. The W4 Heron square is 2/3, hence F^4=4/9, not 5/12. The fully separable GHZ-diagonal ensemble has GHZ4 purification value 1. Appendix E diagonal entries sum to 4.000001. Equal-edge GHZ/W3 formulas are independently recomputed. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": [
+          "e003"
+        ]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Concurrence-triangle GME: polygamy inequalities, normalized Heron areas and their geometric means, pure/mixed LOCC monotonicity, purification witness and explicit examples.",
+      "boundary": "Compiled are Heron nonnegativity, equal-edge and GHZ/W3 formulas, the corrected W4 area and geometric mean, plus separable-purification and trace counterexamples. General polygamy, LOCC/convex-roof proofs, general-N measures and the reported numerical Example 3 remain open; three findings are separate.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.polygamy_squared_step": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.heronArea_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.ghz3_area": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.w3_area": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConcTri22.geomean12_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.ghz4_geomean": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Concurrence-triangle GME: polygamy inequalities, normalized Heron areas and their geometric means, pure/mixed LOCC monotonicity, purification witness and explicit examples.",
+      "boundary": "Compiled are Heron nonnegativity, equal-edge and GHZ/W3 formulas, the corrected W4 area and geometric mean, plus separable-purification and trace counterexamples. General polygamy, LOCC/convex-roof proofs, general-N measures and the reported numerical Example 3 remain open; three findings are separate.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConcTri22.heronSq_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.heronArea_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.ghz3_area": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.w3_area": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.ConcTri22.geomean12_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.ConcTri22.ghz4_geomean": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    }
+  }
+}

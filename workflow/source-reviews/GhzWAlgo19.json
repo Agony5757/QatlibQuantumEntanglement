@@ -1,0 +1,319 @@
+{
+  "paper_id": "GhzWAlgo19",
+  "source_sha256": "9071877ae7462c245bfffadc849ad9de638fd616293f0a7ecd040de5972d201e",
+  "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Construction of GHZN, Figs. 1–2": [
+        "c001"
+      ],
+      "Construction of WN, Figs. 3–4": [
+        "c002"
+      ],
+      "Logarithmic W circuit, Figs. 5–6": [
+        "c003"
+      ],
+      "Arbitrary-N dichotomy tree, Figs. 7–8 and Appendix Figs. 21–22": [
+        "c004"
+      ],
+      "Controlled-G(p) and Implementation": [
+        "c005"
+      ],
+      "Characterization and error correction, Figs. 9–20": [
+        "c006"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Construction of GHZN, Figs. 1–2. Power-of-two GHZ costs, linear W weights for N=2..21, the six W output weights and the five B ratios are checked exactly. A discarded internal-tree encoding was replaced by the printed six output branches; no tree-encoding assumption is used. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Construction of WN, Figs. 3–4. Power-of-two GHZ costs, linear W weights for N=2..21, the six W output weights and the five B ratios are checked exactly. A discarded internal-tree encoding was replaced by the printed six output branches; no tree-encoding assumption is used. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Logarithmic W circuit, Figs. 5–6. Power-of-two GHZ costs, linear W weights for N=2..21, the six W output weights and the five B ratios are checked exactly. A discarded internal-tree encoding was replaced by the printed six output branches; no tree-encoding assumption is used. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Arbitrary-N dichotomy tree, Figs. 7–8 and Appendix Figs. 21–22. Power-of-two GHZ costs, linear W weights for N=2..21, the six W output weights and the five B ratios are checked exactly. A discarded internal-tree encoding was replaced by the printed six output branches; no tree-encoding assumption is used. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Controlled-G(p) and Implementation. Power-of-two GHZ costs, linear W weights for N=2..21, the six W output weights and the five B ratios are checked exactly. A discarded internal-tree encoding was replaced by the printed six output branches; no tree-encoding assumption is used. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Characterization and error correction, Figs. 9–20. Power-of-two GHZ costs, linear W weights for N=2..21, the six W output weights and the five B ratios are checked exactly. A discarded internal-tree encoding was replaced by the printed six output branches; no tree-encoding assumption is used. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "GHZ and W state preparation: linear and logarithmic circuits, arbitrary-N dichotomy trees, controlled-rotation decompositions, IBM resource counts and experimental coherence/histogram characterization.",
+      "boundary": "Compiled are exact GHZ branches and resource counts, uniform W probabilities, W6/W11 examples, controlled-block and tomography arithmetic. General circuit correctness for arbitrary dichotomy trees, logarithmic power-of-two semantics, connectivity overheads and all experimental fidelity/noise claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghz_gate_count_decomposition": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghz_gate_count_succ": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghzBranches_lengths": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghzBranches_count": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.uniformW_normalized": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.controlledBlock_probability": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w6_output": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w6_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w11_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.controlled_block_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ibm_w16_resources": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "GHZ and W state preparation: linear and logarithmic circuits, arbitrary-N dichotomy trees, controlled-rotation decompositions, IBM resource counts and experimental coherence/histogram characterization.",
+      "boundary": "Compiled are exact GHZ branches and resource counts, uniform W probabilities, W6/W11 examples, controlled-block and tomography arithmetic. General circuit correctness for arbitrary dichotomy trees, logarithmic power-of-two semantics, connectivity overheads and all experimental fidelity/noise claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghz_gate_count_decomposition": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghz_gate_count_succ": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghzBranches_lengths": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghzBranches_count": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.uniformW_normalized": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.controlledBlock_probability": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w6_output": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w6_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w11_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.controlled_block_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ibm_w16_resources": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.tomographyCount_eq_dimension_sq": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.histogramVariance_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.combinedDephasingRate_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "GHZ and W state preparation: linear and logarithmic circuits, arbitrary-N dichotomy trees, controlled-rotation decompositions, IBM resource counts and experimental coherence/histogram characterization.",
+      "boundary": "Compiled are exact GHZ branches and resource counts, uniform W probabilities, W6/W11 examples, controlled-block and tomography arithmetic. General circuit correctness for arbitrary dichotomy trees, logarithmic power-of-two semantics, connectivity overheads and all experimental fidelity/noise claims remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghz_gate_count_decomposition": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghz_gate_count_succ": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghzBranches_lengths": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ghzBranches_count": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w6_output": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w6_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.w11_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.controlled_block_costs": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.ibm_w16_resources": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.tomographyCount_eq_dimension_sq": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.histogramVariance_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.GhzWAlgo19.combinedDephasingRate_same": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    }
+  }
+}

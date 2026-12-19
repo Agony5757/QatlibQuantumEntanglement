@@ -1,0 +1,175 @@
+{
+  "paper_id": "MaxGme13",
+  "source_sha256": "d3176e72ada61ba9fe3a6bf713fab45c0b4660ff0452714e55c2998f0a9fa020",
+  "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. III, Eqs. (7)–(9)": [
+        "c001"
+      ],
+      "Sec. III, Eqs. (10)–(15)": [
+        "c002"
+      ],
+      "Sec. III, Eqs. (16)–(19)": [
+        "c003"
+      ],
+      "Introduction and Sec. III, Eqs. (2),(20)": [
+        "c004"
+      ],
+      "Fig. 4 and Conclusion": [
+        "c005"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Sec. III, Eqs. (7)–(9). Exact rational checks cover all branch cases for N=2..21. For two other X blocks the actual purity decrease is twice the printed sum plus 4*r1*r2; the example gives 3497/10368 versus 2921/10368 and cross term 1/18. The entropy nondecrease survives. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c002": {
+        "test": "Sec. III, Eqs. (10)–(15). Exact rational checks cover all branch cases for N=2..21. For two other X blocks the actual purity decrease is twice the printed sum plus 4*r1*r2; the example gives 3497/10368 versus 2921/10368 and cross term 1/18. The entropy nondecrease survives. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Sec. III, Eqs. (16)–(19). Exact rational checks cover all branch cases for N=2..21. For two other X blocks the actual purity decrease is twice the printed sum plus 4*r1*r2; the example gives 3497/10368 versus 2921/10368 and cross term 1/18. The entropy nondecrease survives. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Introduction and Sec. III, Eqs. (2),(20). Exact rational checks cover all branch cases for N=2..21. For two other X blocks the actual purity decrease is twice the printed sum plus 4*r1*r2; the example gives 3497/10368 versus 2921/10368 and cross term 1/18. The entropy nondecrease survives. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Fig. 4 and Conclusion. Exact rational checks cover all branch cases for N=2..21. For two other X blocks the actual purity decrease is twice the printed sum plus 4*r1*r2; the example gives 3497/10368 versus 2921/10368 and cross term 1/18. The entropy nondecrease survives. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Maximum genuine multipartite concurrence at fixed linear entropy for N-qubit X states, using the cited exact X-concurrence formula: entropy transport, X-MEMS branches, critical entropy and large-N behavior.",
+      "boundary": "Compiled are physical-branch trace/positivity and entropy formulas, critical values and strict monotonicity for n>=2, plus the repaired entropy-transport identity and nondecrease. The global X-MEMS optimization, the above-threshold necessity and the large-N limit remain open; printed Eq. (9) is a separate finding.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxGme13.printedEq9Sum_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.transport_purity_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsTrace": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsF_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsG_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsEntropy_formula": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsTrace": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsF_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsG_nonneg": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.memsEntropy_formula": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxGme13.critical_eq_entropy_zero": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.criticalN_succ": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.criticalN_two": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxGme13.critical_lt_one": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.critical_strictMono": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Maximum genuine multipartite concurrence at fixed linear entropy for N-qubit X states, using the cited exact X-concurrence formula: entropy transport, X-MEMS branches, critical entropy and large-N behavior.",
+      "boundary": "Compiled are physical-branch trace/positivity and entropy formulas, critical values and strict monotonicity for n>=2, plus the repaired entropy-transport identity and nondecrease. The global X-MEMS optimization, the above-threshold necessity and the large-N limit remain open; printed Eq. (9) is a separate finding.",
+      "claims": {
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.MaxGme13.critical_lt_one": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.MaxGme13.critical_strictMono": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    }
+  }
+}

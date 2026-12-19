@@ -1,0 +1,172 @@
+{
+  "paper_id": "BeamSplit24",
+  "source_sha256": "d8ade0612700603bc4c92d5986fca4779e8f45a3c3579a330f79eb207b8437f9",
+  "library_commit": "c3d2ecb1c346cfdde5554b9eabd6562a4e091db7",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. II.B and Sec. III.A, Observation 2": [
+        "c001"
+      ],
+      "Sec. III.A, Observation 3 and Appendix B": [
+        "c002"
+      ],
+      "Sec. III.B, Observation 4": [
+        "c003"
+      ],
+      "Sec. III.C, Observation 5": [
+        "c004"
+      ],
+      "Sec. IV, Theorem 1 and classification bullets": [
+        "c005"
+      ],
+      "Appendix A": [
+        "c006"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Sec. II.B and Sec. III.A, Observation 2. Exact binary sums are checked for n<=20. With normalized weights (1,0), every diagonal second-mode filter maps the one-photon weight to zero, not the nonzero balanced target. Nonzero weights satisfy the repaired inverse-filter identity. Equal hybrid Schmidt rank does not identify product ranges. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Sec. III.A, Observation 3 and Appendix B. Exact binary sums are checked for n<=20. With normalized weights (1,0), every diagonal second-mode filter maps the one-photon weight to zero, not the nonzero balanced target. Nonzero weights satisfy the repaired inverse-filter identity. Equal hybrid Schmidt rank does not identify product ranges. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Sec. III.B, Observation 4. Exact binary sums are checked for n<=20. With normalized weights (1,0), every diagonal second-mode filter maps the one-photon weight to zero, not the nonzero balanced target. Nonzero weights satisfy the repaired inverse-filter identity. Equal hybrid Schmidt rank does not identify product ranges. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Sec. III.C, Observation 5. Exact binary sums are checked for n<=20. With normalized weights (1,0), every diagonal second-mode filter maps the one-photon weight to zero, not the nonzero balanced target. Nonzero weights satisfy the repaired inverse-filter identity. Equal hybrid Schmidt rank does not identify product ranges. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Sec. IV, Theorem 1 and classification bullets. Exact binary sums are checked for n<=20. With normalized weights (1,0), every diagonal second-mode filter maps the one-photon weight to zero, not the nonzero balanced target. Nonzero weights satisfy the repaired inverse-filter identity. Equal hybrid Schmidt rank does not identify product ranges. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Appendix A. Exact binary sums are checked for n<=20. With normalized weights (1,0), every diagonal second-mode filter maps the one-photon weight to zero, not the nonzero balanced target. Nonzero weights satisfy the repaired inverse-filter identity. Equal hybrid Schmidt rank does not identify product ranges. The complete source claim remains the denominator even when only a supporting identity is compiled.",
+        "errata": [
+          "e001"
+        ]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "SLOCC classes of multiport beam-splitter outputs: number, coherent and hybrid inputs, Schmidt-rank hierarchies, product-range separation and the balanced-port reduction.",
+      "boundary": "Compiled are the nonzero-mode inverse-filter identity, zero-mode counterexample, binary Fock normalization, support cardinality and finite hybrid/rank examples. General multiport SLOCC proofs, all-bipartition Schmidt calculations, coherent-state Gram–Schmidt maps and the full product-range classification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_sum": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_normalized": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.schmidt_rank_gt_one_of_positive": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.schmidt_rank_strictMono": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.coherent_support_card": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.coherent_support_card_pos": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.hybrid_rank_example": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.hybrid_rank_exceeds_number": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.product_range_example": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.equal_rank_does_not_identify_product_ranges": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "SLOCC classes of multiport beam-splitter outputs: number, coherent and hybrid inputs, Schmidt-rank hierarchies, product-range separation and the balanced-port reduction.",
+      "boundary": "Compiled are the nonzero-mode inverse-filter identity, zero-mode counterexample, binary Fock normalization, support cardinality and finite hybrid/rank examples. General multiport SLOCC proofs, all-bipartition Schmidt calculations, coherent-state Gram–Schmidt maps and the full product-range classification remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_sum": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            },
+            "QatlibQuantumEntanglement.Papers.BeamSplit24.binary_fock_normalized": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; claim-level scope is assessed separately."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    }
+  }
+}
