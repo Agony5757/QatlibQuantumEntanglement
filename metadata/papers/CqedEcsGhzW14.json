@@ -1,0 +1,339 @@
+{
+  "authors": [
+    "N. Behzadi",
+    "B. Ahansaz salmasi",
+    "S. Kazemi Rudsary"
+  ],
+  "year": "2014",
+  "cite_key": "Behzadi2014CqedCoherentGhzW",
+  "summary": "Robust construction of tripartite entangled coherent GHZ and W states in three coupled cavities doped with quantum dots, with GHZ- and W-based witnesses and a decoherence analysis.",
+  "id": "CqedEcsGhzW14",
+  "title": "Robust construction of entangled coherent GHZ and W states in a cavity QED system",
+  "arxiv_id": "1401.7919",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1401.7919v2",
+    "version": "v2",
+    "sha256": "24cacaddb69f1028e02323639283c5289cd42c95f250ca0164edc8a3d496f5dd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)–(7)",
+      "statement": "With the first QD prepared in (|α1⟩ + e^{iθ}|α2⟩)/√N, N = 2 + 2cos(θ + Im(α1*α2))exp(−½(|α1|²+|α2|²)+Re(α1*α2)), the evolved state (6) yields the excitonic density operator (7) with coherence factors q1(t)q2(t)².",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (8)–(9)",
+      "statement": "For α1 = −α2 = α the state (8) is encoded as a three-qubit state through |αv21⟩ = |0⟩, |−αv21⟩ = p1|0⟩ + √(1−p1²)|1⟩ with p1 = exp(−2|α|²|v21|²), and similarly for the second mode.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (10)–(11)",
+      "statement": "The witness Ŵ = ½ 1⊗1⊗1 − |GHZ⟩⟨GHZ| has ½ as the maximal squared overlap of |GHZ⟩ with the biseparable set, and EGHZ(ρ̂) = ½ − F² with F² = ⟨GHZ|ρ̂|GHZ⟩.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eqs. (12)–(14), Figs. 2–5",
+      "statement": "The average cavity photon number is ⟨nc⟩ = (1−e^{−2|α|²})|α|²(|u21|²+2|u22|²)/(1+e^{−2|α|²}); Ŵ′ = (2/3)1⊗1⊗1 − |W⟩⟨W| has 2/3 as the W biseparable bound and EW = 2/3 − F_W²; for θ = 0, α = 2 the state approaches the GHZ state and for θ = π, α = 0.01 it approaches the W state.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 3, Figs. 6–9",
+      "statement": "When the cavity mode is highly detuned from the excitonic mode, the entanglement of the generated coherent GHZ and W states is robust to photon loss in the cavities, the efficient decoherence time being greatly prolonged, apart from exciton losses.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentOverlap_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentOverlap_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentEncoding_norm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentEncoding_orthogonalCoefficient_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentEncoding_coherentOverlap_norm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzOverlapSq_le_half",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzOverlapSq_attained",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_le_two_thirds",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_attained",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzWitness_nonnegative_of_overlap_le",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_nonnegative_of_overlap_le",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzWitness_detects",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_detects",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_eq_at_zero_u",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_zero_amplitude",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0f295a67e0b283a35e1d73a8af5fb3ba4aceb78c"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Robust construction of tripartite entangled coherent GHZ and W states in three coupled cavities doped with quantum dots, with GHZ- and W-based witnesses and a decoherence analysis.",
+      "boundary": "Compiled are coherent-overlap positivity and qubit-encoding normalization, real-product GHZ/W overlap bounds and the scalar witness and photon-number evaluations. Complex-phase reduction, all bipartitions and mixtures, the cavity dynamics and decoherence simulations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_eq_at_zero_u",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_zero_amplitude",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentEncoding_coherentOverlap_norm",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentEncoding_norm",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentEncoding_orthogonalCoefficient_nonneg",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentOverlap_le_one",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.coherentOverlap_pos",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzOverlapSq_attained",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzOverlapSq_le_half",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzWitness_detects",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.ghzWitness_nonnegative_of_overlap_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_attained",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_le_two_thirds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_detects",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_nonnegative_of_overlap_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Robust construction of tripartite entangled coherent GHZ and W states in three coupled cavities doped with quantum dots, with GHZ- and W-based witnesses and a decoherence analysis.",
+      "boundary": "Compiled are coherent-overlap positivity and qubit-encoding normalization, real-product GHZ/W overlap bounds and the scalar witness and photon-number evaluations. Complex-phase reduction, all bipartitions and mixtures, the cavity dynamics and decoherence simulations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_eq_at_zero_u",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_zero_amplitude",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_attained",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_le_two_thirds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_detects",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_nonnegative_of_overlap_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Robust construction of tripartite entangled coherent GHZ and W states in three coupled cavities doped with quantum dots, with GHZ- and W-based witnesses and a decoherence analysis.",
+      "boundary": "Compiled are coherent-overlap positivity and qubit-encoding normalization, real-product GHZ/W overlap bounds and the scalar witness and photon-number evaluations. Complex-phase reduction, all bipartitions and mixtures, the cavity dynamics and decoherence simulations remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_eq_at_zero_u",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.averageCavityPhoton_zero_amplitude",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_attained",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wOverlapSq_le_two_thirds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_detects",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.CqedEcsGhzW14.wWitness_nonnegative_of_overlap_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    }
+  }
+}

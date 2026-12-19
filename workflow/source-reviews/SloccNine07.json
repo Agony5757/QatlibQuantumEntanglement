@@ -1,0 +1,144 @@
+{
+  "paper_id": "SloccNine07",
+  "source_sha256": "f65411aff7790d94777c4d236e6e4e4c7f1297308d6617080b6817bac3c7e362",
+  "library_commit": "0f295a67e0b283a35e1d73a8af5fb3ba4aceb78c",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Eqs. (2.2)–(2.5)": [
+        "c001"
+      ],
+      "Eqs. (2.6)–(2.8) and the Denotation": [
+        "c002"
+      ],
+      "Eq. (3.1)": [
+        "c003"
+      ],
+      "Sec. 3.1, items (1)–(4) and Table I (1)": [
+        "c004"
+      ],
+      "Sec. 3.1, class A1.2 and |φ4⟩": [
+        "c005"
+      ],
+      "Sec. 4.1 and Table II (1)": [
+        "c006"
+      ],
+      "Abstract and Sec. 1": [
+        "c007"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Eqs. (2.2)–(2.5). All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c002": {
+        "test": "Eqs. (2.6)–(2.8) and the Denotation. All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c003": {
+        "test": "Eq. (3.1). All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Sec. 3.1, items (1)–(4) and Table I (1). All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Sec. 3.1, class A1.2 and |φ4⟩. All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c006": {
+        "test": "Sec. 4.1 and Table II (1). All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      },
+      "c007": {
+        "test": "Abstract and Sec. 1. All local operators act on the 16 computational coefficients. The general determinant law is expanded by ring arithmetic; D2 is evaluated before and after det-1 shears, and phi4 is checked coefficient by coefficient. The full claim is preserved even when only a supporting finite identity is compiled.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
+      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification, D1–D3 scaling and the printed phi4 identity are not accepted; the last two have explicit counterexamples.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SloccNine07.invariantI_localApply": {
+              "coverage": "full",
+              "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SloccNine07.gState_invariants": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumEntanglement.Papers.SloccNine07.b11_diagonal_identity": {
+              "coverage": "partial_support",
+              "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "No independent target in this dimension is present in the original paper.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
+      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification, D1–D3 scaling and the printed phi4 identity are not accepted; the last two have explicit counterexamples.",
+      "claims": {
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "authors": [
+    "Shaik Ahmed",
+    "Prasanta K. Panigrahi",
+    "P. Anantha Lakshmi"
+  ],
+  "year": "2016",
+  "cite_key": "Ahmed2016DipoleGhzW",
+  "summary": "Far-field intensity and photon statistics of three dipole-coupled two-level atoms in GHZ-type and W-type two-excitation states, for line and loop geometries.",
+  "id": "DipoleGhzW16",
+  "title": "Intensity and radiation statistics of correlated dipoles in GHZ and W-states",
+  "arxiv_id": "1610.09128",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1610.09128v1",
+    "version": "v1",
+    "sha256": "82010fe8f30a3066631757103e3ec4d46672bbf28a71ef9b0d6e98c71e48ac17"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (4)",
+      "statement": "The far-field intensity is I(r) = Σ_{i,j}⟨S_i⁺S_j⁻⟩e^{i(φ_i−φ_j)}, the incoherent sum plus the dipole-moment and quantum-correlation terms.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (5)–(6)",
+      "statement": "For |W2,1⟩ = ½(|110⟩+|011⟩+√2|101⟩) the intensity is I = 2 + ½[cos(φ1−φ3) + √2(cos(φ1−φ2)+cos(φ2−φ3))] with maximum 3.914 at θ = 0, π.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (7)–(8)",
+      "statement": "For the antisymmetric |W̄2,1⟩ = ½(|110⟩+|011⟩−√2|101⟩) the intensity is I = 2 + ½[cos(φ1−φ3) − √2(cos(φ1−φ2)+cos(φ2−φ3))] with minimum 1.086 at θ = 0, π.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eqs. (9)–(10)",
+      "statement": "For the GHZ-type |W̃2,1⟩ = (|011⟩−|110⟩)/√2 the intensity is I = 2 − cos(φ1−φ3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Eqs. (14)–(22)",
+      "statement": "In the loop configuration the symmetric |W2,1⟩ = (|110⟩+|011⟩+|101⟩)/√3 has I = 2 + (2/3)[cos(φ1−φ3)+cos(φ1−φ2)+cos(φ2−φ3)], while |GHZ2,1⟩ = (|101⟩−|110⟩)/√2 and |ĜHZ2,1⟩ = (|011⟩−|110⟩)/√2 have I = 2 − cos(φ2−φ3) and I = 2 − cos(φ1−φ3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Eqs. (11)–(13), Fig. 6",
+      "statement": "The second-order correlation g(2)(0) = ⟨E⁻E⁻E⁺E⁺⟩/⟨E⁻E⁺⟩² of the radiation from |W2,1⟩ equals [4 + 2(cos(φ3−φ1) + √2(cos(φ1−φ2)+cos(φ2−φ3)))]/[2 + ½{cos(φ3−φ1) + √2[...]}]² with the analogous formula for |W̄2,1⟩, and is non-classical except at four observation angles where it equals 1.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Eq. (23)",
+      "statement": "In the loop configuration the correlation function for the symmetric |W2,1⟩ is g(2)(0) = [4 + (8/3)(cos(φ1−φ2)+cos(φ2−φ3)+cos(φ3−φ1))]/[2 + (2/3){...}]².",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "Sec. V",
+      "statement": "The radiation from the W-states is mostly non-classical with complementary sub- and superradiant intensity patterns, and the far-field radiation pattern allows optical probing of the entangled states.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.lineIntensity_symmetric",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.lineIntensity_antisymmetric",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.line_symmetric_maximum",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.line_antisymmetric_minimum",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.line_extrema_printed_values",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.printedLineNumerator_eq",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.printedLoopNumerator_eq",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.ePlusOnce_eq",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.raise_ePlusOnce",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.ePlus_ePlus_twoExcitation",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.printed_numerator_nonzero_example",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Every two-excitation three-qubit state is annihilated by E+E+, so the numerator in (11) is zero. The printed numerators of (12),(13),(23) equal 4(I−1), i.e. ||E−E+psi||²+||E+psi||², not the defining numerator.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Eqs. (11)–(13), (23)",
+        "note": "Full eight-basis Lean operator proof and scalar identities."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c006",
+        "c007"
+      ],
+      "classification": "counterexample",
+      "summary": "For every two-excitation state E+E+|psi⟩=0, hence g2(0)=0 by (11); the printed numerators of (12),(13),(23) are instead 4(I−1).",
+      "source": {
+        "locator": "Eqs. (11)–(13), (23), Fig. 6",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1610.09128v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "One application of E+ to a two-excitation state leaves only |111>, which every further raising annihilates. The printed numerator equals ||E−E+psi||²+||E+psi||²=4(I−1), a different normally ordered expression. The intensity formulas remain valid, but the reported nonclassical g2 values and the four unit-equality angles do not follow from (11)."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.ePlusOnce_eq",
+          "file": "QatlibQuantumEntanglement/Papers/DipoleGhzW16/DipoleStatistics.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.raise_ePlusOnce",
+          "file": "QatlibQuantumEntanglement/Papers/DipoleGhzW16/DipoleStatistics.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.printedLineNumerator_eq",
+          "file": "QatlibQuantumEntanglement/Papers/DipoleGhzW16/DipoleStatistics.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.printedLoopNumerator_eq",
+          "file": "QatlibQuantumEntanglement/Papers/DipoleGhzW16/DipoleStatistics.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0f295a67e0b283a35e1d73a8af5fb3ba4aceb78c"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Far-field intensity and photon statistics of three dipole-coupled two-level atoms in GHZ-type and W-type two-excitation states, for line and loop geometries.",
+      "boundary": "Compiled are the scalar line and loop intensity expressions and their quoted extrema. The full intensity operator sum and optical probing conclusions remain open. For every two-excitation state the defining g2 numerator vanishes; the printed nonzero numerators are treated only as a separate erratum.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.lineIntensity_antisymmetric",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.lineIntensity_symmetric",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.line_antisymmetric_minimum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.line_extrema_printed_values",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DipoleGhzW16.line_symmetric_maximum",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Far-field intensity and photon statistics of three dipole-coupled two-level atoms in GHZ-type and W-type two-excitation states, for line and loop geometries.",
+      "boundary": "Compiled are the scalar line and loop intensity expressions and their quoted extrema. The full intensity operator sum and optical probing conclusions remain open. For every two-excitation state the defining g2 numerator vanishes; the printed nonzero numerators are treated only as a separate erratum."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Far-field intensity and photon statistics of three dipole-coupled two-level atoms in GHZ-type and W-type two-excitation states, for line and loop geometries.",
+      "boundary": "Compiled are the scalar line and loop intensity expressions and their quoted extrema. The full intensity operator sum and optical probing conclusions remain open. For every two-excitation state the defining g2 numerator vanishes; the printed nonzero numerators are treated only as a separate erratum."
+    }
+  }
+}

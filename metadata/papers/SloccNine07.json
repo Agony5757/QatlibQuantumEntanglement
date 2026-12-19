@@ -1,0 +1,317 @@
+{
+  "authors": [
+    "D. Li",
+    "X. Li",
+    "H. Huang",
+    "X. Li"
+  ],
+  "year": "2007",
+  "cite_key": "Li2007SloccNineFamilies",
+  "summary": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
+  "id": "SloccNine07",
+  "title": "SLOCC classification for nine families of four-qubits",
+  "arxiv_id": "0712.1876",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0712.1876v3",
+    "version": "v3",
+    "sha256": "f65411aff7790d94777c4d236e6e4e4c7f1297308d6617080b6817bac3c7e362"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2.2)–(2.5)",
+      "statement": "Two four-qubit states are SLOCC-equivalent iff |ψ′⟩ = α⊗β⊗γ⊗δ|ψ⟩ for invertible 2×2 matrices, and the quadratic form I of (2.4) satisfies I(ψ′) = I(ψ) det(α)det(β)det(γ)det(δ), so the vanishing or not of I separates SLOCC classes.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (2.6)–(2.8) and the Denotation",
+      "statement": "The semi-invariants D1, D2, D3 transform as D1(ψ′) = det²(β)det²(δ)det²(γ) D1(ψ), D2(ψ′) = det²(α)det²(γ)det²(δ) D2(ψ) and D3(ψ′) = det²(α)det²(β)det²(δ) D3(ψ) under SLOCC, and their zero/nonzero pattern separates the classes of the Tables.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (3.1)",
+      "statement": "For Gabcd the invariants equal I = (a²+b²+c²+d²)/2, D1 = (ac+bd)(ab+cd)/4, D2 = (a²+b²−c²−d²)(−a²+b²−c²+d²)/16, D3 = −(−ac+bd)(ab−cd)/4, F1–F8 = (b²−c²)(a²−d²)/4, F9 = a²d² and F10 = b²c².",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 3.1, items (1)–(4) and Table I (1)",
+      "statement": "Gabcd with a = d = 0 and bc ≠ 0 is SLOCC-equivalent to Gabcd with b = c = 0 and ad ≠ 0 via σx⊗I⊗I⊗σx; the subfamily with b = c = 0 and ad ≠ 0 contains the classes A1.1 (a = ±d, |GHZ⟩), A1.2 (a² + d² = 0) and A1.3, with G(b=c=0, d=±ai) = diag(√a,1)⊗diag(1,√a)⊗diag(1,√a)⊗diag(√a,1) G(b=c=0, a=1, d=±i).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 3.1, class A1.2 and |φ4⟩",
+      "statement": "The representative G(b=c=0, a=1, d=i) of the class A1.2 is equivalent to Verstraete’s |φ4⟩ = (|0000⟩+|0011⟩+|1100⟩−|1111⟩)/2 under SLOCC α⊗β⊗γ⊗δ with α = diag(i,1), β = I, γ = diag(1−i,1) and δ = diag(1,−(1+i)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. 4.1 and Table II (1)",
+      "statement": "The subfamily Labc2 with c = 0 contains five true SLOCC classes B1.1–B1.5 distinguished by a = ±b, a² + b² and ab; the diagonal-operator identities a(|0000⟩+|1111⟩)+|0110⟩ = diag(1,a)⊗diag(a,1)⊗I⊗I(|0000⟩+|1111⟩+|0110⟩) and their analogues establish the equivalences.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Abstract and Sec. 1",
+      "statement": "At least 49 true SLOCC entanglement classes are distinguished among Verstraete’s nine families: Gabcd 13, Labc2 19, La2b2 4, Lab3 8, La4 2, La203⊕1 1, L05⊕3 1 and L07⊕1 1; the classifications of La4, La203⊕1, L05⊕3, L07⊕1 and L03+1̄03+1̄ are complete, the others are not guaranteed complete.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.printedI25_eq_neg_invariantI",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.invariantI_localApply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.gState_invariants",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_value",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ2_coeffs",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ2",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ1",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.shear_determinant_one",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.corrected_phi4",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.printed_phi4_not_scalar_multiple",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.b11_diagonal_identity",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Equation (2.5) is the negative of the relative invariant (2.4) that satisfies the determinant scaling law (2.3).",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Eqs. (2.3)–(2.5)",
+        "note": "General 16-coefficient Lean identity."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "The printed A1.2 operators do not map G(1,0,0,i) to any scalar multiple of phi4; diag(1,i)⊗I⊗diag(1,i)⊗I instead gives exactly (1+i)phi4.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Sec. 3.1, class A1.2",
+        "note": "Coefficientwise Lean counterexample and correction."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "For psi=-|1011⟩-|0100⟩+2|1100⟩+2|0111⟩+|1000⟩, D2=2; determinant-one shears on qubits 2 and 1 give D2=6 and D2=−2, refuting the printed determinant-squared scaling law.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Eqs. (2.6)–(2.8) and the Denotation",
+        "note": "Exact Lean counterexample with det=1."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "The quadratic form (2.5) is the negative of (2.4); only (2.4) has the determinant scaling law (2.3).",
+      "source": {
+        "locator": "Eqs. (2.3)–(2.5)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0712.1876v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Expanding both forms on arbitrary 16 coefficients gives I_(2.5)=−I_(2.4). Using the printed (2.5) in (2.3) would introduce a spurious minus sign."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.printedI25_eq_neg_invariantI",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c005"
+      ],
+      "classification": "counterexample",
+      "summary": "The operators printed for A1.2 do not map G(1,0,0,i) to phi4, even up to a scalar; diag(1,i)⊗I⊗diag(1,i)⊗I gives (1+i)phi4.",
+      "source": {
+        "locator": "Sec. 3.1, class A1.2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0712.1876v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At |0000> the printed image is i, while at |0011> it is −i; these coefficients cannot be produced by a single scalar multiple of phi4. The corrected diagonal identity holds on all 16 coefficients, so the A1.2 equivalence is repaired without changing the representative."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.printed_phi4_not_scalar_multiple",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.corrected_phi4",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "D2 does not obey the printed SLOCC determinant-squared scaling law: a det-1 shear changes it from 2 to 6, and another from 2 to −2.",
+      "source": {
+        "locator": "Eqs. (2.6)–(2.8) and the Denotation",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0712.1876v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For psi=-|1011⟩-|0100⟩+2|1100⟩+2|0111⟩+|1000>, D2=2. Applying [[1,1],[0,1]] on qubit 2 gives 6 and on qubit 1 gives −2 although every printed determinant factor is 1. The claimed zero/nonzero pattern and all classifications that rely on the algebraic D2 law therefore need a separate proof."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_value",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ2",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.d2Counterexample_shearQ1",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.shear_determinant_one",
+          "file": "QatlibQuantumEntanglement/Papers/SloccNine07/NineFamilies.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0f295a67e0b283a35e1d73a8af5fb3ba4aceb78c"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
+      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification, D1–D3 scaling and the printed phi4 identity are not accepted; the last two have explicit counterexamples.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.b11_diagonal_identity",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.gState_invariants",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.SloccNine07.invariantI_localApply",
+          "coverage": "full",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "SLOCC classification of Verstraete’s nine four-qubit families into 49 true SLOCC classes via the quadratic invariant I, the semi-invariants D1–D3 and F1–F10, and explicit local-operator identities.",
+      "boundary": "The general quadratic relative invariant and the listed G_abcd values are proved on all 16 coefficients. Only the B1.1 diagonal identity is compiled among the family equivalences. The 49-class classification, D1–D3 scaling and the printed phi4 identity are not accepted; the last two have explicit counterexamples."
+    }
+  }
+}

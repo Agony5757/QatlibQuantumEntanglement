@@ -1,0 +1,316 @@
+{
+  "authors": [
+    "Chao Zhang",
+    "Wen-Hao Zhang",
+    "Pavel Sekatski",
+    "Jean-Daniel Bancal",
+    "Michael Zwerger",
+    "Peng Yin",
+    "Gong-Chu Li",
+    "Xing-Xiang Peng",
+    "Lei Chen",
+    "Yong-Jian Han",
+    "Jin-Shi Xu",
+    "Yun-Feng Huang",
+    "Geng Chen",
+    "Chuan-Feng Li",
+    "Guang-Can Guo"
+  ],
+  "year": "2021",
+  "cite_key": "Zhang2021DeviceIndependentGme",
+  "summary": "Device-independent certification of genuine multipartite entanglement with general and robust witnesses built from bipartite Bell tests on coverings, with a weak fair-sampling assumption for photon experiments.",
+  "id": "DiCertGme21",
+  "title": "Certification of Genuine Multipartite Entanglement with General and Robust Device-independent Witnesses",
+  "arxiv_id": "2108.12764",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2108.12764v1",
+    "version": "v1",
+    "sha256": "60f02078baf2c92faa99e5c9b34103455e3e30d96411e1d5ff4de0fcd5f1db95"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2)",
+      "statement": "Biseparable N-partite states are mixtures Σ_{g1|g2} P_{g1|g2} Σλ P(λ)ρ_{g1}(λ)⊗ρ_{g2}(λ); a state is genuinely multipartite entangled iff the minimal weight of the fully connected term (PABCD for N = 4) over all decompositions is positive.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (3)–(4)",
+      "statement": "For a Bell test with local and quantum bounds βL < βQ, the biseparable bound of the average score is β̄mini = βQ − (βQ−βL)/(N−1) for a minimal covering of N−1 edges and β̄full = βQ − 2(βQ−βL)/N for the full covering, with β̄full < β̄mini.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (5) and the following paragraph",
+      "statement": "The biseparable state (5), a mixture of three labelled biseparable terms, reaches βe = (1/3)βQ + (2/3)βL on every edge of the full covering and saturates β̄full for N = 3; with branch-dependent measurements the bounds (3)–(4) are tight for any N.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eqs. (10)–(15), Appendix",
+      "statement": "For any covering E the biseparable bound is β̄E = βQ − (mincut[E]/|E|)(βQ−βL); since mincut[E] ≤ mini nbh[i] and 2|E| = Σi nbh[i], mincut[E]/|E| ≤ 2/N, so the full covering is optimal and the ring covering with |E| = N and mincut 2 saturates it.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Eqs. (6)–(7)",
+      "statement": "Writing ρ = PGME ρGME + PBS ρBS with maximal biseparable weight, the observed average score bounds PGME ≥ (β̄E − β̄E,BS)/(βQ − β̄E,BS), a device-independent GME measure.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Experimental Results, Fig. 3",
+      "statement": "For the four-photon GHZ state the mean CHSH values 2.671 ± 0.012 and 2.662 ± 0.009 exceed the biseparable bounds 2.552 and 2.414 and give PGME ≥ 0.598 ± 0.024; the biseparable state gives 2.263 ± 0.020 and 2.067 ± 0.014 below the bounds; the cluster state gives 2.653 ± 0.010 and 2.620 ± 0.007 with PGME ≥ 0.497 ± 0.017; the tilted GHZ state with θ = 14.3° is certified with the inequality Iθ.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Methods, Eq. (9)",
+      "statement": "Under the weak fair-sampling assumption E_{∅|x} = E_{∅|x′} the post-selected statistics equals that of the filtered state ρF, which is GME whenever the certified post-selected state is; since local filtering cannot create entanglement the original state is also GME.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.minimalCoverBound_eq_average",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_eq_average",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_eq_three",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.labelledExample_saturates",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_lt_minimalCoverBound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.local_lt_fullCoverBound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.minimalCoverBound_lt_quantum",
+      "claims": [
+        "c002"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.mincut_ratio_le",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_le_coveringBound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.ringCovering_saturation",
+      "claims": [
+        "c004"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.gmeWeightLower_le_weight",
+      "claims": [
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.sqrtTwo_bounds",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.chsh_printed_bounds",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.reported_gme_weights",
+      "claims": [
+        "c006"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0f295a67e0b283a35e1d73a8af5fb3ba4aceb78c"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Device-independent certification of genuine multipartite entanglement with general and robust witnesses built from bipartite Bell tests on coverings, with a weak fair-sampling assumption for photon experiments.",
+      "boundary": "Compiled are the minimal/full covering formulas and their order, the N=3 saturation, scalar min-cut ratio and covering optimality, the convex GME-weight bound and exact CHSH numerical evaluations. Graph-theoretic mincut and handshake proofs, experimental uncertainty, post-selection and the general decomposition theory remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_eq_average",
+          "coverage": "full",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_eq_three",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_le_coveringBound",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.fullCoverBound_lt_minimalCoverBound",
+          "coverage": "full",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.gmeWeightLower_le_weight",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.labelledExample_saturates",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.local_lt_fullCoverBound",
+          "coverage": "full",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.mincut_ratio_le",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.minimalCoverBound_eq_average",
+          "coverage": "full",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.minimalCoverBound_lt_quantum",
+          "coverage": "full",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.ringCovering_saturation",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Device-independent certification of genuine multipartite entanglement with general and robust witnesses built from bipartite Bell tests on coverings, with a weak fair-sampling assumption for photon experiments.",
+      "boundary": "Compiled are the minimal/full covering formulas and their order, the N=3 saturation, scalar min-cut ratio and covering optimality, the convex GME-weight bound and exact CHSH numerical evaluations. Graph-theoretic mincut and handshake proofs, experimental uncertainty, post-selection and the general decomposition theory remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.chsh_printed_bounds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.reported_gme_weights",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.sqrtTwo_bounds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Device-independent certification of genuine multipartite entanglement with general and robust witnesses built from bipartite Bell tests on coverings, with a weak fair-sampling assumption for photon experiments.",
+      "boundary": "Compiled are the minimal/full covering formulas and their order, the N=3 saturation, scalar min-cut ratio and covering optimality, the convex GME-weight bound and exact CHSH numerical evaluations. Graph-theoretic mincut and handshake proofs, experimental uncertainty, post-selection and the general decomposition theory remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.chsh_printed_bounds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.gmeWeightLower_le_weight",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.reported_gme_weights",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.DiCertGme21.sqrtTwo_bounds",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    }
+  }
+}

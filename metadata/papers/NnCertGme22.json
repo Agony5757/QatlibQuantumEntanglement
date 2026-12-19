@@ -1,0 +1,207 @@
+{
+  "authors": [
+    "Zhenyu Chen",
+    "Xiaodie Lin",
+    "Zhaohui Wei"
+  ],
+  "year": "2022",
+  "cite_key": "Chen2022NeuralCertGme",
+  "summary": "Certifying genuine multipartite entanglement of unknown states with feed-forward neural networks trained on local measurement statistics, with feature reduction and robustness to measurement-device flaws.",
+  "id": "NnCertGme22",
+  "title": "Certifying Unknown Genuine Multipartite Entanglement by Neural Networks",
+  "arxiv_id": "2210.13837",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.13837v2",
+    "version": "v2",
+    "sha256": "f21172ea6c260831780ed5c60c1e34a45fb4b961d7bbc4f111eecd143a2aea22"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (3) and Ref. [26]",
+      "statement": "Every biseparable 3-qubit state satisfies |ρ23|+|ρ25|+|ρ35| ≤ √(ρ11ρ44)+√(ρ11ρ66)+√(ρ11ρ77)+½(ρ22+ρ33+ρ55), so a violation signals genuine tripartite entanglement.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (4)",
+      "statement": "Biseparable training states are sampled as p1ρA⊗ρBC + p2ρB⊗ρAC + p3ρC⊗ρAB with bipartite entangled (NPT) pairs and random p1+p2+p3 = 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.A.2",
+      "statement": "The GHZ-Werner state ρ̂GWn = pI/2^n + (1−p)|GHZn⟩⟨GHZn| is genuinely n-partite entangled iff p < 1/[2(1−2^{−n})], i.e. thresholds 0.571 for n = 3 and 0.533 for n = 4; the W-Werner threshold for n = 3 is 0.521 and the n ≥ 4 W-Werner threshold is open.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.A.2, results",
+      "statement": "The trained FNN certifies ρ̂GW3 and ρ̂WW3 with over 99% accuracy, predicts genuine entanglement iff p ≤ 0.577 and p ≤ 0.530, and errs only for p ∈ (0.572, 0.577) for ρ̂GW3.",
+      "aspects": [
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. III.B, Table II",
+      "statement": "For 4-qubit states the exact thresholds of |GHZ4⟩ and |Cl4⟩ with white noise are 0.533 and 0.614; the thresholds for |W4⟩ and |D2,4⟩ are unknown and the model finds threshold patterns near the best-known noise tolerances.",
+      "aspects": [
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Eq. (16), Sec. V",
+      "statement": "The k-correlation scheme uses only the correlations p(a1…an|x) with a common setting label x ∈ {1,…,k}; with 5-correlation data the 4-qubit accuracies drop (86% for GHZ4) and even k = 16 does not restore the GHZ-Werner accuracy, showing that cross terms are crucial.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Sec. VI",
+      "statement": "The models are robust against flaws of the measurement devices such as biased settings and noisy outcomes.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_three",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_four",
+      "claims": [
+        "c003",
+        "c005"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.threshold_printed_values",
+      "claims": [
+        "c003"
+      ],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations."
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzProductOverlapSq_le_half",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzProductOverlapSq_attained",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.wProductOverlapSq_le_two_thirds",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.wProductOverlapSq_attained",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.maximizers_normalized",
+      "claims": [],
+      "note": "Compiled finite source component; see the review for exact scope and open obligations.",
+      "supplemental": "s001"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Real product vectors on a 1|23 cut have squared GHZ overlap at most 1/2 and W overlap at most 2/3, with explicit normalized maximizers.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Supporting finite computation for the witness families",
+        "note": "Independent Cauchy–Schwarz Lean proof."
+      }
+    }
+  ],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0f295a67e0b283a35e1d73a8af5fb3ba4aceb78c"
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Certifying genuine multipartite entanglement of unknown states with feed-forward neural networks trained on local measurement statistics, with feature reduction and robustness to measurement-device flaws.",
+      "boundary": "Only the exact GHZ-Werner threshold algebra for positive n and its n=3,4 numerical values are bound to the paper Claims. The density-matrix criterion, sampling construction, training accuracies, empirical thresholds and robustness experiments remain open. Independent real-product GHZ/W overlap bounds are supplemental.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_eq",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_four",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_three",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        },
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.threshold_printed_values",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No independent target in this dimension is present in the original paper."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Certifying genuine multipartite entanglement of unknown states with feed-forward neural networks trained on local measurement statistics, with feature reduction and robustness to measurement-device flaws.",
+      "boundary": "Only the exact GHZ-Werner threshold algebra for positive n and its n=3,4 numerical values are bound to the paper Claims. The density-matrix criterion, sampling construction, training accuracies, empirical thresholds and robustness experiments remain open. Independent real-product GHZ/W overlap bounds are supplemental.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumEntanglement.Papers.NnCertGme22.ghzWernerThreshold_four",
+          "coverage": "partial_support",
+          "note": "Exact Lean declaration; coverage is assessed separately for every Claim and dimension."
+        }
+      ]
+    }
+  }
+}
