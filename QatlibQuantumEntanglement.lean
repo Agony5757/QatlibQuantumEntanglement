@@ -15,6 +15,7 @@ public import QatlibQuantumEntanglement.Concepts.Separability.ProductExpectation
 public import QatlibQuantumEntanglement.Concepts.Separability.RectangularTraceNorm
 public import QatlibQuantumEntanglement.Concepts.Separability.SeparableNormalization
 public import QatlibQuantumEntanglement.Concepts.Separability.XBlocks
+public import QatlibQuantumEntanglement.Papers.AccessGme20.AccessibleBounds
 public import QatlibQuantumEntanglement.Papers.AdaptiveDist26.AdaptiveWerner
 public import QatlibQuantumEntanglement.Papers.AffRealign23.AffinePositivity
 public import QatlibQuantumEntanglement.Papers.AllBipDistill18.PositiveRank
@@ -166,6 +167,7 @@ public import QatlibQuantumEntanglement.Papers.EnergyQrng19.EnergyBoundViolation
 public import QatlibQuantumEntanglement.Papers.EnhRealign20.CornerLimit
 public import QatlibQuantumEntanglement.Papers.EnhRealign20.CorrelationComparison
 public import QatlibQuantumEntanglement.Papers.EnsembleDist14.OddParityBranch
+public import QatlibQuantumEntanglement.Papers.EntPolytopes17.AsymptoticPolytopes
 public import QatlibQuantumEntanglement.Papers.EntangleTrans99.MainResults.Majorization.Basic
 public import QatlibQuantumEntanglement.Papers.EntangleTrans99.MainResults.Majorization.DoublyStoch
 public import QatlibQuantumEntanglement.Papers.EntangleTrans99.MainResults.Majorization.EntropyCriterion
@@ -213,6 +215,7 @@ public import QatlibQuantumEntanglement.Papers.GeneralPur16.XStateNormalization
 public import QatlibQuantumEntanglement.Papers.GenuineNet21.SwappedEndpointCorrelations
 public import QatlibQuantumEntanglement.Papers.GenuineSelf24.TripartiteHardyWitness
 public import QatlibQuantumEntanglement.Papers.GenuineXWit15.CutDecomposition
+public import QatlibQuantumEntanglement.Papers.GeomConc22.GeometricConcurrence
 public import QatlibQuantumEntanglement.Papers.GeomPure19.CenteredSchmidtCorrelations
 public import QatlibQuantumEntanglement.Papers.GhzDeath08.DephasedGhz
 public import QatlibQuantumEntanglement.Papers.GhzLocal21.GhzPostselection
@@ -263,6 +266,7 @@ public import QatlibQuantumEntanglement.Papers.MagicML21.BellLineState
 public import QatlibQuantumEntanglement.Papers.MagicRect21.MagicRectangleParity
 public import QatlibQuantumEntanglement.Papers.MajoranaBell25.JordanWignerStep
 public import QatlibQuantumEntanglement.Papers.MarkovGap25.SotsIdentities
+public import QatlibQuantumEntanglement.Papers.MarkovGhzW25.CorrelatedNoise
 public import QatlibQuantumEntanglement.Papers.MatrixDist19.DiagonalSaturation
 public import QatlibQuantumEntanglement.Papers.MaxEntMub18.FourierGramSum
 public import QatlibQuantumEntanglement.Papers.MaxMixedPur24.RecurrenceSuccess
@@ -303,6 +307,7 @@ public import QatlibQuantumEntanglement.Papers.NessBell20.XStateChshParameters
 public import QatlibQuantumEntanglement.Papers.NetworkAssist23.CyclicHardyLocal
 public import QatlibQuantumEntanglement.Papers.NetworkBreak25.DepolarizingNetworkThreshold
 public import QatlibQuantumEntanglement.Papers.NeutralDist25.FiniteHashing
+public import QatlibQuantumEntanglement.Papers.NeutronGme13.NeutronWitness
 public import QatlibQuantumEntanglement.Papers.NnCertGme22.NeuralWitness
 public import QatlibQuantumEntanglement.Papers.NoMemoryDist16.HomodyneEmulation
 public import QatlibQuantumEntanglement.Papers.NoiseGuess23.PauliWeight
@@ -391,6 +396,7 @@ public import QatlibQuantumEntanglement.Papers.RandWit24.DiscreteTwirling
 public import QatlibQuantumEntanglement.Papers.RandWit24.InfidelityBounds
 public import QatlibQuantumEntanglement.Papers.RandWit24.WitnessError
 public import QatlibQuantumEntanglement.Papers.RandomChsh15.AnticommutingChsh
+public import QatlibQuantumEntanglement.Papers.RandomGme20.CircuitGrowth
 public import QatlibQuantumEntanglement.Papers.RealWitness24.RealPart
 public import QatlibQuantumEntanglement.Papers.RealignMom22.MomentBounds
 public import QatlibQuantumEntanglement.Papers.RecurWit13.RecursiveMap
@@ -426,6 +432,7 @@ public import QatlibQuantumEntanglement.Papers.SingleKcbs22.SingleKcbsProjectors
 public import QatlibQuantumEntanglement.Papers.SingleShot20.IndependentWinningRounds
 public import QatlibQuantumEntanglement.Papers.SkewProd12.CoefficientMinors
 public import QatlibQuantumEntanglement.Papers.SloccNine07.NineFamilies
+public import QatlibQuantumEntanglement.Papers.SloccSemi07.SemiInvariants
 public import QatlibQuantumEntanglement.Papers.SmallWitness25.ProjectedOperator
 public import QatlibQuantumEntanglement.Papers.SmellBell26.SmellEqualityPatterns
 public import QatlibQuantumEntanglement.Papers.SpaDecomp13.CounterexampleMinor
@@ -460,6 +467,7 @@ public import QatlibQuantumEntanglement.Papers.SymWit09.Realignment
 public import QatlibQuantumEntanglement.Papers.SymWit09.TransposedObservable
 public import QatlibQuantumEntanglement.Papers.SymmetricCost07.SchmidtTruncation
 public import QatlibQuantumEntanglement.Papers.SymmetricLhs19.SymmetricCoherenceBound
+public import QatlibQuantumEntanglement.Papers.TeleportGme22.TeleportationMeasure
 public import QatlibQuantumEntanglement.Papers.TemporalSq20.TemporalAnticommutator
 public import QatlibQuantumEntanglement.Papers.TensorCert19.ConditionalScoreSaturation
 public import QatlibQuantumEntanglement.Papers.TensorWit14.Detection
