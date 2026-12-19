@@ -56,15 +56,15 @@ def g3 : List Pauli := [.I, .Z, .X]
 /-- The first two nontrivial three-cluster products. -/
 theorem cluster3_products_ab :
     tensor g1 g2 = (0, [.Y, .Y, .Z]) ∧ tensor g2 g3 = (0, [.Z, .Y, .Y]) := by
-  native_decide
+  decide
 
 /-- The remaining two-qubit product is `XIX`. -/
 theorem cluster3_product_ac : tensor g1 g3 = (0, [.X, .I, .X]) := by
-  native_decide
+  decide
 
 /-- The three-generator product has the printed minus sign. -/
 theorem cluster3_product_abc : pauliProduct [g1, g2, g3] = (2, [.Y, .X, .Y]) := by
-  native_decide
+  decide
 
 /-- Five-cluster generators on five qubits. -/
 def h1 : List Pauli := [.X, .Z, .I, .I, .I]
@@ -75,15 +75,15 @@ def h5 : List Pauli := [.I, .I, .I, .Z, .X]
 
 /-- The four-generator product is `YXXYZ` with positive sign. -/
 theorem cluster5_product_1234 : pauliProduct [h1, h2, h3, h4] = (0, [.Y, .X, .X, .Y, .Z]) := by
-  native_decide
+  decide
 
 /-- The full product is `-YXXXY`. -/
 theorem cluster5_product_12345 : pauliProduct [h1, h2, h3, h4, h5] = (2, [.Y, .X, .X, .X, .Y]) := by
-  native_decide
+  decide
 
 /-- The alternative product is `YYIYY`. -/
 theorem cluster5_product_1245 : pauliProduct [h1, h2, h4, h5] = (0, [.Y, .Y, .I, .Y, .Y]) := by
-  native_decide
+  decide
 
 /-- All computational bit strings on three qubits. -/
 def bitVectors : List (List Bool) :=
@@ -99,18 +99,18 @@ def characterSum (i : List Bool) : ℤ := (bitVectors.map (characterSign i)).sum
 
 /-- The zero character sums to the stabilizer order `2^3`. -/
 theorem characterSum_zero : characterSum [false, false, false] = 8 := by
-  native_decide
+  decide
 
 /-- Each singleton character has zero sum. -/
 theorem characterSum_singletons :
     characterSum [true, false, false] = 0 ∧
     characterSum [false, true, false] = 0 ∧
     characterSum [false, false, true] = 0 := by
-  native_decide
+  decide
 
 /-- A mixed character also has zero sum. -/
 theorem characterSum_mixed : characterSum [true, true, false] = 0 := by
-  native_decide
+  decide
 
 /-- Applying a conjugated stabilizer to the transformed state fixes that state. -/
 theorem conjugated_stabilizer {State Op : Type} (apply : Op → State → State)
@@ -121,6 +121,6 @@ theorem conjugated_stabilizer {State Op : Type} (apply : Op → State → State)
 
 /-- The three single-target conditions in the three-cluster example are explicit. -/
 theorem cluster3_single_target_count : [g1, g2, g3].length = 3 := by
-  native_decide
+  decide
 
 end QatlibQuantumEntanglement.Papers.SloccGraph10

@@ -57,15 +57,15 @@ def distanceExample : List ℕ := [0, 3, 6]
 
 /-- The main-text distance-two convention accepts the rank-three example. -/
 theorem distanceExample_main : spaced 2 distanceExample = true := by
-  native_decide
+  decide
 
 /-- The appendix's distance-`k` convention rejects the same example at `k=3`. -/
 theorem distanceExample_appendix : spaced 3 distanceExample = false := by
-  native_decide
+  decide
 
 /-- The example meets the printed `ceil(n/3)` rank bound for seven qubits. -/
 theorem distanceExample_rank_bound : distanceExample.length ≤ (7 + 2) / 3 := by
-  native_decide
+  decide
 
 /-- The explicit four-qubit `V1` list has eleven members. -/
 def clusterV1 : List (List Bool) :=
@@ -81,7 +81,7 @@ def clusterV2 : List (List Bool) :=
 
 /-- The printed four-qubit list sizes are exact. -/
 theorem cluster_list_lengths : clusterV1.length = 11 ∧ clusterV2.length = 4 := by
-  native_decide
+  decide
 
 /-- The four-qubit coefficients sum to the value used by the explicit witness. -/
 theorem cluster_coefficient_sum : (11 : ℝ) + 4 / 3 - 1 = 34 / 3 := by
